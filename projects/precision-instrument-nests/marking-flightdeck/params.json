@@ -1,0 +1,77 @@
+{
+  "length": 236,
+  "width": 132,
+  "height": 24,
+  "floor": 3.6,
+  "wall": 4.4,
+  "top_bevel": 0.8,
+  "axis_height": 16,
+  "groove_diameters": [
+    4.5,
+    7.5,
+    10,
+    14,
+    18
+  ],
+  "lane_centres_y": [
+    -46,
+    -25,
+    -4,
+    19,
+    44
+  ],
+  "crossbar_positions_x": [
+    -64,
+    33
+  ],
+  "crossbar_length": 16,
+  "radial_clearance": 0.4,
+  "minimum_tip_clearance": 2,
+  "tip_divider": 3.2,
+  "tip_divider_height": 4,
+  "tool_end_clearance": 6,
+  "grasp_x": -16,
+  "grasp_width": 60,
+  "assumed_load_points": [
+    {
+      "mass_g": 60,
+      "xyz_mm": [
+        0,
+        -46,
+        16
+      ]
+    },
+    {
+      "mass_g": 60,
+      "xyz_mm": [
+        0,
+        -25,
+        16
+      ]
+    },
+    {
+      "mass_g": 60,
+      "xyz_mm": [
+        0,
+        -4,
+        16
+      ]
+    },
+    {
+      "mass_g": 60,
+      "xyz_mm": [
+        0,
+        19,
+        16
+      ]
+    },
+    {
+      "mass_g": 60,
+      "xyz_mm": [
+        0,
+        44,
+        16
+      ]
+    }
+  ]
+}

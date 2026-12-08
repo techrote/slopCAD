@@ -27,7 +27,9 @@ def render(manifest,destination,size=(1500,1000)):
     area=sum(p["extent"][0]*p["extent"][1] for p in parts)
     span=max(max(p["extent"][0] for p in parts),np.sqrt(area)*1.5)
     gap=max(8,span*.045);x=y=d=0
-    for p in parts:
+    # Put lower components toward the camera so small keys/saddles are not
+    # hidden behind a tall tray in the disassembled kit view.
+    for p in sorted(parts,key=lambda p:float(p["extent"][2])):
         dx,dy=p["extent"][:2]
         if x and x+dx>span+gap: x=0;y+=d+gap;d=0
         p["t"]+=np.array([x,y,0])-p["lo"];x+=dx+gap;d=max(d,dy)

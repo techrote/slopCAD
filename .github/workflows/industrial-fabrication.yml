@@ -1,0 +1,144 @@
+name: Industrial fabrication qualification
+
+on:
+  push:
+    branches: [renaissance/industrial-fabrication-001]
+    paths:
+      - 'projects/workshop-tool-docks/**'
+      - 'projects/precision-instrument-nests/**'
+      - 'projects/industrial-deskware/**'
+      - 'tools/**'
+      - 'tests/test_fabrication_validation.py'
+      - 'requirements-fabrication.txt'
+      - 'docs/industrial-fabrication*'
+      - '.github/workflows/industrial-fabrication.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: industrial-fabrication-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  geometry:
+    name: Geometry and slicing / ${{ matrix.family }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        family: [workshop-tool-docks, precision-instrument-nests, industrial-deskware]
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements-fabrication.txt
+      - name: Install solid, mesh and slicing tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libgl1 libopengl0 prusa-slicer xvfb
+          python -m pip install -r requirements-fabrication.txt
+      - name: Preserve history and test rejection gates
+        run: |
+          python tools/check_fabrication_history.py
+          python -m unittest discover -s tests -v
+      - name: Generate and qualify every variant
+        env:
+          FAB_FAMILY: ${{ matrix.family }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          mapfile -t variants < <(python tools/fabrication.py list --family "$FAB_FAMILY" | cut -d/ -f2)
+          status=0
+          for variant in "${variants[@]}"; do
+            python tools/fabrication.py generate --family "$FAB_FAMILY" --variant "$variant" || status=1
+          done
+          exit "$status"
+      - name: Slice actual exported models and inspect deposited paths
+        env:
+          FAB_FAMILY: ${{ matrix.family }}
+        run: xvfb-run -a python tools/slice_fabrication.py --family "$FAB_FAMILY" --support-probe
+      - name: Upload source, geometry and slicing evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: fabrication-${{ matrix.family }}
+          path: |
+            projects/${{ matrix.family }}/
+            build/industrial-fabrication/slicing/
+            build/industrial-fabrication/summary-*.json
+          if-no-files-found: error
+          retention-days: 90
+
+  delivery:
+    name: Catalogue, retained models and delivery
+    needs: geometry
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements-fabrication.txt
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: fabrication-*
+          path: .
+          merge-multiple: true
+      - name: Install catalogue tools
+        run: python -m pip install numpy==2.3.5 trimesh==4.11.1 shapely==2.1.2 'networkx>=3.4,<4' 'scipy>=1.14,<2' 'matplotlib>=3.9,<4' 'Pillow>=10,<13' 'reportlab>=4,<5' 'pymupdf>=1.24,<2'
+      - name: Validate complete delivered identities
+        run: |
+          python tools/check_fabrication_history.py
+          python tools/prepare_fabrication_delivery.py
+      - name: Render actual meshes and build visual catalogue
+        run: |
+          python tools/render_fabrication.py
+          python tools/catalogue_fabrication.py
+      - name: Publish only qualified model exports to the same Draft branch
+        if: github.ref == 'refs/heads/renaissance/industrial-fabrication-001'
+        env:
+          FAB_BRANCH: renaissance/industrial-fabrication-001
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch origin "$FAB_BRANCH"
+          current=$(git rev-parse "origin/$FAB_BRANCH")
+          if [ "$current" != "$GITHUB_SHA" ]; then
+            echo 'Source branch moved; refusing to publish stale exports.'
+            exit 1
+          fi
+          python tools/prepare_fabrication_delivery.py --stage
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publish qualified industrial fabrication STL and STEP collection'
+            git push origin "HEAD:$FAB_BRANCH"
+          fi
+      - name: Package source, models, catalogue and manufacturing evidence
+        run: python tools/prepare_fabrication_delivery.py --package
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SLOPCAD-industrial-fabrication-001
+          path: build/industrial-fabrication/
+          if-no-files-found: error
+          retention-days: 90

@@ -10,7 +10,7 @@ import json
 from pathlib import Path
 import subprocess
 import sys
-from fablib import export_parts,require,validate_exports,write_json
+from fablib import export_parts,require,validate_exports,write_json,sha256
 
 ROOT=Path(__file__).resolve().parents[1]
 FAMILIES=("workshop-tool-docks","precision-instrument-nests","industrial-deskware")
@@ -46,6 +46,14 @@ def main():
             try:
                 params=json.loads((variant_dir/"params.json").read_text())
                 if args.action=="generate":
+                    out.mkdir(parents=True,exist_ok=True)
+                    # These are new, reproducible experiment outputs, never
+                    # historical projects. Remove stale success receipts and
+                    # obsolete part files before starting a new generation.
+                    for old in out.iterdir():
+                        if old.suffix.lower() in (".stl",".step") or old.name in (
+                                "exports.json","validation.json","family-validation.json"):
+                            old.unlink()
                     parts=module.build(variant,params)
                     sources=[*sorted(src.glob("*.py")),variant_dir/"params.json",
                              ROOT/"tools/fablib.py",ROOT/"tools/fabrication.py"]
@@ -55,6 +63,8 @@ def main():
                 require(hasattr(module,"validate_exports"),"Family exported-geometry check is required")
                 result=module.validate_exports(variant,params,out)
                 require(result.get("status")=="PASS","Family checks failed")
+                result["exports_sha256"]=sha256(out/"exports.json")
+                result["sources_sha256"]=common["sources_sha256"]
                 write_json(out/"family-validation.json",result)
                 summaries.append({"family":family,"variant":variant,"parts":len(common["parts"]),
                                   "common_geometry":"PASS","family_geometry":"PASS"})

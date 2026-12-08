@@ -1,0 +1,179 @@
+#!/usr/bin/env python3
+"""Build a geometry-derived PDF/HTML catalogue and critical-section appendix.
+
+The release mode refuses missing products, changed preview mesh hashes or
+missing validation. --allow-unqualified is only for visibly marked drafts.
+"""
+from __future__ import annotations
+import argparse
+import base64
+import hashlib
+import html
+import json
+from pathlib import Path
+import textwrap
+
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+import numpy as np
+from PIL import Image as PILImage, ImageDraw
+from reportlab.lib import colors
+from reportlab.lib.pagesizes import A4
+from reportlab.pdfgen import canvas
+from reportlab.lib.utils import ImageReader
+from reportlab.platypus import Paragraph
+from reportlab.lib.styles import ParagraphStyle
+import trimesh
+
+ROOT=Path(__file__).resolve().parents[1]
+COLLECTION=ROOT/"docs/industrial-fabrication-collection.json"
+INK=colors.HexColor("#173039");TEAL=colors.HexColor("#1d727d")
+MUTED=colors.HexColor("#52666d");PALE=colors.HexColor("#eef4f5")
+
+
+def digest(path): return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def paragraph(c,text,x,y,width,size=10,color=MUTED,leading=None):
+    style=ParagraphStyle("body",fontName="Helvetica",fontSize=size,
+                         leading=leading or size*1.35,textColor=color)
+    p=Paragraph(html.escape(str(text)),style)
+    _,height=p.wrap(width,1000);p.drawOn(c,x,y-height)
+    return y-height
+
+
+def section_image(source,destination):
+    mesh=trimesh.load_mesh(source,process=True)
+    zmax=float(mesh.bounds[1,2])
+    levels=[min(.12,zmax*.1),zmax*.25,zmax*.5,zmax-.12]
+    fig,axes=plt.subplots(2,2,figsize=(10,7))
+    for ax,z in zip(axes.flat,levels):
+        section=mesh.section(plane_origin=[0,0,z],plane_normal=[0,0,1])
+        if section:
+            for loop in section.discrete: ax.plot(loop[:,0],loop[:,1],color="#176d79",linewidth=.8)
+        ax.set_aspect("equal");ax.set_title(f"Z = {z:.3f} mm",fontsize=10)
+        ax.tick_params(labelsize=7);ax.set_facecolor("#f3f7f8")
+        ax.set_xlabel("X / mm",fontsize=8);ax.set_ylabel("Y / mm",fontsize=8)
+    fig.suptitle(source.stem+" / actual STL section contours",fontsize=12)
+    fig.tight_layout(rect=(0,0,1,.96));fig.savefig(destination,dpi=130);plt.close(fig)
+
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--root",type=Path,default=ROOT/"projects")
+    p.add_argument("--output",type=Path,default=ROOT/"build/industrial-fabrication")
+    p.add_argument("--allow-unqualified",action="store_true")
+    args=p.parse_args();args.output.mkdir(parents=True,exist_ok=True)
+    config=json.loads(COLLECTION.read_text());previews=args.output/"previews"
+    image_rows=json.loads((previews/"preview-index.json").read_text())
+    images={(r["family"],r["variant"]):r for r in image_rows}
+    products={(r["family"],r["variant"]):r for r in config["products"]}
+    records=[];slice_rows=[]
+    for sp in (args.output/"slicing").glob("slicing-summary-*.json"):
+        slice_rows.extend(json.loads(sp.read_text()).get("parts",[]))
+    for manifest in sorted(args.root.glob("*/*/exports.json")):
+        data=json.loads(manifest.read_text());key=(data["family"],data["variant"])
+        if key not in images: raise ValueError(f"No preview for {key}")
+        image_row=images[key]
+        if image_row["stl_sha256"]!={r["stl"]:r["stl_sha256"] for r in data["parts"]}:
+            raise ValueError(f"Stale preview for {key}")
+        common_path=manifest.parent/"validation.json";family_path=manifest.parent/"family-validation.json"
+        common=json.loads(common_path.read_text()) if common_path.exists() else {}
+        family=json.loads(family_path.read_text()) if family_path.exists() else {}
+        qualified=common.get("status")==family.get("status")=="PASS"
+        if not qualified and not args.allow_unqualified: raise ValueError(f"Unqualified export {key}")
+        product=products.get(key,{"title":data["variant"].replace("-"," ").title(),
+                    "purpose":"Supplementary manufacturing coupon or clean-surface alternative. See its project instructions."})
+        for row in data["parts"]:
+            if digest(manifest.parent/row["stl"])!=row["stl_sha256"]: raise ValueError("Mesh changed")
+        matching=[s for s in slice_rows if (s["family"],s["variant"])==key]
+        records.append({"key":key,"product":product,"manifest":data,"directory":manifest.parent,
+                        "preview":previews/image_row["image"],"qualified":qualified,"slices":matching,
+                        "is_product":key in products})
+    present={r["key"] for r in records}
+    missing=set(products)-present
+    if missing and not args.allow_unqualified: raise ValueError(f"Missing products: {sorted(missing)}")
+    order={key:i for i,key in enumerate(products)}
+    records.sort(key=lambda r:(not r["is_product"],order.get(r["key"],999),r["key"]))
+    sections=args.output/"sections";sections.mkdir(exist_ok=True)
+    for r in records:
+        for part in r["manifest"]["parts"]:
+            dest=sections/f'{r["key"][0]}--{r["key"][1]}--{part["name"]}.png'
+            section_image(r["directory"]/part["stl"],dest)
+    pdf=args.output/"SLOPCAD-industrial-fabrication-catalogue.pdf"
+    c=canvas.Canvas(str(pdf),pagesize=A4);W,H=A4
+    c.setTitle(config["title"]);c.setAuthor("slopCAD / techrote")
+    def footer(page):
+        c.setStrokeColor(PALE);c.line(42,45,W-42,45)
+        c.setFillColor(MUTED);c.setFont("Helvetica",8)
+        c.drawString(42,30,"Actual CAD geometry / millimetres / unprinted / Draft-HOLD")
+        c.drawRightString(W-42,30,str(page))
+    c.setFillColor(INK);c.rect(0,H-176,W,176,fill=1,stroke=0)
+    c.setFillColor(colors.white);c.setFont("Helvetica-Bold",31);c.drawString(42,H-65,"SLOPCAD")
+    c.setFont("Helvetica",20);c.drawString(42,H-98,"Industrial Fabrication Renaissance")
+    c.setFont("Helvetica",10);c.drawString(42,H-125,"Twelve practical products / three coherent families / editable solid models")
+    c.drawString(42,H-145,"Experimental / Draft / HOLD - physical fit and strength remain provisional")
+    grid=[r for r in records if r["is_product"]]
+    top=H-195;cw=(W-96)/3;ch=128
+    for i,r in enumerate(grid):
+        col,row=i%3,i//3;x=42+col*(cw+6);y=top-row*ch
+        c.drawImage(ImageReader(str(r["preview"])),x,y-94,width=cw,height=94,preserveAspectRatio=True,anchor="c")
+        paragraph(c,r["product"]["title"],x,y-98,cw,size=8.5,color=INK)
+    paragraph(c,"Each image is rendered from the delivered STL triangles. Multiple parts are shown as a separated print kit; page views use independent scales. Coupons and the clean-surface alternative follow the twelve products.",42,115,W-84,size=9)
+    footer(1);c.showPage()
+    for page,r in enumerate(records,2):
+        data=r["manifest"];product=r["product"];family,variant=r["key"]
+        c.setFillColor(TEAL);c.setFont("Helvetica",9);c.drawString(42,H-42,family.upper().replace("-"," "))
+        c.setFillColor(INK);c.setFont("Helvetica-Bold",22);c.drawString(42,H-73,product["title"])
+        paragraph(c,product["purpose"],42,H-91,W-84,size=10)
+        c.drawImage(ImageReader(str(r["preview"])),42,H-450,width=W-84,height=330,preserveAspectRatio=True,anchor="c")
+        paragraph(c,"STL-derived CAD view. Separate printable pieces; no photographed print is implied.",42,H-454,W-84,size=8)
+        y=H-483;c.setFillColor(INK);c.rect(42,y-18,W-84,20,fill=1,stroke=0)
+        c.setFillColor(colors.white);c.setFont("Helvetica-Bold",9)
+        c.drawString(48,y-12,"Printable part / quantity");c.drawString(255,y-12,"X x Y x Z / mm");c.drawRightString(W-48,y-12,"Solid cm3")
+        y-=24
+        for part in data["parts"]:
+            meta=part.get("metadata",{});dims=part["cad"]["extents_mm"]
+            c.setFillColor(INK);c.setFont("Helvetica",8.5)
+            c.drawString(48,y-10,part["name"]+f' / {meta.get("quantity",1)}')
+            c.drawString(255,y-10," x ".join(f"{d:.2f}" for d in dims))
+            c.drawRightString(W-48,y-10,f'{part["cad"]["volume_mm3"]/1000:.2f}')
+            c.setStrokeColor(PALE);c.line(42,y-16,W-42,y-16);y-=20
+        y-=8
+        status="Solid, STL and family geometry PASS" if r["qualified"] else "UNQUALIFIED DRAFT - pending checks"
+        y=paragraph(c,status+". All supplied parts print at Z=0 in the indicated orientation.",42,y,W-84,size=9,color=TEAL)
+        notes=[]
+        for part in data["parts"]:
+            meta=part.get("metadata",{})
+            for k in ("handling","effect_plate_orientation","insertion","support_assumption","contact"):
+                if k in meta and str(meta[k]) not in notes: notes.append(str(meta[k]))
+        for note in notes[:2]: y=paragraph(c,note,42,y-8,W-84,size=8.5)
+        if r["slices"]:
+            y=paragraph(c,"Actual generic 0.6 mm PrusaSlicer evaluation is included in the slicing appendix. Material/time estimates apply to that profile only; inspect its layer views before trial printing.",42,y-8,W-84,size=8.5)
+        else:
+            y=paragraph(c,"No slicer result is included for this page at generation time. Mesh checks are not slicer qualification.",42,y-8,W-84,size=8.5)
+        paragraph(c,"Measure the real tools, set params.json, and print the relevant coupon first. Fit, loaded stability, impact/creep resistance and strength require physical testing.",42,min(y-10,125),W-84,size=8.5)
+        link=f"https://github.com/techrote/slopCAD/tree/renaissance/industrial-fabrication-001/projects/{family}/{variant}"
+        c.setFillColor(TEAL);c.setFont("Helvetica",8);c.drawString(42,66,"Source, parameters, instructions and per-part validation receipts")
+        c.linkURL(link,(42,63,W-42,77),relative=0)
+        footer(page);c.showPage()
+    c.save()
+    # A self-contained visual index complements the portable PDF.
+    cards=[]
+    for r in records:
+        encoded=base64.b64encode(r["preview"].read_bytes()).decode()
+        family,variant=r["key"]
+        dims="; ".join(p["name"]+": "+" x ".join(f"{v:.2f}" for v in p["cad"]["extents_mm"])+" mm" for p in r["manifest"]["parts"])
+        url=f"https://github.com/techrote/slopCAD/tree/renaissance/industrial-fabrication-001/projects/{family}/{variant}"
+        cards.append(f'<article data-family="{family}"><img src="data:image/png;base64,{encoded}" alt="Actual STL geometry of {html.escape(r["product"]["title"])}"><div class="content"><small>{family}</small><h2>{html.escape(r["product"]["title"])}</h2><p>{html.escape(r["product"]["purpose"])}</p><p class="dims">{html.escape(dims)}</p><a href="{url}">Source, STL, STEP and instructions</a><details><summary>Editable parameters</summary><pre>{html.escape(json.dumps(r["manifest"]["parameters"],indent=2))}</pre></details></div></article>')
+    html_text='<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SLOPCAD fabrication catalogue</title><style>body{margin:0;background:#eef3f4;color:#173039;font:16px system-ui,sans-serif}header{background:#173039;color:white;padding:48px 5vw}h1{font-size:42px;margin:0 0 10px}main{padding:24px 4vw;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px}article{background:white;border-radius:8px;overflow:hidden}img{width:100%;display:block}.content{padding:22px}h2{margin:8px 0 12px;font-size:24px}small,.dims{color:#52666d}.dims{font-size:13px}p{line-height:1.6}a{color:#176d79}pre{overflow:auto;font-size:12px}details{margin-top:18px}footer{padding:24px 5vw}</style><header><h1>SLOPCAD</h1><h2>Industrial Fabrication Renaissance</h2><p>Twelve useful products, three families, editable CAD. Actual mesh-derived previews.</p><p>Experimental / Draft / HOLD. All models are unprinted; fit and strength remain provisional.</p></header><main>'+''.join(cards)+'</main><footer>Views show separate printable pieces at independent scales. Every source folder includes its parameters, orientation and measurement checklist. The complete delivery includes critical mesh sections and actual slicer evidence where available.</footer></html>'
+    (args.output/"SLOPCAD-industrial-fabrication-catalogue.html").write_text(html_text)
+    receipt={"status":"DRAFT" if args.allow_unqualified else "PASS","products_present":len(grid),
+        "variants":len(records),"pdf_sha256":digest(pdf),"missing_products":sorted(missing),
+        "preview_source_hashes":{f'{r["key"][0]}/{r["key"][1]}':r["manifest"]["parts"] for r in records}}
+    (args.output/"catalogue-receipt.json").write_text(json.dumps(receipt,indent=2)+"\n")
+    print(json.dumps({k:v for k,v in receipt.items() if k!="preview_source_hashes"}))
+
+
+if __name__=="__main__": main()
