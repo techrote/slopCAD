@@ -17,7 +17,7 @@ import numpy as np
 import shapely
 from shapely.geometry import LineString, Point, Polygon, MultiPoint
 from shapely.ops import unary_union
-from fablib import require,load_mesh
+from fablib import require,load_mesh,planar_surface
 from fab2lib import pose_shape,pose_matrix,bearing_witness,insertion_witness,horizontal_faces
 
 
@@ -300,9 +300,44 @@ def _cable_checks(meshes,solids,entries,p):
                 "scope":"Scenario with assumed printed mass and tail position; no handling, friction, strain-relief or load rating"}}
 
 
+def folio_exposed_foot_ledges(mesh,ledge_top):
+    """Measure both complete exterior bands on their actual top and bed faces.
+
+    Closed socket loops cannot see these features. The main body's outer
+    silhouette is measured just above the step; subtraction from the final
+    STL's coplanar triangles isolates the exposed bands without using their
+    nominal projection. This gate deliberately permits a thin source setting
+    to reach measurement so the negative trial tests this independent gate.
+    """
+    body_outline=unary_union(section(mesh,ledge_top+.002)).convex_hull
+    rows=[]
+    for z,normal_sign,label in ((ledge_top,1,"ledge_top"),(0,-1,"bed_face")):
+        exposed=planar_surface(mesh,z,normal_sign).difference(body_outline)
+        bands=list(exposed.geoms) if hasattr(exposed,"geoms") else [exposed]
+        bands=[q for q in bands if q.geom_type=="Polygon" and q.area>1e-5]
+        require(len(bands)==2,f"Actual exposed folio foot ledge: expected two exterior bands on {label}, found {len(bands)}")
+        measurements=[]
+        for q in sorted(bands,key=lambda q:q.centroid.x):
+            rectangle=q.minimum_rotated_rectangle
+            require(abs(rectangle.area-q.area)<.01,
+                    "Actual exposed folio foot ledge is no longer a rectangular band; update its measurement scope")
+            points=np.asarray(rectangle.exterior.coords)
+            lengths=np.linalg.norm(np.diff(points,axis=0),axis=1)
+            width=float(lengths.min())
+            require(width>=1.3-.025,
+                    f"Actual exposed folio foot ledge width={width:.4f} mm on {label}, below 1.3 mm")
+            measurements.append({"minimum_planar_width_mm":width,"area_mm2":float(q.area),
+                                 "bounds_xy_mm":[float(v) for v in q.bounds]})
+        rows.append({"face":label,"z_mm":z,"normal_sign":normal_sign,"bands":measurements})
+    return {"required_minimum_width_mm":1.3,"faces":rows,
+            "method":"Final STL horizontal triangles minus the measured main-body convex outline immediately above the step; each complete exterior band is measured independently on top and bed",
+            "scope":"Both exterior folio foot ledges; socket rims, panel thickness and structural floors have separate checks"}
+
+
 def _folio_checks(meshes,solids,entries,p):
     base=solids["abrasive-folio-base"];divider=solids["abrasive-folio-divider"]
     floor=p["base_floor"];seat=p["seat_depth"];height=floor+seat
+    ledges=folio_exposed_foot_ledges(meshes["abrasive-folio-base"],floor)
     poses=entries["abrasive-folio-divider"]["metadata"]["assembly_poses"];rows=[];placed=[]
     for i,where in enumerate(poses):
         insert=pose_shape(divider,where);placed.append(insert);mm=moved_mesh(meshes["abrasive-folio-divider"],where)
@@ -331,7 +366,7 @@ def _folio_checks(meshes,solids,entries,p):
     rim=sampled_rims(meshes["abrasive-folio-base"],3.2,[floor+.002,*np.arange(floor+.25,height,.5),height-.002])
     top=intervals(meshes["abrasive-folio-base"],height-.002,1,0)
     require(min(b-a for a,b in top)>=3.2-.02,"Final exposed socket rims lose material after mouth leads")
-    return {"separator_seats":rows,"sheet_stack_envelopes":stack_rows,"central_panel":plate,
+    return {"exposed_foot_ledges":ledges,"separator_seats":rows,"sheet_stack_envelopes":stack_rows,"central_panel":plate,
             "socket_floor_columns":floor_rows,"socket_wall_sections":rim,"top_floor_strip_widths_mm":[b-a for a,b in top]}
 
 

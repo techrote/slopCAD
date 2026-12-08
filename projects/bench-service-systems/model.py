@@ -264,7 +264,9 @@ def _cable(p):
     for side in (-1,1):
         x=side*(p["comb_width"]-p["post_width"])/2
         values.append(box(p["post_width"],t,h-seat,seat,x))
-        values.append(_strut((side*(p["comb_width"]/2-p["post_width"]),seat+2),(side*12,rail_z+2),p["strut_width"],t))
+        # Bury both end caps in the adjoining rails. A cap centred above the
+        # lower root leaves a narrow triangular neck between window cuts.
+        values.append(_strut((side*(p["comb_width"]/2-p["post_width"]),seat-4),(side*12,rail_z+4),p["strut_width"],t))
     values.append(box(p["centre_post_width"],t,rail_z-seat+2,seat))
     comb=fuse(values)
     for i,d in enumerate(slots):
@@ -322,6 +324,8 @@ def _folio(p):
             "Folio separator fit must remain a small positive sliding clearance")
     require(p["rib_width"]>=3.2 and p["rib_projection"]>=1.3 and p["rib_width"]<=p["sheet_side_clearance"]-1.4,
             "Folio edge ribs must remain substantial and outside the measured sheet width")
+    require(0<p["base_ledge_projection"]<=4,
+            "Folio base ledge projection must be positive and within the compact foot envelope")
     d=_folio_dims(p);w=d["width"];t=p["divider_thickness"];h=d["height"];seat=p["seat_depth"]
     require(h>=seat+50 and p["end_margin"]>=10,"Folio needs a useful leaf and broad end foot")
     root=_folio_root(p,d)
@@ -343,8 +347,8 @@ def _folio(p):
                    (height+.1,offset(root,p["clearance"]+p["lead"]+.1))]).translate((0,y,0))
         base=base.cut(straight.fuse(lead))
     for side in (-1,1):
-        xx=side*(w/2+p["receiver_wall"]-1)
-        base=base.fuse(box(3.2,d["depth"]-20,6,0,xx,0))
+        xx=side*(w/2+p["receiver_wall"])
+        base=base.fuse(box(2*p["base_ledge_projection"],d["depth"]-20,floor,0,xx,0))
     poses=[pose((0,y-t/2,floor),(-90,0,0)) for y in d["centres"]]
     return [part("abrasive-folio-base",base,"Low faceted grade-file base with individual top-open separator sockets",
                  colour="#66737a",design_class="product_base",critical_z_mm=[floor,height-p["lead"],height],

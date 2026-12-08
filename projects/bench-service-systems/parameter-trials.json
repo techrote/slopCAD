@@ -47,6 +47,16 @@
       "expect": "reject",
       "error_contains": "Adjacent cable slots must retain at least 5.0 mm",
       "purpose": "Reject crowded open channels that remove the material needed between cable teeth."
+    },
+    {
+      "id": "reject-thin-folio-foot-ledge",
+      "variant": "abrasive-sheet-folio",
+      "overrides": {
+        "base_ledge_projection": 0.6
+      },
+      "expect": "reject",
+      "error_contains": "Actual exposed folio foot ledge",
+      "purpose": "Generate and independently reject a 0.6 mm exposed exterior ledge from the final STL horizontal faces; the nominal source setting is admitted so closed-cavity checks cannot mask this feature."
     }
   ]
 }
