@@ -1,0 +1,108 @@
+{
+  "exports_sha256": "19049cc6f17fcead2bb4d178e6a57628ac3ce613e50c9394403d0a7e80aec86f",
+  "family": "industrial-deskware",
+  "parts": [
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 2740.0,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -21.0,
+            -33.0,
+            0.0
+          ],
+          [
+            21.0,
+            33.0,
+            34.0
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 1.4210854715202004e-14,
+          "volume_relative_error": 1.8294122533031733e-05
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          0.15312681689570812,
+          -0.04650240384500069,
+          16.74939975216167
+        ],
+        "empty_uniform_solid_stability_margin_mm": 20.846873183104297,
+        "euler_characteristic": 2,
+        "extents_mm": [
+          42.0,
+          66.0,
+          34.0
+        ],
+        "mesh_sha256": "f44d6447daaf046cf93e139e68a463814c2415b3704e646e1a0326558b7c8df9",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 23.998156664718742,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 15624.955401999117,
+        "triangles": 2264,
+        "vertices_after_welding": 1134,
+        "volume_mm3": 84970.17408502735,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "inclined-bore-coupon",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -21.0,
+            -33.0,
+            0.0
+          ],
+          [
+            21.0,
+            33.0,
+            34.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 33,
+        "extents_mm": [
+          42.0,
+          66.0,
+          34.0
+        ],
+        "faces": 16,
+        "solids": 1,
+        "volume_mm3": 84968.6196586894
+      }
+    }
+  ],
+  "schema": 1,
+  "scope": "Solid/mesh/export checks; family measurements, slicing and physical fit are separate",
+  "sources_sha256": {
+    "projects/industrial-deskware/bore-coupon/params.json": "e6be9aaa8a5adc92994b343d6b5ef69ffa32beec609650b1b24a347bd4ebe35c",
+    "projects/industrial-deskware/model.py": "8ebf2222828bae0a45be389239db5bc4101b8a07c607d03d6aa5e6b749432107",
+    "projects/industrial-deskware/validate.py": "0eba81b49c79d87d766ece26dc44aeafca20881dc52d49fe296b6414e0c5d2a3",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication.py": "e21da2cb4910d9cc871f318f26ca0e7b369854714c2005c74039c41c3a5c3828"
+  },
+  "status": "PASS",
+  "variant": "bore-coupon",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

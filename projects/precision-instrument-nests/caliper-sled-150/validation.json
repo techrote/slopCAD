@@ -1,0 +1,191 @@
+{
+  "exports_sha256": "63bf44964babcd4ccb5044d31e4db646c2e47be1e6fee63a7b49919428d12ec0",
+  "family": "precision-instrument-nests",
+  "parts": [
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 23197.83979125973,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -130.89999389648438,
+            -44.400001525878906,
+            0.0
+          ],
+          [
+            130.89999389648438,
+            44.400001525878906,
+            24.0
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 6.103515630684342e-06,
+          "volume_relative_error": 6.521829621761504e-08
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          -2.1150109574417124,
+          -0.11923399960018642,
+          6.413899578999155
+        ],
+        "empty_uniform_solid_stability_margin_mm": 44.280767526278716,
+        "euler_characteristic": 2,
+        "extents_mm": [
+          261.79998779296875,
+          88.80000305175781,
+          24.0
+        ],
+        "mesh_sha256": "073d32c1ec9202ec3fc629d66d911678cfcb73887e92139bb45ca8fbbdb37a4f",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 0.0,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 73472.43718856048,
+        "triangles": 276,
+        "vertices_after_welding": 140,
+        "volume_mm3": 136042.3958742442,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "caliper-tray",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -130.9,
+            -44.400000000006045,
+            0.0
+          ],
+          [
+            130.9,
+            44.400000000003644,
+            24.00000000000078
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 214,
+        "extents_mm": [
+          261.8,
+          88.80000000000969,
+          24.00000000000078
+        ],
+        "faces": 81,
+        "solids": 1,
+        "volume_mm3": 136042.40474669944
+      }
+    },
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 142.71999977111818,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -6.5,
+            -14.0,
+            0.0
+          ],
+          [
+            6.5,
+            14.0,
+            9.399999618530273
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 3.8146972691777137e-07,
+          "volume_relative_error": 6.425671066286194e-08
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          2.441955917847968e-16,
+          0.0,
+          5.550586672037127
+        ],
+        "empty_uniform_solid_stability_margin_mm": 3.999999999999999,
+        "euler_characteristic": 2,
+        "extents_mm": [
+          13.0,
+          28.0,
+          9.399999618530273
+        ],
+        "mesh_sha256": "b67779180a2ddb9e951d707926ec75feb5a9150b16661e07fc5529d554284218",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 45.00000000000001,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 1193.5088266834464,
+        "triangles": 920,
+        "vertices_after_welding": 462,
+        "volume_mm3": 2482.967840452643,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "beam-saddle",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -6.5000001,
+            -14.0000001,
+            0.0
+          ],
+          [
+            6.5000001,
+            14.0000001,
+            9.4
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 56,
+        "extents_mm": [
+          13.0000002,
+          28.0000002,
+          9.4
+        ],
+        "faces": 26,
+        "solids": 1,
+        "volume_mm3": 2482.9679999999994
+      }
+    }
+  ],
+  "schema": 1,
+  "scope": "Solid/mesh/export checks; family measurements, slicing and physical fit are separate",
+  "sources_sha256": {
+    "projects/precision-instrument-nests/caliper-sled-150/params.json": "3b9d55555d2b508bcf15d3ce8bbcaa4ff7f1afe32b42bbcaf6c172fd8e21c513",
+    "projects/precision-instrument-nests/model.py": "96c378b3c14a6a757c24c6724840cc56191781b2b39f564e2eaecf287d4a691e",
+    "projects/precision-instrument-nests/verification.py": "90edc173ca1cf85750e19dea1679b2d0dface69464e042ec435963b9b741faad",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication.py": "e21da2cb4910d9cc871f318f26ca0e7b369854714c2005c74039c41c3a5c3828"
+  },
+  "status": "PASS",
+  "variant": "caliper-sled-150",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

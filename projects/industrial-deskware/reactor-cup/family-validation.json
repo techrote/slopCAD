@@ -1,0 +1,1793 @@
+{
+  "checks": {
+    "actual_opening": {
+      "maximum_suggested_straight_tool_envelope_mm": 56.854726681101795,
+      "sampled_throat_af_mm": 58.854726681101795,
+      "top_af_mm": [
+        60.0,
+        60.000003052637034,
+        60.000003052637034
+      ]
+    },
+    "floor_rays": [
+      {
+        "measured_floor_mm": 4.8,
+        "xy_mm": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "measured_floor_mm": 4.8,
+        "xy_mm": [
+          12.0,
+          0.0
+        ]
+      },
+      {
+        "measured_floor_mm": 4.8,
+        "xy_mm": [
+          0.0,
+          12.0
+        ]
+      }
+    ],
+    "wall_sections": {
+      "exact_top_face": {
+        "closed_cavities": 1,
+        "material_area_mm2": 1223.3822542254638,
+        "minimum_closed_cavity_to_exterior_mm": 5.399999310951577,
+        "minimum_inter_pocket_solid_web_mm": null,
+        "minimum_void_profile_separation_mm": null,
+        "section_solid_regions": 1
+      },
+      "measurement": "Final-STL sections every 0.5 mm plus transition-adjacent sections and actual top-face triangles",
+      "minimum_required_closed_cavity_wall_mm": 2.4,
+      "sampled_minimum_closed_cavity_wall_mm": 3.5999975963066064,
+      "scope_limit": "Sampled in-plane distances; not a global normal-thickness proof or a slicer qualification",
+      "section_count": 191,
+      "sections": [
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1939.1284321607873,
+          "minimum_closed_cavity_to_exterior_mm": 7.292233930051296,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 4.802
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1934.0493233959955,
+          "minimum_closed_cavity_to_exterior_mm": 7.271452136504983,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 4.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1794.2530916375213,
+          "minimum_closed_cavity_to_exterior_mm": 6.694179555477696,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 5.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1656.9474278915864,
+          "minimum_closed_cavity_to_exterior_mm": 6.116906748244086,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 5.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1522.1323087061264,
+          "minimum_closed_cavity_to_exterior_mm": 5.539633802603513,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 6.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1389.8077766457686,
+          "minimum_closed_cavity_to_exterior_mm": 4.962361127265988,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 6.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1259.9738451824373,
+          "minimum_closed_cavity_to_exterior_mm": 4.385089321308569,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 7.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1132.6304449080399,
+          "minimum_closed_cavity_to_exterior_mm": 3.8078168280944684,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 7.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1087.8972548567576,
+          "minimum_closed_cavity_to_exterior_mm": 3.602307134008028,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 7.998
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1087.3767059247593,
+          "minimum_closed_cavity_to_exterior_mm": 3.59999803031557,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 8.002
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1084.2409392772229,
+          "minimum_closed_cavity_to_exterior_mm": 3.599998138025623,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 8.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1079.3104836791372,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999983073810453,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 8.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1074.3800220976636,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999983429768774,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 9.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1069.449554532804,
+          "minimum_closed_cavity_to_exterior_mm": 3.599998446270137,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 9.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1067.3118130571797,
+          "minimum_closed_cavity_to_exterior_mm": 3.599998549563397,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 10.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1066.744972041659,
+          "minimum_closed_cavity_to_exterior_mm": 3.599998652856654,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 10.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1066.1781260115804,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999987561499074,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 11.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1065.611277477784,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999988594431653,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 11.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1065.0444264239873,
+          "minimum_closed_cavity_to_exterior_mm": 3.599998962736425,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 12.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1064.4775728250265,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999990660296834,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 12.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1063.910716693224,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999991320243208,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 13.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1063.3438580302563,
+          "minimum_closed_cavity_to_exterior_mm": 3.599999157398171,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 13.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1062.7769968045359,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999991827720197,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 14.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1062.2101330160508,
+          "minimum_closed_cavity_to_exterior_mm": 3.599999208145871,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 14.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1061.6432666648125,
+          "minimum_closed_cavity_to_exterior_mm": 3.599999058533096,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 15.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1061.0763977508163,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999988615504757,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 15.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1060.5095312213039,
+          "minimum_closed_cavity_to_exterior_mm": 3.599998710946998,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 16.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1059.9426704785542,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999986328852454,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 16.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1059.3758080529083,
+          "minimum_closed_cavity_to_exterior_mm": 3.599998554823484,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 17.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1058.8089439443693,
+          "minimum_closed_cavity_to_exterior_mm": 3.599998476761724,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 17.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1058.607139915533,
+          "minimum_closed_cavity_to_exterior_mm": 3.599998448971737,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 17.998
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1058.9104040189077,
+          "minimum_closed_cavity_to_exterior_mm": 3.6014984545586266,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 18.002
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1107.6641542764141,
+          "minimum_closed_cavity_to_exterior_mm": 3.839999392521153,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 18.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1185.021266060432,
+          "minimum_closed_cavity_to_exterior_mm": 4.21499851135681,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 18.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1263.234343481632,
+          "minimum_closed_cavity_to_exterior_mm": 4.589997022831134,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 19.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1342.303694752953,
+          "minimum_closed_cavity_to_exterior_mm": 4.964997418841749,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 19.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1422.2293094309766,
+          "minimum_closed_cavity_to_exterior_mm": 5.339998317275814,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 20.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1503.011059387226,
+          "minimum_closed_cavity_to_exterior_mm": 5.714997711303752,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 20.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1564.751212498972,
+          "minimum_closed_cavity_to_exterior_mm": 5.999998204831393,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 21.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1563.8064787585217,
+          "minimum_closed_cavity_to_exterior_mm": 5.999998618017589,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 21.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1562.8617706521177,
+          "minimum_closed_cavity_to_exterior_mm": 5.999999020647578,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 22.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1561.917079712162,
+          "minimum_closed_cavity_to_exterior_mm": 5.999999174604558,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 22.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1560.97240593864,
+          "minimum_closed_cavity_to_exterior_mm": 5.999999009178298,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 23.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1523.823784845651,
+          "minimum_closed_cavity_to_exterior_mm": 5.834999019577004,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 23.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1441.3837597579013,
+          "minimum_closed_cavity_to_exterior_mm": 5.459998594702971,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 24.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1360.0363085406161,
+          "minimum_closed_cavity_to_exterior_mm": 5.084997855925202,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 24.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1279.7812613701576,
+          "minimum_closed_cavity_to_exterior_mm": 4.709998070630098,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 25.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1200.6185622791572,
+          "minimum_closed_cavity_to_exterior_mm": 4.334998717408425,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 25.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1122.5481294808196,
+          "minimum_closed_cavity_to_exterior_mm": 3.959998742501094,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 26.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1048.6055927831371,
+          "minimum_closed_cavity_to_exterior_mm": 3.599998519456684,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 26.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1048.0387616975013,
+          "minimum_closed_cavity_to_exterior_mm": 3.599998552469197,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 27.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1047.4719206711652,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999985854817105,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 27.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1046.9050752849867,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999985971687702,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 28.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1046.338228683088,
+          "minimum_closed_cavity_to_exterior_mm": 3.599998539117294,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 28.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1045.7713808654848,
+          "minimum_closed_cavity_to_exterior_mm": 3.599998481065826,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 29.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1045.2045318321752,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999984230143522,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 29.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1044.6376815836838,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999983649628797,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 30.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1044.0708302272883,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999983069114085,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 30.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1043.5039779030212,
+          "minimum_closed_cavity_to_exterior_mm": 3.599998314719058,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 31.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1042.9371246273122,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999984115486963,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 31.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1042.3702704001666,
+          "minimum_closed_cavity_to_exterior_mm": 3.599998508378332,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 32.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1041.8034152215832,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999986052079667,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 32.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1041.2365600832932,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999987020376034,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 33.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1040.6697057357214,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999987988672424,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 33.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1040.1028509232096,
+          "minimum_closed_cavity_to_exterior_mm": 3.599998895696879,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 34.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1039.535999872528,
+          "minimum_closed_cavity_to_exterior_mm": 3.599998992526515,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 34.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1038.969150760303,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999990851548493,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 35.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1038.402301059823,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999991230914405,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 35.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1037.8354505593106,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999989929667837,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 36.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1037.2685999376195,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999988453362057,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 36.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1036.7017487554958,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999986977034224,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 37.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1036.1348970099084,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999985467236257,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 37.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1035.568044699051,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999983942174225,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 38.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1035.0011915966215,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999982582463796,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 38.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1034.4343378163135,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999982894703026,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 39.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1033.867483042181,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999983206942363,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 39.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1033.3006272742468,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999983519181633,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 40.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1032.7337705124878,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999983831420863,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 40.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1032.1669127569166,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999984143660204,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 41.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1031.6000539595234,
+          "minimum_closed_cavity_to_exterior_mm": 3.599998445589946,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 41.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1031.0331937534702,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999984768138766,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 42.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1030.466332242399,
+          "minimum_closed_cavity_to_exterior_mm": 3.599998508037803,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 42.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1029.899469466336,
+          "minimum_closed_cavity_to_exterior_mm": 3.599998539261726,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 43.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1029.3326054252939,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999985704856603,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 43.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1028.7657401192564,
+          "minimum_closed_cavity_to_exterior_mm": 3.599998601709586,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 44.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1028.1988788886852,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999985040927136,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 44.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1027.6320182281315,
+          "minimum_closed_cavity_to_exterior_mm": 3.599998366897289,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 45.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1027.0651565229741,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999982297018636,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 45.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1026.4982943974833,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999981699486336,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 46.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1025.9314331849341,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999981309689093,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 46.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1025.3645731959577,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999980919891885,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 47.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1024.7977142378245,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999980530094646,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 47.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1024.2308558927111,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999980140297474,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 48.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1023.6639981606072,
+          "minimum_closed_cavity_to_exterior_mm": 3.59999797505003,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 48.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1023.0971410415377,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999979360703054,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 49.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1022.5302845131259,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999978970905886,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 49.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1021.9634267134725,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999979254790517,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 50.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1021.3965681719365,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999979804439035,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 50.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1020.8297100007921,
+          "minimum_closed_cavity_to_exterior_mm": 3.599998047243075,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 51.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1020.2628526080057,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999981140422492,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 51.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1019.6959976188814,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999981808414185,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 52.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1019.1291452019555,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999982476405914,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 52.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1018.5622946135263,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999983144397634,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 53.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1017.9954441318419,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999983812389362,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 53.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1017.4285932832213,
+          "minimum_closed_cavity_to_exterior_mm": 3.599998448038109,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 54.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1016.8617419958218,
+          "minimum_closed_cavity_to_exterior_mm": 3.599998514837282,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 54.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1016.2948902696435,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999985816364544,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 55.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1015.7280388777963,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999986502286894,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 55.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1015.1611919532447,
+          "minimum_closed_cavity_to_exterior_mm": 3.599998556660007,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 56.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1014.594344750411,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999984187460767,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 56.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1014.0274972692955,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999982808321467,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 57.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1013.4606536596561,
+          "minimum_closed_cavity_to_exterior_mm": 3.599998534081954,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 57.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1012.893810611517,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999986774513753,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 58.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1012.326967327177,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999986601805034,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 58.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1011.760123806624,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999986429096253,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 59.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1011.1932800498712,
+          "minimum_closed_cavity_to_exterior_mm": 3.59999862563875,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 59.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1010.6264360569194,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999986083678697,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 60.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1010.0595918277495,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999985910969916,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 60.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1009.4927473624257,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999985777290706,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 61.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1008.925886628439,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999985741486045,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 61.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1008.3590201740344,
+          "minimum_closed_cavity_to_exterior_mm": 3.599998564892644,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 62.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1007.7921521177027,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999985556366827,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 62.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1007.2252824594584,
+          "minimum_closed_cavity_to_exterior_mm": 3.599998546380724,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 63.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1006.6584111992893,
+          "minimum_closed_cavity_to_exterior_mm": 3.599998537124766,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 63.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1006.0915383371967,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999985278688107,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 64.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1005.5246638731855,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999985180473493,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 64.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1004.9577868167717,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999983630977894,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 65.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1004.390908113467,
+          "minimum_closed_cavity_to_exterior_mm": 3.599998093571557,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 65.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1003.8240311092336,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999978037960676,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 66.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1003.2571566080564,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999975963066064,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 66.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1002.6902980734517,
+          "minimum_closed_cavity_to_exterior_mm": 3.59999760691849,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 67.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1002.1234562395343,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999976596852425,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 67.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1001.5566150750851,
+          "minimum_closed_cavity_to_exterior_mm": 3.599997712451989,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 68.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1000.9897745794287,
+          "minimum_closed_cavity_to_exterior_mm": 3.599997765218741,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 68.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1000.4229347525638,
+          "minimum_closed_cavity_to_exterior_mm": 3.599997817985493,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 69.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 999.8560955944849,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999978707522473,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 69.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 999.2892566060009,
+          "minimum_closed_cavity_to_exterior_mm": 3.599997923518999,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 70.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 998.7224167663703,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999979762857475,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 70.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 998.1555760778633,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999980290524998,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 71.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 997.5887340130935,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999980818192467,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 71.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 997.021889990614,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999982317174983,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 72.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 996.4550436889613,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999981740936464,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 72.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 995.8881933951711,
+          "minimum_closed_cavity_to_exterior_mm": 3.599998087910832,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 73.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 995.3213421622322,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999980017280238,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 73.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 994.7544899901582,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999979355982488,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 74.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 994.1876368789408,
+          "minimum_closed_cavity_to_exterior_mm": 3.599998032181957,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 74.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 993.6207828285851,
+          "minimum_closed_cavity_to_exterior_mm": 3.59999816780727,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 75.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 993.0539279913787,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999982861620494,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 75.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 992.4870733685466,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999983856182562,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 76.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 991.9202200132036,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999984850744573,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 76.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 991.353368224843,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999985845306632,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 77.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 990.7865174816884,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999986839868705,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 77.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 990.2196675905275,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999987059711103,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 78.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 989.6528209621424,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999987760958843,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 78.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 989.0859745185817,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999988773777187,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 79.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 988.5191275867628,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999989786595603,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 79.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 987.9522801666903,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999990799413912,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 80.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 987.3854376368063,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999991713498987,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 80.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 986.8185944957099,
+          "minimum_closed_cavity_to_exterior_mm": 3.599999201012286,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 81.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 986.2517506622598,
+          "minimum_closed_cavity_to_exterior_mm": 3.599999230674674,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 81.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 985.6849063608397,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999992603370647,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 82.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 985.118061976124,
+          "minimum_closed_cavity_to_exterior_mm": 3.599999289999453,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 82.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 984.5512169774875,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999993196618427,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 83.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 983.9843713649379,
+          "minimum_closed_cavity_to_exterior_mm": 3.599999349324233,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 83.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 979.8044320906115,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999994069968406,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 84.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 973.592125365109,
+          "minimum_closed_cavity_to_exterior_mm": 3.599999471568638,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 84.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 967.3798163252654,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999995361404253,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 85.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 961.1675049710657,
+          "minimum_closed_cavity_to_exterior_mm": 3.599999499387685,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 85.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 954.9551913025234,
+          "minimum_closed_cavity_to_exterior_mm": 3.599999401628633,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 86.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 948.7428753196309,
+          "minimum_closed_cavity_to_exterior_mm": 3.5999993038695877,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 86.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 942.5305571820822,
+          "minimum_closed_cavity_to_exterior_mm": 3.599999206110535,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 87.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 936.3182371896605,
+          "minimum_closed_cavity_to_exterior_mm": 3.59999910835149,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 87.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 962.6979567184194,
+          "minimum_closed_cavity_to_exterior_mm": 3.777453326984311,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 88.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1007.7758546465393,
+          "minimum_closed_cavity_to_exterior_mm": 4.0547256027431615,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 88.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1053.2990507795703,
+          "minimum_closed_cavity_to_exterior_mm": 4.331997876880319,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 89.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1099.2675601154833,
+          "minimum_closed_cavity_to_exterior_mm": 4.609270503797531,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 89.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1145.6813979137605,
+          "minimum_closed_cavity_to_exterior_mm": 4.886543064871045,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 90.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1192.5405605812566,
+          "minimum_closed_cavity_to_exterior_mm": 5.163815637095907,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 90.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1239.845119500802,
+          "minimum_closed_cavity_to_exterior_mm": 5.441090169212252,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 91.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1287.5950004847546,
+          "minimum_closed_cavity_to_exterior_mm": 5.718362879663334,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 91.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1312.6744568572053,
+          "minimum_closed_cavity_to_exterior_mm": 5.832727950031437,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 92.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1317.3283206625847,
+          "minimum_closed_cavity_to_exterior_mm": 5.855455302329333,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 92.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1321.9785973162107,
+          "minimum_closed_cavity_to_exterior_mm": 5.878182706255156,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 93.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1326.625293419244,
+          "minimum_closed_cavity_to_exterior_mm": 5.900910110180986,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 93.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1331.268408971684,
+          "minimum_closed_cavity_to_exterior_mm": 5.9236375141068125,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 94.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1335.9079439735342,
+          "minimum_closed_cavity_to_exterior_mm": 5.94636491803264,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 94.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1340.5438984247903,
+          "minimum_closed_cavity_to_exterior_mm": 5.969092284004637,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 95.32
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1341.2667844681419,
+          "minimum_closed_cavity_to_exterior_mm": 5.972637750492556,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 95.398
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1340.896393585363,
+          "minimum_closed_cavity_to_exterior_mm": 5.970821090239368,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 95.402
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1258.9918798332847,
+          "minimum_closed_cavity_to_exterior_mm": 5.571818587408668,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 95.82
+        },
+        {
+          "closed_cavities": 1,
+          "material_area_mm2": 1223.7790403590457,
+          "minimum_closed_cavity_to_exterior_mm": 5.40190841402332,
+          "minimum_inter_pocket_solid_web_mm": null,
+          "minimum_void_profile_separation_mm": null,
+          "section_solid_regions": 1,
+          "z_mm": 95.998
+        }
+      ]
+    }
+  },
+  "exports_sha256": "89d3ef0017214591eb0fe1f05a1bc20503203191925e0088bbebf551ecf2211b",
+  "family": "industrial-deskware",
+  "limitations": [
+    "Section/ray samples do not establish the exact global minimum normal wall thickness.",
+    "Empty homogeneous-solid stability is screened by the common validator; loaded stability remains provisional.",
+    "No generated image is physical-print evidence; previews derive only from actual delivered mesh geometry."
+  ],
+  "mesh_sha256": {
+    "reactor-cup": "9f455ea31da76e3bb85635bf82b4af67b37c3266f7422f2fe7544d96a03040ea"
+  },
+  "schema": 1,
+  "scope": "Exported-mesh manufacturing geometry; physical fit/strength and actual slicer gates remain separate",
+  "sources_sha256": {
+    "projects/industrial-deskware/model.py": "8ebf2222828bae0a45be389239db5bc4101b8a07c607d03d6aa5e6b749432107",
+    "projects/industrial-deskware/reactor-cup/params.json": "d64628c1abc8c5c61a9fd5886df7ee0d390c97e0e71f7dba750201e86c91f899",
+    "projects/industrial-deskware/validate.py": "0eba81b49c79d87d766ece26dc44aeafca20881dc52d49fe296b6414e0c5d2a3",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication.py": "e21da2cb4910d9cc871f318f26ca0e7b369854714c2005c74039c41c3a5c3828"
+  },
+  "status": "PASS",
+  "variant": "reactor-cup"
+}

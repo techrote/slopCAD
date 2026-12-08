@@ -1,0 +1,2350 @@
+{
+  "exports_sha256": "ed4ab02e84b225b59714c08e720ccce4e7aedd17e0a9cb2b962d81d336ba8b9e",
+  "interfaces": {
+    "adjacent_dock_translation_mm": [
+      85.75000000000001,
+      0,
+      0
+    ],
+    "cassette_seating_and_lift_sections": [
+      {
+        "assembly_z_mm": 3.62,
+        "minimum_clearance_mm": 0.3499984741210937,
+        "overlap_area_mm2": 0.0
+      },
+      {
+        "assembly_z_mm": 6.1,
+        "minimum_clearance_mm": 0.3499984741210937,
+        "overlap_area_mm2": 0.0
+      },
+      {
+        "assembly_z_mm": 8.58,
+        "minimum_clearance_mm": 0.34999847412109375,
+        "overlap_area_mm2": 0.0
+      }
+    ],
+    "cassette_translation_mm": [
+      0,
+      0,
+      3.6
+    ],
+    "dovetail_collision_area_mm2": 0.0,
+    "dovetail_measured_normal_clearance_mm": 0.3499984741211079,
+    "measured_dock_side_wall_mm": [
+      3.0,
+      3.0
+    ],
+    "measured_female_connector_rim_mm": [
+      2.517733784613074,
+      2.517733784613074
+    ],
+    "scope": "Actual STL assembly sections; constant-Z plan dovetails checked at mid-thickness. Printed fit remains pending.",
+    "status": "PASS"
+  },
+  "parts": [
+    {
+      "exact_exported_planar_faces": [
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 5.69999885559082,
+          "minimum_hole_to_outer_boundary_mm": 4.509402275085449,
+          "solid_area_mm2": 2705.8936019869034,
+          "z_mm": 0.0
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 1.6999988555908203,
+          "minimum_hole_to_outer_boundary_mm": 2.200000762939453,
+          "solid_area_mm2": 1674.976996911338,
+          "z_mm": 15.2
+        }
+      ],
+      "functional_pocket_checks": [
+        {
+          "exit_corrected_af_mm": [
+            4.200000762939453,
+            4.200000653493259,
+            4.200000653493258
+          ],
+          "index": 0,
+          "kind": "hex",
+          "maximum_axis_tilt_error_degrees": 0.0,
+          "measured_axis_tilt_degrees": 0.0,
+          "mouth_area_mm2": 58.231551056982426,
+          "mouth_corrected_widths_mm": [
+            8.200000762939453,
+            8.200000204643707,
+            8.200000204643702
+          ],
+          "mouth_width_error_mm": 7.629394538355427e-07,
+          "mouth_xy_bounds_mm": [
+            -31.325000762939453,
+            -17.594749450683594,
+            -23.125,
+            -8.126205444335938
+          ],
+          "shaft_sections": [
+            {
+              "centre_error_mm": 4.313295837191193e-07,
+              "centre_xy_mm": [
+                -27.225000381469727,
+                -12.860477447509766
+              ],
+              "maximum_width_error_mm": 9.067451109956437e-07,
+              "measured_widths_mm": [
+                7.0,
+                7.000000906745111,
+                7.000000906745111
+              ],
+              "z_mm": 4.2
+            },
+            {
+              "centre_error_mm": 4.313295837191193e-07,
+              "centre_xy_mm": [
+                -27.225000381469727,
+                -12.860477447509766
+              ],
+              "maximum_width_error_mm": 9.067451109956437e-07,
+              "measured_widths_mm": [
+                7.0,
+                7.000000906745111,
+                7.000000906745111
+              ],
+              "z_mm": 13.399999999999999
+            }
+          ]
+        },
+        {
+          "exit_corrected_af_mm": [
+            4.19999885559082,
+            4.199999772863979,
+            4.200000598770163
+          ],
+          "index": 1,
+          "kind": "hex",
+          "maximum_axis_tilt_error_degrees": 2.212559778409403e-14,
+          "measured_axis_tilt_degrees": 2.212559778409403e-14,
+          "mouth_area_mm2": 58.23153751212158,
+          "mouth_corrected_widths_mm": [
+            8.19999885559082,
+            8.199999925495831,
+            8.19999992549583
+          ],
+          "mouth_width_error_mm": 1.1444091789769573e-06,
+          "mouth_xy_bounds_mm": [
+            -21.424999237060547,
+            -17.594749450683594,
+            -13.225000381469727,
+            -8.126205444335938
+          ],
+          "shaft_sections": [
+            {
+              "centre_error_mm": 3.9434014524808215e-07,
+              "centre_xy_mm": [
+                -17.3250003390842,
+                -12.860477447509766
+              ],
+              "maximum_width_error_mm": 1.1568959905616794e-06,
+              "measured_widths_mm": [
+                7.000000953674316,
+                7.000001156895991,
+                7.000001156895991
+              ],
+              "z_mm": 4.2
+            },
+            {
+              "centre_error_mm": 3.943401483029805e-07,
+              "centre_xy_mm": [
+                -17.325000339084202,
+                -12.860477447509766
+              ],
+              "maximum_width_error_mm": 1.1568959905616794e-06,
+              "measured_widths_mm": [
+                7.000000953674316,
+                7.000001156895991,
+                7.000001156895991
+              ],
+              "z_mm": 13.399999999999999
+            }
+          ]
+        },
+        {
+          "exit_corrected_af_mm": [
+            4.199999809265137,
+            4.200000176656102,
+            4.2000005987701625
+          ],
+          "index": 2,
+          "kind": "hex",
+          "maximum_axis_tilt_error_degrees": 2.2806544173437936e-14,
+          "measured_axis_tilt_degrees": 2.2806544173437936e-14,
+          "mouth_area_mm2": 58.231542591444395,
+          "mouth_corrected_widths_mm": [
+            8.199999570846558,
+            8.199999806286538,
+            8.19999980628654
+          ],
+          "mouth_width_error_mm": 4.2915344167226976e-07,
+          "mouth_xy_bounds_mm": [
+            -11.524999618530273,
+            -17.594749450683594,
+            -3.325000047683716,
+            -8.126205444335938
+          ],
+          "shaft_sections": [
+            {
+              "centre_error_mm": 2.1843120205157157e-07,
+              "centre_xy_mm": [
+                -7.42500008477105,
+                -12.860477447509767
+              ],
+              "maximum_width_error_mm": 9.067451109956437e-07,
+              "measured_widths_mm": [
+                7.000000238418579,
+                7.000000906745111,
+                7.000000906745111
+              ],
+              "z_mm": 4.2
+            },
+            {
+              "centre_error_mm": 2.1843119912200844e-07,
+              "centre_xy_mm": [
+                -7.4250000847710504,
+                -12.860477447509764
+              ],
+              "maximum_width_error_mm": 9.067451109956437e-07,
+              "measured_widths_mm": [
+                7.000000238418579,
+                7.000000906745111,
+                7.000000906745111
+              ],
+              "z_mm": 13.399999999999999
+            }
+          ]
+        },
+        {
+          "exit_corrected_af_mm": [
+            4.199999809265137,
+            4.200000360351584,
+            4.200000360351584
+          ],
+          "index": 3,
+          "kind": "hex",
+          "maximum_axis_tilt_error_degrees": 0.0,
+          "measured_axis_tilt_degrees": 0.0,
+          "mouth_area_mm2": 58.231544284552,
+          "mouth_corrected_widths_mm": [
+            8.199999809265137,
+            8.199999727806548,
+            8.199999727806546
+          ],
+          "mouth_width_error_mm": 2.721934535543369e-07,
+          "mouth_xy_bounds_mm": [
+            -1.625,
+            -17.594749450683594,
+            6.574999809265137,
+            -8.126205444335938
+          ],
+          "shaft_sections": [
+            {
+              "centre_error_mm": 2.057245524013481e-07,
+              "centre_xy_mm": [
+                2.4749999576144748,
+                -12.860477447509766
+              ],
+              "maximum_width_error_mm": 9.067451109956437e-07,
+              "measured_widths_mm": [
+                6.9999998807907104,
+                7.00000090674511,
+                7.000000906745111
+              ],
+              "z_mm": 4.2
+            },
+            {
+              "centre_error_mm": 2.057245524013481e-07,
+              "centre_xy_mm": [
+                2.4749999576144748,
+                -12.860477447509766
+              ],
+              "maximum_width_error_mm": 9.067451109956437e-07,
+              "measured_widths_mm": [
+                6.9999998807907104,
+                7.00000090674511,
+                7.000000906745111
+              ],
+              "z_mm": 13.399999999999999
+            }
+          ]
+        },
+        {
+          "exit_corrected_af_mm": [
+            4.200000762939453,
+            4.200000653493261,
+            4.200000653493259
+          ],
+          "index": 4,
+          "kind": "hex",
+          "maximum_axis_tilt_error_degrees": 2.212559778409403e-14,
+          "measured_axis_tilt_degrees": 2.212559778409403e-14,
+          "mouth_area_mm2": 58.231551056982426,
+          "mouth_corrected_widths_mm": [
+            8.200000762939453,
+            8.200000204643706,
+            8.200000204643702
+          ],
+          "mouth_width_error_mm": 7.629394538355427e-07,
+          "mouth_xy_bounds_mm": [
+            8.274999618530273,
+            -17.594749450683594,
+            16.475000381469727,
+            -8.126205444335938
+          ],
+          "shaft_sections": [
+            {
+              "centre_error_mm": 2.013108506560002e-07,
+              "centre_xy_mm": [
+                12.375000000000004,
+                -12.860477447509766
+              ],
+              "maximum_width_error_mm": 9.067451101074653e-07,
+              "measured_widths_mm": [
+                7.0,
+                7.00000090674511,
+                7.000000906745109
+              ],
+              "z_mm": 4.2
+            },
+            {
+              "centre_error_mm": 2.0131085065600018e-07,
+              "centre_xy_mm": [
+                12.375,
+                -12.860477447509766
+              ],
+              "maximum_width_error_mm": 9.067451101074653e-07,
+              "measured_widths_mm": [
+                7.0,
+                7.00000090674511,
+                7.000000906745109
+              ],
+              "z_mm": 13.399999999999999
+            }
+          ]
+        },
+        {
+          "exit_corrected_af_mm": [
+            4.200000762939453,
+            4.2000006534932615,
+            4.200000653493262
+          ],
+          "index": 5,
+          "kind": "hex",
+          "maximum_axis_tilt_error_degrees": 3.3188396676141044e-14,
+          "measured_axis_tilt_degrees": 3.3188396676141044e-14,
+          "mouth_area_mm2": 58.231551056982426,
+          "mouth_corrected_widths_mm": [
+            8.200000762939453,
+            8.200000204643706,
+            8.200000204643704
+          ],
+          "mouth_width_error_mm": 7.629394538355427e-07,
+          "mouth_xy_bounds_mm": [
+            18.174999237060547,
+            -17.594749450683594,
+            26.375,
+            -8.126205444335938
+          ],
+          "shaft_sections": [
+            {
+              "centre_error_mm": 4.3132958437396193e-07,
+              "centre_xy_mm": [
+                22.27499961853027,
+                -12.86047744750976
+              ],
+              "maximum_width_error_mm": 9.067451109956437e-07,
+              "measured_widths_mm": [
+                7.0,
+                7.000000906745111,
+                7.000000906745111
+              ],
+              "z_mm": 4.2
+            },
+            {
+              "centre_error_mm": 4.3132958686115443e-07,
+              "centre_xy_mm": [
+                22.27499961853027,
+                -12.860477447509766
+              ],
+              "maximum_width_error_mm": 9.067451109956437e-07,
+              "measured_widths_mm": [
+                7.0,
+                7.000000906745111,
+                7.000000906745111
+              ],
+              "z_mm": 13.399999999999999
+            }
+          ]
+        },
+        {
+          "exit_corrected_af_mm": [
+            4.200000762939453,
+            4.200000447016716,
+            4.200000447016714
+          ],
+          "index": 6,
+          "kind": "hex",
+          "maximum_axis_tilt_error_degrees": 5.5313994460235076e-15,
+          "measured_axis_tilt_degrees": 5.5313994460235076e-15,
+          "mouth_area_mm2": 58.23155350077309,
+          "mouth_corrected_widths_mm": [
+            8.200000762939453,
+            8.200000338448923,
+            8.200000338448923
+          ],
+          "mouth_width_error_mm": 7.629394538355427e-07,
+          "mouth_xy_bounds_mm": [
+            -26.375,
+            -9.021098136901855,
+            -18.174999237060547,
+            0.44744646549224854
+          ],
+          "shaft_sections": [
+            {
+              "centre_error_mm": 3.8147311478465094e-07,
+              "centre_xy_mm": [
+                -22.274999618530273,
+                -4.286825747125679
+              ],
+              "maximum_width_error_mm": 2.4689601119121107e-07,
+              "measured_widths_mm": [
+                7.0,
+                7.000000246896011,
+                7.000000246896008
+              ],
+              "z_mm": 4.2
+            },
+            {
+              "centre_error_mm": 3.814731147883932e-07,
+              "centre_xy_mm": [
+                -22.274999618530273,
+                -4.286825747125678
+              ],
+              "maximum_width_error_mm": 2.4689601119121107e-07,
+              "measured_widths_mm": [
+                7.0,
+                7.000000246896011,
+                7.000000246896008
+              ],
+              "z_mm": 13.399999999999999
+            }
+          ]
+        },
+        {
+          "exit_corrected_af_mm": [
+            4.200000762939453,
+            4.200000447016714,
+            4.200000447016713
+          ],
+          "index": 7,
+          "kind": "hex",
+          "maximum_axis_tilt_error_degrees": 2.2806544173437936e-14,
+          "measured_axis_tilt_degrees": 2.2806544173437936e-14,
+          "mouth_area_mm2": 58.23155350077309,
+          "mouth_corrected_widths_mm": [
+            8.200000762939453,
+            8.200000338448923,
+            8.200000338448922
+          ],
+          "mouth_width_error_mm": 7.629394538355427e-07,
+          "mouth_xy_bounds_mm": [
+            -16.475000381469727,
+            -9.021098136901855,
+            -8.274999618530273,
+            0.44744646549224854
+          ],
+          "shaft_sections": [
+            {
+              "centre_error_mm": 1.6072938535710974e-09,
+              "centre_xy_mm": [
+                -12.374999999999996,
+                -4.286825747125679
+              ],
+              "maximum_width_error_mm": 2.468960085266758e-07,
+              "measured_widths_mm": [
+                7.0,
+                7.0000002468960085,
+                7.000000246896008
+              ],
+              "z_mm": 4.2
+            },
+            {
+              "centre_error_mm": 1.6072947417455907e-09,
+              "centre_xy_mm": [
+                -12.375,
+                -4.286825747125678
+              ],
+              "maximum_width_error_mm": 2.468960085266758e-07,
+              "measured_widths_mm": [
+                7.0,
+                7.0000002468960085,
+                7.000000246896008
+              ],
+              "z_mm": 13.399999999999999
+            }
+          ]
+        },
+        {
+          "exit_corrected_af_mm": [
+            4.199999809265137,
+            4.200000234332247,
+            4.200000234332247
+          ],
+          "index": 8,
+          "kind": "hex",
+          "maximum_axis_tilt_error_degrees": 1.1403272086718968e-14,
+          "measured_axis_tilt_degrees": 1.1403272086718968e-14,
+          "mouth_area_mm2": 58.23154672834238,
+          "mouth_corrected_widths_mm": [
+            8.199999809265137,
+            8.20000016253932,
+            8.200000162539322
+          ],
+          "mouth_width_error_mm": 1.9073486257070726e-07,
+          "mouth_xy_bounds_mm": [
+            -6.574999809265137,
+            -9.021098136901855,
+            1.625,
+            0.44744646549224854
+          ],
+          "shaft_sections": [
+            {
+              "centre_error_mm": 4.241598982509737e-08,
+              "centre_xy_mm": [
+                -2.4749999576144757,
+                -4.286825747125677
+              ],
+              "maximum_width_error_mm": 1.872913646394636e-07,
+              "measured_widths_mm": [
+                6.9999998807907104,
+                7.000000187291365,
+                7.000000187291363
+              ],
+              "z_mm": 4.2
+            },
+            {
+              "centre_error_mm": 4.241599020155506e-08,
+              "centre_xy_mm": [
+                -2.474999957614475,
+                -4.286825747125679
+              ],
+              "maximum_width_error_mm": 1.872913646394636e-07,
+              "measured_widths_mm": [
+                6.9999998807907104,
+                7.000000187291365,
+                7.000000187291363
+              ],
+              "z_mm": 13.399999999999999
+            }
+          ]
+        },
+        {
+          "exit_corrected_af_mm": [
+            4.199999809265137,
+            4.200000289055344,
+            4.200000392293616
+          ],
+          "index": 9,
+          "kind": "hex",
+          "maximum_axis_tilt_error_degrees": 0.0,
+          "measured_axis_tilt_degrees": 0.0,
+          "mouth_area_mm2": 58.2315450352347,
+          "mouth_corrected_widths_mm": [
+            8.199999570846558,
+            8.200000162539322,
+            8.200000219239632
+          ],
+          "mouth_width_error_mm": 4.2915344167226976e-07,
+          "mouth_xy_bounds_mm": [
+            3.325000047683716,
+            -9.021098136901855,
+            11.524999618530273,
+            0.44744646549224854
+          ],
+          "shaft_sections": [
+            {
+              "centre_error_mm": 8.478628141807249e-08,
+              "centre_xy_mm": [
+                7.42500008477105,
+                -4.286825747125678
+              ],
+              "maximum_width_error_mm": 3.661052989656355e-07,
+              "measured_widths_mm": [
+                7.000000238418579,
+                7.000000366105299,
+                7.000000366105296
+              ],
+              "z_mm": 4.2
+            },
+            {
+              "centre_error_mm": 8.478628141807249e-08,
+              "centre_xy_mm": [
+                7.42500008477105,
+                -4.286825747125678
+              ],
+              "maximum_width_error_mm": 3.661052989656355e-07,
+              "measured_widths_mm": [
+                7.000000238418579,
+                7.000000366105299,
+                7.000000366105296
+              ],
+              "z_mm": 13.399999999999999
+            }
+          ]
+        },
+        {
+          "exit_corrected_af_mm": [
+            4.19999885559082,
+            4.200000289055344,
+            4.200000392293617
+          ],
+          "index": 10,
+          "kind": "hex",
+          "maximum_axis_tilt_error_degrees": 4.425119556818806e-14,
+          "measured_axis_tilt_degrees": 4.425119556818806e-14,
+          "mouth_area_mm2": 58.23153995591167,
+          "mouth_corrected_widths_mm": [
+            8.19999885559082,
+            8.20000016253932,
+            8.20000033844892
+          ],
+          "mouth_width_error_mm": 1.1444091789769573e-06,
+          "mouth_xy_bounds_mm": [
+            13.225000381469727,
+            -9.021098136901855,
+            21.424999237060547,
+            0.44744646549224854
+          ],
+          "shaft_sections": [
+            {
+              "centre_error_mm": 3.3908799408237494e-07,
+              "centre_xy_mm": [
+                17.325000339084188,
+                -4.286825747125678
+              ],
+              "maximum_width_error_mm": 9.5367431640625e-07,
+              "measured_widths_mm": [
+                7.000000953674316,
+                7.000000723733167,
+                7.000000723733166
+              ],
+              "z_mm": 4.2
+            },
+            {
+              "centre_error_mm": 3.3908800118772246e-07,
+              "centre_xy_mm": [
+                17.325000339084195,
+                -4.286825747125678
+              ],
+              "maximum_width_error_mm": 9.5367431640625e-07,
+              "measured_widths_mm": [
+                7.000000953674316,
+                7.000000723733167,
+                7.000000723733166
+              ],
+              "z_mm": 13.399999999999999
+            }
+          ]
+        },
+        {
+          "exit_corrected_af_mm": [
+            4.200000762939453,
+            4.200000447016714,
+            4.200000447016713
+          ],
+          "index": 11,
+          "kind": "hex",
+          "maximum_axis_tilt_error_degrees": 2.2806544173437936e-14,
+          "measured_axis_tilt_degrees": 2.2806544173437936e-14,
+          "mouth_area_mm2": 58.23155350077309,
+          "mouth_corrected_widths_mm": [
+            8.200000762939453,
+            8.200000338448923,
+            8.200000338448923
+          ],
+          "mouth_width_error_mm": 7.629394538355427e-07,
+          "mouth_xy_bounds_mm": [
+            23.125,
+            -9.021098136901855,
+            31.325000762939453,
+            0.44744646549224854
+          ],
+          "shaft_sections": [
+            {
+              "centre_error_mm": 3.8147310767928663e-07,
+              "centre_xy_mm": [
+                27.225000381469723,
+                -4.286825747125679
+              ],
+              "maximum_width_error_mm": 2.4689601030303265e-07,
+              "measured_widths_mm": [
+                7.0,
+                7.00000024689601,
+                7.000000246896008
+              ],
+              "z_mm": 4.2
+            },
+            {
+              "centre_error_mm": 3.8147311123571105e-07,
+              "centre_xy_mm": [
+                27.225000381469727,
+                -4.286825747125678
+              ],
+              "maximum_width_error_mm": 2.4689601030303265e-07,
+              "measured_widths_mm": [
+                7.0,
+                7.00000024689601,
+                7.000000246896008
+              ],
+              "z_mm": 13.399999999999999
+            }
+          ]
+        },
+        {
+          "exit_corrected_af_mm": [
+            4.200000762939453,
+            4.200000447016714,
+            4.200000447016713
+          ],
+          "index": 12,
+          "kind": "hex",
+          "maximum_axis_tilt_error_degrees": 2.2806544173437936e-14,
+          "measured_axis_tilt_degrees": 2.2806544173437936e-14,
+          "mouth_area_mm2": 58.23155350077309,
+          "mouth_corrected_widths_mm": [
+            8.200000762939453,
+            8.200000338448923,
+            8.200000338448923
+          ],
+          "mouth_width_error_mm": 7.629394538355427e-07,
+          "mouth_xy_bounds_mm": [
+            -31.325000762939453,
+            -0.44744646549224854,
+            -23.125,
+            9.021098136901855
+          ],
+          "shaft_sections": [
+            {
+              "centre_error_mm": 3.8147310766805995e-07,
+              "centre_xy_mm": [
+                -27.225000381469723,
+                4.286825747125678
+              ],
+              "maximum_width_error_mm": 2.4689601030303265e-07,
+              "measured_widths_mm": [
+                7.0,
+                7.00000024689601,
+                7.000000246896008
+              ],
+              "z_mm": 4.2
+            },
+            {
+              "centre_error_mm": 3.814731112169999e-07,
+              "centre_xy_mm": [
+                -27.225000381469727,
+                4.286825747125679
+              ],
+              "maximum_width_error_mm": 2.4689601030303265e-07,
+              "measured_widths_mm": [
+                7.0,
+                7.00000024689601,
+                7.000000246896008
+              ],
+              "z_mm": 13.399999999999999
+            }
+          ]
+        },
+        {
+          "exit_corrected_af_mm": [
+            4.19999885559082,
+            4.200000289055344,
+            4.200000392293617
+          ],
+          "index": 13,
+          "kind": "hex",
+          "maximum_axis_tilt_error_degrees": 2.212559778409403e-14,
+          "measured_axis_tilt_degrees": 2.212559778409403e-14,
+          "mouth_area_mm2": 58.23153995591167,
+          "mouth_corrected_widths_mm": [
+            8.19999885559082,
+            8.20000016253932,
+            8.20000033844892
+          ],
+          "mouth_width_error_mm": 1.1444091789769573e-06,
+          "mouth_xy_bounds_mm": [
+            -21.424999237060547,
+            -0.44744646549224854,
+            -13.225000381469727,
+            9.021098136901855
+          ],
+          "shaft_sections": [
+            {
+              "centre_error_mm": 3.390880011666724e-07,
+              "centre_xy_mm": [
+                -17.325000339084195,
+                4.286825747125679
+              ],
+              "maximum_width_error_mm": 9.5367431640625e-07,
+              "measured_widths_mm": [
+                7.000000953674316,
+                7.000000723733167,
+                7.000000723733166
+              ],
+              "z_mm": 4.2
+            },
+            {
+              "centre_error_mm": 3.3908799761399866e-07,
+              "centre_xy_mm": [
+                -17.32500033908419,
+                4.286825747125679
+              ],
+              "maximum_width_error_mm": 9.5367431640625e-07,
+              "measured_widths_mm": [
+                7.000000953674316,
+                7.000000723733167,
+                7.000000723733166
+              ],
+              "z_mm": 13.399999999999999
+            }
+          ]
+        },
+        {
+          "exit_corrected_af_mm": [
+            4.199999809265137,
+            4.200000289055344,
+            4.200000392293616
+          ],
+          "index": 14,
+          "kind": "hex",
+          "maximum_axis_tilt_error_degrees": 1.1062798892047015e-14,
+          "measured_axis_tilt_degrees": 1.1062798892047015e-14,
+          "mouth_area_mm2": 58.2315450352347,
+          "mouth_corrected_widths_mm": [
+            8.199999570846558,
+            8.200000162539322,
+            8.200000219239632
+          ],
+          "mouth_width_error_mm": 4.2915344167226976e-07,
+          "mouth_xy_bounds_mm": [
+            -11.524999618530273,
+            -0.44744646549224854,
+            -3.325000047683716,
+            9.021098136901855
+          ],
+          "shaft_sections": [
+            {
+              "centre_error_mm": 8.478628401478016e-08,
+              "centre_xy_mm": [
+                -7.425000084771049,
+                4.286825747125678
+              ],
+              "maximum_width_error_mm": 3.661052989656355e-07,
+              "measured_widths_mm": [
+                7.000000238418579,
+                7.000000366105299,
+                7.000000366105296
+              ],
+              "z_mm": 4.2
+            },
+            {
+              "centre_error_mm": 8.478628223874253e-08,
+              "centre_xy_mm": [
+                -7.425000084771047,
+                4.286825747125678
+              ],
+              "maximum_width_error_mm": 3.661052989656355e-07,
+              "measured_widths_mm": [
+                7.000000238418579,
+                7.000000366105299,
+                7.000000366105296
+              ],
+              "z_mm": 13.399999999999999
+            }
+          ]
+        },
+        {
+          "exit_corrected_af_mm": [
+            4.199999809265137,
+            4.200000234332247,
+            4.200000234332247
+          ],
+          "index": 15,
+          "kind": "hex",
+          "maximum_axis_tilt_error_degrees": 0.0,
+          "measured_axis_tilt_degrees": 0.0,
+          "mouth_area_mm2": 58.23154672834238,
+          "mouth_corrected_widths_mm": [
+            8.199999809265137,
+            8.20000016253932,
+            8.200000162539322
+          ],
+          "mouth_width_error_mm": 1.9073486257070726e-07,
+          "mouth_xy_bounds_mm": [
+            -1.625,
+            -0.44744646549224854,
+            6.574999809265137,
+            9.021098136901855
+          ],
+          "shaft_sections": [
+            {
+              "centre_error_mm": 4.241598958950372e-08,
+              "centre_xy_mm": [
+                2.4749999576144757,
+                4.28682574712568
+              ],
+              "maximum_width_error_mm": 1.872913646394636e-07,
+              "measured_widths_mm": [
+                6.9999998807907104,
+                7.000000187291365,
+                7.000000187291363
+              ],
+              "z_mm": 4.2
+            },
+            {
+              "centre_error_mm": 4.241598958950372e-08,
+              "centre_xy_mm": [
+                2.4749999576144757,
+                4.28682574712568
+              ],
+              "maximum_width_error_mm": 1.872913646394636e-07,
+              "measured_widths_mm": [
+                6.9999998807907104,
+                7.000000187291365,
+                7.000000187291363
+              ],
+              "z_mm": 13.399999999999999
+            }
+          ]
+        },
+        {
+          "exit_corrected_af_mm": [
+            4.200000762939453,
+            4.200000447016714,
+            4.200000447016713
+          ],
+          "index": 16,
+          "kind": "hex",
+          "maximum_axis_tilt_error_degrees": 1.1062798892047015e-14,
+          "measured_axis_tilt_degrees": 1.1062798892047015e-14,
+          "mouth_area_mm2": 58.23155350077309,
+          "mouth_corrected_widths_mm": [
+            8.200000762939453,
+            8.200000338448923,
+            8.200000338448922
+          ],
+          "mouth_width_error_mm": 7.629394538355427e-07,
+          "mouth_xy_bounds_mm": [
+            8.274999618530273,
+            -0.44744646549224854,
+            16.475000381469727,
+            9.021098136901855
+          ],
+          "shaft_sections": [
+            {
+              "centre_error_mm": 1.6072903008534922e-09,
+              "centre_xy_mm": [
+                12.375,
+                4.286825747125679
+              ],
+              "maximum_width_error_mm": 2.468960085266758e-07,
+              "measured_widths_mm": [
+                7.0,
+                7.0000002468960085,
+                7.000000246896008
+              ],
+              "z_mm": 4.2
+            },
+            {
+              "centre_error_mm": 1.6072903008544739e-09,
+              "centre_xy_mm": [
+                12.375000000000002,
+                4.286825747125679
+              ],
+              "maximum_width_error_mm": 2.468960085266758e-07,
+              "measured_widths_mm": [
+                7.0,
+                7.0000002468960085,
+                7.000000246896008
+              ],
+              "z_mm": 13.399999999999999
+            }
+          ]
+        },
+        {
+          "exit_corrected_af_mm": [
+            4.200000762939453,
+            4.200000447016716,
+            4.200000447016714
+          ],
+          "index": 17,
+          "kind": "hex",
+          "maximum_axis_tilt_error_degrees": 4.561308834687587e-14,
+          "measured_axis_tilt_degrees": 4.561308834687587e-14,
+          "mouth_area_mm2": 58.23155350077309,
+          "mouth_corrected_widths_mm": [
+            8.200000762939453,
+            8.200000338448923,
+            8.200000338448923
+          ],
+          "mouth_width_error_mm": 7.629394538355427e-07,
+          "mouth_xy_bounds_mm": [
+            18.174999237060547,
+            -0.44744646549224854,
+            26.375,
+            9.021098136901855
+          ],
+          "shaft_sections": [
+            {
+              "centre_error_mm": 3.814731076605755e-07,
+              "centre_xy_mm": [
+                22.274999618530277,
+                4.28682574712568
+              ],
+              "maximum_width_error_mm": 2.4689601119121107e-07,
+              "measured_widths_mm": [
+                7.0,
+                7.000000246896011,
+                7.000000246896008
+              ],
+              "z_mm": 4.2
+            },
+            {
+              "centre_error_mm": 3.8147311477342426e-07,
+              "centre_xy_mm": [
+                22.27499961853027,
+                4.286825747125678
+              ],
+              "maximum_width_error_mm": 2.4689601119121107e-07,
+              "measured_widths_mm": [
+                7.0,
+                7.000000246896011,
+                7.000000246896008
+              ],
+              "z_mm": 13.399999999999999
+            }
+          ]
+        },
+        {
+          "exit_corrected_af_mm": [
+            4.200000762939453,
+            4.2000006534932615,
+            4.200000653493262
+          ],
+          "index": 18,
+          "kind": "hex",
+          "maximum_axis_tilt_error_degrees": 3.129032046187788e-14,
+          "measured_axis_tilt_degrees": 3.129032046187788e-14,
+          "mouth_area_mm2": 58.231551056982426,
+          "mouth_corrected_widths_mm": [
+            8.200000762939453,
+            8.200000204643706,
+            8.200000204643704
+          ],
+          "mouth_width_error_mm": 7.629394538355427e-07,
+          "mouth_xy_bounds_mm": [
+            -26.375,
+            8.126205444335938,
+            -18.174999237060547,
+            17.594749450683594
+          ],
+          "shaft_sections": [
+            {
+              "centre_error_mm": 4.313295837191193e-07,
+              "centre_xy_mm": [
+                -22.274999618530277,
+                12.860477447509766
+              ],
+              "maximum_width_error_mm": 9.067451109956437e-07,
+              "measured_widths_mm": [
+                7.0,
+                7.000000906745111,
+                7.000000906745111
+              ],
+              "z_mm": 4.2
+            },
+            {
+              "centre_error_mm": 4.3132958520302614e-07,
+              "centre_xy_mm": [
+                -22.274999618530273,
+                12.860477447509762
+              ],
+              "maximum_width_error_mm": 9.067451109956437e-07,
+              "measured_widths_mm": [
+                7.0,
+                7.000000906745111,
+                7.000000906745111
+              ],
+              "z_mm": 13.399999999999999
+            }
+          ]
+        },
+        {
+          "exit_corrected_af_mm": [
+            4.200000762939453,
+            4.200000653493261,
+            4.200000653493259
+          ],
+          "index": 19,
+          "kind": "hex",
+          "maximum_axis_tilt_error_degrees": 0.0,
+          "measured_axis_tilt_degrees": 0.0,
+          "mouth_area_mm2": 58.231551056982426,
+          "mouth_corrected_widths_mm": [
+            8.200000762939453,
+            8.200000204643706,
+            8.200000204643702
+          ],
+          "mouth_width_error_mm": 7.629394538355427e-07,
+          "mouth_xy_bounds_mm": [
+            -16.475000381469727,
+            8.126205444335938,
+            -8.274999618530273,
+            17.594749450683594
+          ],
+          "shaft_sections": [
+            {
+              "centre_error_mm": 2.0131085065600018e-07,
+              "centre_xy_mm": [
+                -12.375,
+                12.860477447509766
+              ],
+              "maximum_width_error_mm": 9.067451101074653e-07,
+              "measured_widths_mm": [
+                7.0,
+                7.00000090674511,
+                7.000000906745109
+              ],
+              "z_mm": 4.2
+            },
+            {
+              "centre_error_mm": 2.0131085065600018e-07,
+              "centre_xy_mm": [
+                -12.375,
+                12.860477447509766
+              ],
+              "maximum_width_error_mm": 9.067451101074653e-07,
+              "measured_widths_mm": [
+                7.0,
+                7.00000090674511,
+                7.000000906745109
+              ],
+              "z_mm": 13.399999999999999
+            }
+          ]
+        },
+        {
+          "exit_corrected_af_mm": [
+            4.199999809265137,
+            4.200000360351584,
+            4.200000360351584
+          ],
+          "index": 20,
+          "kind": "hex",
+          "maximum_axis_tilt_error_degrees": 5.5313994460235076e-15,
+          "measured_axis_tilt_degrees": 5.5313994460235076e-15,
+          "mouth_area_mm2": 58.231544284552,
+          "mouth_corrected_widths_mm": [
+            8.199999809265137,
+            8.199999727806548,
+            8.199999727806546
+          ],
+          "mouth_width_error_mm": 2.721934535543369e-07,
+          "mouth_xy_bounds_mm": [
+            -6.574999809265137,
+            8.126205444335938,
+            1.625,
+            17.594749450683594
+          ],
+          "shaft_sections": [
+            {
+              "centre_error_mm": 2.0572455230985218e-07,
+              "centre_xy_mm": [
+                -2.474999957614475,
+                12.860477447509766
+              ],
+              "maximum_width_error_mm": 9.067451109956437e-07,
+              "measured_widths_mm": [
+                6.9999998807907104,
+                7.00000090674511,
+                7.000000906745111
+              ],
+              "z_mm": 4.2
+            },
+            {
+              "centre_error_mm": 2.0572455249284402e-07,
+              "centre_xy_mm": [
+                -2.4749999576144743,
+                12.860477447509766
+              ],
+              "maximum_width_error_mm": 9.067451109956437e-07,
+              "measured_widths_mm": [
+                6.9999998807907104,
+                7.00000090674511,
+                7.000000906745111
+              ],
+              "z_mm": 13.399999999999999
+            }
+          ]
+        },
+        {
+          "exit_corrected_af_mm": [
+            4.199999809265137,
+            4.200000176656102,
+            4.2000005987701625
+          ],
+          "index": 21,
+          "kind": "hex",
+          "maximum_axis_tilt_error_degrees": 5.5313994460235076e-15,
+          "measured_axis_tilt_degrees": 5.5313994460235076e-15,
+          "mouth_area_mm2": 58.231542591444395,
+          "mouth_corrected_widths_mm": [
+            8.199999570846558,
+            8.199999806286538,
+            8.19999980628654
+          ],
+          "mouth_width_error_mm": 4.2915344167226976e-07,
+          "mouth_xy_bounds_mm": [
+            3.325000047683716,
+            8.126205444335938,
+            11.524999618530273,
+            17.594749450683594
+          ],
+          "shaft_sections": [
+            {
+              "centre_error_mm": 2.1843120101749107e-07,
+              "centre_xy_mm": [
+                7.4250000847710504,
+                12.860477447509767
+              ],
+              "maximum_width_error_mm": 9.067451109956437e-07,
+              "measured_widths_mm": [
+                7.000000238418579,
+                7.000000906745111,
+                7.000000906745111
+              ],
+              "z_mm": 4.2
+            },
+            {
+              "centre_error_mm": 2.1843120067279757e-07,
+              "centre_xy_mm": [
+                7.42500008477105,
+                12.860477447509767
+              ],
+              "maximum_width_error_mm": 9.067451109956437e-07,
+              "measured_widths_mm": [
+                7.000000238418579,
+                7.000000906745111,
+                7.000000906745111
+              ],
+              "z_mm": 13.399999999999999
+            }
+          ]
+        },
+        {
+          "exit_corrected_af_mm": [
+            4.19999885559082,
+            4.199999772863979,
+            4.200000598770163
+          ],
+          "index": 22,
+          "kind": "hex",
+          "maximum_axis_tilt_error_degrees": 3.129032046187788e-14,
+          "measured_axis_tilt_degrees": 3.129032046187788e-14,
+          "mouth_area_mm2": 58.23153751212158,
+          "mouth_corrected_widths_mm": [
+            8.19999885559082,
+            8.199999925495831,
+            8.19999992549583
+          ],
+          "mouth_width_error_mm": 1.1444091789769573e-06,
+          "mouth_xy_bounds_mm": [
+            13.225000381469727,
+            8.126205444335938,
+            21.424999237060547,
+            17.594749450683594
+          ],
+          "shaft_sections": [
+            {
+              "centre_error_mm": 3.9434014920981163e-07,
+              "centre_xy_mm": [
+                17.325000339084202,
+                12.860477447509767
+              ],
+              "maximum_width_error_mm": 1.1568959905616794e-06,
+              "measured_widths_mm": [
+                7.000000953674316,
+                7.000001156895991,
+                7.000001156895991
+              ],
+              "z_mm": 4.2
+            },
+            {
+              "centre_error_mm": 3.9434015045104783e-07,
+              "centre_xy_mm": [
+                17.325000339084205,
+                12.860477447509764
+              ],
+              "maximum_width_error_mm": 1.1568959905616794e-06,
+              "measured_widths_mm": [
+                7.000000953674316,
+                7.000001156895991,
+                7.000001156895991
+              ],
+              "z_mm": 13.399999999999999
+            }
+          ]
+        },
+        {
+          "exit_corrected_af_mm": [
+            4.200000762939453,
+            4.200000653493259,
+            4.200000653493258
+          ],
+          "index": 23,
+          "kind": "hex",
+          "maximum_axis_tilt_error_degrees": 1.1281885485100074e-13,
+          "measured_axis_tilt_degrees": 1.1281885485100074e-13,
+          "mouth_area_mm2": 58.231551056982426,
+          "mouth_corrected_widths_mm": [
+            8.200000762939453,
+            8.200000204643707,
+            8.200000204643702
+          ],
+          "mouth_width_error_mm": 7.629394538355427e-07,
+          "mouth_xy_bounds_mm": [
+            23.125,
+            8.126205444335938,
+            31.325000762939453,
+            17.594749450683594
+          ],
+          "shaft_sections": [
+            {
+              "centre_error_mm": 4.313295948033531e-07,
+              "centre_xy_mm": [
+                27.225000381469737,
+                12.86047744750977
+              ],
+              "maximum_width_error_mm": 9.067451109956437e-07,
+              "measured_widths_mm": [
+                7.0,
+                7.000000906745111,
+                7.000000906745111
+              ],
+              "z_mm": 4.2
+            },
+            {
+              "centre_error_mm": 4.31329577435049e-07,
+              "centre_xy_mm": [
+                27.22500038146972,
+                12.860477447509766
+              ],
+              "maximum_width_error_mm": 9.067451109956437e-07,
+              "measured_widths_mm": [
+                7.0,
+                7.000000906745111,
+                7.000000906745111
+              ],
+              "z_mm": 13.399999999999999
+            }
+          ]
+        }
+      ],
+      "illustrative_loaded_stability": {
+        "assumed_effective_print_density_g_per_cm3": 0.3,
+        "assumed_empty_print_mass_g": 9.804681822354436,
+        "assumed_exposed_tool_length_mm": 60,
+        "assumed_tool_mass_each_g": 25.0,
+        "combined_com_mm": [
+          -0.0015938942201409428,
+          -0.0018659891153922686,
+          44.58991697523468
+        ],
+        "occupied_positions": 24,
+        "projected_com_inside_support": true,
+        "scope": "Illustrative all-pockets-filled homogeneous-body/point-tool scenario only. No force, acceleration, friction, creep or strength rating; replace assumed mass with actual slice/print mass.",
+        "static_margin_mm": 21.792884224507656
+      },
+      "insertion_envelopes": {
+        "exposed_axis_length_checked_mm": 60.0,
+        "hex_assumption": "Straight nominal 6.35 mm AF hex envelope; circumscribed cylinder 7.332 mm diameter",
+        "minimum_between_assumed_tool_envelopes_mm": 2.56765158129175,
+        "round_assumption": "Straight nominal shank diameter; larger cutter heads not included",
+        "scope": "Mutual straight insertion/removal envelopes only; fingertips, bulky heads and tipping remain physical checks"
+      },
+      "inspection_transform": null,
+      "mesh_sha256": "bfaacd08dbb79ed9780203a63692c3d9af6442878d56411172891be09459755c",
+      "minimum_measured_hole_to_exterior_mm": 2.200000762939453,
+      "minimum_measured_hole_to_hole_mm": 1.6999988555908203,
+      "minimum_required_inplane_ligament_mm": 1.3,
+      "name": "cassette",
+      "sampled_section_count": 81,
+      "sampled_sections": [
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 5.699998855590819,
+          "minimum_hole_to_outer_boundary_mm": 4.509402275085449,
+          "solid_area_mm2": 2705.893601986902,
+          "z_mm": 0.001
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 5.69999885559082,
+          "minimum_hole_to_outer_boundary_mm": 4.509402275085449,
+          "solid_area_mm2": 2705.8936019869034,
+          "z_mm": 0.05
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 5.69999885559082,
+          "minimum_hole_to_outer_boundary_mm": 4.509402275085449,
+          "solid_area_mm2": 2705.8936019869034,
+          "z_mm": 0.12
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 5.699998855590819,
+          "minimum_hole_to_outer_boundary_mm": 4.50940227508545,
+          "solid_area_mm2": 2705.893601986904,
+          "z_mm": 0.36
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 5.699998855590819,
+          "minimum_hole_to_outer_boundary_mm": 4.509402275085448,
+          "solid_area_mm2": 2705.8936019869047,
+          "z_mm": 0.6
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 5.69999885559082,
+          "minimum_hole_to_outer_boundary_mm": 4.509402275085449,
+          "solid_area_mm2": 2705.8936019869043,
+          "z_mm": 0.84
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 5.69999885559082,
+          "minimum_hole_to_outer_boundary_mm": 4.509402275085449,
+          "solid_area_mm2": 2705.8936019869034,
+          "z_mm": 1.08
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 5.69999885559082,
+          "minimum_hole_to_outer_boundary_mm": 4.509402275085449,
+          "solid_area_mm2": 2705.8936019869043,
+          "z_mm": 1.32
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 5.69999885559082,
+          "minimum_hole_to_outer_boundary_mm": 4.509402275085449,
+          "solid_area_mm2": 2705.8936019869043,
+          "z_mm": 1.55
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 5.69999885559082,
+          "minimum_hole_to_outer_boundary_mm": 4.509402275085448,
+          "solid_area_mm2": 2705.893601986904,
+          "z_mm": 1.56
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 5.699998855590819,
+          "minimum_hole_to_outer_boundary_mm": 4.509402275085449,
+          "solid_area_mm2": 2705.8936019869025,
+          "z_mm": 1.599
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 5.698248897816974,
+          "minimum_hole_to_outer_boundary_mm": 4.508391935491446,
+          "solid_area_mm2": 2705.5880119834387,
+          "z_mm": 1.601
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 5.6124989224597694,
+          "minimum_hole_to_outer_boundary_mm": 4.458884115026892,
+          "solid_area_mm2": 2690.4577942401866,
+          "z_mm": 1.65
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 5.349998997896897,
+          "minimum_hole_to_outer_boundary_mm": 4.30732956258438,
+          "solid_area_mm2": 2642.2407495523676,
+          "z_mm": 1.8
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 4.929999113746037,
+          "minimum_hole_to_outer_boundary_mm": 4.064842278676359,
+          "solid_area_mm2": 2559.1355744004645,
+          "z_mm": 2.04
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 4.509999107811217,
+          "minimum_hole_to_outer_boundary_mm": 3.822354994768339,
+          "solid_area_mm2": 2468.6975822230675,
+          "z_mm": 2.28
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 4.089998891353439,
+          "minimum_hole_to_outer_boundary_mm": 3.57986771086032,
+          "solid_area_mm2": 2370.9267620585115,
+          "z_mm": 2.52
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 3.6699990959415834,
+          "minimum_hole_to_outer_boundary_mm": 3.337380426952301,
+          "solid_area_mm2": 2265.8231296578174,
+          "z_mm": 2.76
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 3.2499990900067646,
+          "minimum_hole_to_outer_boundary_mm": 3.0948931430442777,
+          "solid_area_mm2": 2153.3867190058454,
+          "z_mm": 3.0
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.987499086297503,
+          "minimum_hole_to_outer_boundary_mm": 2.9433385906017655,
+          "solid_area_mm2": 2079.3902184197686,
+          "z_mm": 3.15
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.901749085085812,
+          "minimum_hole_to_outer_boundary_mm": 2.893830770137214,
+          "solid_area_mm2": 2054.5973433787926,
+          "z_mm": 3.199
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8999990016145136,
+          "minimum_hole_to_outer_boundary_mm": 2.892820358276367,
+          "solid_area_mm2": 2054.088159382677,
+          "z_mm": 3.201
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8999990016145136,
+          "minimum_hole_to_outer_boundary_mm": 2.892820358276367,
+          "solid_area_mm2": 2054.0881593826766,
+          "z_mm": 3.24
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8999990016145136,
+          "minimum_hole_to_outer_boundary_mm": 2.892820358276367,
+          "solid_area_mm2": 2054.0881593826766,
+          "z_mm": 3.25
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8999990016145136,
+          "minimum_hole_to_outer_boundary_mm": 2.8928203582763667,
+          "solid_area_mm2": 2054.0881593826766,
+          "z_mm": 3.48
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8999990016145136,
+          "minimum_hole_to_outer_boundary_mm": 2.892820358276367,
+          "solid_area_mm2": 2054.088159382676,
+          "z_mm": 3.72
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8999990016145136,
+          "minimum_hole_to_outer_boundary_mm": 2.892820358276367,
+          "solid_area_mm2": 2054.088159382676,
+          "z_mm": 3.96
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8999990016145136,
+          "minimum_hole_to_outer_boundary_mm": 2.8928203582763667,
+          "solid_area_mm2": 2054.0881593826766,
+          "z_mm": 4.2
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.899999001614513,
+          "minimum_hole_to_outer_boundary_mm": 2.892820358276367,
+          "solid_area_mm2": 2054.0881593826766,
+          "z_mm": 4.44
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8999990016145136,
+          "minimum_hole_to_outer_boundary_mm": 2.892820358276367,
+          "solid_area_mm2": 2054.088159382676,
+          "z_mm": 4.68
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8999990016145136,
+          "minimum_hole_to_outer_boundary_mm": 2.8928203582763676,
+          "solid_area_mm2": 2054.088159382677,
+          "z_mm": 4.92
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8999990016145136,
+          "minimum_hole_to_outer_boundary_mm": 2.892820358276367,
+          "solid_area_mm2": 2054.0881593826766,
+          "z_mm": 5.16
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8999990016145136,
+          "minimum_hole_to_outer_boundary_mm": 2.892820358276367,
+          "solid_area_mm2": 2054.088159382677,
+          "z_mm": 5.4
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8999990016145136,
+          "minimum_hole_to_outer_boundary_mm": 2.892820358276367,
+          "solid_area_mm2": 2054.0881593826757,
+          "z_mm": 5.64
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.899999001614513,
+          "minimum_hole_to_outer_boundary_mm": 2.892820358276367,
+          "solid_area_mm2": 2054.0881593826766,
+          "z_mm": 5.88
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8999990016145136,
+          "minimum_hole_to_outer_boundary_mm": 2.892820358276367,
+          "solid_area_mm2": 2054.088159382676,
+          "z_mm": 6.12
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8999990016145136,
+          "minimum_hole_to_outer_boundary_mm": 2.892820358276367,
+          "solid_area_mm2": 2054.088159382677,
+          "z_mm": 6.36
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.899999001614513,
+          "minimum_hole_to_outer_boundary_mm": 2.892820358276367,
+          "solid_area_mm2": 2054.0881593826757,
+          "z_mm": 6.6
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.899999001614513,
+          "minimum_hole_to_outer_boundary_mm": 2.892820358276367,
+          "solid_area_mm2": 2054.0881593826766,
+          "z_mm": 6.84
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.899999001614513,
+          "minimum_hole_to_outer_boundary_mm": 2.892820358276367,
+          "solid_area_mm2": 2054.088159382677,
+          "z_mm": 7.08
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8999990016145136,
+          "minimum_hole_to_outer_boundary_mm": 2.8928203582763676,
+          "solid_area_mm2": 2054.0881593826766,
+          "z_mm": 7.32
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8999990016145136,
+          "minimum_hole_to_outer_boundary_mm": 2.8928203582763676,
+          "solid_area_mm2": 2054.0881593826775,
+          "z_mm": 7.56
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8999990016145136,
+          "minimum_hole_to_outer_boundary_mm": 2.892820358276367,
+          "solid_area_mm2": 2054.088159382676,
+          "z_mm": 7.8
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.899999001614513,
+          "minimum_hole_to_outer_boundary_mm": 2.892820358276367,
+          "solid_area_mm2": 2054.088159382678,
+          "z_mm": 8.04
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8999990016145136,
+          "minimum_hole_to_outer_boundary_mm": 2.8928203582763676,
+          "solid_area_mm2": 2054.0881593826766,
+          "z_mm": 8.28
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8999990016145136,
+          "minimum_hole_to_outer_boundary_mm": 2.892820358276367,
+          "solid_area_mm2": 2054.088159382677,
+          "z_mm": 8.52
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8999990016145136,
+          "minimum_hole_to_outer_boundary_mm": 2.892820358276367,
+          "solid_area_mm2": 2054.088159382677,
+          "z_mm": 8.76
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.899999001614513,
+          "minimum_hole_to_outer_boundary_mm": 2.892820358276367,
+          "solid_area_mm2": 2054.0881593826757,
+          "z_mm": 9.0
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8999990016145136,
+          "minimum_hole_to_outer_boundary_mm": 2.892820358276367,
+          "solid_area_mm2": 2054.0881593826766,
+          "z_mm": 9.24
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8999990016145136,
+          "minimum_hole_to_outer_boundary_mm": 2.892820358276367,
+          "solid_area_mm2": 2054.0881593826766,
+          "z_mm": 9.48
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.899999001614513,
+          "minimum_hole_to_outer_boundary_mm": 2.892820358276367,
+          "solid_area_mm2": 2054.0881593826766,
+          "z_mm": 9.72
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8999990016145136,
+          "minimum_hole_to_outer_boundary_mm": 2.892820358276367,
+          "solid_area_mm2": 2054.0881593826766,
+          "z_mm": 9.96
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8999990016145136,
+          "minimum_hole_to_outer_boundary_mm": 2.892820358276367,
+          "solid_area_mm2": 2054.088159382677,
+          "z_mm": 10.2
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8999990016145136,
+          "minimum_hole_to_outer_boundary_mm": 2.892820358276367,
+          "solid_area_mm2": 2054.088159382676,
+          "z_mm": 10.44
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.899999001614513,
+          "minimum_hole_to_outer_boundary_mm": 2.892820358276367,
+          "solid_area_mm2": 2054.0881593826757,
+          "z_mm": 10.68
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8999990016145136,
+          "minimum_hole_to_outer_boundary_mm": 2.8928203582763676,
+          "solid_area_mm2": 2054.088159382677,
+          "z_mm": 10.92
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.899999001614514,
+          "minimum_hole_to_outer_boundary_mm": 2.892820358276367,
+          "solid_area_mm2": 2054.088159382676,
+          "z_mm": 11.16
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8999990016145136,
+          "minimum_hole_to_outer_boundary_mm": 2.892820358276367,
+          "solid_area_mm2": 2054.088159382677,
+          "z_mm": 11.4
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8999990016145136,
+          "minimum_hole_to_outer_boundary_mm": 2.892820358276367,
+          "solid_area_mm2": 2054.088159382676,
+          "z_mm": 11.64
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8999990016145136,
+          "minimum_hole_to_outer_boundary_mm": 2.8928203582763667,
+          "solid_area_mm2": 2054.088159382676,
+          "z_mm": 11.88
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8999990016145136,
+          "minimum_hole_to_outer_boundary_mm": 2.8928203582763676,
+          "solid_area_mm2": 2054.0881593826766,
+          "z_mm": 12.12
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8999990016145136,
+          "minimum_hole_to_outer_boundary_mm": 2.892820358276367,
+          "solid_area_mm2": 2054.0881593826766,
+          "z_mm": 12.36
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8999990016145136,
+          "minimum_hole_to_outer_boundary_mm": 2.8928203582763676,
+          "solid_area_mm2": 2054.088159382677,
+          "z_mm": 12.6
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8999990016145136,
+          "minimum_hole_to_outer_boundary_mm": 2.892820358276367,
+          "solid_area_mm2": 2054.088159382676,
+          "z_mm": 12.84
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8999990016145136,
+          "minimum_hole_to_outer_boundary_mm": 2.892820358276367,
+          "solid_area_mm2": 2054.088159382677,
+          "z_mm": 13.08
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.899999001614513,
+          "minimum_hole_to_outer_boundary_mm": 2.8928203582763667,
+          "solid_area_mm2": 2054.088159382676,
+          "z_mm": 13.32
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8999990016145136,
+          "minimum_hole_to_outer_boundary_mm": 2.892820358276367,
+          "solid_area_mm2": 2054.0881593826766,
+          "z_mm": 13.56
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.899999001614513,
+          "minimum_hole_to_outer_boundary_mm": 2.8928203582763676,
+          "solid_area_mm2": 2054.088159382676,
+          "z_mm": 13.8
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.899999001614513,
+          "minimum_hole_to_outer_boundary_mm": 2.8928203582763676,
+          "solid_area_mm2": 2054.0881593826766,
+          "z_mm": 14.04
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.899999001614514,
+          "minimum_hole_to_outer_boundary_mm": 2.892820358276367,
+          "solid_area_mm2": 2054.088159382676,
+          "z_mm": 14.28
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8999990016145136,
+          "minimum_hole_to_outer_boundary_mm": 2.8928203582763676,
+          "solid_area_mm2": 2054.0881593826775,
+          "z_mm": 14.35
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8999990016145136,
+          "minimum_hole_to_outer_boundary_mm": 2.892820358276367,
+          "solid_area_mm2": 2054.088159382677,
+          "z_mm": 14.399
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8984984307105974,
+          "minimum_hole_to_outer_boundary_mm": 2.8919540036266227,
+          "solid_area_mm2": 2053.6514716845177,
+          "z_mm": 14.401
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.8249984944513153,
+          "minimum_hole_to_outer_boundary_mm": 2.849518813529578,
+          "solid_area_mm2": 2032.1473508508368,
+          "z_mm": 14.45
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.7199985855094835,
+          "minimum_hole_to_outer_boundary_mm": 2.788897113390935,
+          "solid_area_mm2": 2001.0375987146856,
+          "z_mm": 14.52
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 2.35999883174879,
+          "minimum_hole_to_outer_boundary_mm": 2.5810512843441695,
+          "solid_area_mm2": 1890.895854314429,
+          "z_mm": 14.76
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 1.9999986886976728,
+          "minimum_hole_to_outer_boundary_mm": 2.373205455297402,
+          "solid_area_mm2": 1775.3666541713035,
+          "z_mm": 15.0
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 1.7749988992908499,
+          "minimum_hole_to_outer_boundary_mm": 2.2433019853480296,
+          "solid_area_mm2": 1700.4251956080002,
+          "z_mm": 15.1499998
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 1.7749985992907256,
+          "minimum_hole_to_outer_boundary_mm": 2.243301812143173,
+          "solid_area_mm2": 1700.4250942828971,
+          "z_mm": 15.15
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 1.7014988700845777,
+          "minimum_hole_to_outer_boundary_mm": 2.2008667952509815,
+          "solid_area_mm2": 1675.4882571349776,
+          "z_mm": 15.1989998
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 24,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": 1.7014985700844605,
+          "minimum_hole_to_outer_boundary_mm": 2.2008666220461244,
+          "solid_area_mm2": 1675.4881548932315,
+          "z_mm": 15.199
+        }
+      ],
+      "status": "PASS",
+      "wall_scope": "Final mesh opening boundaries, exact exposed horizontal faces and 0.24 mm sections plus critical neighbours; not a global all-surface thickness proof"
+    },
+    {
+      "exact_exported_planar_faces": [
+        {
+          "components_after_half_limit_erosion": [
+            1
+          ],
+          "holes": 0,
+          "material_components": 1,
+          "minimum_hole_to_hole_mm": null,
+          "minimum_hole_to_outer_boundary_mm": null,
+          "solid_area_mm2": 4027.8200289016568,
+          "z_mm": 0.0
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1,
+            1,
+            1
+          ],
+          "holes": 0,
+          "material_components": 3,
+          "minimum_hole_to_hole_mm": null,
+          "minimum_hole_to_outer_boundary_mm": null,
+          "solid_area_mm2": 3436.403051286299,
+          "z_mm": 3.6
+        },
+        {
+          "components_after_half_limit_erosion": [
+            1,
+            1
+          ],
+          "holes": 0,
+          "material_components": 2,
+          "minimum_hole_to_hole_mm": null,
+          "minimum_hole_to_outer_boundary_mm": null,
+          "solid_area_mm2": 591.4169776153576,
+          "z_mm": 8.6
+        }
+      ],
+      "mesh_sha256": "75a657bce8a17ab8092466fad9114a4ffbee43551d965263937eef11c46673f6",
+      "name": "dock",
+      "scope": "Common geometry, all automatically discovered horizontal exposed faces, and separate interface checks; no hex-pocket AF claim",
+      "status": "PASS"
+    }
+  ],
+  "physical_fit": "PENDING",
+  "scope": "Independent mesh pocket geometry, interfaces and insertion screening; slicing and physical fit separate",
+  "slicer_qualification": "NOT_CLAIMED_BY_THIS_VALIDATOR",
+  "sources_sha256": {
+    "projects/workshop-tool-docks/keyed-bit-cassette/params.json": "8afe14e49d18bfef5b90640ed5f7cbba1bff2b6adee0c9dd7012e67680be6b56",
+    "projects/workshop-tool-docks/model.py": "dcf9c68bd811c45a075dd8c0ac705527668fc511ee2fdc87ddb620552e95a362",
+    "projects/workshop-tool-docks/validate.py": "ce007681ac23b17c95ad028a99cda8106ec598a242ecfadcb1585c3e02b76983",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication.py": "e21da2cb4910d9cc871f318f26ca0e7b369854714c2005c74039c41c3a5c3828"
+  },
+  "status": "PASS",
+  "variant": "keyed-bit-cassette"
+}

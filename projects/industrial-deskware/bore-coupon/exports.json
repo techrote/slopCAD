@@ -1,0 +1,95 @@
+{
+  "coordinates": "right handed; X width, +Y rear, +Z print-up; bed Z=0",
+  "disposition": "Experimental / Draft / HOLD; unprinted",
+  "export_settings": {
+    "absolute_linear_deflection_mm": 0.01,
+    "angular_deflection_rad": 0.08,
+    "binary_stl": true,
+    "relative_deflection": false
+  },
+  "family": "industrial-deskware",
+  "parameters": {
+    "bore_diameters": [
+      10.3,
+      10.5,
+      10.7
+    ],
+    "depth": 66,
+    "floor": 5.2,
+    "floor_axis_x": -8,
+    "height": 34,
+    "pitch": 19,
+    "tilt": 24,
+    "width": 42
+  },
+  "parts": [
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -21.0,
+            -33.0,
+            0.0
+          ],
+          [
+            21.0,
+            33.0,
+            34.000000000000014
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 33,
+        "extents_mm": [
+          42.0,
+          66.0,
+          34.000000000000014
+        ],
+        "faces": 16,
+        "solids": 1,
+        "volume_mm3": 84968.61965868785
+      },
+      "features": [],
+      "metadata": {
+        "bore_diameters_mm": [
+          10.3,
+          10.5,
+          10.7
+        ],
+        "colour": "#6b8997",
+        "design_class": "coupon",
+        "layer_start_mm": 0.24,
+        "nozzle_start_mm": 0.6,
+        "physical_status": "Unprinted; fit, loaded stability and printed strength provisional",
+        "print_orientation": "As exported: flat foot/base at Z=0; +Z upward",
+        "purpose": "Three tilted round fits with the same horizontal floor construction as the dock",
+        "supports": "Not intended; inspect the actual slice before printing",
+        "tilt_degrees": 24
+      },
+      "name": "inclined-bore-coupon",
+      "step": "inclined-bore-coupon.step",
+      "step_sha256": "bd3476c9186bd0c50e004f74c3bc76825605afa9ff1de25335eea7e201193c72",
+      "stl": "inclined-bore-coupon.stl",
+      "stl_sha256": "f44d6447daaf046cf93e139e68a463814c2415b3704e646e1a0326558b7c8df9"
+    }
+  ],
+  "schema": 1,
+  "sources_sha256": {
+    "projects/industrial-deskware/bore-coupon/params.json": "e6be9aaa8a5adc92994b343d6b5ef69ffa32beec609650b1b24a347bd4ebe35c",
+    "projects/industrial-deskware/model.py": "8ebf2222828bae0a45be389239db5bc4101b8a07c607d03d6aa5e6b749432107",
+    "projects/industrial-deskware/validate.py": "0eba81b49c79d87d766ece26dc44aeafca20881dc52d49fe296b6414e0c5d2a3",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication.py": "e21da2cb4910d9cc871f318f26ca0e7b369854714c2005c74039c41c3a5c3828"
+  },
+  "status": "EXPORTED_PENDING_INDEPENDENT_VALIDATION",
+  "units": "mm",
+  "variant": "bore-coupon",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

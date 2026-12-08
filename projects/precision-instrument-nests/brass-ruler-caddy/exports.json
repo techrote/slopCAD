@@ -1,0 +1,276 @@
+{
+  "coordinates": "right handed; X width, +Y rear, +Z print-up; bed Z=0",
+  "disposition": "Experimental / Draft / HOLD; unprinted",
+  "export_settings": {
+    "absolute_linear_deflection_mm": 0.01,
+    "angular_deflection_rad": 0.08,
+    "binary_stl": true,
+    "relative_deflection": false
+  },
+  "family": "precision-instrument-nests",
+  "parameters": {
+    "assumed_load_points": [
+      {
+        "mass_g": 150,
+        "xyz_mm": [
+          -35,
+          29,
+          13
+        ]
+      },
+      {
+        "mass_g": 75,
+        "xyz_mm": [
+          0,
+          -37,
+          10
+        ]
+      },
+      {
+        "mass_g": 100,
+        "xyz_mm": [
+          86.6,
+          29,
+          14
+        ]
+      }
+    ],
+    "beam_y": 35,
+    "caliper_length": 154,
+    "caliper_width": 44,
+    "caliper_y": 29,
+    "clearance_witness": {
+      "beam_height": 3,
+      "beam_x": [
+        -86,
+        46
+      ],
+      "beam_y": [
+        28,
+        42
+      ],
+      "jaw_top_above_contact": 5,
+      "jaw_x": [
+        -100,
+        -56
+      ],
+      "jaw_y": [
+        10,
+        49
+      ],
+      "slider_top_above_contact": 7,
+      "slider_x": [
+        -30,
+        8
+      ],
+      "slider_y": [
+        22,
+        48
+      ]
+    },
+    "cup_fit_clearance": 0.4,
+    "cup_floor": 2.8,
+    "cup_lift_rim": 3.5,
+    "cup_outer_length": 38,
+    "cup_outer_width": 47,
+    "cup_wall": 2.8,
+    "end_clearance": 2,
+    "fit_clearance": 0.25,
+    "floor": 3.6,
+    "height": 18,
+    "length": 220,
+    "ruler_length": 170,
+    "ruler_rise": 5.2,
+    "ruler_thickness": 1.2,
+    "ruler_width": 24,
+    "ruler_y": -37,
+    "saddle_positions_x": [
+      -44,
+      30
+    ],
+    "scribe_length": 184,
+    "scribe_width": 12,
+    "scribe_y": -12,
+    "seat_depth": 1.6,
+    "seat_z_clearance": 0.2,
+    "side_clearance": 2,
+    "support_foot_x": 8,
+    "support_foot_y": 18,
+    "support_length": 13,
+    "support_rise": 5.2,
+    "support_width": 28,
+    "top_bevel": 0.8,
+    "underside_drop": 3,
+    "wall": 4,
+    "width": 116
+  },
+  "parts": [
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -110.0,
+            -58.0,
+            0.0
+          ],
+          [
+            110.0,
+            58.0,
+            18.00000000000003
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 238,
+        "extents_mm": [
+          220.0,
+          116.0,
+          18.00000000000003
+        ],
+        "faces": 88,
+        "solids": 1,
+        "volume_mm3": 222401.21966811793
+      },
+      "features": [],
+      "metadata": {
+        "design_envelope_mm": [
+          220,
+          116,
+          18
+        ],
+        "instrument_envelope_is_assumed": true,
+        "minimum_assumed_underbody_gap_mm": 2.2,
+        "physical_fit": "UNTESTED; measure actual instrument and print the fit coupon",
+        "print_orientation": "Supplied orientation, flat base at Z=0, +Z up",
+        "role": "Small caliper, raised short ruler, scribe and lift-out parts cup in independent horizontal bays",
+        "ruler_contact_z_mm": 8.8,
+        "support_contact_z_mm": 8.8,
+        "support_policy": "No internal support intended; actual slicer inspection remains required",
+        "units": "mm"
+      },
+      "name": "caddy-body",
+      "step": "caddy-body.step",
+      "step_sha256": "10d26c287205073754b883114268d5055621d41584d9a5aa220376f9f4e318f5",
+      "stl": "caddy-body.stl",
+      "stl_sha256": "df00aa13c56b4b101cc2d7bcec12e4d448aa0f45700ec2fabe4b3e441d4f7f85"
+    },
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -6.5000001,
+            -14.0000001,
+            0.0
+          ],
+          [
+            6.5000001,
+            14.0000001,
+            6.6000000000000005
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 56,
+        "extents_mm": [
+          13.0000002,
+          28.0000002,
+          6.6000000000000005
+        ],
+        "faces": 26,
+        "solids": 1,
+        "volume_mm3": 1481.9119999999996
+      },
+      "features": [],
+      "metadata": {
+        "assembly_centres_xy_mm": [
+          [
+            -44,
+            35
+          ],
+          [
+            30,
+            35
+          ]
+        ],
+        "assembly_z_mm": 2.2,
+        "physical_fit": "UNTESTED; measure actual instrument and print the fit coupon",
+        "print_orientation": "Supplied orientation, flat base at Z=0, +Z up",
+        "quantity": 2,
+        "role": "Unloaded rest for measured nonmoving portions of a small caliper; print two",
+        "support_policy": "No internal support intended; actual slicer inspection remains required",
+        "units": "mm"
+      },
+      "name": "brass-saddle",
+      "step": "brass-saddle.step",
+      "step_sha256": "3f7e404df82e9c57d51b8267efc7e260f4857f269892fb4f866a6b677967b649",
+      "stl": "brass-saddle.stl",
+      "stl_sha256": "47335f1151f8ad95250d78a29084c2b7d3a053dcc25309d10c815de39cb09abc"
+    },
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -19.0,
+            -23.5,
+            0.0
+          ],
+          [
+            19.0,
+            23.5,
+            17.9
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 48,
+        "extents_mm": [
+          38.0,
+          47.0,
+          17.9
+        ],
+        "faces": 19,
+        "solids": 1,
+        "volume_mm3": 11521.314000000002
+      },
+      "features": [],
+      "metadata": {
+        "assembly_translate_mm": [
+          86.6,
+          29,
+          3.6
+        ],
+        "cup_fit_clearance_each_side_mm": 0.4,
+        "physical_fit": "UNTESTED; measure actual instrument and print the fit coupon",
+        "print_orientation": "Supplied orientation, flat base at Z=0, +Z up",
+        "quantity": 1,
+        "role": "Lift-out sorting cup; raised rim provides finger purchase",
+        "support_policy": "No internal support intended; actual slicer inspection remains required",
+        "units": "mm"
+      },
+      "name": "parts-cup",
+      "step": "parts-cup.step",
+      "step_sha256": "c5a9bd3b8480f96f83aee8d7e6b9f0e5e99522584f1435f66bdeb802f256640e",
+      "stl": "parts-cup.stl",
+      "stl_sha256": "bb8897ca6e0a4a7b2cac3bd709995f09af2c6c7d9949c13f73c281c1dd0ef993"
+    }
+  ],
+  "schema": 1,
+  "sources_sha256": {
+    "projects/precision-instrument-nests/brass-ruler-caddy/params.json": "0f58780eb5aac8839cf2d62e38b337d71838a2223c9e9fb1e30378c87a6a6516",
+    "projects/precision-instrument-nests/model.py": "96c378b3c14a6a757c24c6724840cc56191781b2b39f564e2eaecf287d4a691e",
+    "projects/precision-instrument-nests/verification.py": "90edc173ca1cf85750e19dea1679b2d0dface69464e042ec435963b9b741faad",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication.py": "e21da2cb4910d9cc871f318f26ca0e7b369854714c2005c74039c41c3a5c3828"
+  },
+  "status": "EXPORTED_PENDING_INDEPENDENT_VALIDATION",
+  "units": "mm",
+  "variant": "brass-ruler-caddy",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

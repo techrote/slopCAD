@@ -1,0 +1,125 @@
+{
+  "coordinates": "right handed; X width, +Y rear, +Z print-up; bed Z=0",
+  "disposition": "Experimental / Draft / HOLD; unprinted",
+  "export_settings": {
+    "absolute_linear_deflection_mm": 0.01,
+    "angular_deflection_rad": 0.08,
+    "binary_stl": true,
+    "relative_deflection": false
+  },
+  "family": "industrial-deskware",
+  "parameters": {
+    "corner": 12,
+    "depth": 124,
+    "finger_centre_z": 28,
+    "finger_radius": 10,
+    "floor": 4.2,
+    "front_bay_depth": 48,
+    "front_bay_width": 50,
+    "front_pitch": 56,
+    "front_y": -28,
+    "height": 26,
+    "rear_bay_depth": 46,
+    "rear_bay_width": 164,
+    "rear_y": 29,
+    "scoop_rise": 6,
+    "scoop_run": 6,
+    "width": 184
+  },
+  "parts": [
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -92.0000001,
+            -62.0000001,
+            -1e-07
+          ],
+          [
+            92.0000001,
+            62.0000001,
+            26.000000100000015
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 259,
+        "extents_mm": [
+          184.0000002,
+          124.0000002,
+          26.000000200000017
+        ],
+        "faces": 108,
+        "solids": 1,
+        "volume_mm3": 255285.92812336964
+      },
+      "features": [],
+      "metadata": {
+        "cavity_design_mm": [
+          {
+            "depth": 48,
+            "width": 50,
+            "x": -56,
+            "y": -28
+          },
+          {
+            "depth": 48,
+            "width": 50,
+            "x": 0,
+            "y": -28
+          },
+          {
+            "depth": 48,
+            "width": 50,
+            "x": 56,
+            "y": -28
+          },
+          {
+            "depth": 46,
+            "width": 164,
+            "x": 0,
+            "y": 29
+          }
+        ],
+        "colour": "#c2753e",
+        "design_class": "product",
+        "floor_design_mm": 4.2,
+        "insertion": "Open top; finger scallops at front; keep sharp points within the rear channel",
+        "layer_start_mm": 0.24,
+        "loading_assumptions": {
+          "contents_g": 700,
+          "placement": "Desktop only; carry level from underneath"
+        },
+        "nozzle_start_mm": 0.6,
+        "physical_status": "Unprinted; fit, loaded stability and printed strength provisional",
+        "print_orientation": "As exported: flat foot/base at Z=0; +Z upward",
+        "purpose": "Three fastener scoop bays and a rear long-parts channel with open finger scallops",
+        "supports": "Not intended; inspect the actual slice before printing"
+      },
+      "name": "service-tray",
+      "step": "service-tray.step",
+      "step_sha256": "6e3d6deecf38e21c05635db7d50f0529a51e67a09832866062c1b945f872aa3f",
+      "stl": "service-tray.stl",
+      "stl_sha256": "c059b3018ba1216ae3716003100d2494b6b4e892857a38c8b6d011973f0b6550"
+    }
+  ],
+  "schema": 1,
+  "sources_sha256": {
+    "projects/industrial-deskware/model.py": "8ebf2222828bae0a45be389239db5bc4101b8a07c607d03d6aa5e6b749432107",
+    "projects/industrial-deskware/service-tray/params.json": "3d9434080506cace6c9f7027993f4ded89be455f310be736621ceae3b21cd1fb",
+    "projects/industrial-deskware/validate.py": "0eba81b49c79d87d766ece26dc44aeafca20881dc52d49fe296b6414e0c5d2a3",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication.py": "e21da2cb4910d9cc871f318f26ca0e7b369854714c2005c74039c41c3a5c3828"
+  },
+  "status": "EXPORTED_PENDING_INDEPENDENT_VALIDATION",
+  "units": "mm",
+  "variant": "service-tray",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

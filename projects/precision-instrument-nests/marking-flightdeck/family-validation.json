@@ -1,0 +1,997 @@
+{
+  "alternative_plate_layout": null,
+  "assembly_clearances": [],
+  "assumed_instrument_witnesses": [
+    {
+      "axis_z_mm": 15.6,
+      "bottom_to_tip_floor_mm": 9.75,
+      "diameter_mm": 4.5,
+      "kind": "Assumed circular shaft settling to bottom of groove",
+      "length_mm": 215.2,
+      "vertical_access": [
+        {
+          "lift_mm": 0,
+          "overlap_mm3": 0
+        },
+        {
+          "lift_mm": 1,
+          "overlap_mm3": 0
+        },
+        {
+          "lift_mm": 5,
+          "overlap_mm3": 0
+        },
+        {
+          "lift_mm": 20,
+          "overlap_mm3": 0
+        }
+      ]
+    },
+    {
+      "axis_z_mm": 15.6,
+      "bottom_to_tip_floor_mm": 8.25,
+      "diameter_mm": 7.5,
+      "kind": "Assumed circular shaft settling to bottom of groove",
+      "length_mm": 215.2,
+      "vertical_access": [
+        {
+          "lift_mm": 0,
+          "overlap_mm3": 0
+        },
+        {
+          "lift_mm": 1,
+          "overlap_mm3": 0
+        },
+        {
+          "lift_mm": 5,
+          "overlap_mm3": 0
+        },
+        {
+          "lift_mm": 20,
+          "overlap_mm3": 0
+        }
+      ]
+    },
+    {
+      "axis_z_mm": 15.6,
+      "bottom_to_tip_floor_mm": 7.0,
+      "diameter_mm": 10,
+      "kind": "Assumed circular shaft settling to bottom of groove",
+      "length_mm": 215.2,
+      "vertical_access": [
+        {
+          "lift_mm": 0,
+          "overlap_mm3": 0
+        },
+        {
+          "lift_mm": 1,
+          "overlap_mm3": 0
+        },
+        {
+          "lift_mm": 5,
+          "overlap_mm3": 0
+        },
+        {
+          "lift_mm": 20,
+          "overlap_mm3": 0
+        }
+      ]
+    },
+    {
+      "axis_z_mm": 15.6,
+      "bottom_to_tip_floor_mm": 5.0,
+      "diameter_mm": 14,
+      "kind": "Assumed circular shaft settling to bottom of groove",
+      "length_mm": 215.2,
+      "vertical_access": [
+        {
+          "lift_mm": 0,
+          "overlap_mm3": 0
+        },
+        {
+          "lift_mm": 1,
+          "overlap_mm3": 0
+        },
+        {
+          "lift_mm": 5,
+          "overlap_mm3": 0
+        },
+        {
+          "lift_mm": 20,
+          "overlap_mm3": 0
+        }
+      ]
+    },
+    {
+      "axis_z_mm": 15.6,
+      "bottom_to_tip_floor_mm": 2.9999999999999996,
+      "diameter_mm": 18,
+      "kind": "Assumed circular shaft settling to bottom of groove",
+      "length_mm": 215.2,
+      "vertical_access": [
+        {
+          "lift_mm": 0,
+          "overlap_mm3": 0
+        },
+        {
+          "lift_mm": 1,
+          "overlap_mm3": 0
+        },
+        {
+          "lift_mm": 5,
+          "overlap_mm3": 0
+        },
+        {
+          "lift_mm": 20,
+          "overlap_mm3": 0
+        }
+      ]
+    }
+  ],
+  "cross_sections": {
+    "file": "cross-sections.svg",
+    "sha256": "1683197d5af7ad9e4a2e41f6029acd8cc78eabbbc08dacaf7310a46b5706b2ab",
+    "source": "Independent sections of exported STL triangles"
+  },
+  "exports_sha256": "bb974bc1600f0bc19b2cd0b89ef2b3d6d93daae850d1a5e4937c59c9b150424e",
+  "exposed_planar_faces": {
+    "marking-deck:bed": {
+      "area_mm2": 31102.0,
+      "regions": 1,
+      "z_mm": 0
+    },
+    "marking-deck:top": {
+      "area_mm2": 2141.168372594111,
+      "regions": 2,
+      "z_mm": 24.0
+    }
+  },
+  "limitations": [
+    "No manufacturer model or measured instrument has been supplied.",
+    "Finite sections and probes are scoped, not an exact global wall-thickness proof.",
+    "Update the explicit clearance_witness and load assumptions when changing the instrument layout.",
+    "Physical fit, wear, strength, material, slicing and effect-plate finish remain separate qualification."
+  ],
+  "loaded_stability_screen": {
+    "assumed_tool_loads": [
+      {
+        "mass_g": 60,
+        "xyz_mm": [
+          0,
+          -46,
+          16
+        ]
+      },
+      {
+        "mass_g": 60,
+        "xyz_mm": [
+          0,
+          -25,
+          16
+        ]
+      },
+      {
+        "mass_g": 60,
+        "xyz_mm": [
+          0,
+          -4,
+          16
+        ]
+      },
+      {
+        "mass_g": 60,
+        "xyz_mm": [
+          0,
+          19,
+          16
+        ]
+      },
+      {
+        "mass_g": 60,
+        "xyz_mm": [
+          0,
+          44,
+          16
+        ]
+      }
+    ],
+    "bed_support_margin_mm": 64.23299717715307,
+    "combined_centre_of_mass_mm": [
+      -0.44737829242407,
+      -1.7670028228469419,
+      11.581333618131419
+    ],
+    "hypothetical_full_solid_density_g_cm3": 1.2,
+    "scope": "Static level-desk screening of explicit point loads and solid plastic. Infill, friction, lifted joins, hand forces, impact and actual tool masses are unqualified."
+  },
+  "material_probes": [
+    {
+      "axis": "Z",
+      "label": "Access-well floor",
+      "measured_solid_width_mm": 3.5999999046325684,
+      "point_mm": [
+        -14,
+        0,
+        1
+      ],
+      "required_minimum_mm": 3.58,
+      "segment_mm": [
+        0.0,
+        3.5999999046325684
+      ]
+    },
+    {
+      "axis": "Z",
+      "label": "Protected tip-well floor",
+      "measured_solid_width_mm": 3.5999999046325684,
+      "point_mm": [
+        87,
+        44,
+        1
+      ],
+      "required_minimum_mm": 3.58,
+      "segment_mm": [
+        0.0,
+        3.5999999046325684
+      ]
+    },
+    {
+      "axis": "X",
+      "label": "Protective tip-end rim",
+      "measured_solid_width_mm": 3.6499987125399116,
+      "point_mm": [
+        117.0,
+        0,
+        23.95
+      ],
+      "required_minimum_mm": 2.4,
+      "segment_mm": [
+        113.5999984741211,
+        117.249997186661
+      ]
+    },
+    {
+      "axis": "Z",
+      "label": "Floor below open marking-deck hand recess",
+      "measured_solid_width_mm": 5.400000095367432,
+      "point_mm": [
+        -16,
+        -64.0,
+        1
+      ],
+      "required_minimum_mm": 3.6,
+      "segment_mm": [
+        0.0,
+        5.400000095367432
+      ]
+    },
+    {
+      "axis": "Z",
+      "label": "Floor below open marking-deck hand recess",
+      "measured_solid_width_mm": 5.400000095367432,
+      "point_mm": [
+        -16,
+        64.0,
+        1
+      ],
+      "required_minimum_mm": 3.6,
+      "segment_mm": [
+        0.0,
+        5.400000095367432
+      ]
+    },
+    {
+      "axis": "Z",
+      "label": "Groove D4.5 to bed",
+      "measured_solid_width_mm": 13.350523948669434,
+      "point_mm": [
+        -64,
+        -46,
+        1
+      ],
+      "required_minimum_mm": 5.199999999999999,
+      "segment_mm": [
+        0.0,
+        13.350523948669434
+      ]
+    },
+    {
+      "axis": "Z",
+      "label": "Groove D7.5 to bed",
+      "measured_solid_width_mm": 11.850820541381836,
+      "point_mm": [
+        -64,
+        -25,
+        1
+      ],
+      "required_minimum_mm": 5.199999999999999,
+      "segment_mm": [
+        0.0,
+        11.850820541381836
+      ]
+    },
+    {
+      "axis": "Z",
+      "label": "Groove D10 to bed",
+      "measured_solid_width_mm": 10.601067543029785,
+      "point_mm": [
+        -64,
+        -4,
+        1
+      ],
+      "required_minimum_mm": 5.199999999999999,
+      "segment_mm": [
+        0.0,
+        10.601067543029785
+      ]
+    },
+    {
+      "axis": "Z",
+      "label": "Groove D14 to bed",
+      "measured_solid_width_mm": 8.601462364196777,
+      "point_mm": [
+        -64,
+        19,
+        1
+      ],
+      "required_minimum_mm": 5.199999999999999,
+      "segment_mm": [
+        0.0,
+        8.601462364196777
+      ]
+    },
+    {
+      "axis": "Z",
+      "label": "Groove D18 to bed",
+      "measured_solid_width_mm": 6.601858139038086,
+      "point_mm": [
+        -64,
+        44,
+        1
+      ],
+      "required_minimum_mm": 5.199999999999999,
+      "segment_mm": [
+        0.0,
+        6.601858139038086
+      ]
+    },
+    {
+      "axis": "Z",
+      "label": "Groove D4.5 to bed",
+      "measured_solid_width_mm": 13.350523948669434,
+      "point_mm": [
+        33,
+        -46,
+        1
+      ],
+      "required_minimum_mm": 5.199999999999999,
+      "segment_mm": [
+        0.0,
+        13.350523948669434
+      ]
+    },
+    {
+      "axis": "Z",
+      "label": "Groove D7.5 to bed",
+      "measured_solid_width_mm": 11.850820541381836,
+      "point_mm": [
+        33,
+        -25,
+        1
+      ],
+      "required_minimum_mm": 5.199999999999999,
+      "segment_mm": [
+        0.0,
+        11.850820541381836
+      ]
+    },
+    {
+      "axis": "Z",
+      "label": "Groove D10 to bed",
+      "measured_solid_width_mm": 10.601067543029785,
+      "point_mm": [
+        33,
+        -4,
+        1
+      ],
+      "required_minimum_mm": 5.199999999999999,
+      "segment_mm": [
+        0.0,
+        10.601067543029785
+      ]
+    },
+    {
+      "axis": "Z",
+      "label": "Groove D14 to bed",
+      "measured_solid_width_mm": 8.601462364196777,
+      "point_mm": [
+        33,
+        19,
+        1
+      ],
+      "required_minimum_mm": 5.199999999999999,
+      "segment_mm": [
+        0.0,
+        8.601462364196777
+      ]
+    },
+    {
+      "axis": "Z",
+      "label": "Groove D18 to bed",
+      "measured_solid_width_mm": 6.601858139038086,
+      "point_mm": [
+        33,
+        44,
+        1
+      ],
+      "required_minimum_mm": 5.199999999999999,
+      "segment_mm": [
+        0.0,
+        6.601858139038086
+      ]
+    }
+  ],
+  "mesh_sha256": {
+    "marking-deck": "280c00a2ee60c69e05946429dde031458635a31efd17be1bd202af4c96af531a"
+  },
+  "opening_probes": [
+    {
+      "axis": "Y",
+      "expected_width_mm": 4.90815647672321,
+      "interval_mm": [
+        -48.453635007080635,
+        -43.546364992919365
+      ],
+      "label": "Groove D4.5 at X-64",
+      "maximum_allowed_error_mm": 0.04,
+      "opening_width_mm": 4.90727001416127,
+      "point_mm": [
+        -64,
+        -46,
+        15
+      ]
+    },
+    {
+      "axis": "Y",
+      "expected_width_mm": 8.055432949258533,
+      "interval_mm": [
+        -29.027358254013052,
+        -20.972641745986955
+      ],
+      "label": "Groove D7.5 at X-64",
+      "maximum_allowed_error_mm": 0.04,
+      "opening_width_mm": 8.054716508026097,
+      "point_mm": [
+        -64,
+        -25,
+        15
+      ]
+    },
+    {
+      "axis": "Y",
+      "expected_width_mm": 10.61319932913728,
+      "interval_mm": [
+        -9.305661570736277,
+        1.3056614579334251
+      ],
+      "label": "Groove D10 at X-64",
+      "maximum_allowed_error_mm": 0.04,
+      "opening_width_mm": 10.611323028669702,
+      "point_mm": [
+        -64,
+        -4,
+        15
+      ]
+    },
+    {
+      "axis": "Y",
+      "expected_width_mm": 14.66424222385869,
+      "interval_mm": [
+        11.66930633926458,
+        26.33069309737013
+      ],
+      "label": "Groove D14 at X-64",
+      "maximum_allowed_error_mm": 0.04,
+      "opening_width_mm": 14.66138675810555,
+      "point_mm": [
+        -64,
+        19,
+        15
+      ]
+    },
+    {
+      "axis": "Y",
+      "expected_width_mm": 18.693314312876677,
+      "interval_mm": [
+        34.654966473044496,
+        53.34503352695549
+      ],
+      "label": "Groove D18 at X-64",
+      "maximum_allowed_error_mm": 0.04,
+      "opening_width_mm": 18.690067053910994,
+      "point_mm": [
+        -64,
+        44,
+        15
+      ]
+    },
+    {
+      "axis": "Y",
+      "expected_width_mm": 4.90815647672321,
+      "interval_mm": [
+        -48.453635007080635,
+        -43.546364992919365
+      ],
+      "label": "Groove D4.5 at X33",
+      "maximum_allowed_error_mm": 0.04,
+      "opening_width_mm": 4.90727001416127,
+      "point_mm": [
+        33,
+        -46,
+        15
+      ]
+    },
+    {
+      "axis": "Y",
+      "expected_width_mm": 8.055432949258533,
+      "interval_mm": [
+        -29.027358254013052,
+        -20.972641745986955
+      ],
+      "label": "Groove D7.5 at X33",
+      "maximum_allowed_error_mm": 0.04,
+      "opening_width_mm": 8.054716508026097,
+      "point_mm": [
+        33,
+        -25,
+        15
+      ]
+    },
+    {
+      "axis": "Y",
+      "expected_width_mm": 10.61319932913728,
+      "interval_mm": [
+        -9.305661570736277,
+        1.3056614579334251
+      ],
+      "label": "Groove D10 at X33",
+      "maximum_allowed_error_mm": 0.04,
+      "opening_width_mm": 10.611323028669702,
+      "point_mm": [
+        33,
+        -4,
+        15
+      ]
+    },
+    {
+      "axis": "Y",
+      "expected_width_mm": 14.66424222385869,
+      "interval_mm": [
+        11.66930633926458,
+        26.33069309737013
+      ],
+      "label": "Groove D14 at X33",
+      "maximum_allowed_error_mm": 0.04,
+      "opening_width_mm": 14.66138675810555,
+      "point_mm": [
+        33,
+        19,
+        15
+      ]
+    },
+    {
+      "axis": "Y",
+      "expected_width_mm": 18.693314312876677,
+      "interval_mm": [
+        34.654966473044496,
+        53.34503352695549
+      ],
+      "label": "Groove D18 at X33",
+      "maximum_allowed_error_mm": 0.04,
+      "opening_width_mm": 18.690067053910994,
+      "point_mm": [
+        33,
+        44,
+        15
+      ]
+    }
+  ],
+  "scope": "Actual exported-STL rays, sections and projected openings; imported STEP assembly/extraction and explicit assumed fit witnesses",
+  "sections": {
+    "marking-deck": {
+      "method": "Actual STL plane sections; polygon distances within each sampled plane",
+      "scope": "Closed cavity rims and webs only. Open scoops, floors, joints and supports have separate probes; no global wall certificate.",
+      "section_count": 47,
+      "sections": [
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 31102.000000000004,
+          "solid_components": 1,
+          "z_mm": 0.001
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 31102.0,
+          "solid_components": 1,
+          "z_mm": 0.12
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 31101.999999999996,
+          "solid_components": 1,
+          "z_mm": 0.24
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 31101.999999999996,
+          "solid_components": 1,
+          "z_mm": 0.6
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 31101.999999999993,
+          "solid_components": 1,
+          "z_mm": 1.2
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 31102.000000000004,
+          "solid_components": 1,
+          "z_mm": 1.7999999999999998
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 31102.0,
+          "solid_components": 1,
+          "z_mm": 2.4
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 31102.0,
+          "solid_components": 1,
+          "z_mm": 3.0
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 31102.0,
+          "solid_components": 1,
+          "z_mm": 3.599
+        },
+        {
+          "closed_pockets": 3,
+          "minimum_closed_pocket_to_exterior_mm": 4.400001525878905,
+          "minimum_closed_pocket_web_mm": 16.0,
+          "section_area_mm2": 7937.840903331789,
+          "solid_components": 1,
+          "z_mm": 3.6
+        },
+        {
+          "closed_pockets": 3,
+          "minimum_closed_pocket_to_exterior_mm": 4.400001525878905,
+          "minimum_closed_pocket_web_mm": 16.0,
+          "section_area_mm2": 7937.840742549895,
+          "solid_components": 1,
+          "z_mm": 3.601
+        },
+        {
+          "closed_pockets": 3,
+          "minimum_closed_pocket_to_exterior_mm": 4.400001525878905,
+          "minimum_closed_pocket_web_mm": 16.0,
+          "section_area_mm2": 7937.840742549888,
+          "solid_components": 1,
+          "z_mm": 4.199999999999999
+        },
+        {
+          "closed_pockets": 3,
+          "minimum_closed_pocket_to_exterior_mm": 4.400001525878905,
+          "minimum_closed_pocket_web_mm": 16.0,
+          "section_area_mm2": 7937.840742549894,
+          "solid_components": 1,
+          "z_mm": 4.8
+        },
+        {
+          "closed_pockets": 3,
+          "minimum_closed_pocket_to_exterior_mm": 4.400001525878905,
+          "minimum_closed_pocket_web_mm": 16.0,
+          "section_area_mm2": 7937.840742549888,
+          "solid_components": 1,
+          "z_mm": 5.3999999999999995
+        },
+        {
+          "closed_pockets": 2,
+          "minimum_closed_pocket_to_exterior_mm": 4.400001525878905,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 7584.376944151336,
+          "solid_components": 2,
+          "z_mm": 5.999999999999999
+        },
+        {
+          "closed_pockets": 2,
+          "minimum_closed_pocket_to_exterior_mm": 4.400001525878906,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 7578.865269376498,
+          "solid_components": 2,
+          "z_mm": 6.6
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 7362.200894719645,
+          "solid_components": 2,
+          "z_mm": 7.199999999999999
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 6421.458100957119,
+          "solid_components": 2,
+          "z_mm": 7.799999999999999
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 6355.994722465842,
+          "solid_components": 2,
+          "z_mm": 8.4
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 6149.484717443585,
+          "solid_components": 4,
+          "z_mm": 9.0
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 6020.693149686802,
+          "solid_components": 4,
+          "z_mm": 9.6
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 5926.023617877432,
+          "solid_components": 4,
+          "z_mm": 10.2
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 5756.960511636367,
+          "solid_components": 6,
+          "z_mm": 10.799999999999999
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 5605.888693098288,
+          "solid_components": 6,
+          "z_mm": 11.399999999999999
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 5431.278020498505,
+          "solid_components": 8,
+          "z_mm": 12.0
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 5269.156683084291,
+          "solid_components": 8,
+          "z_mm": 12.6
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 5161.85448942909,
+          "solid_components": 8,
+          "z_mm": 13.2
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 4988.056083183559,
+          "solid_components": 10,
+          "z_mm": 13.799999999999999
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 4889.483532088981,
+          "solid_components": 10,
+          "z_mm": 14.399999999999999
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 4827.629621191013,
+          "solid_components": 10,
+          "z_mm": 14.999999999999998
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 4793.299301928553,
+          "solid_components": 10,
+          "z_mm": 15.6
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 2695.7987960664605,
+          "solid_components": 2,
+          "z_mm": 16.2
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 2690.2871208292854,
+          "solid_components": 2,
+          "z_mm": 16.8
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 2684.775445564914,
+          "solid_components": 2,
+          "z_mm": 17.400000000000002
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 2679.2637702733464,
+          "solid_components": 2,
+          "z_mm": 18.0
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 2673.7520949545824,
+          "solid_components": 2,
+          "z_mm": 18.6
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 2668.2404196086227,
+          "solid_components": 2,
+          "z_mm": 19.2
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 2662.7287442354645,
+          "solid_components": 2,
+          "z_mm": 19.8
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 2657.2170688351116,
+          "solid_components": 2,
+          "z_mm": 20.400000000000002
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 2651.7053934075607,
+          "solid_components": 2,
+          "z_mm": 21.0
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 2646.193717952814,
+          "solid_components": 2,
+          "z_mm": 21.6
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 2640.6820424708712,
+          "solid_components": 2,
+          "z_mm": 22.2
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 2635.1703669617314,
+          "solid_components": 2,
+          "z_mm": 22.8
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 2631.505102733098,
+          "solid_components": 2,
+          "z_mm": 23.199
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 2508.266200285706,
+          "solid_components": 2,
+          "z_mm": 23.400000000000002
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 2263.102196328383,
+          "solid_components": 2,
+          "z_mm": 23.8
+        },
+        {
+          "closed_pockets": 0,
+          "minimum_closed_pocket_to_exterior_mm": null,
+          "minimum_closed_pocket_web_mm": null,
+          "section_area_mm2": 2141.776966817192,
+          "solid_components": 2,
+          "z_mm": 23.999
+        }
+      ],
+      "threshold_mm": 1.3
+    }
+  },
+  "sources_sha256": {
+    "projects/precision-instrument-nests/marking-flightdeck/params.json": "9653da5e946cc3a5cc9bc09998e8291c1c7cebb9c5ee9e6c4b69e1dc1b851552",
+    "projects/precision-instrument-nests/model.py": "96c378b3c14a6a757c24c6724840cc56191781b2b39f564e2eaecf287d4a691e",
+    "projects/precision-instrument-nests/verification.py": "90edc173ca1cf85750e19dea1679b2d0dface69464e042ec435963b9b741faad",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication.py": "e21da2cb4910d9cc871f318f26ca0e7b369854714c2005c74039c41c3a5c3828"
+  },
+  "status": "PASS",
+  "units": "mm",
+  "variant": "marking-flightdeck",
+  "vertical_insertion_removal_checks": []
+}

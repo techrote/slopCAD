@@ -1,0 +1,108 @@
+{
+  "exports_sha256": "afa28d953a0854b938fb375d645b5aa68ceb95b83b0bb853f0f9fe9a135f9131",
+  "family": "workshop-tool-docks",
+  "parts": [
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 4683.602356633757,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -47.87868118286133,
+            -47.87868118286133,
+            0.0
+          ],
+          [
+            50.0,
+            50.0,
+            15.199999809265137
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 1.5264209736187695e-06,
+          "volume_relative_error": 2.0798976271085945e-08
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          16.50395699288479,
+          16.503957590971265,
+          7.290552807769707
+        ],
+        "empty_uniform_solid_stability_margin_mm": 23.340120235070955,
+        "euler_characteristic": -38,
+        "extents_mm": [
+          97.87868118286133,
+          97.87868118286133,
+          15.199999809265137
+        ],
+        "mesh_sha256": "0cd8e99470a46a355044ac7589d87249128fb71b21c51e0f625f0729b675bd84",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 0.0,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 21639.96789293901,
+        "triangles": 10092,
+        "vertices_after_welding": 5008,
+        "volume_mm3": 60597.30915003032,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "corner-dock",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -47.87867965644049,
+            -47.87867965644,
+            -1.000000002220446e-07
+          ],
+          [
+            50.000000000000014,
+            50.000000000000014,
+            15.200000099999999
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 1113,
+        "extents_mm": [
+          97.87867965644051,
+          97.87867965644001,
+          15.200000199999998
+        ],
+        "faces": 495,
+        "solids": 1,
+        "volume_mm3": 60597.307889668555
+      }
+    }
+  ],
+  "schema": 1,
+  "scope": "Solid/mesh/export checks; family measurements, slicing and physical fit are separate",
+  "sources_sha256": {
+    "projects/workshop-tool-docks/corner-service-dock/params.json": "31e77f864a43cfb87a5cb1ec81a7fb6af562bfbe36e7f807f0d071a2659d6a10",
+    "projects/workshop-tool-docks/model.py": "dcf9c68bd811c45a075dd8c0ac705527668fc511ee2fdc87ddb620552e95a362",
+    "projects/workshop-tool-docks/validate.py": "ce007681ac23b17c95ad028a99cda8106ec598a242ecfadcb1585c3e02b76983",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication.py": "e21da2cb4910d9cc871f318f26ca0e7b369854714c2005c74039c41c3a5c3828"
+  },
+  "status": "PASS",
+  "variant": "corner-service-dock",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "coordinates": "right handed; X width, +Y rear, +Z print-up; bed Z=0",
+  "disposition": "Experimental / Draft / HOLD; unprinted",
+  "export_settings": {
+    "absolute_linear_deflection_mm": 0.01,
+    "angular_deflection_rad": 0.08,
+    "binary_stl": true,
+    "relative_deflection": false
+  },
+  "family": "precision-instrument-nests",
+  "parameters": {
+    "assumed_load_points": [
+      {
+        "mass_g": 60,
+        "xyz_mm": [
+          0,
+          -46,
+          16
+        ]
+      },
+      {
+        "mass_g": 60,
+        "xyz_mm": [
+          0,
+          -25,
+          16
+        ]
+      },
+      {
+        "mass_g": 60,
+        "xyz_mm": [
+          0,
+          -4,
+          16
+        ]
+      },
+      {
+        "mass_g": 60,
+        "xyz_mm": [
+          0,
+          19,
+          16
+        ]
+      },
+      {
+        "mass_g": 60,
+        "xyz_mm": [
+          0,
+          44,
+          16
+        ]
+      }
+    ],
+    "axis_height": 16,
+    "crossbar_length": 16,
+    "crossbar_positions_x": [
+      -64,
+      33
+    ],
+    "floor": 3.6,
+    "grasp_width": 60,
+    "grasp_x": -16,
+    "groove_diameters": [
+      4.5,
+      7.5,
+      10,
+      14,
+      18
+    ],
+    "height": 24,
+    "lane_centres_y": [
+      -46,
+      -25,
+      -4,
+      19,
+      44
+    ],
+    "length": 236,
+    "minimum_tip_clearance": 2,
+    "radial_clearance": 0.4,
+    "tip_divider": 3.2,
+    "tip_divider_height": 4,
+    "tool_end_clearance": 6,
+    "top_bevel": 0.8,
+    "wall": 4.4,
+    "width": 132
+  },
+  "parts": [
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -118.0,
+            -66.0,
+            0.0
+          ],
+          [
+            118.0,
+            66.00000000000001,
+            24.000000000000014
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 226,
+        "extents_mm": [
+          236.0,
+          132.0,
+          24.000000000000014
+        ],
+        "faces": 80,
+        "solids": 1,
+        "volume_mm3": 210203.64173487804
+      },
+      "features": [],
+      "metadata": {
+        "crossbar_positions_x_mm": [
+          -64,
+          33
+        ],
+        "design_envelope_mm": [
+          236,
+          132,
+          24
+        ],
+        "groove_clearance_radial_mm": 0.4,
+        "groove_diameters_mm": [
+          4.5,
+          7.5,
+          10,
+          14,
+          18
+        ],
+        "lane_centres_y_mm": [
+          -46,
+          -25,
+          -4,
+          19,
+          44
+        ],
+        "loading": "Lay shafts across both supports; point towards +X, short of the end wall. Shorter tools need crossbar repositioning.",
+        "longest_assumed_tool_mm": 215.2,
+        "minimum_assumed_tip_gap_mm": 2.9999999999999996,
+        "physical_fit": "UNTESTED; measure actual instrument and print the fit coupon",
+        "print_orientation": "Supplied orientation, flat base at Z=0, +Z up",
+        "role": "Horizontal marking shafts on grooved crossbars, open protected tip wells and opposed hand access",
+        "settled_shaft_axes_z_mm": 15.6,
+        "support_policy": "No internal support intended; actual slicer inspection remains required",
+        "units": "mm"
+      },
+      "name": "marking-deck",
+      "step": "marking-deck.step",
+      "step_sha256": "cd640337b6d64750213f8908f7de9691091e62b83a9ec192c4c1cebd7be0967f",
+      "stl": "marking-deck.stl",
+      "stl_sha256": "280c00a2ee60c69e05946429dde031458635a31efd17be1bd202af4c96af531a"
+    }
+  ],
+  "schema": 1,
+  "sources_sha256": {
+    "projects/precision-instrument-nests/marking-flightdeck/params.json": "9653da5e946cc3a5cc9bc09998e8291c1c7cebb9c5ee9e6c4b69e1dc1b851552",
+    "projects/precision-instrument-nests/model.py": "96c378b3c14a6a757c24c6724840cc56191781b2b39f564e2eaecf287d4a691e",
+    "projects/precision-instrument-nests/verification.py": "90edc173ca1cf85750e19dea1679b2d0dface69464e042ec435963b9b741faad",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication.py": "e21da2cb4910d9cc871f318f26ca0e7b369854714c2005c74039c41c3a5c3828"
+  },
+  "status": "EXPORTED_PENDING_INDEPENDENT_VALIDATION",
+  "units": "mm",
+  "variant": "marking-flightdeck",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

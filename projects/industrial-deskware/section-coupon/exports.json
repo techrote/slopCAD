@@ -1,0 +1,110 @@
+{
+  "coordinates": "right handed; X width, +Y rear, +Z print-up; bed Z=0",
+  "disposition": "Experimental / Draft / HOLD; unprinted",
+  "export_settings": {
+    "absolute_linear_deflection_mm": 0.01,
+    "angular_deflection_rad": 0.08,
+    "binary_stl": true,
+    "relative_deflection": false
+  },
+  "family": "industrial-deskware",
+  "parameters": {
+    "crop_width": 30,
+    "crop_x_max": 72,
+    "crop_x_min": 12,
+    "dock": {
+      "axis_radius": 32,
+      "bore_diameters": [
+        10.5,
+        12.5,
+        15.5,
+        10.5,
+        12.5,
+        15.5
+      ],
+      "central_height": 46,
+      "central_inner_af": 36,
+      "central_outer_af": 44,
+      "floor": 5.2,
+      "foot_af": 158,
+      "height": 62,
+      "mouth_height": 1.2,
+      "mouth_lead": 0.6,
+      "rib_width": 8,
+      "tilts": [
+        18,
+        24,
+        28,
+        18,
+        24,
+        28
+      ],
+      "tube_wall": 3.6
+    }
+  },
+  "parts": [
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -1.0000000088817842e-07,
+            -15.000000100000001,
+            -1e-07
+          ],
+          [
+            60.0000001,
+            15.0000001,
+            62.0000001
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 101,
+        "extents_mm": [
+          60.0000002,
+          30.000000200000002,
+          62.0000002
+        ],
+        "faces": 39,
+        "solids": 1,
+        "volume_mm3": 27842.503958173103
+      },
+      "features": [],
+      "metadata": {
+        "colour": "#73949e",
+        "design_class": "coupon",
+        "layer_start_mm": 0.24,
+        "nozzle_start_mm": 0.6,
+        "physical_status": "Unprinted; fit, loaded stability and printed strength provisional",
+        "print_orientation": "As exported: flat foot/base at Z=0; +Z upward",
+        "purpose": "Literal crop through one final barrel, radial buttress, central wall and floor",
+        "supports": "Not intended; inspect the actual slice before printing",
+        "use": "Print before the full dock; inspect mouth perimeters, floor and well separation"
+      },
+      "name": "dock-critical-section",
+      "step": "dock-critical-section.step",
+      "step_sha256": "4f049424159a2cbfbf8c9a948bb0377955c9e94f141f8cbeac31cb07fc599413",
+      "stl": "dock-critical-section.stl",
+      "stl_sha256": "48d486635969397aed4d7035ab7e7733768eff11b1d5b36315103b52f4ac0673"
+    }
+  ],
+  "schema": 1,
+  "sources_sha256": {
+    "projects/industrial-deskware/model.py": "8ebf2222828bae0a45be389239db5bc4101b8a07c607d03d6aa5e6b749432107",
+    "projects/industrial-deskware/section-coupon/params.json": "dac052ffea3ba7aead45b447e920b638075eee64a1b0368e277749290c44f875",
+    "projects/industrial-deskware/validate.py": "0eba81b49c79d87d766ece26dc44aeafca20881dc52d49fe296b6414e0c5d2a3",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication.py": "e21da2cb4910d9cc871f318f26ca0e7b369854714c2005c74039c41c3a5c3828"
+  },
+  "status": "EXPORTED_PENDING_INDEPENDENT_VALIDATION",
+  "units": "mm",
+  "variant": "section-coupon",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

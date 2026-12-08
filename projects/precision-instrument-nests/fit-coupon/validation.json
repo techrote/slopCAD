@@ -1,0 +1,191 @@
+{
+  "exports_sha256": "1724ea94f4ffa5389da6dbbe8cd839fd7631e6d50a7636ede85295affce67850",
+  "family": "precision-instrument-nests",
+  "parts": [
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 4738.0,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -57.0,
+            -21.0,
+            0.0
+          ],
+          [
+            57.0,
+            21.0,
+            12.0
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 7.105427357601002e-15,
+          "volume_relative_error": 7.896663286726484e-09
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          -0.040776799332185705,
+          0.0,
+          4.751303241521454
+        ],
+        "empty_uniform_solid_stability_margin_mm": 21.0,
+        "euler_characteristic": 2,
+        "extents_mm": [
+          114.0,
+          42.0,
+          12.0
+        ],
+        "mesh_sha256": "91381c61ebd9a33c3fb08ffa8fac41c4a0eeebd5fff16540636e171deabb0cd6",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 0.0,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 16813.154611601043,
+        "triangles": 300,
+        "vertices_after_welding": 152,
+        "volume_mm3": 32018.538319945015,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "seat-coupon",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -57.0,
+            -21.0,
+            0.0
+          ],
+          [
+            57.00000000000136,
+            21.0000000000003,
+            12.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 232,
+        "extents_mm": [
+          114.00000000000136,
+          42.0000000000003,
+          12.0
+        ],
+        "faces": 90,
+        "solids": 1,
+        "volume_mm3": 32018.538572784357
+      }
+    },
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 142.71999977111818,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -6.5,
+            -14.0,
+            0.0
+          ],
+          [
+            6.5,
+            14.0,
+            6.599999904632568
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 1.0000000028043132e-07,
+          "volume_relative_error": 3.604454879224281e-08
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          2.0457686523789443e-16,
+          0.0,
+          3.8959678429934907
+        ],
+        "empty_uniform_solid_stability_margin_mm": 4.0,
+        "euler_characteristic": 2,
+        "extents_mm": [
+          13.0,
+          28.0,
+          6.599999904632568
+        ],
+        "mesh_sha256": "47335f1151f8ad95250d78a29084c2b7d3a053dcc25309d10c815de39cb09abc",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 45.00000000000001,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 975.718304771085,
+        "triangles": 920,
+        "vertices_after_welding": 462,
+        "volume_mm3": 1481.9119465851502,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "test-saddle",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -6.5000001,
+            -14.0000001,
+            0.0
+          ],
+          [
+            6.5000001,
+            14.0000001,
+            6.6
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 56,
+        "extents_mm": [
+          13.0000002,
+          28.0000002,
+          6.6
+        ],
+        "faces": 26,
+        "solids": 1,
+        "volume_mm3": 1481.9119999999996
+      }
+    }
+  ],
+  "schema": 1,
+  "scope": "Solid/mesh/export checks; family measurements, slicing and physical fit are separate",
+  "sources_sha256": {
+    "projects/precision-instrument-nests/fit-coupon/params.json": "898e4bf02f23fc3ed8f5b438115b06a89c8eb3568bcc20b527408751bf340496",
+    "projects/precision-instrument-nests/model.py": "96c378b3c14a6a757c24c6724840cc56191781b2b39f564e2eaecf287d4a691e",
+    "projects/precision-instrument-nests/verification.py": "90edc173ca1cf85750e19dea1679b2d0dface69464e042ec435963b9b741faad",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication.py": "e21da2cb4910d9cc871f318f26ca0e7b369854714c2005c74039c41c3a5c3828"
+  },
+  "status": "PASS",
+  "variant": "fit-coupon",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}
