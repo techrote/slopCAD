@@ -12,9 +12,9 @@
     {
       "actual_x_clearance_each_side_mm": 0.25,
       "actual_y_clearance_each_side_mm": 0.25,
-      "assembly_bottom_z_mm": 2.2,
-      "bottom_clearance_mm": 0.2,
-      "contact_z_mm": 11.599999618530273,
+      "assembly_bottom_z_mm": 2.0,
+      "bottom_clearance_mm": 0.0,
+      "contact_z_mm": 11.600000381469727,
       "support": 1,
       "xy_mm": [
         10,
@@ -24,9 +24,9 @@
     {
       "actual_x_clearance_each_side_mm": 0.25,
       "actual_y_clearance_each_side_mm": 0.25,
-      "assembly_bottom_z_mm": 2.2,
-      "bottom_clearance_mm": 0.2,
-      "contact_z_mm": 11.599999618530273,
+      "assembly_bottom_z_mm": 2.0,
+      "bottom_clearance_mm": 0.0,
+      "contact_z_mm": 11.600000381469727,
       "support": 2,
       "xy_mm": [
         100,
@@ -96,10 +96,10 @@
   ],
   "cross_sections": {
     "file": "cross-sections.svg",
-    "sha256": "3283ae9993788e59296a844c4f274f24c0df32093a647309e5d6f84b6895c93b",
+    "sha256": "c67cb4f1c6f6e372cce807e040f6aad6a833e43d8ad5e13482910dbcac11be86",
     "source": "Independent sections of exported STL triangles"
   },
-  "exports_sha256": "63bf44964babcd4ccb5044d31e4db646c2e47be1e6fee63a7b49919428d12ec0",
+  "exports_sha256": "08265a2bc4dc6510adfc95fdfb0fb5e4bd3bd41b44e6f4c893e63cec5eb4caa1",
   "exposed_planar_faces": {
     "beam-saddle:bed": {
       "area_mm2": 142.71999977111818,
@@ -109,7 +109,7 @@
     "beam-saddle:top": {
       "area_mm2": 357.5199986267089,
       "regions": 1,
-      "z_mm": 9.399999618530273
+      "z_mm": 9.600000381469727
     },
     "caliper-tray:bed": {
       "area_mm2": 23197.83979125973,
@@ -139,11 +139,11 @@
         ]
       }
     ],
-    "bed_support_margin_mm": 40.91778132734224,
+    "bed_support_margin_mm": 40.91652568461799,
     "combined_centre_of_mass_mm": [
-      -23.62729085537149,
-      3.4822201985366656,
-      14.239443475696119
+      -23.616917870521046,
+      3.483475841260921,
+      14.237841980068824
     ],
     "hypothetical_full_solid_density_g_cm3": 1.2,
     "scope": "Static level-desk screening of explicit point loads and solid plastic. Infill, friction, lifted joins, hand forces, impact and actual tool masses are unqualified."
@@ -156,7 +156,7 @@
       "point_mm": [
         0,
         0,
-        0.7000000000000001
+        0.8
       ],
       "required_minimum_mm": 7.98,
       "segment_mm": [
@@ -171,7 +171,7 @@
       "point_mm": [
         0,
         0,
-        0.7000000000000001
+        0.8
       ],
       "required_minimum_mm": 17.98,
       "segment_mm": [
@@ -186,7 +186,7 @@
       "point_mm": [
         0,
         0,
-        9.299999618530274
+        9.500000381469727
       ],
       "required_minimum_mm": 12.98,
       "segment_mm": [
@@ -201,7 +201,7 @@
       "point_mm": [
         0,
         0,
-        9.299999618530274
+        9.500000381469727
       ],
       "required_minimum_mm": 27.98,
       "segment_mm": [
@@ -316,7 +316,7 @@
     }
   ],
   "mesh_sha256": {
-    "beam-saddle": "b67779180a2ddb9e951d707926ec75feb5a9150b16661e07fc5529d554284218",
+    "beam-saddle": "c73cb69cc64792863a9da86615384f8f6ff99957adf2dc9357d330215786d7b1",
     "caliper-tray": "073d32c1ec9202ec3fc629d66d911678cfcb73887e92139bb45ca8fbbdb37a4f"
   },
   "opening_probes": [
@@ -436,7 +436,7 @@
           "closed_pockets": 0,
           "minimum_closed_pocket_to_exterior_mm": null,
           "minimum_closed_pocket_web_mm": null,
-          "section_area_mm2": 142.71999977111815,
+          "section_area_mm2": 142.71999977111818,
           "solid_components": 1,
           "z_mm": 0.12
         },
@@ -468,7 +468,7 @@
           "closed_pockets": 0,
           "minimum_closed_pocket_to_exterior_mm": null,
           "minimum_closed_pocket_web_mm": null,
-          "section_area_mm2": 156.3711996298348,
+          "section_area_mm2": 149.46879925804114,
           "solid_components": 1,
           "z_mm": 1.7999999999999998
         },
@@ -476,7 +476,7 @@
           "closed_pockets": 0,
           "minimum_closed_pocket_to_exterior_mm": null,
           "minimum_closed_pocket_web_mm": null,
-          "section_area_mm2": 177.99999643344913,
+          "section_area_mm2": 170.63680267010255,
           "solid_components": 1,
           "z_mm": 2.4
         },
@@ -484,7 +484,7 @@
           "closed_pockets": 0,
           "minimum_closed_pocket_to_exterior_mm": null,
           "minimum_closed_pocket_web_mm": null,
-          "section_area_mm2": 201.01119654946103,
+          "section_area_mm2": 193.18720382079448,
           "solid_components": 1,
           "z_mm": 3.0
         },
@@ -492,7 +492,7 @@
           "closed_pockets": 0,
           "minimum_closed_pocket_to_exterior_mm": null,
           "minimum_closed_pocket_web_mm": null,
-          "section_area_mm2": 225.36299011406794,
+          "section_area_mm2": 217.0789654208546,
           "solid_components": 1,
           "z_mm": 3.599
         },
@@ -500,7 +500,7 @@
           "closed_pockets": 0,
           "minimum_closed_pocket_to_exterior_mm": null,
           "minimum_closed_pocket_web_mm": null,
-          "section_area_mm2": 225.4047961977942,
+          "section_area_mm2": 217.12000350298675,
           "solid_components": 1,
           "z_mm": 3.6
         },
@@ -508,7 +508,7 @@
           "closed_pockets": 0,
           "minimum_closed_pocket_to_exterior_mm": null,
           "minimum_closed_pocket_web_mm": null,
-          "section_area_mm2": 225.4466061215032,
+          "section_area_mm2": 217.16104542512522,
           "solid_components": 1,
           "z_mm": 3.601
         },
@@ -516,7 +516,7 @@
           "closed_pockets": 0,
           "minimum_closed_pocket_to_exterior_mm": null,
           "minimum_closed_pocket_web_mm": null,
-          "section_area_mm2": 251.18079641467014,
+          "section_area_mm2": 242.43520496804558,
           "solid_components": 1,
           "z_mm": 4.199999999999999
         },
@@ -524,7 +524,7 @@
           "closed_pockets": 0,
           "minimum_closed_pocket_to_exterior_mm": null,
           "minimum_closed_pocket_web_mm": null,
-          "section_area_mm2": 278.3391952616897,
+          "section_area_mm2": 269.1328038823464,
           "solid_components": 1,
           "z_mm": 4.8
         },
@@ -532,7 +532,7 @@
           "closed_pockets": 0,
           "minimum_closed_pocket_to_exterior_mm": null,
           "minimum_closed_pocket_web_mm": null,
-          "section_area_mm2": 306.87999521700374,
+          "section_area_mm2": 297.2128045321292,
           "solid_components": 1,
           "z_mm": 5.3999999999999995
         },
@@ -540,7 +540,7 @@
           "closed_pockets": 0,
           "minimum_closed_pocket_to_exterior_mm": null,
           "minimum_closed_pocket_web_mm": null,
-          "section_area_mm2": 336.8031944982784,
+          "section_area_mm2": 326.67520425267384,
           "solid_components": 1,
           "z_mm": 5.999999999999999
         },
@@ -548,7 +548,7 @@
           "closed_pockets": 0,
           "minimum_closed_pocket_to_exterior_mm": null,
           "minimum_closed_pocket_web_mm": null,
-          "section_area_mm2": 357.5199986267089,
+          "section_area_mm2": 357.51999669265757,
           "solid_components": 1,
           "z_mm": 6.6
         },
@@ -580,9 +580,9 @@
           "closed_pockets": 0,
           "minimum_closed_pocket_to_exterior_mm": null,
           "minimum_closed_pocket_web_mm": null,
-          "section_area_mm2": 357.5199986267089,
+          "section_area_mm2": 357.51999862670897,
           "solid_components": 1,
-          "z_mm": 8.598999618530273
+          "z_mm": 8.799000381469726
         },
         {
           "closed_pockets": 0,
@@ -596,17 +596,17 @@
           "closed_pockets": 0,
           "minimum_closed_pocket_to_exterior_mm": null,
           "minimum_closed_pocket_web_mm": null,
-          "section_area_mm2": 357.5199986267089,
+          "section_area_mm2": 357.51999862670897,
           "solid_components": 1,
-          "z_mm": 9.199999618530274
+          "z_mm": 9.400000381469727
         },
         {
           "closed_pockets": 0,
           "minimum_closed_pocket_to_exterior_mm": null,
           "minimum_closed_pocket_web_mm": null,
-          "section_area_mm2": 357.51999862670885,
+          "section_area_mm2": 357.51999862670897,
           "solid_components": 1,
-          "z_mm": 9.398999618530274
+          "z_mm": 9.599000381469727
         }
       ],
       "threshold_mm": 1.3
@@ -997,9 +997,9 @@
     }
   },
   "sources_sha256": {
-    "projects/precision-instrument-nests/caliper-sled-150/params.json": "3b9d55555d2b508bcf15d3ce8bbcaa4ff7f1afe32b42bbcaf6c172fd8e21c513",
-    "projects/precision-instrument-nests/model.py": "96c378b3c14a6a757c24c6724840cc56191781b2b39f564e2eaecf287d4a691e",
-    "projects/precision-instrument-nests/verification.py": "90edc173ca1cf85750e19dea1679b2d0dface69464e042ec435963b9b741faad",
+    "projects/precision-instrument-nests/caliper-sled-150/params.json": "7df94d83447651f440f9f42fea17112ceebd18ce584a3412d870e94515cd11ce",
+    "projects/precision-instrument-nests/model.py": "e353d40072f6bd0274019b27716f3998acb1c8256da8278cf5a59bbbe747a79e",
+    "projects/precision-instrument-nests/verification.py": "ce02e7c824aecb71d84715ec73183d480d92703e101bbe234ca3572e450990ad",
     "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
     "tools/fabrication.py": "e21da2cb4910d9cc871f318f26ca0e7b369854714c2005c74039c41c3a5c3828"
   },
@@ -1038,12 +1038,22 @@
           "overlap_mm3": 0
         }
       ],
+      "deliberate_floating_pose_rejection": "Seated assembly is floating: beam-saddle-1 deliberately lifted, gap 0.20000000000000018 mm",
+      "gravity_contact": {
+        "contact_fraction": 1.0,
+        "downward_overlap_mm3": 7.136000000000006,
+        "downward_probe_mm": 0.05,
+        "horizontal_bearing_contact_mm2": 142.72,
+        "minimum_gap_mm": 0.0,
+        "planar_foot_area_mm2": 142.72,
+        "scope": "Exact imported-STEP planar contact and penetration below the seated position; no physical strength rating"
+      },
       "part": "beam-saddle-1",
-      "scope": "Imported STEP intersections at seven lifts; open-topped profiles have no retaining lip",
+      "scope": "Imported STEP bearing contact, downward stop, lifted negative control and seven extraction positions",
       "seated_translation_mm": [
         10,
         13,
-        2.2
+        2.0
       ]
     },
     {
@@ -1077,12 +1087,22 @@
           "overlap_mm3": 0
         }
       ],
+      "deliberate_floating_pose_rejection": "Seated assembly is floating: beam-saddle-2 deliberately lifted, gap 0.20000000000000018 mm",
+      "gravity_contact": {
+        "contact_fraction": 1.0,
+        "downward_overlap_mm3": 7.136000000000006,
+        "downward_probe_mm": 0.05,
+        "horizontal_bearing_contact_mm2": 142.72000000000003,
+        "minimum_gap_mm": 0.0,
+        "planar_foot_area_mm2": 142.72000000000003,
+        "scope": "Exact imported-STEP planar contact and penetration below the seated position; no physical strength rating"
+      },
       "part": "beam-saddle-2",
-      "scope": "Imported STEP intersections at seven lifts; open-topped profiles have no retaining lip",
+      "scope": "Imported STEP bearing contact, downward stop, lifted negative control and seven extraction positions",
       "seated_translation_mm": [
         100,
         13,
-        2.2
+        2.0
       ]
     }
   ]

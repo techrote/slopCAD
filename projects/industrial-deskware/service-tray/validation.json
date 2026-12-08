@@ -1,5 +1,5 @@
 {
-  "exports_sha256": "adaf30bc2435a4f64a7874c515a7c806e4597d2410946d23be2b2947b1b478b1",
+  "exports_sha256": "73723ee5e89a8b2dd017331ee75462eef404395bdd3b0c2ca44c1d5282a3fd8d",
   "family": "industrial-deskware",
   "parts": [
     {
@@ -89,9 +89,9 @@
   "schema": 1,
   "scope": "Solid/mesh/export checks; family measurements, slicing and physical fit are separate",
   "sources_sha256": {
-    "projects/industrial-deskware/model.py": "8ebf2222828bae0a45be389239db5bc4101b8a07c607d03d6aa5e6b749432107",
+    "projects/industrial-deskware/model.py": "7e19d20b6bbf3a4e9e674b3793961b1aa04b015e9ff581ef68f2f21270e5a55e",
     "projects/industrial-deskware/service-tray/params.json": "3d9434080506cace6c9f7027993f4ded89be455f310be736621ceae3b21cd1fb",
-    "projects/industrial-deskware/validate.py": "0eba81b49c79d87d766ece26dc44aeafca20881dc52d49fe296b6414e0c5d2a3",
+    "projects/industrial-deskware/validate.py": "1aa73ce9301bed5a734ef9e20abd81e17dedef63e049920f485553f99372700a",
     "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
     "tools/fabrication.py": "e21da2cb4910d9cc871f318f26ca0e7b369854714c2005c74039c41c3a5c3828"
   },

@@ -66,7 +66,6 @@
       70,
       100
     ],
-    "seat_z_clearance": 0.2,
     "selected_seats_x": [
       10,
       100
@@ -135,7 +134,7 @@
       },
       "name": "caliper-tray",
       "step": "caliper-tray.step",
-      "step_sha256": "857ea15257b892ac498492fa67849f01eb601c1d6c9c7d84ea4008e9a9485639",
+      "step_sha256": "bd94a4597dee28740ebe88bae64904fa9cb9b24a18d69ec958711f552cbbd9b0",
       "stl": "caliper-tray.stl",
       "stl_sha256": "073d32c1ec9202ec3fc629d66d911678cfcb73887e92139bb45ca8fbbdb37a4f"
     },
@@ -151,7 +150,7 @@
           [
             6.5000001,
             14.0000001,
-            9.4
+            9.6
           ]
         ],
         "brep_valid": true,
@@ -159,11 +158,11 @@
         "extents_mm": [
           13.0000002,
           28.0000002,
-          9.4
+          9.6
         ],
         "faces": 26,
         "solids": 1,
-        "volume_mm3": 2482.9679999999994
+        "volume_mm3": 2511.5119999999993
       },
       "features": [],
       "metadata": {
@@ -177,7 +176,7 @@
             13
           ]
         ],
-        "assembly_z_mm": 2.2,
+        "assembly_z_mm": 2.0,
         "physical_fit": "UNTESTED; measure actual instrument and print the fit coupon",
         "print_orientation": "Supplied orientation, flat base at Z=0, +Z up",
         "quantity": 2,
@@ -187,16 +186,16 @@
       },
       "name": "beam-saddle",
       "step": "beam-saddle.step",
-      "step_sha256": "d76523a1c3356fa0cb3c8e1f6a2843e6998ede42fb9c61d87903a6c257fb08f9",
+      "step_sha256": "c85bf91b8e2ea9fc788715648506619af2c323d2f91989eb13aae93915f55a15",
       "stl": "beam-saddle.stl",
-      "stl_sha256": "b67779180a2ddb9e951d707926ec75feb5a9150b16661e07fc5529d554284218"
+      "stl_sha256": "c73cb69cc64792863a9da86615384f8f6ff99957adf2dc9357d330215786d7b1"
     }
   ],
   "schema": 1,
   "sources_sha256": {
-    "projects/precision-instrument-nests/caliper-sled-150/params.json": "3b9d55555d2b508bcf15d3ce8bbcaa4ff7f1afe32b42bbcaf6c172fd8e21c513",
-    "projects/precision-instrument-nests/model.py": "96c378b3c14a6a757c24c6724840cc56191781b2b39f564e2eaecf287d4a691e",
-    "projects/precision-instrument-nests/verification.py": "90edc173ca1cf85750e19dea1679b2d0dface69464e042ec435963b9b741faad",
+    "projects/precision-instrument-nests/caliper-sled-150/params.json": "7df94d83447651f440f9f42fea17112ceebd18ce584a3412d870e94515cd11ce",
+    "projects/precision-instrument-nests/model.py": "e353d40072f6bd0274019b27716f3998acb1c8256da8278cf5a59bbbe747a79e",
+    "projects/precision-instrument-nests/verification.py": "ce02e7c824aecb71d84715ec73183d480d92703e101bbe234ca3572e450990ad",
     "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
     "tools/fabrication.py": "e21da2cb4910d9cc871f318f26ca0e7b369854714c2005c74039c41c3a5c3828"
   },

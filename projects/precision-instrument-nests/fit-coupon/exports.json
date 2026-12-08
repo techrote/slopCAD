@@ -19,7 +19,6 @@
     "floor": 3.6,
     "height": 12,
     "seat_depth": 1.6,
-    "seat_z_clearance": 0.2,
     "support_foot_x": 8,
     "support_foot_y": 18,
     "support_length": 13,
@@ -72,7 +71,7 @@
       },
       "name": "seat-coupon",
       "step": "seat-coupon.step",
-      "step_sha256": "2a23e12a0eac95d90c4f01596786179127d347e9de62266e32aa73d03d9f3e80",
+      "step_sha256": "3716094eaefc59ae5dbce982d015af4bdf81518cbc0e2b6f4bf3501f6c4ddce0",
       "stl": "seat-coupon.stl",
       "stl_sha256": "91381c61ebd9a33c3fb08ffa8fac41c4a0eeebd5fff16540636e171deabb0cd6"
     },
@@ -88,7 +87,7 @@
           [
             6.5000001,
             14.0000001,
-            6.6000000000000005
+            6.8
           ]
         ],
         "brep_valid": true,
@@ -96,11 +95,11 @@
         "extents_mm": [
           13.0000002,
           28.0000002,
-          6.6000000000000005
+          6.8
         ],
         "faces": 26,
         "solids": 1,
-        "volume_mm3": 1481.9119999999996
+        "volume_mm3": 1510.4559999999997
       },
       "features": [],
       "metadata": {
@@ -113,16 +112,16 @@
       },
       "name": "test-saddle",
       "step": "test-saddle.step",
-      "step_sha256": "6cb8139b6f937952f1a13019207ab85657a9ab9484e05eed98d0c8032fe24039",
+      "step_sha256": "2036547aabc88c93f481ceac04a63dc09b1dfe92bebab573b5653a6d61a900ad",
       "stl": "test-saddle.stl",
-      "stl_sha256": "47335f1151f8ad95250d78a29084c2b7d3a053dcc25309d10c815de39cb09abc"
+      "stl_sha256": "ec577cfde4dacfb49095a63169f32d00c9d43662c1eec11b336a065bebabc42e"
     }
   ],
   "schema": 1,
   "sources_sha256": {
-    "projects/precision-instrument-nests/fit-coupon/params.json": "898e4bf02f23fc3ed8f5b438115b06a89c8eb3568bcc20b527408751bf340496",
-    "projects/precision-instrument-nests/model.py": "96c378b3c14a6a757c24c6724840cc56191781b2b39f564e2eaecf287d4a691e",
-    "projects/precision-instrument-nests/verification.py": "90edc173ca1cf85750e19dea1679b2d0dface69464e042ec435963b9b741faad",
+    "projects/precision-instrument-nests/fit-coupon/params.json": "00520f54c2b1f1ece2214886077e04a062e0734bd0e1d8380338203971e0ac50",
+    "projects/precision-instrument-nests/model.py": "e353d40072f6bd0274019b27716f3998acb1c8256da8278cf5a59bbbe747a79e",
+    "projects/precision-instrument-nests/verification.py": "ce02e7c824aecb71d84715ec73183d480d92703e101bbe234ca3572e450990ad",
     "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
     "tools/fabrication.py": "e21da2cb4910d9cc871f318f26ca0e7b369854714c2005c74039c41c3a5c3828"
   },

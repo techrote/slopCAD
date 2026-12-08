@@ -48,7 +48,6 @@
     "ruler_thickness": 1.2,
     "ruler_width": 30,
     "seat_depth": 1.6,
-    "seat_z_clearance": 0.2,
     "short_ruler_rise": 5.2,
     "side_clearance": 2,
     "small_ruler_length": 160,
@@ -120,7 +119,7 @@
       },
       "name": "left-tray",
       "step": "left-tray.step",
-      "step_sha256": "bbbf2b55b050d235cd6d96ad91bd93e74d37b8846ee954ef1f45f1d4d9773cda",
+      "step_sha256": "19c35f251768172a518171b7279dd5d1218d5a1c952c4cb7be63619f3f6a88b1",
       "stl": "left-tray.stl",
       "stl_sha256": "ab6da4defe83e34465e5402144d953facf3ba5dc23386ae8fb384cf7afff680f"
     },
@@ -178,7 +177,7 @@
       },
       "name": "right-tray",
       "step": "right-tray.step",
-      "step_sha256": "9eb814249ea74c850c799f4d0f1cfb399aaa730dad58a0615b771cd0de5e3ca7",
+      "step_sha256": "6b09721eca9be294144691c9140edc8c5214faa0d35e9013dd99cf712cfa3d9f",
       "stl": "right-tray.stl",
       "stl_sha256": "e17520b642fd7696e33ab430fabe6c8d91a6855e744dc025217ad1e4458cf88c"
     },
@@ -213,7 +212,7 @@
         "assembly_translate_mm": [
           0,
           0,
-          10.85
+          10.7
         ],
         "physical_fit": "UNTESTED; measure actual instrument and print the fit coupon",
         "print_orientation": "Supplied orientation, flat base at Z=0, +Z up",
@@ -224,7 +223,7 @@
       },
       "name": "seam-key",
       "step": "seam-key.step",
-      "step_sha256": "10013490cac4c896101c4940d715ea7c0303a60d46243385fe5fa96ac415e7a4",
+      "step_sha256": "748a418560c8ec16d5f65c646d2d4e0806027eff24f634ec13c2f7a00e6671b0",
       "stl": "seam-key.stl",
       "stl_sha256": "763a6d5d708f3b51439a083023b4ece1e291675a101f04beb3c3c840a324ccf5"
     },
@@ -240,7 +239,7 @@
           [
             6.5000001,
             14.0000001,
-            6.6000000000000005
+            6.8
           ]
         ],
         "brep_valid": true,
@@ -248,11 +247,11 @@
         "extents_mm": [
           13.0000002,
           28.0000002,
-          6.6000000000000005
+          6.8
         ],
         "faces": 26,
         "solids": 1,
-        "volume_mm3": 1481.9119999999996
+        "volume_mm3": 1510.4559999999997
       },
       "features": [],
       "metadata": {
@@ -266,7 +265,7 @@
             -27.0
           ]
         ],
-        "assembly_z_mm": 2.2,
+        "assembly_z_mm": 2.0,
         "physical_fit": "UNTESTED; measure actual instrument and print the fit coupon",
         "print_orientation": "Supplied orientation, flat base at Z=0, +Z up",
         "quantity": 2,
@@ -276,16 +275,16 @@
       },
       "name": "ruler-saddle",
       "step": "ruler-saddle.step",
-      "step_sha256": "08d24ee6cd36edcf49ddbb58c13d357e7f591c729b9c1b0cdb5a6e958ddcc759",
+      "step_sha256": "1846aaa4b6ed5eb16e6ed435350ae711b8172c83ada108be5b345fe762a4244d",
       "stl": "ruler-saddle.stl",
-      "stl_sha256": "47335f1151f8ad95250d78a29084c2b7d3a053dcc25309d10c815de39cb09abc"
+      "stl_sha256": "ec577cfde4dacfb49095a63169f32d00c9d43662c1eec11b336a065bebabc42e"
     }
   ],
   "schema": 1,
   "sources_sha256": {
-    "projects/precision-instrument-nests/model.py": "96c378b3c14a6a757c24c6724840cc56191781b2b39f564e2eaecf287d4a691e",
-    "projects/precision-instrument-nests/ruler-bridge-300/params.json": "fe706c31e00393eaf5c800f118b88d8096d2ae80b4ed1e52ce99d2a7ff7a67c6",
-    "projects/precision-instrument-nests/verification.py": "90edc173ca1cf85750e19dea1679b2d0dface69464e042ec435963b9b741faad",
+    "projects/precision-instrument-nests/model.py": "e353d40072f6bd0274019b27716f3998acb1c8256da8278cf5a59bbbe747a79e",
+    "projects/precision-instrument-nests/ruler-bridge-300/params.json": "06566f3a4be3fa5d247216bb6ecc93f988065df9e1c7cba2b9038f6b98d0131d",
+    "projects/precision-instrument-nests/verification.py": "ce02e7c824aecb71d84715ec73183d480d92703e101bbe234ca3572e450990ad",
     "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
     "tools/fabrication.py": "e21da2cb4910d9cc871f318f26ca0e7b369854714c2005c74039c41c3a5c3828"
   },

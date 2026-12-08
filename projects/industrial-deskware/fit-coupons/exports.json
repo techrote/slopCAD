@@ -68,7 +68,7 @@
       },
       "name": "keyed-fit-sockets",
       "step": "keyed-fit-sockets.step",
-      "step_sha256": "4618b61f9f8e8ac5815318e6f9a093c1108ba67d8f8c84c11a6354570e6e1827",
+      "step_sha256": "a3ec9b35f1c8bd32ededf5f1544fcf72aca0819b4107cdcf41a7803d29d1cf78",
       "stl": "keyed-fit-sockets.stl",
       "stl_sha256": "1074c15d413f17eaa04eaf429397651d75a6dba7720b7ecd5082a04b3ee79cdf"
     },
@@ -111,7 +111,7 @@
       },
       "name": "keyed-fit-plug",
       "step": "keyed-fit-plug.step",
-      "step_sha256": "3c7043f3b3a67afa582fa13f576d2c97273f835d3e62ced422c685de6484e67d",
+      "step_sha256": "cf1719c944a381b49ffb097cc024c43dcbf4727dc2ddf6033e43e25cfed5fe0b",
       "stl": "keyed-fit-plug.stl",
       "stl_sha256": "68a4605fd7749bba88715e8abb7ddae6adc90c00f04f9598c8c376691f6d5659"
     }
@@ -119,8 +119,8 @@
   "schema": 1,
   "sources_sha256": {
     "projects/industrial-deskware/fit-coupons/params.json": "ba3ab808d8e2d832588c2f7719738dc51e1646633fffab6bda26f320292d2db4",
-    "projects/industrial-deskware/model.py": "8ebf2222828bae0a45be389239db5bc4101b8a07c607d03d6aa5e6b749432107",
-    "projects/industrial-deskware/validate.py": "0eba81b49c79d87d766ece26dc44aeafca20881dc52d49fe296b6414e0c5d2a3",
+    "projects/industrial-deskware/model.py": "7e19d20b6bbf3a4e9e674b3793961b1aa04b015e9ff581ef68f2f21270e5a55e",
+    "projects/industrial-deskware/validate.py": "1aa73ce9301bed5a734ef9e20abd81e17dedef63e049920f485553f99372700a",
     "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
     "tools/fabrication.py": "e21da2cb4910d9cc871f318f26ca0e7b369854714c2005c74039c41c3a5c3828"
   },

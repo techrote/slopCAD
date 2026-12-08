@@ -92,7 +92,6 @@
     "scribe_width": 12,
     "scribe_y": -12,
     "seat_depth": 1.6,
-    "seat_z_clearance": 0.2,
     "side_clearance": 2,
     "support_foot_x": 8,
     "support_foot_y": 18,
@@ -150,7 +149,7 @@
       },
       "name": "caddy-body",
       "step": "caddy-body.step",
-      "step_sha256": "10d26c287205073754b883114268d5055621d41584d9a5aa220376f9f4e318f5",
+      "step_sha256": "37ec37ea65e5fef62e3b3b6b56c532a0491f40c8799cae6fe6b0087edaa166ff",
       "stl": "caddy-body.stl",
       "stl_sha256": "df00aa13c56b4b101cc2d7bcec12e4d448aa0f45700ec2fabe4b3e441d4f7f85"
     },
@@ -166,7 +165,7 @@
           [
             6.5000001,
             14.0000001,
-            6.6000000000000005
+            6.8
           ]
         ],
         "brep_valid": true,
@@ -174,11 +173,11 @@
         "extents_mm": [
           13.0000002,
           28.0000002,
-          6.6000000000000005
+          6.8
         ],
         "faces": 26,
         "solids": 1,
-        "volume_mm3": 1481.9119999999996
+        "volume_mm3": 1510.4559999999997
       },
       "features": [],
       "metadata": {
@@ -192,7 +191,7 @@
             35
           ]
         ],
-        "assembly_z_mm": 2.2,
+        "assembly_z_mm": 2.0,
         "physical_fit": "UNTESTED; measure actual instrument and print the fit coupon",
         "print_orientation": "Supplied orientation, flat base at Z=0, +Z up",
         "quantity": 2,
@@ -202,9 +201,9 @@
       },
       "name": "brass-saddle",
       "step": "brass-saddle.step",
-      "step_sha256": "3f7e404df82e9c57d51b8267efc7e260f4857f269892fb4f866a6b677967b649",
+      "step_sha256": "c99f2757c0a9f9b8235fe99fdcf0a0ab235b7a61ee5798fbb2739b6933b52428",
       "stl": "brass-saddle.stl",
-      "stl_sha256": "47335f1151f8ad95250d78a29084c2b7d3a053dcc25309d10c815de39cb09abc"
+      "stl_sha256": "ec577cfde4dacfb49095a63169f32d00c9d43662c1eec11b336a065bebabc42e"
     },
     {
       "cad": {
@@ -249,16 +248,16 @@
       },
       "name": "parts-cup",
       "step": "parts-cup.step",
-      "step_sha256": "c5a9bd3b8480f96f83aee8d7e6b9f0e5e99522584f1435f66bdeb802f256640e",
+      "step_sha256": "4b9d70f5d92a14fb4de8fab8bfcded597e2cdd337482e7920c4f88a1219caeeb",
       "stl": "parts-cup.stl",
       "stl_sha256": "bb8897ca6e0a4a7b2cac3bd709995f09af2c6c7d9949c13f73c281c1dd0ef993"
     }
   ],
   "schema": 1,
   "sources_sha256": {
-    "projects/precision-instrument-nests/brass-ruler-caddy/params.json": "0f58780eb5aac8839cf2d62e38b337d71838a2223c9e9fb1e30378c87a6a6516",
-    "projects/precision-instrument-nests/model.py": "96c378b3c14a6a757c24c6724840cc56191781b2b39f564e2eaecf287d4a691e",
-    "projects/precision-instrument-nests/verification.py": "90edc173ca1cf85750e19dea1679b2d0dface69464e042ec435963b9b741faad",
+    "projects/precision-instrument-nests/brass-ruler-caddy/params.json": "7a7dbe44a3ca4bacd57faf0b5651cf04f120d0f6d4dd0d8e183f1bab3731a206",
+    "projects/precision-instrument-nests/model.py": "e353d40072f6bd0274019b27716f3998acb1c8256da8278cf5a59bbbe747a79e",
+    "projects/precision-instrument-nests/verification.py": "ce02e7c824aecb71d84715ec73183d480d92703e101bbe234ca3572e450990ad",
     "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
     "tools/fabrication.py": "e21da2cb4910d9cc871f318f26ca0e7b369854714c2005c74039c41c3a5c3828"
   },

@@ -1,5 +1,5 @@
 {
-  "exports_sha256": "1724ea94f4ffa5389da6dbbe8cd839fd7631e6d50a7636ede85295affce67850",
+  "exports_sha256": "dc3c282818b0b1b2ca6a62ef930b91c35f4e9f0003e0dd7c6a88f5a6bebdb7b4",
   "family": "precision-instrument-nests",
   "parts": [
     {
@@ -98,33 +98,33 @@
           [
             6.5,
             14.0,
-            6.599999904632568
+            6.800000190734863
           ]
         ],
         "cad_agreement": {
-          "maximum_bounds_error_mm": 1.0000000028043132e-07,
-          "volume_relative_error": 3.604454879224281e-08
+          "maximum_bounds_error_mm": 1.9073486345888568e-07,
+          "volume_relative_error": 5.6382996561303047e-08
         },
         "connected_components": 1,
         "degenerate_faces": 0,
         "duplicate_faces": 0,
         "empty_uniform_solid_centre_of_mass_mm": [
-          2.0457686523789443e-16,
-          0.0,
-          3.8959678429934907
+          2.0071083401147173e-16,
+          4.0142166802294346e-16,
+          4.0204538224177915
         ],
         "empty_uniform_solid_stability_margin_mm": 4.0,
         "euler_characteristic": 2,
         "extents_mm": [
           13.0,
           28.0,
-          6.599999904632568
+          6.800000190734863
         ],
-        "mesh_sha256": "47335f1151f8ad95250d78a29084c2b7d3a053dcc25309d10c815de39cb09abc",
+        "mesh_sha256": "ec577cfde4dacfb49095a63169f32d00c9d43662c1eec11b336a065bebabc42e",
         "nonmanifold_edges": 0,
         "overhang_screen": {
           "angle_convention": "degrees from vertical; horizontal underside is 90",
-          "maximum_downward_angle_deg": 45.00000000000001,
+          "maximum_downward_angle_deg": 45.000010928304754,
           "nonbed_downward_area_over_45deg_mm2": 0.0,
           "nonbed_downward_area_over_60deg_mm2": 0.0,
           "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
@@ -133,10 +133,10 @@
         "self_intersecting_triangles_meshlab": 0,
         "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
         "status": "PASS",
-        "surface_area_mm2": 975.718304771085,
-        "triangles": 920,
-        "vertices_after_welding": 462,
-        "volume_mm3": 1481.9119465851502,
+        "surface_area_mm2": 985.7434282421655,
+        "triangles": 924,
+        "vertices_after_welding": 464,
+        "volume_mm3": 1510.4560851640351,
         "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
         "watertight": true,
         "winding_consistent": true
@@ -153,7 +153,7 @@
           [
             6.5000001,
             14.0000001,
-            6.6
+            6.8
           ]
         ],
         "brep_valid": true,
@@ -161,20 +161,20 @@
         "extents_mm": [
           13.0000002,
           28.0000002,
-          6.6
+          6.8
         ],
         "faces": 26,
         "solids": 1,
-        "volume_mm3": 1481.9119999999996
+        "volume_mm3": 1510.4559999999997
       }
     }
   ],
   "schema": 1,
   "scope": "Solid/mesh/export checks; family measurements, slicing and physical fit are separate",
   "sources_sha256": {
-    "projects/precision-instrument-nests/fit-coupon/params.json": "898e4bf02f23fc3ed8f5b438115b06a89c8eb3568bcc20b527408751bf340496",
-    "projects/precision-instrument-nests/model.py": "96c378b3c14a6a757c24c6724840cc56191781b2b39f564e2eaecf287d4a691e",
-    "projects/precision-instrument-nests/verification.py": "90edc173ca1cf85750e19dea1679b2d0dface69464e042ec435963b9b741faad",
+    "projects/precision-instrument-nests/fit-coupon/params.json": "00520f54c2b1f1ece2214886077e04a062e0734bd0e1d8380338203971e0ac50",
+    "projects/precision-instrument-nests/model.py": "e353d40072f6bd0274019b27716f3998acb1c8256da8278cf5a59bbbe747a79e",
+    "projects/precision-instrument-nests/verification.py": "ce02e7c824aecb71d84715ec73183d480d92703e101bbe234ca3572e450990ad",
     "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
     "tools/fabrication.py": "e21da2cb4910d9cc871f318f26ca0e7b369854714c2005c74039c41c3a5c3828"
   },

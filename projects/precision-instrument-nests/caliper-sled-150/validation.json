@@ -1,5 +1,5 @@
 {
-  "exports_sha256": "63bf44964babcd4ccb5044d31e4db646c2e47be1e6fee63a7b49919428d12ec0",
+  "exports_sha256": "08265a2bc4dc6510adfc95fdfb0fb5e4bd3bd41b44e6f4c893e63cec5eb4caa1",
   "family": "precision-instrument-nests",
   "parts": [
     {
@@ -98,33 +98,33 @@
           [
             6.5,
             14.0,
-            9.399999618530273
+            9.600000381469727
           ]
         ],
         "cad_agreement": {
           "maximum_bounds_error_mm": 3.8146972691777137e-07,
-          "volume_relative_error": 6.425671066286194e-08
+          "volume_relative_error": 5.95300157114932e-08
         },
         "connected_components": 1,
         "degenerate_faces": 0,
         "duplicate_faces": 0,
         "empty_uniform_solid_centre_of_mass_mm": [
-          2.441955917847968e-16,
+          -1.207101071161778e-16,
           0.0,
-          5.550586672037127
+          5.686366660826428
         ],
-        "empty_uniform_solid_stability_margin_mm": 3.999999999999999,
+        "empty_uniform_solid_stability_margin_mm": 4.0,
         "euler_characteristic": 2,
         "extents_mm": [
           13.0,
           28.0,
-          9.399999618530273
+          9.600000381469727
         ],
-        "mesh_sha256": "b67779180a2ddb9e951d707926ec75feb5a9150b16661e07fc5529d554284218",
+        "mesh_sha256": "c73cb69cc64792863a9da86615384f8f6ff99957adf2dc9357d330215786d7b1",
         "nonmanifold_edges": 0,
         "overhang_screen": {
           "angle_convention": "degrees from vertical; horizontal underside is 90",
-          "maximum_downward_angle_deg": 45.00000000000001,
+          "maximum_downward_angle_deg": 45.000010928304754,
           "nonbed_downward_area_over_45deg_mm2": 0.0,
           "nonbed_downward_area_over_60deg_mm2": 0.0,
           "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
@@ -133,10 +133,10 @@
         "self_intersecting_triangles_meshlab": 0,
         "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
         "status": "PASS",
-        "surface_area_mm2": 1193.5088266834464,
-        "triangles": 920,
-        "vertices_after_welding": 462,
-        "volume_mm3": 2482.967840452643,
+        "surface_area_mm2": 1203.5339872440354,
+        "triangles": 924,
+        "vertices_after_welding": 464,
+        "volume_mm3": 2511.512149510348,
         "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
         "watertight": true,
         "winding_consistent": true
@@ -153,7 +153,7 @@
           [
             6.5000001,
             14.0000001,
-            9.4
+            9.6
           ]
         ],
         "brep_valid": true,
@@ -161,20 +161,20 @@
         "extents_mm": [
           13.0000002,
           28.0000002,
-          9.4
+          9.6
         ],
         "faces": 26,
         "solids": 1,
-        "volume_mm3": 2482.9679999999994
+        "volume_mm3": 2511.5119999999993
       }
     }
   ],
   "schema": 1,
   "scope": "Solid/mesh/export checks; family measurements, slicing and physical fit are separate",
   "sources_sha256": {
-    "projects/precision-instrument-nests/caliper-sled-150/params.json": "3b9d55555d2b508bcf15d3ce8bbcaa4ff7f1afe32b42bbcaf6c172fd8e21c513",
-    "projects/precision-instrument-nests/model.py": "96c378b3c14a6a757c24c6724840cc56191781b2b39f564e2eaecf287d4a691e",
-    "projects/precision-instrument-nests/verification.py": "90edc173ca1cf85750e19dea1679b2d0dface69464e042ec435963b9b741faad",
+    "projects/precision-instrument-nests/caliper-sled-150/params.json": "7df94d83447651f440f9f42fea17112ceebd18ce584a3412d870e94515cd11ce",
+    "projects/precision-instrument-nests/model.py": "e353d40072f6bd0274019b27716f3998acb1c8256da8278cf5a59bbbe747a79e",
+    "projects/precision-instrument-nests/verification.py": "ce02e7c824aecb71d84715ec73183d480d92703e101bbe234ca3572e450990ad",
     "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
     "tools/fabrication.py": "e21da2cb4910d9cc871f318f26ca0e7b369854714c2005c74039c41c3a5c3828"
   },

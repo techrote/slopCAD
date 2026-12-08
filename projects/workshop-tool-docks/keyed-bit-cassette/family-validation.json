@@ -1,5 +1,5 @@
 {
-  "exports_sha256": "ed4ab02e84b225b59714c08e720ccce4e7aedd17e0a9cb2b962d81d336ba8b9e",
+  "exports_sha256": "0fa110b68b12fd96ed90a7edb62da4ed93fe1e0542f3e2366226b29754f40c5a",
   "interfaces": {
     "adjacent_dock_translation_mm": [
       85.75000000000001,
@@ -30,6 +30,20 @@
     ],
     "dovetail_collision_area_mm2": 0.0,
     "dovetail_measured_normal_clearance_mm": 0.3499984741211079,
+    "gravity_contact": {
+      "actual_contact_area_mm2": 2705.8936019869034,
+      "actual_dock_floor_z_mm": 3.5999999046325684,
+      "cassette_bottom_area_mm2": 2705.8936019869034,
+      "cassette_bottom_world_z_mm": 3.6,
+      "contact_fraction": 1.0,
+      "contact_tolerance_mm": 2e-05,
+      "empty_cassette_com_inside_contact_hull": true,
+      "empty_com_to_contact_hull_edge_mm": 21.678694545585,
+      "scope": "Actual assembled mesh surface contact; empty homogeneous-solid COM only. Warpage, friction and loaded stability remain physical checks.",
+      "status": "PASS",
+      "unsupported_bottom_area_mm2": 0.0,
+      "vertical_gap_mm": 9.536743172944284e-08
+    },
     "measured_dock_side_wall_mm": [
       3.0,
       3.0
@@ -2341,7 +2355,7 @@
   "sources_sha256": {
     "projects/workshop-tool-docks/keyed-bit-cassette/params.json": "8afe14e49d18bfef5b90640ed5f7cbba1bff2b6adee0c9dd7012e67680be6b56",
     "projects/workshop-tool-docks/model.py": "dcf9c68bd811c45a075dd8c0ac705527668fc511ee2fdc87ddb620552e95a362",
-    "projects/workshop-tool-docks/validate.py": "ce007681ac23b17c95ad028a99cda8106ec598a242ecfadcb1585c3e02b76983",
+    "projects/workshop-tool-docks/validate.py": "a41cf6ff417bc5d922276dbcacbde701ecd4ae54a9aa433411be630173762843",
     "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
     "tools/fabrication.py": "e21da2cb4910d9cc871f318f26ca0e7b369854714c2005c74039c41c3a5c3828"
   },

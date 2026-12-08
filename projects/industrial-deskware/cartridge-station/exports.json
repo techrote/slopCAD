@@ -23,6 +23,11 @@
       12,
       4
     ],
+    "label_bottom": 16.0,
+    "label_depth": 0.6,
+    "label_flat_height": 7.0,
+    "label_roof_rise": 1.2,
+    "label_width": 24.0,
     "lip_projection": 1.2,
     "long_channel_divider_x": 8,
     "pitch": 88,
@@ -86,7 +91,7 @@
       },
       "name": "cartridge-receiver",
       "step": "cartridge-receiver.step",
-      "step_sha256": "fd7e7b583a52af0a3babe36e35f487a791dc662ddb72827f752685b00044c78f",
+      "step_sha256": "892dbb309c2e48369160ae8ab29ff2189f24dda84be1c97f7510cc87a70de00c",
       "stl": "cartridge-receiver.stl",
       "stl_sha256": "968d5bb2b0afc5097a40448dd00cd31c6e481a3b544840cd87feee15f6a73c73"
     },
@@ -114,7 +119,7 @@
         ],
         "faces": 70,
         "solids": 1,
-        "volume_mm3": 73378.16819193288
+        "volume_mm3": 73369.52819193286
       },
       "features": [],
       "metadata": {
@@ -144,9 +149,9 @@
       },
       "name": "cartridge-tri-bay",
       "step": "cartridge-tri-bay.step",
-      "step_sha256": "958327c14b211c83a562894a42e9eacf7c50fc2482bc4fd40cfe286afaed1457",
+      "step_sha256": "25dbef4b70ce341f58947f56efe116e1bcf6d8568dc83322de5916bfa1e9048b",
       "stl": "cartridge-tri-bay.stl",
-      "stl_sha256": "5104ac807116f9c1001264a30d7ae58f647dbe81dd0ccf8aadeea9ccaad8267b"
+      "stl_sha256": "828f7d4f45a722a081441a8f1c164ef4f0b8f2ae7d10c1daf52b298e33c6ccf3"
     },
     {
       "cad": {
@@ -172,7 +177,7 @@
         ],
         "faces": 69,
         "solids": 1,
-        "volume_mm3": 70133.41619192457
+        "volume_mm3": 70124.77619192463
       },
       "features": [],
       "metadata": {
@@ -202,16 +207,16 @@
       },
       "name": "cartridge-long-parts",
       "step": "cartridge-long-parts.step",
-      "step_sha256": "447d086cb48b3b7d29d64d39dcb869707dbecb5352185cd779609a65d442bd7c",
+      "step_sha256": "95109525d8452aa3580ffa0dce62b2552b96109c04f18e02cb2d559aef5720b4",
       "stl": "cartridge-long-parts.stl",
-      "stl_sha256": "cb8b0f176b010be1b34f27f9fe3436c6046040ea91950ea63de95380b7117b55"
+      "stl_sha256": "cc3169ec4225151dba2c541a4c5fa6b1a114ccb1a06249e16c3e2faebab0794a"
     }
   ],
   "schema": 1,
   "sources_sha256": {
-    "projects/industrial-deskware/cartridge-station/params.json": "537a727a70ccc516caeb3355d566d77799608c90ec10e57e3087cabe8fdf7573",
-    "projects/industrial-deskware/model.py": "8ebf2222828bae0a45be389239db5bc4101b8a07c607d03d6aa5e6b749432107",
-    "projects/industrial-deskware/validate.py": "0eba81b49c79d87d766ece26dc44aeafca20881dc52d49fe296b6414e0c5d2a3",
+    "projects/industrial-deskware/cartridge-station/params.json": "a939463c3bf89d003e46ece1530e26354b804ba2196cd2418c15a00ea4d3fcb8",
+    "projects/industrial-deskware/model.py": "7e19d20b6bbf3a4e9e674b3793961b1aa04b015e9ff581ef68f2f21270e5a55e",
+    "projects/industrial-deskware/validate.py": "1aa73ce9301bed5a734ef9e20abd81e17dedef63e049920f485553f99372700a",
     "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
     "tools/fabrication.py": "e21da2cb4910d9cc871f318f26ca0e7b369854714c2005c74039c41c3a5c3828"
   },
