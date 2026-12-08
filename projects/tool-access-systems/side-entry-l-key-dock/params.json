@@ -1,0 +1,67 @@
+{
+  "keys": [
+    {
+      "af_mm": 2,
+      "across_corners_envelope_mm": 2.31,
+      "long_leg_mm": 75,
+      "short_leg_mm": 22,
+      "outer_bend_radius_mm": 4,
+      "assumed_mass_g": 25
+    },
+    {
+      "af_mm": 2.5,
+      "across_corners_envelope_mm": 2.89,
+      "long_leg_mm": 85,
+      "short_leg_mm": 25,
+      "outer_bend_radius_mm": 4.8,
+      "assumed_mass_g": 25
+    },
+    {
+      "af_mm": 3,
+      "across_corners_envelope_mm": 3.47,
+      "long_leg_mm": 95,
+      "short_leg_mm": 28,
+      "outer_bend_radius_mm": 5.5,
+      "assumed_mass_g": 25
+    },
+    {
+      "af_mm": 4,
+      "across_corners_envelope_mm": 4.62,
+      "long_leg_mm": 110,
+      "short_leg_mm": 32,
+      "outer_bend_radius_mm": 6.5,
+      "assumed_mass_g": 25
+    },
+    {
+      "af_mm": 6,
+      "across_corners_envelope_mm": 6.93,
+      "long_leg_mm": 135,
+      "short_leg_mm": 38,
+      "outer_bend_radius_mm": 9,
+      "assumed_mass_g": 25
+    },
+    {
+      "af_mm": 8,
+      "across_corners_envelope_mm": 9.24,
+      "long_leg_mm": 160,
+      "short_leg_mm": 45,
+      "outer_bend_radius_mm": 12,
+      "assumed_mass_g": 25
+    }
+  ],
+  "pitch_mm": 18,
+  "floor_mm": 4,
+  "wall_mm": 3.6,
+  "comb_top_mm": 44,
+  "comb_front_y_mm": -6,
+  "comb_underside_front_mm": 36,
+  "spine_front_y_mm": 14,
+  "front_y_mm": -12,
+  "rear_margin_mm": 8,
+  "edge_margin_mm": 8,
+  "corner_clip_mm": 3,
+  "slot_total_clearance_mm": 0.6,
+  "entry_flare_mm": 1.2,
+  "short_leg_roof_clearance_mm": 0.8,
+  "bend_clearance_mm": 0.8
+}

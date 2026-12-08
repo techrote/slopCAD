@@ -1,0 +1,85 @@
+{
+  "columns": 4,
+  "column_pitch_mm": 29,
+  "row_pitch_mm": 34,
+  "edge_margin_mm": 5,
+  "corner_clip_mm": 3,
+  "key_corner_clip_mm": 11,
+  "plate_mm": 4,
+  "bearing_height_mm": 2,
+  "bearing_edge_recess_mm": 1,
+  "post_total_clearance_mm": 0.3,
+  "post_chamfer_mm": 0.8,
+  "minimum_socket_gap_mm": 3,
+  "nest_clearance_per_side_mm": 0.35,
+  "nest_floor_mm": 3.6,
+  "nest_wall_mm": 3.6,
+  "nest_rail_height_mm": 4.4,
+  "finger_window_mm": 26,
+  "sockets": [
+    {
+      "drive_hole_af_mm": 6.35,
+      "outer_diameter_mm": 14.5,
+      "socket_height_mm": 22,
+      "drive_depth_mm": 11,
+      "post_height_mm": 8,
+      "assumed_mass_g": 90
+    },
+    {
+      "drive_hole_af_mm": 6.35,
+      "outer_diameter_mm": 16,
+      "socket_height_mm": 24,
+      "drive_depth_mm": 11,
+      "post_height_mm": 8,
+      "assumed_mass_g": 90
+    },
+    {
+      "drive_hole_af_mm": 6.35,
+      "outer_diameter_mm": 17.5,
+      "socket_height_mm": 26,
+      "drive_depth_mm": 11,
+      "post_height_mm": 8,
+      "assumed_mass_g": 90
+    },
+    {
+      "drive_hole_af_mm": 6.35,
+      "outer_diameter_mm": 19,
+      "socket_height_mm": 28,
+      "drive_depth_mm": 11,
+      "post_height_mm": 8,
+      "assumed_mass_g": 90
+    },
+    {
+      "drive_hole_af_mm": 9.525,
+      "outer_diameter_mm": 20,
+      "socket_height_mm": 28,
+      "drive_depth_mm": 14,
+      "post_height_mm": 10,
+      "assumed_mass_g": 150
+    },
+    {
+      "drive_hole_af_mm": 9.525,
+      "outer_diameter_mm": 22,
+      "socket_height_mm": 32,
+      "drive_depth_mm": 14,
+      "post_height_mm": 10,
+      "assumed_mass_g": 150
+    },
+    {
+      "drive_hole_af_mm": 9.525,
+      "outer_diameter_mm": 24,
+      "socket_height_mm": 36,
+      "drive_depth_mm": 14,
+      "post_height_mm": 10,
+      "assumed_mass_g": 150
+    },
+    {
+      "drive_hole_af_mm": 9.525,
+      "outer_diameter_mm": 26,
+      "socket_height_mm": 40,
+      "drive_depth_mm": 14,
+      "post_height_mm": 10,
+      "assumed_mass_g": 150
+    }
+  ]
+}

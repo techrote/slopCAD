@@ -1,0 +1,51 @@
+{
+  "family": "tool-access-systems",
+  "cases": [
+    {
+      "id": "socket-looser-posts-wider-pack",
+      "variant": "socket-post-cassette",
+      "overrides": {
+        "post_total_clearance_mm": 0.5,
+        "column_pitch_mm": 31,
+        "row_pitch_mm": 36
+      },
+      "expect": "pass",
+      "purpose": "Change storage-drive fit and outer-envelope packing while retaining measured boss bearing and keyed nesting."
+    },
+    {
+      "id": "vault-clearance-and-raised-rests",
+      "variant": "rotary-cutter-vault",
+      "overrides": {
+        "track_clearance_mm": 0.45,
+        "head_floor_clearance_mm": 2.5,
+        "head_roof_clearance_mm": 6,
+        "support_y_mm": [
+          11,
+          33
+        ]
+      },
+      "expect": "pass",
+      "purpose": "Qualify changed track clearance, raised head/rest geometry and displaced support points with actual cover seating and withdrawal."
+    },
+    {
+      "id": "reject-socket-collision",
+      "variant": "socket-post-cassette",
+      "overrides": {
+        "column_pitch_mm": 22
+      },
+      "expect": "reject",
+      "error_contains": "Socket outer envelopes overlap or lack handling gap",
+      "purpose": "Reject socket outer envelopes that overlap or lose the stated handling gap."
+    },
+    {
+      "id": "reject-vault-thin-track-wall",
+      "variant": "rotary-cutter-vault",
+      "overrides": {
+        "rail_wall_mm": 8
+      },
+      "expect": "reject",
+      "error_contains": "Vault groove leaves insufficient side wall",
+      "purpose": "Reject a groove that would consume the structural side walls."
+    }
+  ]
+}
