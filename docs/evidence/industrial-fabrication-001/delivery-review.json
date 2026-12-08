@@ -1,0 +1,200 @@
+{
+  "run": 48133710593,
+  "source_commit": "b73c6efb11bf8af89086d7154062f44cf37e3a07",
+  "published_model_commit": "640a727764ec0cd0ffedd180b91b398ae53da4f6",
+  "product_count": 12,
+  "variant_count": 18,
+  "printable_part_count": 34,
+  "step_count": 34,
+  "actual_slice_count": 68,
+  "automatic_support_probes": 34,
+  "automatic_support_probes_with_deposition": 0,
+  "historical_files_preserved": 121,
+  "parameter_safe_cases": 6,
+  "parameter_expected_rejections": 6,
+  "catalogue_pages": 30,
+  "physical_status": "UNPRINTED / Draft / HOLD",
+  "review_kind": "AI-assisted digital and visual engineering review, not a physical manufacturing certificate",
+  "products": [
+    {
+      "title": "Keyed bit cassette",
+      "family": "workshop-tool-docks",
+      "variant": "keyed-bit-cassette",
+      "envelope_mm": [
+        90.75,
+        50.28949737548828,
+        18.799999809265138
+      ],
+      "evaluation_filament_g_with_quantities": 59.24,
+      "purpose": "A removable dense bit module with keyed seating, finger access and interlocking desktop docks.",
+      "exported_component_files": 2
+    },
+    {
+      "title": "Splayed access rail",
+      "family": "workshop-tool-docks",
+      "variant": "splayed-access-rail",
+      "envelope_mm": [
+        71.80000305175781,
+        92.40660858154297,
+        30.0
+      ],
+      "evaluation_filament_g_with_quantities": 89.68,
+      "purpose": "Three levels and three bit angles separate short working bits from longer extensions.",
+      "exported_component_files": 1
+    },
+    {
+      "title": "Corner service dock",
+      "family": "workshop-tool-docks",
+      "variant": "corner-service-dock",
+      "envelope_mm": [
+        97.87868118286133,
+        97.87868118286133,
+        15.199999809265137
+      ],
+      "evaluation_filament_g_with_quantities": 60.12,
+      "purpose": "Two perpendicular bit banks use a bench corner while leaving a diagonal-access fastener well.",
+      "exported_component_files": 1
+    },
+    {
+      "title": "Drill and small-tool index",
+      "family": "workshop-tool-docks",
+      "variant": "drill-index",
+      "envelope_mm": [
+        88.0,
+        74.0,
+        34.0
+      ],
+      "evaluation_filament_g_with_quantities": 91.3,
+      "purpose": "A stepped drill-size progression with an accessory lane for chuck keys, collars and small tools.",
+      "exported_component_files": 1
+    },
+    {
+      "title": "Ruler bridge 300",
+      "family": "precision-instrument-nests",
+      "variant": "ruler-bridge-300",
+      "envelope_mm": [
+        327.0,
+        96.0,
+        15.0
+      ],
+      "evaluation_filament_g_with_quantities": 212.15,
+      "purpose": "A split-bed horizontal home for long and short rules, with removable saddles and accessory wells.",
+      "exported_component_files": 4
+    },
+    {
+      "title": "Caliper sled 150",
+      "family": "precision-instrument-nests",
+      "variant": "caliper-sled-150",
+      "envelope_mm": [
+        261.79998779296875,
+        88.80000305175781,
+        24.0
+      ],
+      "evaluation_filament_g_with_quantities": 154.36999999999998,
+      "purpose": "Selectable beam support locations and opposed finger access keep delicate caliper features unloaded.",
+      "exported_component_files": 2
+    },
+    {
+      "title": "Brass caliper and ruler caddy",
+      "family": "precision-instrument-nests",
+      "variant": "brass-ruler-caddy",
+      "envelope_mm": [
+        220.0,
+        116.0,
+        21.499999618530275
+      ],
+      "evaluation_filament_g_with_quantities": 210.89,
+      "purpose": "A compact horizontal instrument station with a separate ruler lane and removable parts cup.",
+      "exported_component_files": 3
+    },
+    {
+      "title": "Marking flightdeck",
+      "family": "precision-instrument-nests",
+      "variant": "marking-flightdeck",
+      "envelope_mm": [
+        236.0,
+        132.0,
+        24.0
+      ],
+      "evaluation_filament_g_with_quantities": 209.44,
+      "purpose": "Grooved crossbars organise marking tools horizontally above protected tip and access wells.",
+      "exported_component_files": 1
+    },
+    {
+      "title": "Reactor cup",
+      "family": "industrial-deskware",
+      "variant": "reactor-cup",
+      "envelope_mm": [
+        86.0,
+        99.30424499511719,
+        96.0
+      ],
+      "evaluation_filament_g_with_quantities": 147.63,
+      "purpose": "A tapered, ribbed hexagonal tool cup with a broad foot and strong structural silhouette.",
+      "exported_component_files": 1
+    },
+    {
+      "title": "Outrigger tool dock",
+      "family": "industrial-deskware",
+      "variant": "outrigger-tool-dock",
+      "envelope_mm": [
+        158.0,
+        182.44268798828125,
+        62.0
+      ],
+      "evaluation_filament_g_with_quantities": 229.27,
+      "purpose": "Outward-splayed tool tubes surround an independent central well, with structural buttresses.",
+      "exported_component_files": 1
+    },
+    {
+      "title": "Industrial service tray",
+      "family": "industrial-deskware",
+      "variant": "service-tray",
+      "envelope_mm": [
+        184.0,
+        124.0,
+        26.0
+      ],
+      "evaluation_filament_g_with_quantities": 209.1,
+      "purpose": "Compartmented fastener storage with broad scoop access and a mechanically articulated perimeter.",
+      "exported_component_files": 1
+    },
+    {
+      "title": "Cartridge station",
+      "family": "industrial-deskware",
+      "variant": "cartridge-station",
+      "envelope_mm": [
+        184.0,
+        112.0,
+        35.8
+      ],
+      "evaluation_filament_g_with_quantities": 273.82,
+      "purpose": "A faceted equipment base holds removable, keyed cartridges with different storage functions.",
+      "exported_component_files": 3
+    }
+  ],
+  "visual_review_files_sha256": {
+    "tool-docks-visual-review.json": "fb9dd7eb3ac7f43cf0e79284e5e170d87de58852231084badfec5feb3556bc62",
+    "precision-visual-review.json": "9f4bcc253db49524f7a3da1b77f4162d3127097a6f946d544df4204875324586",
+    "industrial-visual-review.json": "8f9d6d7afae9cc510fcc2ead7ddd52f016dc2b6784da79b1ca25a7bc24e126a5"
+  },
+  "delivered_documents_sha256": {
+    "SLOPCAD-industrial-fabrication-catalogue.pdf": "73141ce75cd3282cc746447ecc3a8e84f6529f352dc49537dea0017749398aea",
+    "SLOPCAD-industrial-fabrication-catalogue.html": "9f9e0e6054c1e4aa46226bdb25d612e41144aec370f047a53af28caa7907249d",
+    "parts-inventory.csv": "88bcef81c16d33bd9b278c6a4403aeb4ab15a03b01f82e850e32176073f2b6bc"
+  },
+  "workflow_artifacts": [
+    {
+      "id": 16202680279,
+      "name": "SLOPCAD-industrial-fabrication-001",
+      "sha256": "57a357182537499f83e4722bf809456bea2eef4a3142b1eea34eb447135beb35"
+    },
+    {
+      "id": 16201347298,
+      "name": "SLOPCAD-catalogue",
+      "sha256": "97649ffc9b016fc3e673be79621ee10b30b493c6df853527992ca6a314220d7a"
+    }
+  ],
+  "part_count_scope": "34 exported component/coupon STL files with paired STEP exports; includes identical default saddles in separate variants and a separate dense-coupon print orientation, not 34 distinct shapes.",
+  "distinct_stl_file_hashes": 32
+}

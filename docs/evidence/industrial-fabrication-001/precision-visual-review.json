@@ -1,0 +1,234 @@
+{
+  "status": "VISUAL_REVIEW_PASS_SOURCE_BOUND",
+  "reviewer": "Specialist B, model-assisted visual inspection of actual slicer path plots",
+  "source_commit": "b73c6efb11bf8af89086d7154062f44cf37e3a07",
+  "hosted_run": 48133710593,
+  "job_id": 147716430525,
+  "artifact_id": 16202050950,
+  "artifact_sha256": "7e5451de4b4e0eb4e3af3a2a6f5db9d93b61f4ceb5a060ebbc23cb1278158758",
+  "artifact_bytes": 21789230,
+  "slicer_version": "PrusaSlicer-2.7.2+UNKNOWN based on Slic3r (with GUI support)",
+  "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+  "authenticated_printable_parts": 12,
+  "authenticated_slice_files": 24,
+  "reviewed_critical_sheets": 8,
+  "new_cad_defects_found": [],
+  "cad_changes_required": false,
+  "disposition": "Experimental / Draft / HOLD pending physical printing and instrument fit",
+  "observations": [
+    {
+      "feature": "All four revised saddle foot/ramp transitions",
+      "finding": "PASS",
+      "evidence": "Individually inspected each authenticated critical sheet. Initial deposited skins are continuous; the locating foot persists through layer 7 at Z1.68. The next layer at Z1.92 expands into the ramp without an abrupt broad shoulder. Progressive exterior paths continue to the crown, and top skins remain continuous. Maximum measured outward perimeter-centre-line growth is 0.2400000000000091 mm per 0.24 mm layer.",
+      "parts": [
+        "ruler-saddle",
+        "beam-saddle",
+        "brass-saddle",
+        "test-saddle"
+      ]
+    },
+    {
+      "feature": "Support-probe agreement",
+      "finding": "PASS",
+      "evidence": "All 24 authenticated base/support-probe files report zero support extrusion. Independent reparsing of both modes for each revised saddle confirms identical complete deposited move sequences, including position, extrusion, role and annotated width."
+    },
+    {
+      "feature": "Floor and wall continuity",
+      "finding": "PASS",
+      "evidence": "Reinspected final caliper/coupon floor sheets: closed socket floors through Z1.92, open socket perimeters at Z2.16, main floor through Z3.60 and open well at Z3.84. The final cup sheet retains a closed floor through Z2.88 and open cavity at Z3.12. Remaining cup and coupon walls retain complete perimeter paths."
+    },
+    {
+      "feature": "Marking crossbar grooves",
+      "finding": "PASS",
+      "evidence": "Reinspected final actual crossbar paths at Z6.24,10.80,13.44,15.60,15.84 and16.08. Five grooves progressively open without a closing exterior roof; residual lands retain perimeters. Bridge-labelled internal skins remain distinct from external support requirements."
+    },
+    {
+      "feature": "Corrected exact seating",
+      "finding": "PASS",
+      "evidence": "All 12 hosted declared assembly poses have zero gap, full horizontal bearing contact, positive downward-stop overlap and rejection of deliberately lifted poses. The retained saddle foot contacts142.72 mm2, cup 1773.5 mm2 and key 529.0 mm2. Source-bound family receipts match actual exported files."
+    },
+    {
+      "feature": "Parameter qualification",
+      "finding": "PASS",
+      "evidence": "Both meaningful safe alternative exports pass; both intentionally unsafe settings reject with the expected error messages. Hosted parameter-trial source hashes match current source and sources_unchanged_during_run is true."
+    }
+  ],
+  "plots": [
+    {
+      "file": "plots/brass-ruler-caddy--brass-saddle--critical-layers.png",
+      "sha256": "e869e40c9a8d9bbd961385a5ba12a77c3389a34df9d1c67a2965d40454a81a85",
+      "variant": "brass-ruler-caddy",
+      "part": "brass-saddle",
+      "reviewed_deposited_z_mm": [
+        0.24,
+        1.68,
+        1.92,
+        4.08,
+        6.48,
+        6.72
+      ]
+    },
+    {
+      "file": "plots/brass-ruler-caddy--parts-cup--critical-layers.png",
+      "sha256": "c9335552017cd43fe08d675c0d3005320f50e97c8780f3765ad07d6668ac1c12",
+      "variant": "brass-ruler-caddy",
+      "part": "parts-cup",
+      "reviewed_deposited_z_mm": [
+        2.4,
+        2.64,
+        2.88,
+        3.12,
+        17.76,
+        18.0
+      ]
+    },
+    {
+      "file": "plots/caliper-sled-150--caliper-tray--critical-layers.png",
+      "sha256": "71a6c605e19dc983865f2351162f25749526d56a9184bb4ef3e0f43fe4583980",
+      "variant": "caliper-sled-150",
+      "part": "caliper-tray",
+      "reviewed_deposited_z_mm": [
+        1.44,
+        1.68,
+        1.92,
+        2.16,
+        3.6,
+        3.84
+      ]
+    },
+    {
+      "file": "plots/caliper-sled-150--beam-saddle--critical-layers.png",
+      "sha256": "6db835b00822da799248d1477280ad03139c9646d5064ddd326f4ef703cb2e24",
+      "variant": "caliper-sled-150",
+      "part": "beam-saddle",
+      "reviewed_deposited_z_mm": [
+        0.24,
+        1.68,
+        1.92,
+        4.08,
+        6.48,
+        9.6
+      ]
+    },
+    {
+      "file": "plots/fit-coupon--seat-coupon--critical-layers.png",
+      "sha256": "37dcbc804a19b7bb8828e61711a1993c43412cad79b615cc35c1c22b6b0a0f2b",
+      "variant": "fit-coupon",
+      "part": "seat-coupon",
+      "reviewed_deposited_z_mm": [
+        0.24,
+        1.92,
+        2.16,
+        3.6,
+        3.84,
+        11.76
+      ]
+    },
+    {
+      "file": "plots/fit-coupon--test-saddle--critical-layers.png",
+      "sha256": "7ddd7b96aab73a5cd373ecc0f76628416d1d1b95884ac013311cd10d83941978",
+      "variant": "fit-coupon",
+      "part": "test-saddle",
+      "reviewed_deposited_z_mm": [
+        0.24,
+        1.68,
+        1.92,
+        4.08,
+        6.48,
+        6.72
+      ]
+    },
+    {
+      "file": "plots/marking-flightdeck--marking-deck--critical-layers.png",
+      "sha256": "2455fbfbbeb7c0c84393977ba4adecf72e7e62ccb334005b15e7ce566308f30a",
+      "variant": "marking-flightdeck",
+      "part": "marking-deck",
+      "reviewed_deposited_z_mm": [
+        6.24,
+        10.8,
+        13.44,
+        15.6,
+        15.84,
+        16.08
+      ]
+    },
+    {
+      "file": "plots/ruler-bridge-300--ruler-saddle--critical-layers.png",
+      "sha256": "8f4fa945924b5393abb1ec36f0f286e05c416fc5f4b4189f3b57ef2acc2869d9",
+      "variant": "ruler-bridge-300",
+      "part": "ruler-saddle",
+      "reviewed_deposited_z_mm": [
+        0.24,
+        1.68,
+        1.92,
+        4.08,
+        6.48,
+        6.72
+      ]
+    }
+  ],
+  "production_estimates": [
+    {
+      "variant": "brass-ruler-caddy",
+      "estimated_filament_g_with_required_quantities": 210.89,
+      "part_quantities": {
+        "caddy-body": 1,
+        "brass-saddle": 2,
+        "parts-cup": 1
+      }
+    },
+    {
+      "variant": "caliper-sled-150",
+      "estimated_filament_g_with_required_quantities": 154.37,
+      "part_quantities": {
+        "caliper-tray": 1,
+        "beam-saddle": 2
+      }
+    },
+    {
+      "variant": "fit-coupon",
+      "estimated_filament_g_with_required_quantities": 37.77,
+      "part_quantities": {
+        "seat-coupon": 1,
+        "test-saddle": 1
+      }
+    },
+    {
+      "variant": "marking-flightdeck",
+      "estimated_filament_g_with_required_quantities": 209.44,
+      "part_quantities": {
+        "marking-deck": 1
+      }
+    },
+    {
+      "variant": "ruler-bridge-300",
+      "estimated_filament_g_with_required_quantities": 212.15,
+      "part_quantities": {
+        "left-tray": 1,
+        "right-tray": 1,
+        "seam-key": 1,
+        "ruler-saddle": 2
+      }
+    }
+  ],
+  "remaining_limitations": [
+    "Physical printing, fit, material behaviour, wear, bed adhesion, flatness, creep and strength are untested; disposition remains Experimental / Draft / HOLD.",
+    "Numeric instrument envelopes are explicit assumptions. Measure the actual whole instrument and safe nonmoving contact zones; do not place instrument jaws or sliders under load.",
+    "With 0.24 mm layers, nominal 2.00 mm socket floors end at depositedZ1.92. Nominal 6.80 mm short saddles finish at Z6.72; 9.60 mm beam saddles finish at Z9.60. Check actual seated height and free fit using the corrected coupon.",
+    "Zero automatic support extrusion is evidence for this exact 0.6 mm evaluation profile and supplied orientation; it does not qualify every printer, profile or filament.",
+    "The generic 400 x 400 mm bed is an analysis envelope. Verify actual usable bed clearance, particularly the 261.8 mm caliper tray or its measured 45 degree rotated layout.",
+    "All supplied G-code is analysis-only and has no verified printer-specific startup routine. Slice the STL for the actual machine."
+  ],
+  "evidence_files": {
+    "input-authentication.json": "6b4801389347ef86bd865700823d02d28cab5ae0ab460d80d15f18fb1ba306d8",
+    "revised-saddle-path-checks.json": "ec47d59f36f26d0e086a7c04b2d8d2d0c85ac9564ef8e210984384e931cca2cb"
+  },
+  "parameter_trials_summary_sha256": "dfdc39770d9b3653fee8f58e7cc6b7f69e92f5ce6572aaebdc62902e81e89c10",
+  "extraction_root": "build/final-qualification/precision/artifact",
+  "duplicate_download_zip_removed": true,
+  "prior_geometry_review": "../slice-review.json (historical run2 scope preserved; final corrected saddle review supersedes its pending item)",
+  "review_kind": "AI specialist visual inspection of actual model/toolpath images, with scripted identity checks; no physical print testing",
+  "original_specialist_report_sha256": "d024e0a3967fd282da59487c57f237c4bc9db276c7f452d26b7cf199303d6bb7",
+  "published_model_commit": "640a727764ec0cd0ffedd180b91b398ae53da4f6",
+  "evidence_path_scope": "Plot and G-code paths identify files in the authenticated family workflow artifact; temporary working paths are provenance, not repository links."
+}

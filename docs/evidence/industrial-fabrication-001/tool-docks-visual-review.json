@@ -1,0 +1,178 @@
+{
+  "status": "VISUAL_REVIEW_PASS_SOURCE_BOUND",
+  "review_date": "2026-12-08",
+  "source_commit": "b73c6efb11bf8af89086d7154062f44cf37e3a07",
+  "source_run": 48133710593,
+  "job_id": 147716429869,
+  "artifact_id": 16201910827,
+  "artifact_sha256": "c7d7ec5f68b3eccee3ac6ee15d52dfbe638d7c0d663f920a17368d523f0791e8",
+  "artifact_bytes": 44799531,
+  "retained_production_directory": "build/final-qualification/tools/projects/workshop-tool-docks",
+  "artifact_zip_deleted": true,
+  "geometry_identity": "All11 production STL files are byte-identical to the already reviewed run2 geometry. All11 STEP files match their final manifests. No deep geometry rerun was needed.",
+  "production_parts": [
+    {
+      "variant": "corner-service-dock",
+      "part": "corner-dock",
+      "stl_sha256": "0cd8e99470a46a355044ac7589d87249128fb71b21c51e0f625f0729b675bd84",
+      "matches_previously_reviewed_run2": true,
+      "step_sha256": "2ea9116ede82bba2a761d7972e3e10d2b6f08645145895287c3b0a5247337cd0",
+      "step_file_matches_current_manifest": true,
+      "common_status": "PASS",
+      "family_status": "PASS"
+    },
+    {
+      "variant": "drill-index",
+      "part": "drill-index",
+      "stl_sha256": "467abe23f5f82a64c74337cabef9995db7b636c7f3d0d3b90359fa433b7199b1",
+      "matches_previously_reviewed_run2": true,
+      "step_sha256": "2950ebf19e45ea97f2d59b97325c76d6ea1408e2c83fa755670bae0c9b279ff2",
+      "step_file_matches_current_manifest": true,
+      "common_status": "PASS",
+      "family_status": "PASS"
+    },
+    {
+      "variant": "fit-coupons",
+      "part": "hex-fit-ladder",
+      "stl_sha256": "9cdd6f2c87d7d29298b11cd2cf824727d627b881955221255dbc08ebf3018b86",
+      "matches_previously_reviewed_run2": true,
+      "step_sha256": "059d9770332aaac1e1f853085aa29d6ec16dd788fa438ee6b867c97da856ad71",
+      "step_file_matches_current_manifest": true,
+      "common_status": "PASS",
+      "family_status": "PASS"
+    },
+    {
+      "variant": "fit-coupons",
+      "part": "dense-ligament-coupon",
+      "stl_sha256": "c2651e703ba784ab9bb4accb0f23a51be11ff0f433282e1585439385d89243c5",
+      "matches_previously_reviewed_run2": true,
+      "step_sha256": "b1b6571b90db780f5ea35c100aa8267a532bf2e26758d8dd816e6b161c04b510",
+      "step_file_matches_current_manifest": true,
+      "common_status": "PASS",
+      "family_status": "PASS"
+    },
+    {
+      "variant": "fit-coupons",
+      "part": "dense-ligament-coupon-face-down",
+      "stl_sha256": "08fef612113f482a5d32ed692ea50df9e4d8152d5325c6c17c30b05fcec34f42",
+      "matches_previously_reviewed_run2": true,
+      "step_sha256": "3cc05094d73511b8b58516a050c43afbfa9528b18109b14a05731d4630ee6541",
+      "step_file_matches_current_manifest": true,
+      "common_status": "PASS",
+      "family_status": "PASS"
+    },
+    {
+      "variant": "fit-coupons",
+      "part": "key-fit-male",
+      "stl_sha256": "5c816d31c619a92d8df49440098976aed09a81a253b45bc2692b2430fe5b6033",
+      "matches_previously_reviewed_run2": true,
+      "step_sha256": "9ea60eb85c006b2b664472fdf21ea9581a7b4680da865ebe84d927789cb8dfee",
+      "step_file_matches_current_manifest": true,
+      "common_status": "PASS",
+      "family_status": "PASS"
+    },
+    {
+      "variant": "fit-coupons",
+      "part": "key-fit-receiver",
+      "stl_sha256": "ea09b249b4c167fab4c3b65985e7cf92db744637d05307790b52ff55fc86403f",
+      "matches_previously_reviewed_run2": true,
+      "step_sha256": "b0edf2cf508443f9075ec6e0302f2c8040f387af2e699404fbf6bcc50c0d8042",
+      "step_file_matches_current_manifest": true,
+      "common_status": "PASS",
+      "family_status": "PASS"
+    },
+    {
+      "variant": "fit-coupons",
+      "part": "drill-fit-ladder",
+      "stl_sha256": "2fcb4a7190951b7e94f642c4a220e7599f61bbdec6bd7aedfbb54f40136cc5f7",
+      "matches_previously_reviewed_run2": true,
+      "step_sha256": "d1edec191db928993a608e316b3f15d24068064dcee611368300e42bd2a8f8be",
+      "step_file_matches_current_manifest": true,
+      "common_status": "PASS",
+      "family_status": "PASS"
+    },
+    {
+      "variant": "keyed-bit-cassette",
+      "part": "cassette",
+      "stl_sha256": "bfaacd08dbb79ed9780203a63692c3d9af6442878d56411172891be09459755c",
+      "matches_previously_reviewed_run2": true,
+      "step_sha256": "b68884372defc82cbfb982c40407d9d2553a8fe31503b0634edfd828032938d3",
+      "step_file_matches_current_manifest": true,
+      "common_status": "PASS",
+      "family_status": "PASS"
+    },
+    {
+      "variant": "keyed-bit-cassette",
+      "part": "dock",
+      "stl_sha256": "75a657bce8a17ab8092466fad9114a4ffbee43551d965263937eef11c46673f6",
+      "matches_previously_reviewed_run2": true,
+      "step_sha256": "25eae9d831fcd6359066677606d77e0748a4914c1d17548ae27f6dc07a134148",
+      "step_file_matches_current_manifest": true,
+      "common_status": "PASS",
+      "family_status": "PASS"
+    },
+    {
+      "variant": "splayed-access-rail",
+      "part": "access-rail",
+      "stl_sha256": "ad32a569d3e01c3c27d02c97c0b4df4c32e4125490800ae171e7d3d5c656346c",
+      "matches_previously_reviewed_run2": true,
+      "step_sha256": "d718a584f9bfe6803e21d405a9d7941a188c3f37cbb6605650a589ecd1bfaa2e",
+      "step_file_matches_current_manifest": true,
+      "common_status": "PASS",
+      "family_status": "PASS"
+    }
+  ],
+  "all_five_common_and_family_receipts_pass_and_bind_final_exports": true,
+  "final_hosted_gravity_gate": {
+    "actual_contact_area_mm2": 2705.8936019869034,
+    "actual_dock_floor_z_mm": 3.5999999046325684,
+    "cassette_bottom_area_mm2": 2705.8936019869034,
+    "cassette_bottom_world_z_mm": 3.6,
+    "contact_fraction": 1.0,
+    "contact_tolerance_mm": 2e-05,
+    "empty_cassette_com_inside_contact_hull": true,
+    "empty_com_to_contact_hull_edge_mm": 21.678694545585,
+    "scope": "Actual assembled mesh surface contact; empty homogeneous-solid COM only. Warpage, friction and loaded stability remain physical checks.",
+    "status": "PASS",
+    "unsupported_bottom_area_mm2": 0.0,
+    "vertical_gap_mm": 9.536743172944284e-08
+  },
+  "actual_slicing": {
+    "authenticated_gcode_streams": 22,
+    "support_off_slices": 11,
+    "automatic_support_probe_slices": 11,
+    "all_support_extrusion_mm": 0,
+    "raw_gcode_retained_on_disk": false,
+    "slicer_version": "PrusaSlicer-2.7.2+UNKNOWN based on Slic3r (with GUI support)",
+    "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+  },
+  "current_narrow_web_evidence": {
+    "matches_prior_review_measurements_exactly": true,
+    "connected_annotated_width_footprints": 1,
+    "probe_covered_lengths_mm": [
+      1.8799990000000264,
+      1.8799990000000264
+    ],
+    "current_plot_sha256": "3f44b740943a329b4955e1c58639c31d490967cf7e51f988cec8d3b8d33a2509",
+    "visual_review": "Current hosted plot inspected: outer-row and middle-row webs and diagonal web retain the same continuous annotated-width paths seen in the previous review. No new missing web or visible discontinuity found.",
+    "physical_scope": "Annotated-width estimate only; physical fusion, adhesion, elephant foot and plate finish remain untested."
+  },
+  "parameter_trials": {
+    "status": "PASS",
+    "safe_cases": 2,
+    "expected_rejections": 2,
+    "reduced_splay_trial_status": "PASS",
+    "inert_rail_depth_key_absent": true
+  },
+  "targeted_review_receipt_sha256": "51366882cdd7d002ff06765338a5be9d283cad1087ba8373bb88c5c5cdbd059f",
+  "limitations": [
+    "No physical print, fitted-tool, strength or durability qualification.",
+    "Final model-assisted visual review reuses the prior deeper geometry and layer review after verifying byte-identical STL geometry.",
+    "Support absence applies to the recorded generic slicer profile."
+  ],
+  "review_kind": "AI specialist visual inspection of actual model/toolpath images, with scripted identity checks; no physical print testing",
+  "original_specialist_report_sha256": "b47ae009628977d1ce5e03f517f70efd714f82724b1282d172aac9ef2b45c3b2",
+  "published_model_commit": "640a727764ec0cd0ffedd180b91b398ae53da4f6",
+  "evidence_path_scope": "Plot and G-code paths identify files in the authenticated family workflow artifact; temporary working paths are provenance, not repository links.",
+  "reviewer": "Specialist A, model-assisted visual inspection"
+}
