@@ -63,9 +63,12 @@ tool handles or these containers.
   Front scallops intentionally lower portions of the rim. Remaining retaining
   height and actual top material strips are measured.
 - **Cartridges:** 3.2 mm walls, 3.6 mm floors/dividers, 0.6 mm label recesses
-  leaving 2.6 mm nominal local wall. The 1.2 mm upper lift lip grows over 1.2 mm
-  in Z. Receiver slots are full normal offsets of the asymmetric cartridge
-  outline, including its diagonal key; default 0.5 mm clearance is per side.
+  leaving 2.6 mm nominal local wall. A 1.2 mm rise closes each label recess
+  above its 24 × 7 mm flat area. This gradual closure addresses actual slicer
+  support generated under the original abrupt roof. The separate 1.2 mm upper
+  lift lip grows over 1.2 mm in Z. Receiver slots are full normal offsets of
+  the asymmetric cartridge outline, including its diagonal key; default
+  0.5 mm clearance is per side.
 
 These are construction targets. Independent section receipts report what the
 exported material actually retains. A 0.5 mm section sweep is explicitly sampled,
@@ -132,7 +135,11 @@ solid pocket ligaments (air gaps are not misreported as material), floor rays,
 round bores in planes normal to their axes, actual tilt and projected opening
 count. Cartridge clearance is measured between final mesh outlines, including
 keyed corners, then checked with exact intersections of STEP solids at seated
-and several withdrawal positions.
+and several withdrawal positions. The seated cartridge must also have zero-gap
+floor contact covering its complete base, established by exact opposing-face
+intersections; the unloaded centre of mass must project inside that actual
+contact footprint. Absence of interference alone is insufficient evidence of
+gravity seating.
 
 Physically printed fit, surface finish, resistance to a levered tool, loaded
 creep and real infill-dependent stability remain unqualified.

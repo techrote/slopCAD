@@ -41,7 +41,9 @@ def support_seat(x,y,p):
 
 def support(p):
     """Free lifting rest with a <=45 degree underside loft, not abrupt shoulders."""
-    foot_h=p["seat_depth"]-p["seat_z_clearance"]
+    # The foot bottoms on the closed socket floor. Its full locating depth
+    # preserves the intended contact plane without a fictional floating gap.
+    foot_h=p["seat_depth"]
     foot=prism(p["support_foot_x"],p["support_foot_y"],foot_h,corner=.8)
     ramp_h=max((p["support_length"]-p["support_foot_x"])/2,(p["support_width"]-p["support_foot_y"])/2)
     require(ramp_h>0 and p["support_rise"]>=ramp_h,"Support rise too short for printable underside ramp")
@@ -65,13 +67,14 @@ def part(name,shape,role,**metadata):
         **metadata},"features":[]}
 
 def guard(p):
+    require("seat_z_clearance" not in p,"seat_z_clearance is obsolete: feet rest on socket floors; use seat_depth and fit_clearance")
     require(p["floor"]>=3.2,"Tray floor must be >=3.2 mm")
     require(p["wall"]>=3.2,"Nominal shell must be >=3.2 mm")
     require(0<=p["top_bevel"]<=p["wall"]-2.4,"Rim after bevel must be >=2.4 mm")
     require(p["height"]>p["floor"]+6,"Well too shallow")
     if "seat_depth" in p:
         require(p["floor"]-p["seat_depth"]>=1.8,"Socket floor below 1.8 mm")
-        require(p["seat_depth"]>p["seat_z_clearance"]>0,"Invalid seating clearance")
+        require(p["seat_depth"]>=1.2,"Support locating depth must be at least 1.2 mm")
         require(.1<=p["fit_clearance"]<=.7,"Fit clearance outside supported coupon range")
         require(p["support_length"]>=p["support_foot_x"]+3,"Narrow support shoulder")
         require(p["support_width"]>=p["support_foot_y"]+3,"Narrow support shoulder")
@@ -125,9 +128,9 @@ def ruler_bridge(p):
           "join":"Place halves together, then lower bowtie spline; alignment only, never lift the assembled tray by this key"}
     return [part("left-tray",left,"Long ruler landing, raised short-rule rests and left seam-key socket",**meta),
             part("right-tray",right,"Long ruler landing, two accessory wells and right seam-key socket",**meta),
-            part("seam-key",key,"Drop-in alignment spline",quantity=1,assembly_translate_mm=[0,0,top-p["key_height"]-p["key_z_clearance"]+.15]),
+            part("seam-key",key,"Drop-in alignment spline",quantity=1,assembly_translate_mm=[0,0,top-p["key_height"]-p["key_z_clearance"]]),
             part("ruler-saddle",support(p),"Removable, unloaded long-rule rest; print two",quantity=2,
-                 assembly_centres_xy_mm=[[-sx,fy],[sx,fy]],assembly_z_mm=p["floor"]-p["seat_depth"]+p["seat_z_clearance"])]
+                 assembly_centres_xy_mm=[[-sx,fy],[sx,fy]],assembly_z_mm=p["floor"]-p["seat_depth"])]
 
 def caliper_sled(p):
     guard(p)
@@ -151,7 +154,7 @@ def caliper_sled(p):
                  insertion="Lower vertically; lift by the solid beam/body through the opposed hand openings, never by jaws"),
             part("beam-saddle",support(p),"Freely lifting beam rest; print two clear of slider and jaws",quantity=2,
                  assembly_centres_xy_mm=[[x,p["beam_y"]] for x in p["selected_seats_x"]],
-                 assembly_z_mm=p["floor"]-p["seat_depth"]+p["seat_z_clearance"])]
+                 assembly_z_mm=p["floor"]-p["seat_depth"])]
 
 def brass_caddy(p):
     guard(p)
@@ -190,7 +193,7 @@ def brass_caddy(p):
                  minimum_assumed_underbody_gap_mm=p["support_rise"]-p["underside_drop"]),
             part("brass-saddle",support(p),"Unloaded rest for measured nonmoving portions of a small caliper; print two",quantity=2,
                  assembly_centres_xy_mm=[[x,p["beam_y"]] for x in p["saddle_positions_x"]],
-                 assembly_z_mm=p["floor"]-p["seat_depth"]+p["seat_z_clearance"]),
+                 assembly_z_mm=p["floor"]-p["seat_depth"]),
             part("parts-cup",cup,"Lift-out sorting cup; raised rim provides finger purchase",quantity=1,
                  assembly_translate_mm=[cup_x,cy,p["floor"]],cup_fit_clearance_each_side_mm=c)]
 

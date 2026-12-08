@@ -22,9 +22,13 @@ receiver. Seat the tri-bay insert at X=-44 mm and long-parts insert at X=+44 mm,
 both at Z=4.8 mm relative to the receiver bed. Assembled height: 35.8 mm.
 
 Receiver floor is 4.8 mm. Cartridges have 3.6 mm floors/dividers and 3.2 mm walls.
-A 0.6 mm label recess leaves 2.6 mm nominal local wall. The lift lip grows over
-a 45° transition. Actual mesh sections and STEP intersections qualify the
-export; these nominal dimensions alone do not.
+A 0.6 mm label recess leaves 2.6 mm nominal local wall. Its flat usable area is
+24 × 7 mm, starting at Z=16 mm. Above that area, a 1.2 mm rise closes the recess
+gradually; the closure is 26.6° from vertical. The lift lip grows over a separate
+45° transition. Label width, flat height, depth, lower height and closure rise
+are exposed parameters. Guards retain at least 2.4 mm local wall and require
+the closure rise to be at least twice its depth. Actual mesh sections and STEP
+intersections qualify the export; these nominal dimensions alone do not.
 
 ## Fit and withdrawal
 
@@ -39,8 +43,13 @@ rear-right. The upper lip provides a broad pinch route. Support loaded inserts
 from underneath.
 
 Validation measures complete final-mesh keyed clearances and intersects the
-actual STEP solids at seated and several lifted positions. This establishes
-sampled geometric compatibility, not a physically verified sliding fit.
+actual STEP solids at seated and several lifted positions. It also requires
+zero-gap contact at the declared receiver floor, exact positive-area overlap of
+the opposing planar floor/base faces covering the whole cartridge base, and an
+unloaded solid centre of mass projected inside that contact footprint. A
+nonintersecting but floating assembly fails this gate. This establishes rigid
+geometric seating and sampled withdrawal compatibility; physical sliding fit
+and loaded stability still require printed trials.
 
 ## Manufacturing and load assessment
 
@@ -48,6 +57,14 @@ Print all three parts separately base-down at exported Z=0. Inspect receiver
 scoops and mouth lead-ins, first-layer fit compensation, label recesses and
 lift lips. No internal supports are intended. Assembly translations are in
 exports.json; printable parts remain separated.
+
+The actual PrusaSlicer 2.7.2 evaluation of the original abrupt label roof
+generated 3106.776 mm of automatic-support toolpath per cartridge, localized
+below the front label at Z≤22.84 mm. The lift lip produced no support paths.
+The rising closure addresses that specific finding while preserving the flat
+label area. Re-slice the revised export and inspect the closure at Z=23–24.2 mm
+and the lip transition at Z=28–29.2 mm; an earlier mesh's slicing receipt does
+not qualify this revision.
 
 The provisional assessment is 300 g per insert, 600 g total on a desk. It is not
 a load/handle rating. Do not carry the full station by one cartridge.

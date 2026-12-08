@@ -25,7 +25,7 @@ Measure actual safe contact regions before choosing the two support seats. The c
 
 Print all parts base down as supplied. The main tray needs a **261.8 × 88.8 mm** bed region before brim. An optional **45° rotation in the bed plane** gives an actual STL envelope of **240.841 × 240.841 mm** because the body has faceted corners. Add the actual printer's margin, brim and skirt allowance; do not scale a fitted instrument tray to make it fit a bed. This model is not split. The 0.6 mm nozzle evaluation baseline is described in the [family notes](../README.md).
 
-Print the [support-fit coupon](../fit-coupon/) first. The sockets have 0.25 mm clearance per side and 0.2 mm vertical bottom clearance. The saddle expands through a 45°-or-shallower ramp and has no horizontal underside ledge.
+Print the [support-fit coupon](../fit-coupon/) first. The sockets have 0.25 mm clearance per side. Each 1.6 mm locating foot rests directly on its closed socket floor; the actual seated pose has no vertical gap. The saddle expands through a 45°-or-shallower ramp and has no horizontal underside ledge.
 
 Place pads only beneath suitable rigid body/beam areas, clear of the slider, jaws, measuring surfaces and depth rod. No clip or preload is applied. Opposed 56 mm hand openings permit lifting by the body/beam; do not lift the caliper by a measuring jaw. Optional liners require a new contact-height check.
 

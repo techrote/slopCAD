@@ -295,9 +295,17 @@ def _cassette_shape(p, layout):
         body = body.fuse(box(divider, p["cartridge_depth"] + 2, h - floor, floor, x=x).intersect(outline_clip))
         width = p["cartridge_width"] / 2 - x
         body = body.fuse(box(width, divider, h - floor, floor, x=x + width / 2).intersect(outline_clip))
-    # 0.6-mm-deep, physically recessed label panel leaves 2.6 mm of the
-    # 3.2-mm wall. It is not a thin cosmetic decal or an assumed readable font.
-    label = box(24, 2, 7, 16, y=-p["cartridge_depth"] / 2 - 1 + 0.6)
+    # Preserve the entire flat label area, then close the shallow recess with
+    # a supported ramp. The former abrupt 0.6-mm roof generated a 22.84-mm-tall
+    # support structure in the actual PrusaSlicer automatic-support probe.
+    front = -p["cartridge_depth"] / 2
+    z0 = p["label_bottom"]
+    z1 = z0 + p["label_flat_height"]
+    z2 = z1 + p["label_roof_rise"]
+    profile = [(front - 1.4, z0), (front + p["label_depth"], z0),
+               (front + p["label_depth"], z1), (front, z2), (front - 1.4, z2)]
+    label = (cq.Workplane("YZ", origin=(-p["label_width"] / 2, 0, 0))
+             .polyline(profile).close().extrude(p["label_width"]).val())
     return body.cut(label).clean()
 
 
@@ -310,6 +318,16 @@ def _station(p):
             "Receiver floor/height outside the supported architecture")
     require(p["lip_projection"] <= 1.8 and p["cartridge_height"] >= 28,
             "Cartridge lip or height would alter support-free grip geometry")
+    require(0 < p["label_depth"] <= p["cartridge_wall"] - 2.4,
+            "Label recess must retain at least 2.4 mm of structural wall")
+    require(p["label_roof_rise"] >= 2 * p["label_depth"],
+            "Label roof must close gradually, at no more than 26.6 degrees from vertical")
+    require(8 <= p["label_width"] <= p["cartridge_width"] - 2 * max(p["key_corners"][:2]) - 2 * p["cartridge_wall"],
+            "Label panel would crowd the cartridge's faceted corners")
+    require(p["label_flat_height"] >= 4 and p["label_bottom"] >= p["cartridge_floor"] + 2.4,
+            "Label panel must remain useful and clear of the structural floor")
+    require(p["label_bottom"] + p["label_flat_height"] + p["label_roof_rise"] + 1.2 <= p["cartridge_height"] - p["lip_projection"] - 1.8,
+            "Label roof needs clearance below the separate lift-lip transition")
     require(p["pitch"] - p["cartridge_width"] - 2 * (p["clearance_per_side"] + p["receiver_lead"]) >= 3.6,
             "Receiver middle divider too small after both complete mouth lead-ins")
     outer = faceted_rectangle(p["receiver_width"], p["receiver_depth"], [8] * 4)

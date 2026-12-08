@@ -7,7 +7,7 @@ A small production-representative print for the removable ruler/caliper saddles.
 | File | Purpose | Quantity |
 | --- | --- | ---: |
 | [seat-coupon.stl](seat-coupon.stl) / [STEP](seat-coupon.step) | 114 × 42 × 12 mm coupon body | 1 |
-| [test-saddle.stl](test-saddle.stl) / [STEP](test-saddle.step) | Actual keyed saddle, 13 × 28 × 6.6 mm overall | 1 |
+| [test-saddle.stl](test-saddle.stl) / [STEP](test-saddle.step) | Actual keyed saddle, 13 × 28 × 6.8 mm overall | 1 |
 
 Source: [model.py](../model.py) + [params.json](params.json). Views: [actual sections](cross-sections.svg). Receipts: [shared geometry](validation.json), [measured fits](family-validation.json), [identities](exports.json).
 
@@ -15,7 +15,7 @@ Source: [model.py](../model.py) + [params.json](params.json). Views: [actual sec
 
 Print both objects base down, using the same filament, nozzle, line width and first-layer settings planned for the full tray. With the long X axis running left to right, the sockets have **0.15, 0.25, 0.35 and 0.50 mm clearance per side** in increasing X order. No tiny embossed text is required to interpret the coupon.
 
-The uncut tray floor is 3.6 mm; each 1.6 mm locating recess leaves 2.0 mm. The saddle has a 1.4 mm foot and a 5.2 mm rising crown. A nominal 0.2 mm gap below the foot lets the expanding shoulder settle at the tray-floor plane without forcing the foot into the socket bottom.
+The uncut tray floor is 3.6 mm; each 1.6 mm locating recess leaves 2.0 mm. The saddle has a 1.6 mm foot and a 5.2 mm rising crown. The foot rests on the closed socket floor and the ramp begins at the tray-floor plane, so the contact plane remains Z=8.8 mm. Side clearance permits free lifting; there is no fictional gap beneath a gravity-seated foot. The obsolete seat_z_clearance parameter is rejected. Layer quantisation and actual Z calibration must still be checked with the printed coupon.
 
 Test free insertion, removal, wobble and visible first-layer expansion. Choose a clearance that allows free lifting without forcing or shaving a precision instrument support. Change `fit_clearance` in the selected product and regenerate it. If the side clearance changes, recheck any bowtie key sharing that parameter; cup clearance is controlled separately.
 

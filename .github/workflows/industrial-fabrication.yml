@@ -67,6 +67,10 @@ jobs:
         env:
           FAB_FAMILY: ${{ matrix.family }}
         run: xvfb-run -a python tools/slice_fabrication.py --family "$FAB_FAMILY" --support-probe
+      - name: Extract critical actual layers and manufacturing evidence
+        env:
+          FAB_FAMILY: ${{ matrix.family }}
+        run: python tools/review_fabrication.py --family "$FAB_FAMILY"
       - name: Qualify named parameter changes and unsafe-setting guards
         env:
           FAB_FAMILY: ${{ matrix.family }}
@@ -80,6 +84,7 @@ jobs:
             projects/${{ matrix.family }}/
             build/industrial-fabrication/slicing/
             build/industrial-fabrication/parameter-trials/
+            build/industrial-fabrication/review/
             build/industrial-fabrication/summary-*.json
           if-no-files-found: error
           retention-days: 90
@@ -141,6 +146,17 @@ jobs:
           fi
       - name: Package source, models, catalogue and manufacturing evidence
         run: python tools/prepare_fabrication_delivery.py --package
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SLOPCAD-catalogue
+          path: |
+            build/industrial-fabrication/SLOPCAD-industrial-fabrication-catalogue.pdf
+            build/industrial-fabrication/SLOPCAD-industrial-fabrication-catalogue.html
+            build/industrial-fabrication/catalogue-cover.png
+            build/industrial-fabrication/parts-inventory.csv
+            build/industrial-fabrication/delivery-manifest.json
+          if-no-files-found: error
+          retention-days: 90
       - uses: actions/upload-artifact@v4
         with:
           name: SLOPCAD-industrial-fabrication-001

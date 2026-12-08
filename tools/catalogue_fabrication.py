@@ -78,6 +78,11 @@ def main():
         image_row=images[key]
         if image_row["stl_sha256"]!={r["stl"]:r["stl_sha256"] for r in data["parts"]}:
             raise ValueError(f"Stale preview for {key}")
+        if digest(previews/image_row["image"])!=image_row["image_sha256"]:
+            raise ValueError(f"Changed preview image for {key}")
+        assembly=previews/image_row["assembled_image"] if image_row.get("assembled_image") else None
+        if assembly and digest(assembly)!=image_row["assembled_image_sha256"]:
+            raise ValueError(f"Changed assembly image for {key}")
         common_path=manifest.parent/"validation.json";family_path=manifest.parent/"family-validation.json"
         common=json.loads(common_path.read_text()) if common_path.exists() else {}
         family=json.loads(family_path.read_text()) if family_path.exists() else {}
@@ -90,6 +95,7 @@ def main():
         matching=[s for s in slice_rows if (s["family"],s["variant"])==key]
         records.append({"key":key,"product":product,"manifest":data,"directory":manifest.parent,
                         "preview":previews/image_row["image"],"qualified":qualified,"slices":matching,
+                        "assembly_preview":assembly,"assembly_extents_mm":image_row.get("assembly_extents_mm"),
                         "is_product":key in products})
     present={r["key"] for r in records}
     missing=set(products)-present
@@ -178,6 +184,18 @@ def main():
         c.linkURL(link,(42,63,W-42,77),relative=0)
         footer(page);c.showPage()
     page=len(records)+2
+    for r in records:
+        if not r["assembly_preview"]: continue
+        W,H=A4;c.setPageSize((W,H));family,variant=r["key"]
+        c.setFillColor(TEAL);c.setFont("Helvetica",9);c.drawString(42,H-42,"ASSEMBLY / "+family.upper().replace("-"," "))
+        c.setFillColor(INK);c.setFont("Helvetica-Bold",20);c.drawString(42,H-73,r["product"]["title"])
+        paragraph(c,"Actual STL components placed at their recorded assembly coordinates, including repeated saddle quantities.",42,H-94,W-84,size=10)
+        c.drawImage(ImageReader(str(r["assembly_preview"])),42,H-525,width=W-84,height=390,preserveAspectRatio=True,anchor="c")
+        dims=" x ".join(f"{v:.2f}" for v in r["assembly_extents_mm"])
+        y=paragraph(c,"Assembled envelope: "+dims+" mm. Individual printable-part dimensions are on the product page.",42,H-545,W-84,size=10,color=TEAL)
+        y=paragraph(c,"The seating checks require actual floor contact as well as clearance and zero interference. These are gravity-seated storage assemblies; printed fit and loaded handling remain unqualified.",42,y-16,W-84,size=10)
+        paragraph(c,"Print the separate STL files and the stated quantities. This view is a geometry-derived assembly illustration; it does not include a physical instrument or a manufactured sample.",42,y-16,W-84,size=10)
+        footer(page);page+=1;c.showPage()
     # Landscape evidence pages retain legible labels on the actual multi-panel
     # slice plots. All other per-part plots remain in the delivery directories.
     evidence=[
@@ -201,6 +219,9 @@ def main():
             paragraph(c,"The complete delivery contains per-part plots and hash-bound receipts. These images show computed geometry/toolpaths; physical print performance is untested.",42,79,W-84,size=8.5)
             footer(page);page+=1;c.showPage()
     c.save()
+    import fitz
+    with fitz.open(pdf) as document:
+        document[0].get_pixmap(matrix=fitz.Matrix(2,2)).save(args.output/"catalogue-cover.png")
     # A self-contained visual index complements the portable PDF.
     cards=[]
     for r in records:
@@ -208,7 +229,11 @@ def main():
         family,variant=r["key"]
         dims="; ".join(p["name"]+": "+" x ".join(f"{v:.2f}" for v in p["cad"]["extents_mm"])+" mm" for p in r["manifest"]["parts"])
         url=f"https://github.com/techrote/slopCAD/tree/renaissance/industrial-fabrication-001/projects/{family}/{variant}"
-        cards.append(f'<article data-family="{family}"><img src="data:image/png;base64,{encoded}" alt="Actual STL geometry of {html.escape(r["product"]["title"])}"><div class="content"><small>{family}</small><h2>{html.escape(r["product"]["title"])}</h2><p>{html.escape(r["product"]["purpose"])}</p><p class="dims">{html.escape(dims)}</p><a href="{url}">Source, STL, STEP and instructions</a><details><summary>Editable parameters</summary><pre>{html.escape(json.dumps(r["manifest"]["parameters"],indent=2))}</pre></details></div></article>')
+        assembly_html=""
+        if r["assembly_preview"]:
+            assembly_encoded=base64.b64encode(r["assembly_preview"].read_bytes()).decode()
+            assembly_html=f'<details><summary>Actual component assembly</summary><img src="data:image/png;base64,{assembly_encoded}" alt="Assembly from delivered STL components and recorded rigid translations"></details>'
+        cards.append(f'<article data-family="{family}"><img src="data:image/png;base64,{encoded}" alt="Actual STL geometry of {html.escape(r["product"]["title"])}"><div class="content"><small>{family}</small><h2>{html.escape(r["product"]["title"])}</h2><p>{html.escape(r["product"]["purpose"])}</p><p class="dims">{html.escape(dims)}</p><a href="{url}">Source, STL, STEP and instructions</a>{assembly_html}<details><summary>Editable parameters</summary><pre>{html.escape(json.dumps(r["manifest"]["parameters"],indent=2))}</pre></details></div></article>')
     html_text='<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SLOPCAD fabrication catalogue</title><style>body{margin:0;background:#eef3f4;color:#173039;font:16px system-ui,sans-serif}header{background:#173039;color:white;padding:48px 5vw}h1{font-size:42px;margin:0 0 10px}main{padding:24px 4vw;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px}article{background:white;border-radius:8px;overflow:hidden}img{width:100%;display:block}.content{padding:22px}h2{margin:8px 0 12px;font-size:24px}small,.dims{color:#52666d}.dims{font-size:13px}p{line-height:1.6}a{color:#176d79}pre{overflow:auto;font-size:12px}details{margin-top:18px}footer{padding:24px 5vw}</style><header><h1>SLOPCAD</h1><h2>Industrial Fabrication Renaissance</h2><p>Twelve useful products, three families, editable CAD. Actual mesh-derived previews.</p><p>Experimental / Draft / HOLD. All models are unprinted; fit and strength remain provisional.</p></header><main>'+''.join(cards)+'</main><footer>Views show separate printable pieces at independent scales. Every source folder includes its parameters, orientation and measurement checklist. The complete delivery includes critical mesh sections and actual slicer evidence where available.</footer></html>'
     (args.output/"SLOPCAD-industrial-fabrication-catalogue.html").write_text(html_text)
     receipt={"status":"DRAFT" if args.allow_unqualified else "PASS","products_present":len(grid),

@@ -18,19 +18,39 @@ def read_stl(path):
     if len(raw)!=84+50*n: raise ValueError(f"Expected binary STL: {path}")
     dt=np.dtype([("n","<f4",(3,)),("v","<f4",(3,3)),("a","<u2")])
     return np.frombuffer(raw,dtype=dt,count=n,offset=84)["v"].astype(float)
-def render(manifest,destination,size=(1500,1000)):
+def assembly_translations(data,row):
+    """Use recorded, validated assembly poses; never invent tool geometry."""
+    family,variant=data["family"],data["variant"];meta=row.get("metadata",{})
+    if family=="workshop-tool-docks" and variant=="keyed-bit-cassette":
+        dock=next(p for p in data["parts"] if p["name"]=="dock")
+        return [[0,0,dock["metadata"]["assembly"]["cassette_seating_z_mm"]]] if row["name"]=="cassette" else [[0,0,0]]
+    if family=="precision-instrument-nests" and variant in ("ruler-bridge-300","caliper-sled-150","brass-ruler-caddy"):
+        if "assembly_centres_xy_mm" in meta:
+            return [[x,y,meta["assembly_z_mm"]] for x,y in meta["assembly_centres_xy_mm"]]
+        return [meta.get("assembly_translate_mm",[0,0,0])]
+    if family=="industrial-deskware" and variant=="cartridge-station":
+        return [meta["assembly"]["translation_mm"]]
+    return None
+
+def render(manifest,destination,size=(1500,1000),assembled=False):
     data=json.loads(manifest.read_text());parts=[]
-    for row in data["parts"]:
+    transforms=[]
+    for colour_index,row in enumerate(data["parts"]):
         path=manifest.parent/row["stl"]
         if hashlib.sha256(path.read_bytes()).hexdigest()!=row["stl_sha256"]: raise ValueError("Changed STL")
         t=read_stl(path);lo,hi=t.min(axis=(0,1)),t.max(axis=(0,1))
-        parts.append({"name":row["name"],"t":t,"lo":lo,"extent":hi-lo})
+        poses=assembly_translations(data,row) if assembled else [[0,0,0]]
+        if poses is None: raise ValueError("No verified assembly convention for this variant")
+        for translation in poses:
+            parts.append({"name":row["name"],"t":t.copy()+np.asarray(translation),
+                          "lo":lo,"extent":hi-lo,"colour_index":colour_index})
+            transforms.append({"part":row["name"],"translation_mm":translation})
     area=sum(p["extent"][0]*p["extent"][1] for p in parts)
     span=max(max(p["extent"][0] for p in parts),np.sqrt(area)*1.5)
     gap=max(8,span*.045);x=y=d=0
     # Put lower components toward the camera so small keys/saddles are not
     # hidden behind a tall tray in the disassembled kit view.
-    for p in sorted(parts,key=lambda p:float(p["extent"][2])):
+    for p in ([] if assembled else sorted(parts,key=lambda p:float(p["extent"][2]))):
         dx,dy=p["extent"][:2]
         if x and x+dx>span+gap: x=0;y+=d+gap;d=0
         p["t"]+=np.array([x,y,0])-p["lo"];x+=dx+gap;d=max(d,dy)
@@ -65,7 +85,7 @@ def render(manifest,destination,size=(1500,1000)):
             view=zbuf[ymin:ymax+1,xmin:xmax+1]
             inside=(a>=-1e-7)&(b>=-1e-7)&(c>=-1e-7)&(depth>view)
             shade=.49+.47*max(0,float(n@light))+.09*max(0,float(n@fill))
-            color=np.clip(np.array(palette[k%len(palette)])*shade+18,0,255).astype(np.uint8)
+            color=np.clip(np.array(palette[p["colour_index"]%len(palette)])*shade+18,0,255).astype(np.uint8)
             view[inside]=depth[inside];pixels[ymin:ymax+1,xmin:xmax+1][inside]=color
             nbuf[ymin:ymax+1,xmin:xmax+1][inside]=n
     valid=np.isfinite(zbuf);edge=np.zeros((h,w),bool)
@@ -73,7 +93,9 @@ def render(manifest,destination,size=(1500,1000)):
     pixels[edge]=(pixels[edge]*.83).astype(np.uint8)
     Image.fromarray(pixels).save(destination)
     return {"family":data["family"],"variant":data["variant"],"image":destination.name,
-        "view":"Actual STL geometry; one of each unique printable part, quantities in BOM",
+        "view":"Actual STL assembly at recorded rigid translations" if assembled else "Actual STL geometry; one of each unique printable part, quantities in BOM",
+        "assembly_transforms":transforms if assembled else None,
+        "scene_extents_mm":(triangles.max(axis=(0,1))-triangles.min(axis=(0,1))).tolist(),
         "renderer":"Orthographic triangle z-buffer; no reconstructed surfaces",
         "triangles":len(triangles),"image_sha256":hashlib.sha256(destination.read_bytes()).hexdigest(),
         "stl_sha256":{r["stl"]:r["stl_sha256"] for r in data["parts"]}}
@@ -90,7 +112,15 @@ def main():
     index={(r["family"],r["variant"]):r for r in prev}
     for m in manifests:
         data=json.loads(m.read_text());dest=a.output/f'{data["family"]}--{data["variant"]}.png'
-        row=render(m,dest);index[(row["family"],row["variant"])]=row
+        row=render(m,dest)
+        if assembly_translations(data,data["parts"][0]) is not None:
+            assembled_dest=a.output/f'{data["family"]}--{data["variant"]}--assembled.png'
+            assembly=render(m,assembled_dest,assembled=True)
+            row["assembled_image"]=assembly["image"]
+            row["assembled_image_sha256"]=assembly["image_sha256"]
+            row["assembly_transforms"]=assembly["assembly_transforms"]
+            row["assembly_extents_mm"]=assembly["scene_extents_mm"]
+        index[(row["family"],row["variant"])]=row
         print("Rendered",row["family"],row["variant"],row["triangles"],flush=True)
     index_path.write_text(json.dumps(list(index.values()),indent=2)+"\n")
 if __name__=="__main__": main()

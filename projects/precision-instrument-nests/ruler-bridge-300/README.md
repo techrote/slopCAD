@@ -27,7 +27,7 @@ The key is 46 mm long, 14 mm wide at its ends, 9 mm at its waist, and 4 mm high.
 
 Print every file exactly as supplied, base down. The two tray halves fit a 163.5 × 96 mm footprint each before brim/skirt allowance. Print the [coupon](../fit-coupon/) first.
 
-Put both halves on a flat desk with the seam touching; drop the bowtie into the central spine. Lower the two long-rule saddles into their locating sockets and lay each ruler on the broad rests. The key aligns the halves; it is not a lifting handle or transport lock. Move the halves separately when loaded.
+Put both halves on a flat desk with the seam touching; drop the bowtie fully onto its socket floor in the central spine. The key top then sits 0.3 mm below the surrounding rim. For removal, unload the bridge, support both halves, and invert it over a tray. Lower the two long-rule saddles into their locating sockets and lay each ruler on the broad rests. The key aligns the halves; it is not a lifting handle or transport lock. Move the halves separately when loaded.
 
 Check the rule's actual overall length, width, thickness and straightness; use nonabrasive pads if needed. Include pad thickness in the support height and verify the rule remains below the surrounding rim. Do not use this accessory to straighten or clamp a ruler.
 

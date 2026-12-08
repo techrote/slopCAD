@@ -71,27 +71,69 @@ def section_checks(mesh,heights,threshold=1.3):
 
 def overlap(a,b): return sum(x.Volume() for x in a.intersect(b).Solids())
 
+def gravity_contact(part,translation,bodies,label):
+    """Require an actual horizontal bearing patch and a stop below the pose."""
+    placed=part.translate(tuple(translation))
+    require(sum(overlap(placed,b) for b in bodies)<1e-5,f"Seated assembly penetrates: {label}")
+    gap=min(placed.distance(b) for b in bodies)
+    require(gap<=1e-6,f"Seated assembly is floating: {label}, gap {gap} mm")
+    z=placed.BoundingBox().zmin
+    def horizontal_faces_at(shape,height):
+        result=[]
+        for face in shape.Faces():
+            bb=face.BoundingBox()
+            if abs(bb.zmin-height)<1e-6 and abs(bb.zmax-height)<1e-6:
+                result.append(face)
+        return result
+    feet=horizontal_faces_at(placed,z)
+    require(bool(feet),f"No planar foot for gravity seating: {label}")
+    foot_area=sum(f.Area() for f in feet)
+    floors=[f for body in bodies for f in horizontal_faces_at(body,z)]
+    contact_area=sum(sum(f.Area() for f in foot.intersect(floor).Faces()) for foot in feet for floor in floors)
+    require(foot_area>1 and contact_area>=foot_area*.999,
+            f"Incomplete horizontal bearing contact: {label}, {contact_area}/{foot_area} mm2")
+    down=.05
+    lowered=placed.translate((0,0,-down))
+    stopped_volume=sum(overlap(lowered,b) for b in bodies)
+    require(stopped_volume>1e-4,f"No downward seating stop: {label}")
+    return {"minimum_gap_mm":float(gap),"planar_foot_area_mm2":float(foot_area),
+            "horizontal_bearing_contact_mm2":float(contact_area),"contact_fraction":float(contact_area/foot_area),
+            "downward_probe_mm":down,"downward_overlap_mm3":float(stopped_volume),
+            "scope":"Exact imported-STEP planar contact and penetration below the seated position; no physical strength rating"}
+
 def extraction(part,translation,bodies,label):
+    contact=gravity_contact(part,translation,bodies,label)
+    # Negative control: zero interference must not be enough to admit a pose
+    # that floats above the floor, even though vertical extraction is possible.
+    floating=[translation[0],translation[1],translation[2]+.2]
+    try:
+        gravity_contact(part,floating,bodies,label+" deliberately lifted")
+    except ValueError as exc:
+        require("is floating" in str(exc),f"Unexpected negative-contact failure: {exc}")
+        rejected=str(exc)
+    else:
+        raise ValueError(f"Floating assembly incorrectly admitted: {label}")
     rows=[]
     for lift in [0,.2,1,3,8,20,45]:
         placed=part.translate((translation[0],translation[1],translation[2]+lift))
         volume=sum(overlap(placed,b) for b in bodies)
         require(volume<1e-5,f"Interference: {label}, lift {lift}: {volume} mm3")
         rows.append({"lift_mm":lift,"overlap_mm3":volume})
-    return {"part":label,"seated_translation_mm":translation,"checks":rows,
-            "scope":"Imported STEP intersections at seven lifts; open-topped profiles have no retaining lip"}
+    return {"part":label,"seated_translation_mm":translation,"gravity_contact":contact,
+            "deliberate_floating_pose_rejection":rejected,"checks":rows,
+            "scope":"Imported STEP bearing contact, downward stop, lifted negative control and seven extraction positions"}
 
 def block(x,y,z):
     return cq.Workplane("XY").box(x[1]-x[0],y[1]-y[0],z[1]-z[0],centered=(False,False,False)).val().translate((x[0],y[0],z[0]))
 
 def support_checks(p,meshes,solids,bodies,pad_name,locations):
     material=[]; openings=[]; paths=[]; clearances=[]
-    pad=meshes[pad_name]; foot_z=(p["seat_depth"]-p["seat_z_clearance"])/2
+    pad=meshes[pad_name]; foot_z=p["seat_depth"]/2
     material.extend([material_probe(pad,0,[0,0,foot_z],"Locating foot X",p["support_foot_x"]-.02),
                      material_probe(pad,1,[0,0,foot_z],"Locating foot Y",p["support_foot_y"]-.02),
                      material_probe(pad,0,[0,0,float(pad.bounds[1,2])-.1],"Contact crown X",p["support_length"]-.02),
                      material_probe(pad,1,[0,0,float(pad.bounds[1,2])-.1],"Contact crown Y",p["support_width"]-.02)])
-    az=p["floor"]-p["seat_depth"]+p["seat_z_clearance"]
+    az=p["floor"]-p["seat_depth"]
     for i,(x,y) in enumerate(locations):
         name=next(n for n in bodies if meshes[n].bounds[0,0]<x<meshes[n].bounds[1,0])
         body=meshes[name]; z=p["floor"]-p["seat_depth"]+.6
@@ -102,7 +144,7 @@ def support_checks(p,meshes,solids,bodies,pad_name,locations):
         clearances.append({"support":i+1,"xy_mm":[x,y],
             "actual_x_clearance_each_side_mm":(wx["opening_width_mm"]-material[0]["measured_solid_width_mm"])/2,
             "actual_y_clearance_each_side_mm":(wy["opening_width_mm"]-material[1]["measured_solid_width_mm"])/2,
-            "assembly_bottom_z_mm":az,"bottom_clearance_mm":p["seat_z_clearance"],
+            "assembly_bottom_z_mm":az,"bottom_clearance_mm":0.0,
             "contact_z_mm":az+float(pad.bounds[1,2])})
         paths.append(extraction(solids[pad_name],[x,y,az],[solids[n] for n in bodies],f"{pad_name}-{i+1}"))
     return material,openings,paths,clearances
@@ -113,7 +155,7 @@ def caliper_witness(p,solids,body_name,pad_name,locations):
     jaw=block(w["jaw_x"],w["jaw_y"],[c-p["underside_drop"],c+w["jaw_top_above_contact"]])
     slider=block(w["slider_x"],w["slider_y"],[c-p["underside_drop"],c+w["slider_top_above_contact"]])
     witness=beam.fuse(jaw,slider)
-    bodies=[solids[body_name]]+[solids[pad_name].translate((x,y,p["floor"]-p["seat_depth"]+p["seat_z_clearance"])) for x,y in locations]
+    bodies=[solids[body_name]]+[solids[pad_name].translate((x,y,p["floor"]-p["seat_depth"])) for x,y in locations]
     rows=[]
     for lift in [0,1,5,15,30]:
         volumes=[overlap(witness.translate((0,0,lift)),b) for b in bodies]
@@ -209,7 +251,7 @@ def run(variant,p,directory):
             openings.append(gap_probe(m,1,[x,fy,p["height"]-2],"Long-rule channel width",p["ruler_width"]+2*p["side_clearance"]))
         for name,x in [("left-tray",-p["ruler_length"]*.2),("right-tray",p["ruler_length"]*.2)]:
             material.append(material_probe(meshes[name],2,[x,-p["width"]/2+2,1],"Floor below open long-rule hand recess",p["floor"]))
-        kz=p["height"]-p["key_height"]-p["key_z_clearance"]+.15
+        kz=p["height"]-p["key_height"]-p["key_z_clearance"]
         paths.append(extraction(solids["seam-key"],[0,0,kz],[solids["left-tray"],solids["right-tray"]],"seam-key"))
         slot=cavity_at([meshes["left-tray"],meshes["right-tray"]],p["height"]-1,[0,0])
         key=unary_union(section_polygons(meshes["seam-key"],1))
@@ -218,7 +260,7 @@ def run(variant,p,directory):
         fit.append({"part":"seam-key","actual_minimum_in_plane_clearance_mm":float(gap),"method":"Actual assembled tray and key STL section polygons"})
         contact=p["floor"]+p["support_rise"]
         ruler=block([-p["ruler_length"]/2,p["ruler_length"]/2],[fy-p["ruler_width"]/2,fy+p["ruler_width"]/2],[contact,contact+p["ruler_thickness"]])
-        bodies=[solids["left-tray"],solids["right-tray"]]+[solids["ruler-saddle"].translate((x,fy,p["floor"]-p["seat_depth"]+p["seat_z_clearance"])) for x in xs]
+        bodies=[solids["left-tray"],solids["right-tray"]]+[solids["ruler-saddle"].translate((x,fy,p["floor"]-p["seat_depth"])) for x in xs]
         ov=max(overlap(ruler,b) for b in bodies); require(ov<1e-5,"Assumed long ruler clashes")
         witnesses.append({"kind":"Assumed rectangular long ruler","dimensions_mm":[p["ruler_length"],p["ruler_width"],p["ruler_thickness"]],"maximum_overlap_mm3":ov})
         length=p["ruler_length"]+2*p["end_clearance"]+2*p["wall"]; rear_start=-length/2+p["wall"]

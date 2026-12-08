@@ -30,6 +30,14 @@ To regenerate one product, add for example `--variant caliper-sled-150`. Omit `-
 
 [verification.py](verification.py) independently reads the emitted STL and STEP. It measures selected actual material chords, residual floors, projected openings, socket/insert profiles, and multiple horizontal sections; it checks imported-solid assembly interference and vertical removal. Each successful generation also produces an actual-mesh [cross-section sheet](ruler-bridge-300/cross-sections.svg). The consolidated programme catalogue provides additional actual-geometry views.
 
+## Gravity seating and contact evidence
+
+A later exact STEP review found that zero interference alone had admitted floating assembly poses: the declared saddle position had a measured minimum gap of 0.176777 mm and the seam key had a 0.15 mm gap. [The retained contact witness](rejected-floating-assembly-witness.json) records the original exported-solid checks.
+
+Locating feet now use the full 1.6 mm socket depth and rest on the closed socket floors. The intended instrument contact planes remain 8.8 mm or 11.6 mm; lateral fit is unchanged. The old seat_z_clearance control is removed and explicitly rejected if supplied. The seam key also rests on its actual floor; key_z_clearance describes its top recess beneath the rim, not an air gap underneath it.
+
+Assembly validation now requires a horizontal bearing patch over at least 99.9% of the planar foot area, zero penetration at the seated position and positive penetration when moved 0.05 mm downward. A deliberately lifted pose must fail the contact gate even though it has zero interference. These are exact geometry checks, not a printed load rating.
+
 ## Instrument measurement authority
 
 A nominal “150 mm caliper” describes measuring capacity, not body size. A nominal “300 mm rule” need not be 300 mm overall. Measure the whole stored instrument, not only its graduated scale.

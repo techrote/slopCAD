@@ -63,6 +63,11 @@ layer images using the archived evaluation profile. Examine first layers,
 narrow perimeters, bridges and support output. Successful slicing alone does
 not prove a printable fit or reliable unsupported overhang.
 
+Removable assemblies also need a real gravity stop. Their declared poses are
+checked for positive horizontal bearing contact, zero gap and no seated solid
+interference. Floating-pose negative witnesses distinguish supported seating
+from a merely collision-free position. Side fit clearance remains separate.
+
 ## Effect plates, evidence and delivery
 
 Effect-plate inversion is evaluated per part. A blind pocket or accessory well
@@ -79,6 +84,15 @@ Generate with python tools/fabrication.py generate --family FAMILY. Add
 Validate committed exports with python tools/fabrication.py validate.
 Check historical identity with python tools/check_fabrication_history.py.
 Render the actual meshes with python tools/render_fabrication.py.
+This also produces assembly views from the recorded STL component transforms,
+including repeated saddle quantities, without synthesizing instrument models.
+
+After actual base-profile and automatic-support-probe slices, run
+python tools/review_fabrication.py --family FAMILY. It authenticates every
+STL/G-code/profile binding and extracts the family-specific critical layers.
+The plotting receipt records evidence extraction; human/model visual review and
+physical testing are separate. A slicer's bridge-role move length can cross
+supporting sparse infill and must not be called an unsupported free span.
 
 Each family also defines two materially changed valid parameter witnesses and
 two intended unsafe-setting rejections in parameter-trials.json. Run them with

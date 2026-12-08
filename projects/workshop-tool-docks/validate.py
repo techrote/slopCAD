@@ -288,6 +288,30 @@ def interface_checks(variant,p,directory,exports):
     assembly=rows["dock"]["metadata"]["assembly"]
     floor=float(assembly["cassette_seating_z_mm"]);gap=float(assembly["clearance_per_side_mm"])
     require(abs(gap-p["dock_clearance_per_side_mm"])<1e-8,"Dock gap snapshot mismatch")
+    # Clearance and collision tests alone cannot establish gravity seating.
+    # Check actual opposing planar triangles at the declared assembly pose.
+    tolerance=2e-5
+    bottom_z=float(insert.bounds[0,2])
+    floor_mask=(dock.face_normals[:,2]>1-1e-6)&(np.max(np.abs(dock.triangles[:,:,2]-floor),axis=1)<tolerance)
+    require(bool(np.any(floor_mask)),"Declared cassette pose has no matching dock floor")
+    actual_floor_z=float(np.median(dock.triangles_center[floor_mask,2]))
+    vertical_gap=bottom_z+floor-actual_floor_z
+    require(abs(vertical_gap)<tolerance,"Cassette bottom floats above or penetrates its dock floor")
+    bottom_surface=planar_surface(insert,bottom_z,-1)
+    floor_surface=planar_surface(dock,actual_floor_z,1)
+    contact=bottom_surface.intersection(floor_surface)
+    unsupported=float(bottom_surface.difference(floor_surface).area)
+    require(contact.area>1 and unsupported<.002,"Cassette nominal bottom lacks full geometric floor support")
+    contact_hull=contact.convex_hull;com=Point(insert.center_mass[:2])
+    require(contact_hull.covers(com),"Empty cassette COM projects outside its actual contact hull")
+    gravity={"status":"PASS","cassette_bottom_world_z_mm":bottom_z+floor,
+             "actual_dock_floor_z_mm":actual_floor_z,"vertical_gap_mm":vertical_gap,
+             "contact_tolerance_mm":tolerance,"cassette_bottom_area_mm2":float(bottom_surface.area),
+             "actual_contact_area_mm2":float(contact.area),"unsupported_bottom_area_mm2":unsupported,
+             "contact_fraction":float(contact.area/bottom_surface.area),
+             "empty_cassette_com_inside_contact_hull":True,
+             "empty_com_to_contact_hull_edge_mm":float(contact_hull.boundary.distance(com)),
+             "scope":"Actual assembled mesh surface contact; empty homogeneous-solid COM only. Warpage, friction and loaded stability remain physical checks."}
     sampled=[]
     for dz in (.02,p["dock_rail_height_mm"]/2,p["dock_rail_height_mm"]-.02):
         a=unary_union(section_polygons(insert,dz));b=unary_union(section_polygons(dock,floor+dz))
@@ -316,6 +340,7 @@ def interface_checks(variant,p,directory,exports):
     connector_walls=line_lengths(base.intersection(LineString([(keywallx,-1000),(keywallx,1000)])))
     require(len(connector_walls)==2 and min(connector_walls)>=2.4-.015,"Female connector rim is thinner than 2.4 mm")
     return {"status":"PASS","cassette_translation_mm":[0,0,floor],"cassette_seating_and_lift_sections":sampled,
+            "gravity_contact":gravity,
             "adjacent_dock_translation_mm":stride,"dovetail_collision_area_mm2":overlap,
             "dovetail_measured_normal_clearance_mm":clearance,
             "measured_dock_side_wall_mm":widths,"measured_female_connector_rim_mm":connector_walls,

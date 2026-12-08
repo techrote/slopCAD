@@ -241,8 +241,65 @@ def write_sections(directory, name, mesh, heights):
     (directory / (name + "-sections.svg")).write_text(svg)
 
 
+def _gravity_contact(receiver, seated, floor):
+    """Require actual planar floor contact, not merely zero interference."""
+    from OCP.BRepExtrema import BRepExtrema_DistShapeShape
+    distance = BRepExtrema_DistShapeShape(receiver.wrapped, seated.wrapped)
+    distance.Perform()
+    require(distance.IsDone(), "STEP seating-distance calculation failed")
+    gap = float(distance.Value())
+    require(gap < 1e-6, f"Cartridge floats above the receiver: gap {gap} mm")
+
+    def planar_faces(shape, sign):
+        result = []
+        for face in shape.Faces():
+            bb = face.BoundingBox()
+            if (face.geomType() == "PLANE" and abs(bb.zmin-floor) < 2e-5
+                    and abs(bb.zmax-floor) < 2e-5 and face.normalAt().z*sign > 0.999999):
+                result.append(face)
+        return result
+
+    floors, bottoms = planar_faces(receiver, 1), planar_faces(seated, -1)
+    require(floors and bottoms, "Declared seating height has no opposing planar floor/base faces")
+    base_area = sum(face.Area() for face in bottoms)
+    patches = []
+    contact_area = 0.0
+    for bottom in bottoms:
+        for support in floors:
+            common = bottom.intersect(support)
+            area = float(common.Area())
+            if area > 1e-7:
+                contact_area += area
+                patches.append(common)
+    require(base_area > 1 and contact_area > 1, "Seating requires positive-area floor contact")
+    fraction = contact_area/base_area
+    require(0.999999 <= fraction <= 1.000001,
+            f"Cartridge floor does not support its complete base: fraction {fraction}")
+    triangles = []
+    for patch in patches:
+        vertices, faces = patch.tessellate(0.01, 0.08)
+        xy = np.asarray([[v.x, v.y] for v in vertices])
+        triangles.extend(Polygon(xy[list(face)]) for face in faces)
+    footprint = unary_union(triangles)
+    centre = seated.Center()
+    projected = Point(centre.x, centre.y)
+    require(footprint.is_valid and footprint.contains(projected),
+            "Unloaded cartridge centre of mass is outside its actual contact footprint")
+    margin = float(footprint.boundary.distance(projected))
+    require(margin > 1e-3, "Unloaded cartridge balances on a contact edge")
+    return {"minimum_surface_distance_mm": gap, "contact_floor_z_mm": floor,
+            "exact_planar_contact_area_mm2": contact_area,
+            "module_planar_base_area_mm2": float(base_area),
+            "supported_base_fraction": float(fraction),
+            "unloaded_solid_centre_of_mass_xy_mm": [float(centre.x), float(centre.y)],
+            "centre_of_mass_inside_contact_footprint": True,
+            "centre_of_mass_contact_margin_mm": margin,
+            "method": "OpenCascade STEP distance and exact planar-face intersections; projected contact footprint from those faces",
+            "scope": "Rigid nominal geometry and homogeneous unloaded module; printed fit, infill and loaded handling remain provisional"}
+
+
 def _step_fit(directory, p):
-    """Exact intersections of the actual STEP solids at seated/removal positions."""
+    """Exact STEP interference, gravity seating and withdrawal witnesses."""
     import cadquery as cq
     receiver = cq.importers.importStep(str(directory / "cartridge-receiver.step")).val()
     rows = []
@@ -254,8 +311,9 @@ def _step_fit(directory, p):
             interference = receiver.intersect(positioned).Volume()
             require(interference < 1e-5, f"STEP cartridge interferes during removal: {name}, lift {lift}")
             samples.append({"lift_mm": lift, "intersection_volume_mm3": float(interference)})
-        rows.append({"part": name, "samples": samples})
-    return {"method": "OpenCascade intersection of STEP exports; seated and four lift positions",
+        gravity = _gravity_contact(receiver, insert.translate((x, 0, p["receiver_floor"])), p["receiver_floor"])
+        rows.append({"part": name, "samples": samples, "gravity_seating": gravity})
+    return {"method": "OpenCascade STEP intersections; actual gravity-floor contact; seated and four lift positions",
             "scope": "Sampled withdrawal positions; constant/widening socket walls make intermediate vertical motion monotonic",
             "results": rows}
 
@@ -356,7 +414,10 @@ def validate(variant, p, directory):
         for name,x in [("cartridge-tri-bay",-p["pitch"]/2),("cartridge-long-parts",p["pitch"]/2)]:
             mesh = meshes[name]
             checks[name] = sweep(mesh,p["cartridge_floor"],2.4,
-                                  events=(6.0,16.0,23.0,p["cartridge_height"]-3), expected_holes=lambda z:3)
+                                  events=(6.0,p["label_bottom"],p["label_bottom"]+p["label_flat_height"],
+                                          p["label_bottom"]+p["label_flat_height"]+p["label_roof_rise"],
+                                          p["cartridge_height"]-p["lip_projection"]-1.8),
+                                  expected_holes=lambda z:3)
             checks[name]["floor_ray"] = floor_ray(mesh,(0,0),p["cartridge_floor"])
             outer = max(section(mesh,2),key=lambda q:q.area)
             moved = translate(Polygon(outer.exterior),xoff=x)

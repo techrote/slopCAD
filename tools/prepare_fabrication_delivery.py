@@ -23,7 +23,7 @@ def main():
         data=json.loads(p.read_text());require(data["status"]=="SLICED",f"Slicing failed: {p}")
         slices.extend(data["parts"])
     rows=[];stage=[];variants=[]
-    trials=[]
+    trials=[];feature_reviews=[]
     for family in FAMILIES:
         trial_path=args.output/"parameter-trials"/f"{family}.json"
         trial=json.loads(trial_path.read_text())
@@ -37,8 +37,17 @@ def main():
         for name,sha in trial["sources_sha256"].items():
             require(digest(ROOT/name)==sha,f"Parameter witness source changed: {name}")
         trials.append(trial)
+        review=json.loads((args.output/"review"/family/"feature-review-receipt.json").read_text())
+        require(review["status"]=="ACTUAL_GCODE_FEATURES_EXTRACTED",f"Missing actual critical-layer evidence: {family}")
+        for name,sha in review["sources_sha256"].items():
+            require(digest(ROOT/name)==sha,f"Critical-layer review source changed: {name}")
+        for name,sha in review["outputs_sha256"].items():
+            require(digest(args.output/"review"/family/name)==sha,f"Critical-layer evidence changed: {family}/{name}")
+        feature_reviews.append(review)
         for manifest in sorted((ROOT/"projects"/family).glob("*/exports.json")):
             data=json.loads(manifest.read_text());variant=data["variant"];present.add((family,variant))
+            require(review["production_exports_sha256"].get(variant)==digest(manifest),
+                    f"Critical-layer review uses different production exports: {family}/{variant}")
             for name,sha in data["sources_sha256"].items():
                 require(digest(ROOT/name)==sha,f"Source changed: {name}")
             common=manifest.parent/"validation.json";local=manifest.parent/"family-validation.json"
@@ -61,14 +70,23 @@ def main():
                     "slice_profile_filament_g":candidates[0]["slicer_filament_used_g"],
                     "slice_profile_estimated_time":candidates[0]["slicer_estimated_time"]}
                 rows.append(row)
+            section_views=[]
+            if family=="precision-instrument-nests":
+                section_views=[manifest.parent/"cross-sections.svg"]
+            elif family=="industrial-deskware":
+                section_views=[manifest.parent/(p["name"]+"-sections.svg") for p in data["parts"]]
+            for path in section_views:
+                require(path.is_file() and path.stat().st_size>100,f"Missing documented section view: {path}")
+                stage.append(path)
             variants.append({"family":family,"variant":variant,"exports_sha256":digest(manifest),
-                "common_validation_sha256":digest(common),"family_validation_sha256":digest(local)})
+                "common_validation_sha256":digest(common),"family_validation_sha256":digest(local),
+                "section_views_sha256":{p.name:digest(p) for p in section_views}})
     require(expected<=present,f"Missing products: {expected-present}")
     source_head=os.environ.get("GITHUB_SHA") or subprocess.check_output(["git","rev-parse","HEAD"],cwd=ROOT,text=True).strip()
     result={"status":"GEOMETRY_AND_GENERIC_SLICING_PASS","physical_status":"UNPRINTED; fit/strength/stability provisional",
         "disposition":"Experimental / Draft / HOLD","source_commit":source_head,
         "product_count":len(expected),"variant_count":len(variants),"printable_part_count":len(rows),
-        "parts":rows,"variants":variants,"parameter_trials":trials}
+        "parts":rows,"variants":variants,"parameter_trials":trials,"critical_layer_evidence":feature_reviews}
     EVIDENCE.parent.mkdir(parents=True,exist_ok=True);EVIDENCE.write_text(json.dumps(result,indent=2)+"\n");stage.append(EVIDENCE)
     (args.output/"delivery-manifest.json").write_text(json.dumps(result,indent=2)+"\n")
     with (args.output/"parts-inventory.csv").open("w",newline="") as f:
@@ -79,19 +97,65 @@ def main():
         subprocess.run(["git","add","-u","--",*["projects/"+f for f in FAMILIES]],cwd=ROOT,check=True)
     if args.package:
         archive=args.output/"SLOPCAD-industrial-fabrication-001.zip"
+        introduction=args.output/"START-HERE.md"
+        introduction.write_text("""# SLOPCAD - Industrial Fabrication Renaissance
+
+This collection contains twelve substantial workshop products in three families,
+plus a clean-surface alternative and manufacturing coupons: eighteen default
+variants and thirty-four unique printable parts. Repeat quantities are recorded
+in each variant's README and exports.json. All parts use millimetres.
+
+The editable CAD is projects/<family>/model.py together with each variant's
+params.json. The adjacent STL and STEP files are separate, bed-oriented solids.
+The repository retains the complete earlier design history; this ZIP contains
+the three new families and their engineering evidence.
+
+## Inspect and modify
+
+Open build/industrial-fabrication/SLOPCAD-industrial-fabrication-catalogue.pdf
+or the self-contained HTML catalogue. Read the relevant variant README before
+measuring tools or changing parameters. All designs remain unprinted / Draft /
+HOLD; fit, loaded stability and strength require physical testing.
+
+Use Python 3.12 from the collection root:
+
+```sh
+python -m venv .venv
+.venv/bin/python -m pip install -r requirements-fabrication.txt
+.venv/bin/python tools/fabrication.py generate --family workshop-tool-docks --variant keyed-bit-cassette --output build/regenerated
+.venv/bin/python tools/fabrication.py validate --family workshop-tool-docks --variant keyed-bit-cassette --output build/regenerated
+```
+
+On Windows use .venv\\Scripts\\python.exe. Omit --output only to deliberately
+replace the supplied experimental exports and receipts. STEP is an interoperable
+solid export; the Python/JSON source retains the editable design intent.
+
+## Manufacturing evidence
+
+Each production folder contains source/export identities and independent common
+and family qualification receipts. The build/industrial-fabrication directories
+contain actual mesh previews, sections, parameter witnesses, layer plots and
+the generic 0.6 mm PrusaSlicer evaluation. G-code there is analysis evidence with
+no verified machine startup routine; slice the STL with your calibrated printer
+profile. Parameter witnesses are engineering experiments, separate from the
+default catalogue products. Print the appropriate fit/ligament coupon first.
+
+Repository and Draft PR: https://github.com/techrote/slopCAD/pull/5
+""")
         paths=[]
         for family in FAMILIES: paths.extend((ROOT/"projects"/family).rglob("*"))
-        paths.extend((ROOT/"tools").glob("*.py"));paths.extend((ROOT/"tools").glob("*.ini"))
-        paths.extend([ROOT/"requirements-fabrication.txt",ROOT/"docs/printing.md",ROOT/"docs/industrial-fabrication-standard.md",EVIDENCE])
+        paths.extend((ROOT/"tools").rglob("*.py"));paths.extend((ROOT/"tools").glob("*.ini"))
+        paths.extend([ROOT/"requirements-fabrication.txt",ROOT/"docs/printing.md",ROOT/"docs/industrial-fabrication-standard.md",
+                      ROOT/"docs/industrial-fabrication-collection.json",ROOT/"tests/test_fabrication_validation.py",EVIDENCE])
         paths.extend(p for p in args.output.rglob("*") if p.is_file() and p!=archive
                      and p.name!="archive-sha256.txt" and p.suffix not in (".blend",".log"))
         with zipfile.ZipFile(archive,"w",zipfile.ZIP_DEFLATED,compresslevel=6) as z:
             seen=set()
             for path in paths:
                 if not path.is_file() or "__pycache__" in path.parts or path.suffix==".pyc": continue
-                name=str(path.relative_to(ROOT))
+                name="START-HERE.md" if path==introduction else str(path.relative_to(ROOT))
                 if name not in seen: z.write(path,name);seen.add(name)
         (args.output/"archive-sha256.txt").write_text(digest(archive)+"  "+archive.name+"\n")
-    print(json.dumps({k:v for k,v in result.items() if k not in ("parts","variants","parameter_trials")},indent=2))
+    print(json.dumps({k:v for k,v in result.items() if k not in ("parts","variants","parameter_trials","critical_layer_evidence")},indent=2))
 
 if __name__=="__main__": main()
