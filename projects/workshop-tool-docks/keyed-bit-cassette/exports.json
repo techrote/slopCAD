@@ -1,0 +1,648 @@
+{
+  "coordinates": "right handed; X width, +Y rear, +Z print-up; bed Z=0",
+  "disposition": "Experimental / Draft / HOLD; unprinted",
+  "export_settings": {
+    "absolute_linear_deflection_mm": 0.01,
+    "angular_deflection_rad": 0.08,
+    "binary_stl": true,
+    "relative_deflection": false
+  },
+  "family": "workshop-tool-docks",
+  "parameters": {
+    "base_mm": 3.2,
+    "columns": 6,
+    "dock_clearance_per_side_mm": 0.35,
+    "dock_floor_mm": 3.6,
+    "dock_rail_height_mm": 5,
+    "dock_wall_mm": 3,
+    "edge_margin_mm": 4.2,
+    "exit_af_mm": 4.2,
+    "exit_taper_height_mm": 1.6,
+    "finger_window_mm": 24,
+    "join_depth_mm": 5,
+    "join_root_mm": 8,
+    "join_tip_mm": 12,
+    "key_depth_mm": 2,
+    "key_width_mm": 6,
+    "minimum_surface_ligament_mm": 1.3,
+    "mouth_af_growth_mm": 1.2,
+    "mouth_chamfer_mm": 0.8,
+    "pitch_mm": 9.9,
+    "pocket_af_mm": 7,
+    "pocket_depth_mm": 12,
+    "rows": 4
+  },
+  "parts": [
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -35.525000000000006,
+            -21.794749453553845,
+            -1.000000002220446e-07
+          ],
+          [
+            35.525000000000006,
+            21.794749453553845,
+            15.200000099999999
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 1332,
+        "extents_mm": [
+          71.05000000000001,
+          43.58949890710769,
+          15.200000199999998
+        ],
+        "faces": 590,
+        "solids": 1,
+        "volume_mm3": 32682.270629179453
+      },
+      "features": [],
+      "metadata": {
+        "critical_interfaces": {
+          "rear_key_depth_mm": 2.0,
+          "rear_key_width_mm": 6.0
+        },
+        "design_load_assumption": "Stationary hand-tool storage only; no rated carrying or impact load",
+        "effect_plate_orientation": "Optional: rotate 180 degrees about X; test dense-face coupon first",
+        "functional_capacity": 24,
+        "material_starting_point": "PLA or PETG; dry indoor desktop storage",
+        "minimum_surface_ligament_mm": 1.3,
+        "physical_fit_status": "UNPRINTED; coupons and real tool measurements required",
+        "pocket_columns": 6,
+        "pocket_rows": 4,
+        "pockets": [
+          {
+            "af_mm": 7.0,
+            "angle_degrees": 0,
+            "centre_floor_xy_mm": [
+              -27.225,
+              -12.860477246198915
+            ],
+            "chamfer_height_mm": 0.8,
+            "direction_xy": [
+              0,
+              1
+            ],
+            "exit_af_mm": 4.2,
+            "exit_taper_height_mm": 1.6,
+            "floor_z_mm": 3.2,
+            "kind": "hex",
+            "mouth_af_mm": 8.2,
+            "roll_degrees": 30,
+            "top_z_mm": 15.2
+          },
+          {
+            "af_mm": 7.0,
+            "angle_degrees": 0,
+            "centre_floor_xy_mm": [
+              -17.325000000000003,
+              -12.860477246198915
+            ],
+            "chamfer_height_mm": 0.8,
+            "direction_xy": [
+              0,
+              1
+            ],
+            "exit_af_mm": 4.2,
+            "exit_taper_height_mm": 1.6,
+            "floor_z_mm": 3.2,
+            "kind": "hex",
+            "mouth_af_mm": 8.2,
+            "roll_degrees": 30,
+            "top_z_mm": 15.2
+          },
+          {
+            "af_mm": 7.0,
+            "angle_degrees": 0,
+            "centre_floor_xy_mm": [
+              -7.425000000000001,
+              -12.860477246198915
+            ],
+            "chamfer_height_mm": 0.8,
+            "direction_xy": [
+              0,
+              1
+            ],
+            "exit_af_mm": 4.2,
+            "exit_taper_height_mm": 1.6,
+            "floor_z_mm": 3.2,
+            "kind": "hex",
+            "mouth_af_mm": 8.2,
+            "roll_degrees": 30,
+            "top_z_mm": 15.2
+          },
+          {
+            "af_mm": 7.0,
+            "angle_degrees": 0,
+            "centre_floor_xy_mm": [
+              2.4750000000000014,
+              -12.860477246198915
+            ],
+            "chamfer_height_mm": 0.8,
+            "direction_xy": [
+              0,
+              1
+            ],
+            "exit_af_mm": 4.2,
+            "exit_taper_height_mm": 1.6,
+            "floor_z_mm": 3.2,
+            "kind": "hex",
+            "mouth_af_mm": 8.2,
+            "roll_degrees": 30,
+            "top_z_mm": 15.2
+          },
+          {
+            "af_mm": 7.0,
+            "angle_degrees": 0,
+            "centre_floor_xy_mm": [
+              12.375,
+              -12.860477246198915
+            ],
+            "chamfer_height_mm": 0.8,
+            "direction_xy": [
+              0,
+              1
+            ],
+            "exit_af_mm": 4.2,
+            "exit_taper_height_mm": 1.6,
+            "floor_z_mm": 3.2,
+            "kind": "hex",
+            "mouth_af_mm": 8.2,
+            "roll_degrees": 30,
+            "top_z_mm": 15.2
+          },
+          {
+            "af_mm": 7.0,
+            "angle_degrees": 0,
+            "centre_floor_xy_mm": [
+              22.275,
+              -12.860477246198915
+            ],
+            "chamfer_height_mm": 0.8,
+            "direction_xy": [
+              0,
+              1
+            ],
+            "exit_af_mm": 4.2,
+            "exit_taper_height_mm": 1.6,
+            "floor_z_mm": 3.2,
+            "kind": "hex",
+            "mouth_af_mm": 8.2,
+            "roll_degrees": 30,
+            "top_z_mm": 15.2
+          },
+          {
+            "af_mm": 7.0,
+            "angle_degrees": 0,
+            "centre_floor_xy_mm": [
+              -22.275000000000002,
+              -4.286825748732973
+            ],
+            "chamfer_height_mm": 0.8,
+            "direction_xy": [
+              0,
+              1
+            ],
+            "exit_af_mm": 4.2,
+            "exit_taper_height_mm": 1.6,
+            "floor_z_mm": 3.2,
+            "kind": "hex",
+            "mouth_af_mm": 8.2,
+            "roll_degrees": 30,
+            "top_z_mm": 15.2
+          },
+          {
+            "af_mm": 7.0,
+            "angle_degrees": 0,
+            "centre_floor_xy_mm": [
+              -12.375,
+              -4.286825748732973
+            ],
+            "chamfer_height_mm": 0.8,
+            "direction_xy": [
+              0,
+              1
+            ],
+            "exit_af_mm": 4.2,
+            "exit_taper_height_mm": 1.6,
+            "floor_z_mm": 3.2,
+            "kind": "hex",
+            "mouth_af_mm": 8.2,
+            "roll_degrees": 30,
+            "top_z_mm": 15.2
+          },
+          {
+            "af_mm": 7.0,
+            "angle_degrees": 0,
+            "centre_floor_xy_mm": [
+              -2.4750000000000014,
+              -4.286825748732973
+            ],
+            "chamfer_height_mm": 0.8,
+            "direction_xy": [
+              0,
+              1
+            ],
+            "exit_af_mm": 4.2,
+            "exit_taper_height_mm": 1.6,
+            "floor_z_mm": 3.2,
+            "kind": "hex",
+            "mouth_af_mm": 8.2,
+            "roll_degrees": 30,
+            "top_z_mm": 15.2
+          },
+          {
+            "af_mm": 7.0,
+            "angle_degrees": 0,
+            "centre_floor_xy_mm": [
+              7.425000000000004,
+              -4.286825748732973
+            ],
+            "chamfer_height_mm": 0.8,
+            "direction_xy": [
+              0,
+              1
+            ],
+            "exit_af_mm": 4.2,
+            "exit_taper_height_mm": 1.6,
+            "floor_z_mm": 3.2,
+            "kind": "hex",
+            "mouth_af_mm": 8.2,
+            "roll_degrees": 30,
+            "top_z_mm": 15.2
+          },
+          {
+            "af_mm": 7.0,
+            "angle_degrees": 0,
+            "centre_floor_xy_mm": [
+              17.325000000000003,
+              -4.286825748732973
+            ],
+            "chamfer_height_mm": 0.8,
+            "direction_xy": [
+              0,
+              1
+            ],
+            "exit_af_mm": 4.2,
+            "exit_taper_height_mm": 1.6,
+            "floor_z_mm": 3.2,
+            "kind": "hex",
+            "mouth_af_mm": 8.2,
+            "roll_degrees": 30,
+            "top_z_mm": 15.2
+          },
+          {
+            "af_mm": 7.0,
+            "angle_degrees": 0,
+            "centre_floor_xy_mm": [
+              27.225,
+              -4.286825748732973
+            ],
+            "chamfer_height_mm": 0.8,
+            "direction_xy": [
+              0,
+              1
+            ],
+            "exit_af_mm": 4.2,
+            "exit_taper_height_mm": 1.6,
+            "floor_z_mm": 3.2,
+            "kind": "hex",
+            "mouth_af_mm": 8.2,
+            "roll_degrees": 30,
+            "top_z_mm": 15.2
+          },
+          {
+            "af_mm": 7.0,
+            "angle_degrees": 0,
+            "centre_floor_xy_mm": [
+              -27.225,
+              4.286825748732969
+            ],
+            "chamfer_height_mm": 0.8,
+            "direction_xy": [
+              0,
+              1
+            ],
+            "exit_af_mm": 4.2,
+            "exit_taper_height_mm": 1.6,
+            "floor_z_mm": 3.2,
+            "kind": "hex",
+            "mouth_af_mm": 8.2,
+            "roll_degrees": 30,
+            "top_z_mm": 15.2
+          },
+          {
+            "af_mm": 7.0,
+            "angle_degrees": 0,
+            "centre_floor_xy_mm": [
+              -17.325000000000003,
+              4.286825748732969
+            ],
+            "chamfer_height_mm": 0.8,
+            "direction_xy": [
+              0,
+              1
+            ],
+            "exit_af_mm": 4.2,
+            "exit_taper_height_mm": 1.6,
+            "floor_z_mm": 3.2,
+            "kind": "hex",
+            "mouth_af_mm": 8.2,
+            "roll_degrees": 30,
+            "top_z_mm": 15.2
+          },
+          {
+            "af_mm": 7.0,
+            "angle_degrees": 0,
+            "centre_floor_xy_mm": [
+              -7.425000000000001,
+              4.286825748732969
+            ],
+            "chamfer_height_mm": 0.8,
+            "direction_xy": [
+              0,
+              1
+            ],
+            "exit_af_mm": 4.2,
+            "exit_taper_height_mm": 1.6,
+            "floor_z_mm": 3.2,
+            "kind": "hex",
+            "mouth_af_mm": 8.2,
+            "roll_degrees": 30,
+            "top_z_mm": 15.2
+          },
+          {
+            "af_mm": 7.0,
+            "angle_degrees": 0,
+            "centre_floor_xy_mm": [
+              2.4750000000000014,
+              4.286825748732969
+            ],
+            "chamfer_height_mm": 0.8,
+            "direction_xy": [
+              0,
+              1
+            ],
+            "exit_af_mm": 4.2,
+            "exit_taper_height_mm": 1.6,
+            "floor_z_mm": 3.2,
+            "kind": "hex",
+            "mouth_af_mm": 8.2,
+            "roll_degrees": 30,
+            "top_z_mm": 15.2
+          },
+          {
+            "af_mm": 7.0,
+            "angle_degrees": 0,
+            "centre_floor_xy_mm": [
+              12.375,
+              4.286825748732969
+            ],
+            "chamfer_height_mm": 0.8,
+            "direction_xy": [
+              0,
+              1
+            ],
+            "exit_af_mm": 4.2,
+            "exit_taper_height_mm": 1.6,
+            "floor_z_mm": 3.2,
+            "kind": "hex",
+            "mouth_af_mm": 8.2,
+            "roll_degrees": 30,
+            "top_z_mm": 15.2
+          },
+          {
+            "af_mm": 7.0,
+            "angle_degrees": 0,
+            "centre_floor_xy_mm": [
+              22.275,
+              4.286825748732969
+            ],
+            "chamfer_height_mm": 0.8,
+            "direction_xy": [
+              0,
+              1
+            ],
+            "exit_af_mm": 4.2,
+            "exit_taper_height_mm": 1.6,
+            "floor_z_mm": 3.2,
+            "kind": "hex",
+            "mouth_af_mm": 8.2,
+            "roll_degrees": 30,
+            "top_z_mm": 15.2
+          },
+          {
+            "af_mm": 7.0,
+            "angle_degrees": 0,
+            "centre_floor_xy_mm": [
+              -22.275000000000002,
+              12.860477246198915
+            ],
+            "chamfer_height_mm": 0.8,
+            "direction_xy": [
+              0,
+              1
+            ],
+            "exit_af_mm": 4.2,
+            "exit_taper_height_mm": 1.6,
+            "floor_z_mm": 3.2,
+            "kind": "hex",
+            "mouth_af_mm": 8.2,
+            "roll_degrees": 30,
+            "top_z_mm": 15.2
+          },
+          {
+            "af_mm": 7.0,
+            "angle_degrees": 0,
+            "centre_floor_xy_mm": [
+              -12.375,
+              12.860477246198915
+            ],
+            "chamfer_height_mm": 0.8,
+            "direction_xy": [
+              0,
+              1
+            ],
+            "exit_af_mm": 4.2,
+            "exit_taper_height_mm": 1.6,
+            "floor_z_mm": 3.2,
+            "kind": "hex",
+            "mouth_af_mm": 8.2,
+            "roll_degrees": 30,
+            "top_z_mm": 15.2
+          },
+          {
+            "af_mm": 7.0,
+            "angle_degrees": 0,
+            "centre_floor_xy_mm": [
+              -2.4750000000000014,
+              12.860477246198915
+            ],
+            "chamfer_height_mm": 0.8,
+            "direction_xy": [
+              0,
+              1
+            ],
+            "exit_af_mm": 4.2,
+            "exit_taper_height_mm": 1.6,
+            "floor_z_mm": 3.2,
+            "kind": "hex",
+            "mouth_af_mm": 8.2,
+            "roll_degrees": 30,
+            "top_z_mm": 15.2
+          },
+          {
+            "af_mm": 7.0,
+            "angle_degrees": 0,
+            "centre_floor_xy_mm": [
+              7.425000000000004,
+              12.860477246198915
+            ],
+            "chamfer_height_mm": 0.8,
+            "direction_xy": [
+              0,
+              1
+            ],
+            "exit_af_mm": 4.2,
+            "exit_taper_height_mm": 1.6,
+            "floor_z_mm": 3.2,
+            "kind": "hex",
+            "mouth_af_mm": 8.2,
+            "roll_degrees": 30,
+            "top_z_mm": 15.2
+          },
+          {
+            "af_mm": 7.0,
+            "angle_degrees": 0,
+            "centre_floor_xy_mm": [
+              17.325000000000003,
+              12.860477246198915
+            ],
+            "chamfer_height_mm": 0.8,
+            "direction_xy": [
+              0,
+              1
+            ],
+            "exit_af_mm": 4.2,
+            "exit_taper_height_mm": 1.6,
+            "floor_z_mm": 3.2,
+            "kind": "hex",
+            "mouth_af_mm": 8.2,
+            "roll_degrees": 30,
+            "top_z_mm": 15.2
+          },
+          {
+            "af_mm": 7.0,
+            "angle_degrees": 0,
+            "centre_floor_xy_mm": [
+              27.225,
+              12.860477246198915
+            ],
+            "chamfer_height_mm": 0.8,
+            "direction_xy": [
+              0,
+              1
+            ],
+            "exit_af_mm": 4.2,
+            "exit_taper_height_mm": 1.6,
+            "floor_z_mm": 3.2,
+            "kind": "hex",
+            "mouth_af_mm": 8.2,
+            "roll_degrees": 30,
+            "top_z_mm": 15.2
+          }
+        ],
+        "print_orientation": "As exported, flat base at Z=0",
+        "section_z_mm": [
+          0,
+          15.2
+        ],
+        "support_assumption": "Tapered through-exits; no trapped blind-pocket roof",
+        "title": "Keyed removable bit cassette",
+        "units": "mm"
+      },
+      "name": "cassette",
+      "step": "cassette.step",
+      "step_sha256": "b68884372defc82cbfb982c40407d9d2553a8fe31503b0634edfd828032938d3",
+      "stl": "cassette.stl",
+      "stl_sha256": "bfaacd08dbb79ed9780203a63692c3d9af6442878d56411172891be09459755c"
+    },
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -46.87500000000001,
+            -25.144749453553846,
+            0.0
+          ],
+          [
+            43.87500000000001,
+            25.14474945355385,
+            8.600000000000001
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 120,
+        "extents_mm": [
+          90.75000000000001,
+          50.2894989071077,
+          8.600000000000001
+        ],
+        "faces": 42,
+        "solids": 1,
+        "volume_mm3": 17457.237435507875
+      },
+      "features": [],
+      "metadata": {
+        "assembly": {
+          "adjacent_dock_translation_mm": [
+            85.75000000000001,
+            0,
+            0
+          ],
+          "cassette_seating_z_mm": 3.6,
+          "clearance_per_side_mm": 0.35
+        },
+        "design_load_assumption": "Stationary hand-tool storage only; no rated carrying or impact load",
+        "material_starting_point": "PLA or PETG; dry indoor desktop storage",
+        "minimum_base_mm": 3.6,
+        "minimum_structural_wall_mm": 3.0,
+        "minimum_surface_ligament_mm": 1.3,
+        "physical_fit_status": "UNPRINTED; coupons and real tool measurements required",
+        "pockets": [],
+        "print_orientation": "As exported, flat base at Z=0",
+        "support_assumption": "Top-open nest and planar connectors; no internal supports intended",
+        "title": "Interlocking, finger-access cassette dock",
+        "units": "mm"
+      },
+      "name": "dock",
+      "step": "dock.step",
+      "step_sha256": "25eae9d831fcd6359066677606d77e0748a4914c1d17548ae27f6dc07a134148",
+      "stl": "dock.stl",
+      "stl_sha256": "75a657bce8a17ab8092466fad9114a4ffbee43551d965263937eef11c46673f6"
+    }
+  ],
+  "schema": 1,
+  "sources_sha256": {
+    "projects/workshop-tool-docks/keyed-bit-cassette/params.json": "8afe14e49d18bfef5b90640ed5f7cbba1bff2b6adee0c9dd7012e67680be6b56",
+    "projects/workshop-tool-docks/model.py": "dcf9c68bd811c45a075dd8c0ac705527668fc511ee2fdc87ddb620552e95a362",
+    "projects/workshop-tool-docks/validate.py": "a41cf6ff417bc5d922276dbcacbde701ecd4ae54a9aa433411be630173762843",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication.py": "e21da2cb4910d9cc871f318f26ca0e7b369854714c2005c74039c41c3a5c3828"
+  },
+  "status": "EXPORTED_PENDING_INDEPENDENT_VALIDATION",
+  "units": "mm",
+  "variant": "keyed-bit-cassette",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

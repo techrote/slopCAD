@@ -1,0 +1,213 @@
+{
+  "coordinates": "right handed; X width, +Y rear, +Z print-up; bed Z=0",
+  "disposition": "Experimental / Draft / HOLD; unprinted",
+  "export_settings": {
+    "absolute_linear_deflection_mm": 0.01,
+    "angular_deflection_rad": 0.08,
+    "binary_stl": true,
+    "relative_deflection": false
+  },
+  "family": "precision-instrument-nests",
+  "parameters": {
+    "allowed_protrusion": 2,
+    "assumed_load_points": [
+      {
+        "mass_g": 350,
+        "xyz_mm": [
+          -35,
+          5,
+          18
+        ]
+      }
+    ],
+    "beam_y": 13,
+    "clearance_witness": {
+      "beam_height": 3,
+      "beam_x": [
+        -105,
+        120
+      ],
+      "beam_y": [
+        5,
+        21
+      ],
+      "jaw_top_above_contact": 7,
+      "jaw_x": [
+        -120,
+        -40
+      ],
+      "jaw_y": [
+        -33,
+        31
+      ],
+      "slider_top_above_contact": 12,
+      "slider_x": [
+        -84,
+        -28
+      ],
+      "slider_y": [
+        -3,
+        31
+      ]
+    },
+    "end_clearance": 4,
+    "fit_clearance": 0.25,
+    "floor": 3.6,
+    "grasp_x": 34,
+    "height": 24,
+    "instrument_length": 245,
+    "instrument_thickness": 12,
+    "instrument_width": 74,
+    "seat_depth": 1.6,
+    "seat_positions_x": [
+      -20,
+      10,
+      40,
+      70,
+      100
+    ],
+    "selected_seats_x": [
+      10,
+      100
+    ],
+    "side_clearance": 3,
+    "support_foot_x": 8,
+    "support_foot_y": 18,
+    "support_length": 13,
+    "support_rise": 8,
+    "support_width": 28,
+    "top_bevel": 0.8,
+    "underside_clearance": 2,
+    "underside_drop": 4.8,
+    "wall": 4.4
+  },
+  "parts": [
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -130.9,
+            -44.400000000000006,
+            0.0
+          ],
+          [
+            130.9,
+            44.400000000000006,
+            24.000000000000053
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 214,
+        "extents_mm": [
+          261.8,
+          88.80000000000001,
+          24.000000000000053
+        ],
+        "faces": 81,
+        "solids": 1,
+        "volume_mm3": 136042.40474669804
+      },
+      "features": [],
+      "metadata": {
+        "design_envelope_mm": [
+          261.8,
+          88.8,
+          24
+        ],
+        "insertion": "Lower vertically; lift by the solid beam/body through the opposed hand openings, never by jaws",
+        "instrument_envelope_is_assumed": true,
+        "minimum_assumed_underbody_gap_mm": 3.2,
+        "physical_fit": "UNTESTED; measure actual instrument and print the fit coupon",
+        "print_orientation": "Supplied orientation, flat base at Z=0, +Z up",
+        "role": "Horizontal caliper tray with protective end walls and selectable unloaded beam rests",
+        "seat_positions_x_mm": [
+          -20,
+          10,
+          40,
+          70,
+          100
+        ],
+        "support_contact_z_mm": 11.6,
+        "support_policy": "No internal support intended; actual slicer inspection remains required",
+        "units": "mm"
+      },
+      "name": "caliper-tray",
+      "step": "caliper-tray.step",
+      "step_sha256": "bd94a4597dee28740ebe88bae64904fa9cb9b24a18d69ec958711f552cbbd9b0",
+      "stl": "caliper-tray.stl",
+      "stl_sha256": "073d32c1ec9202ec3fc629d66d911678cfcb73887e92139bb45ca8fbbdb37a4f"
+    },
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -6.5000001,
+            -14.0000001,
+            0.0
+          ],
+          [
+            6.5000001,
+            14.0000001,
+            9.6
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 56,
+        "extents_mm": [
+          13.0000002,
+          28.0000002,
+          9.6
+        ],
+        "faces": 26,
+        "solids": 1,
+        "volume_mm3": 2511.5119999999993
+      },
+      "features": [],
+      "metadata": {
+        "assembly_centres_xy_mm": [
+          [
+            10,
+            13
+          ],
+          [
+            100,
+            13
+          ]
+        ],
+        "assembly_z_mm": 2.0,
+        "physical_fit": "UNTESTED; measure actual instrument and print the fit coupon",
+        "print_orientation": "Supplied orientation, flat base at Z=0, +Z up",
+        "quantity": 2,
+        "role": "Freely lifting beam rest; print two clear of slider and jaws",
+        "support_policy": "No internal support intended; actual slicer inspection remains required",
+        "units": "mm"
+      },
+      "name": "beam-saddle",
+      "step": "beam-saddle.step",
+      "step_sha256": "c85bf91b8e2ea9fc788715648506619af2c323d2f91989eb13aae93915f55a15",
+      "stl": "beam-saddle.stl",
+      "stl_sha256": "c73cb69cc64792863a9da86615384f8f6ff99957adf2dc9357d330215786d7b1"
+    }
+  ],
+  "schema": 1,
+  "sources_sha256": {
+    "projects/precision-instrument-nests/caliper-sled-150/params.json": "7df94d83447651f440f9f42fea17112ceebd18ce584a3412d870e94515cd11ce",
+    "projects/precision-instrument-nests/model.py": "e353d40072f6bd0274019b27716f3998acb1c8256da8278cf5a59bbbe747a79e",
+    "projects/precision-instrument-nests/verification.py": "ce02e7c824aecb71d84715ec73183d480d92703e101bbe234ca3572e450990ad",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication.py": "e21da2cb4910d9cc871f318f26ca0e7b369854714c2005c74039c41c3a5c3828"
+  },
+  "status": "EXPORTED_PENDING_INDEPENDENT_VALIDATION",
+  "units": "mm",
+  "variant": "caliper-sled-150",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

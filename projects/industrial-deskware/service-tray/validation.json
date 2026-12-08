@@ -1,0 +1,108 @@
+{
+  "exports_sha256": "73723ee5e89a8b2dd017331ee75462eef404395bdd3b0c2ca44c1d5282a3fd8d",
+  "family": "industrial-deskware",
+  "parts": [
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 22528.0,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -92.0,
+            -62.0,
+            0.0
+          ],
+          [
+            92.0,
+            62.0,
+            26.0
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 1.0000001537946446e-07,
+          "volume_relative_error": 3.169064208408116e-06
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          1.3981399376682306e-09,
+          -1.2180905062604355,
+          9.618639141622252
+        ],
+        "empty_uniform_solid_stability_margin_mm": 60.78190949373956,
+        "euler_characteristic": 2,
+        "extents_mm": [
+          184.0,
+          124.0,
+          26.0
+        ],
+        "mesh_sha256": "c059b3018ba1216ae3716003100d2494b6b4e892857a38c8b6d011973f0b6550",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 0.0,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 76158.10033814919,
+        "triangles": 6978,
+        "vertices_after_welding": 3491,
+        "volume_mm3": 255286.73714086736,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "service-tray",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -92.0000001,
+            -62.0000001,
+            -1e-07
+          ],
+          [
+            92.0000001,
+            62.0000001,
+            26.00000010000143
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 259,
+        "extents_mm": [
+          184.0000002,
+          124.0000002,
+          26.00000020000143
+        ],
+        "faces": 108,
+        "solids": 1,
+        "volume_mm3": 255285.92812336536
+      }
+    }
+  ],
+  "schema": 1,
+  "scope": "Solid/mesh/export checks; family measurements, slicing and physical fit are separate",
+  "sources_sha256": {
+    "projects/industrial-deskware/model.py": "7e19d20b6bbf3a4e9e674b3793961b1aa04b015e9ff581ef68f2f21270e5a55e",
+    "projects/industrial-deskware/service-tray/params.json": "3d9434080506cace6c9f7027993f4ded89be455f310be736621ceae3b21cd1fb",
+    "projects/industrial-deskware/validate.py": "1aa73ce9301bed5a734ef9e20abd81e17dedef63e049920f485553f99372700a",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication.py": "e21da2cb4910d9cc871f318f26ca0e7b369854714c2005c74039c41c3a5c3828"
+  },
+  "status": "PASS",
+  "variant": "service-tray",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

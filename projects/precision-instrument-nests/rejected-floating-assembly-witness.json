@@ -1,0 +1,68 @@
+{
+  "disposition": "SUPERSEDED_REJECTED_ASSEMBLY_POSES",
+  "source_commit_before_fix": "b4ef866672ff9fcd4fee9e2fba8363d263e75d8c",
+  "method": "Fresh import of actual workspace STEP exports; exact shape-to-shape distances and Boolean common volumes",
+  "step_sha256": {
+    "projects/precision-instrument-nests/caliper-sled-150/caliper-tray.step": "72b46d4994a6203c04843bc596426d8b11a985fe7317b0d0e4a41dd5ff7e510d",
+    "projects/precision-instrument-nests/caliper-sled-150/beam-saddle.step": "89e327e3b037f9708f07da54eff5c4c48bbfb346a7baefb4f9d35e9021f8fb34",
+    "projects/precision-instrument-nests/ruler-bridge-300/left-tray.step": "0951f9368aa406cf806f7f08cf77c1135f3d5ab8bbf954c2ea861995d9effe22",
+    "projects/precision-instrument-nests/ruler-bridge-300/right-tray.step": "59cf448d2f5a68e18ace0f8a4b34e6ba51ff41f1782ace8c0468ec5b3323ff46",
+    "projects/precision-instrument-nests/ruler-bridge-300/seam-key.step": "327de24e449103eb05886130c0de298cd774067c085093821ad300242acebd02"
+  },
+  "saddle": {
+    "declared_translation_mm": [
+      10,
+      13,
+      2.2
+    ],
+    "checks": [
+      {
+        "z_mm": 2.2,
+        "minimum_gap_mm": 0.1767766952966369,
+        "overlap_mm3": 0
+      },
+      {
+        "z_mm": 2.1,
+        "minimum_gap_mm": 0.10000000000000009,
+        "overlap_mm3": 0
+      },
+      {
+        "z_mm": 2,
+        "minimum_gap_mm": 0,
+        "overlap_mm3": 0
+      },
+      {
+        "z_mm": 1.99,
+        "minimum_gap_mm": 0,
+        "overlap_mm3": 1.4272000000000011
+      }
+    ]
+  },
+  "seam_key": {
+    "declared_translation_mm": [
+      0,
+      0,
+      10.85
+    ],
+    "checks": [
+      {
+        "z_mm": 10.85,
+        "minimum_gap_mm": 0.15000000000000036,
+        "overlap_mm3": 0
+      },
+      {
+        "z_mm": 10.7,
+        "minimum_gap_mm": 0,
+        "overlap_mm3": 0
+      },
+      {
+        "z_mm": 10.69,
+        "minimum_gap_mm": 0,
+        "overlap_mm3": 5.290000000001935
+      }
+    ]
+  },
+  "cause": "After the support underside became a printable ramp, the former flat shoulder no longer stopped the part at the declared pose. Positive clearance below a free gravity-seated key was also not a physical seat.",
+  "correction": "Make feet exactly the locating depth and seat them on the socket floors; preserve intended crown contact heights and lateral clearance. Seat the key on its actual floor. Require positive planar bearing contact and a downward stop, and reject deliberately floating poses.",
+  "physical_status": "Unprinted; geometry contact does not establish actual fit or strength"
+}

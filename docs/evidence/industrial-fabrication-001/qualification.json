@@ -1,0 +1,1155 @@
+{
+  "status": "GEOMETRY_AND_GENERIC_SLICING_PASS",
+  "physical_status": "UNPRINTED; fit/strength/stability provisional",
+  "disposition": "Experimental / Draft / HOLD",
+  "source_commit": "b73c6efb11bf8af89086d7154062f44cf37e3a07",
+  "product_count": 12,
+  "variant_count": 18,
+  "printable_part_count": 34,
+  "parts": [
+    {
+      "family": "workshop-tool-docks",
+      "variant": "corner-service-dock",
+      "part": "corner-dock",
+      "quantity": 1,
+      "dimensions_mm": [
+        97.87867965644035,
+        97.87867965644037,
+        15.200000199999998
+      ],
+      "solid_volume_mm3": 60597.30788966835,
+      "stl_sha256": "0cd8e99470a46a355044ac7589d87249128fb71b21c51e0f625f0729b675bd84",
+      "step_sha256": "2ea9116ede82bba2a761d7972e3e10d2b6f08645145895287c3b0a5247337cd0",
+      "slice_profile_filament_g": "60.12",
+      "slice_profile_estimated_time": "3h 50m 59s"
+    },
+    {
+      "family": "workshop-tool-docks",
+      "variant": "drill-index",
+      "part": "drill-index",
+      "quantity": 1,
+      "dimensions_mm": [
+        88.0,
+        74.0,
+        34.0
+      ],
+      "solid_volume_mm3": 122923.72571991108,
+      "stl_sha256": "467abe23f5f82a64c74337cabef9995db7b636c7f3d0d3b90359fa433b7199b1",
+      "step_sha256": "2950ebf19e45ea97f2d59b97325c76d6ea1408e2c83fa755670bae0c9b279ff2",
+      "slice_profile_filament_g": "91.30",
+      "slice_profile_estimated_time": "5h 18m 26s"
+    },
+    {
+      "family": "workshop-tool-docks",
+      "variant": "fit-coupons",
+      "part": "hex-fit-ladder",
+      "quantity": 1,
+      "dimensions_mm": [
+        64.0000002,
+        38.0000002,
+        15.200000199999998
+      ],
+      "solid_volume_mm3": 30661.33506788067,
+      "stl_sha256": "9cdd6f2c87d7d29298b11cd2cf824727d627b881955221255dbc08ebf3018b86",
+      "step_sha256": "059d9770332aaac1e1f853085aa29d6ec16dd788fa438ee6b867c97da856ad71",
+      "slice_profile_filament_g": "31.07",
+      "slice_profile_estimated_time": "2h 15m 15s"
+    },
+    {
+      "family": "workshop-tool-docks",
+      "variant": "fit-coupons",
+      "part": "dense-ligament-coupon",
+      "quantity": 1,
+      "dimensions_mm": [
+        41.35,
+        35.015847409641744,
+        15.200000199999998
+      ],
+      "solid_volume_mm3": 16628.968684955333,
+      "stl_sha256": "c2651e703ba784ab9bb4accb0f23a51be11ff0f433282e1585439385d89243c5",
+      "step_sha256": "b1b6571b90db780f5ea35c100aa8267a532bf2e26758d8dd816e6b161c04b510",
+      "slice_profile_filament_g": "20.71",
+      "slice_profile_estimated_time": "1h 27m 44s"
+    },
+    {
+      "family": "workshop-tool-docks",
+      "variant": "fit-coupons",
+      "part": "dense-ligament-coupon-face-down",
+      "quantity": 1,
+      "dimensions_mm": [
+        41.35,
+        35.01584740964175,
+        15.200000200000003
+      ],
+      "solid_volume_mm3": 16628.96868495533,
+      "stl_sha256": "08fef612113f482a5d32ed692ea50df9e4d8152d5325c6c17c30b05fcec34f42",
+      "step_sha256": "3cc05094d73511b8b58516a050c43afbfa9528b18109b14a05731d4630ee6541",
+      "slice_profile_filament_g": "20.75",
+      "slice_profile_estimated_time": "1h 27m 51s"
+    },
+    {
+      "family": "workshop-tool-docks",
+      "variant": "fit-coupons",
+      "part": "key-fit-male",
+      "quantity": 1,
+      "dimensions_mm": [
+        20.0,
+        16.0,
+        9.0
+      ],
+      "solid_volume_mm3": 1032.0,
+      "stl_sha256": "5c816d31c619a92d8df49440098976aed09a81a253b45bc2692b2430fe5b6033",
+      "step_sha256": "9ea60eb85c006b2b664472fdf21ea9581a7b4680da865ebe84d927789cb8dfee",
+      "slice_profile_filament_g": "1.28",
+      "slice_profile_estimated_time": "4m 11s"
+    },
+    {
+      "family": "workshop-tool-docks",
+      "variant": "fit-coupons",
+      "part": "key-fit-receiver",
+      "quantity": 1,
+      "dimensions_mm": [
+        66.0,
+        20.0,
+        8.0
+      ],
+      "solid_volume_mm3": 10233.3,
+      "stl_sha256": "ea09b249b4c167fab4c3b65985e7cf92db744637d05307790b52ff55fc86403f",
+      "step_sha256": "b0edf2cf508443f9075ec6e0302f2c8040f387af2e699404fbf6bcc50c0d8042",
+      "slice_profile_filament_g": "9.40",
+      "slice_profile_estimated_time": "30m 42s"
+    },
+    {
+      "family": "workshop-tool-docks",
+      "variant": "fit-coupons",
+      "part": "drill-fit-ladder",
+      "quantity": 1,
+      "dimensions_mm": [
+        72.0,
+        48.0,
+        10.000000000000002
+      ],
+      "solid_volume_mm3": 31521.75387102279,
+      "stl_sha256": "2fcb4a7190951b7e94f642c4a220e7599f61bbdec6bd7aedfbb54f40136cc5f7",
+      "step_sha256": "d1edec191db928993a608e316b3f15d24068064dcee611368300e42bd2a8f8be",
+      "slice_profile_filament_g": "27.61",
+      "slice_profile_estimated_time": "1h 34m 32s"
+    },
+    {
+      "family": "workshop-tool-docks",
+      "variant": "keyed-bit-cassette",
+      "part": "cassette",
+      "quantity": 1,
+      "dimensions_mm": [
+        71.05000000000001,
+        43.58949890710769,
+        15.200000199999998
+      ],
+      "solid_volume_mm3": 32682.270629179453,
+      "stl_sha256": "bfaacd08dbb79ed9780203a63692c3d9af6442878d56411172891be09459755c",
+      "step_sha256": "b68884372defc82cbfb982c40407d9d2553a8fe31503b0634edfd828032938d3",
+      "slice_profile_filament_g": "40.67",
+      "slice_profile_estimated_time": "3h 11m 43s"
+    },
+    {
+      "family": "workshop-tool-docks",
+      "variant": "keyed-bit-cassette",
+      "part": "dock",
+      "quantity": 1,
+      "dimensions_mm": [
+        90.75000000000001,
+        50.2894989071077,
+        8.600000000000001
+      ],
+      "solid_volume_mm3": 17457.237435507875,
+      "stl_sha256": "75a657bce8a17ab8092466fad9114a4ffbee43551d965263937eef11c46673f6",
+      "step_sha256": "25eae9d831fcd6359066677606d77e0748a4914c1d17548ae27f6dc07a134148",
+      "slice_profile_filament_g": "18.57",
+      "slice_profile_estimated_time": "50m 6s"
+    },
+    {
+      "family": "workshop-tool-docks",
+      "variant": "splayed-access-rail",
+      "part": "access-rail",
+      "quantity": 1,
+      "dimensions_mm": [
+        71.8000002,
+        92.40661083847081,
+        30.000000200000002
+      ],
+      "solid_volume_mm3": 117459.94204358688,
+      "stl_sha256": "ad32a569d3e01c3c27d02c97c0b4df4c32e4125490800ae171e7d3d5c656346c",
+      "step_sha256": "d718a584f9bfe6803e21d405a9d7941a188c3f37cbb6605650a589ecd1bfaa2e",
+      "slice_profile_filament_g": "89.68",
+      "slice_profile_estimated_time": "5h 58m 8s"
+    },
+    {
+      "family": "precision-instrument-nests",
+      "variant": "brass-ruler-caddy",
+      "part": "caddy-body",
+      "quantity": 1,
+      "dimensions_mm": [
+        220.0,
+        116.0,
+        18.00000000000003
+      ],
+      "solid_volume_mm3": 222401.21966811793,
+      "stl_sha256": "df00aa13c56b4b101cc2d7bcec12e4d448aa0f45700ec2fabe4b3e441d4f7f85",
+      "step_sha256": "37ec37ea65e5fef62e3b3b6b56c532a0491f40c8799cae6fe6b0087edaa166ff",
+      "slice_profile_filament_g": "193.38",
+      "slice_profile_estimated_time": "7h 53m 33s"
+    },
+    {
+      "family": "precision-instrument-nests",
+      "variant": "brass-ruler-caddy",
+      "part": "brass-saddle",
+      "quantity": 2,
+      "dimensions_mm": [
+        13.0000002,
+        28.0000002,
+        6.8
+      ],
+      "solid_volume_mm3": 1510.4559999999997,
+      "stl_sha256": "ec577cfde4dacfb49095a63169f32d00c9d43662c1eec11b336a065bebabc42e",
+      "step_sha256": "c99f2757c0a9f9b8235fe99fdcf0a0ab235b7a61ee5798fbb2739b6933b52428",
+      "slice_profile_filament_g": "1.71",
+      "slice_profile_estimated_time": "5m 28s"
+    },
+    {
+      "family": "precision-instrument-nests",
+      "variant": "brass-ruler-caddy",
+      "part": "parts-cup",
+      "quantity": 1,
+      "dimensions_mm": [
+        38.0,
+        47.0,
+        17.9
+      ],
+      "solid_volume_mm3": 11521.314000000002,
+      "stl_sha256": "bb8897ca6e0a4a7b2cac3bd709995f09af2c6c7d9949c13f73c281c1dd0ef993",
+      "step_sha256": "4b9d70f5d92a14fb4de8fab8bfcded597e2cdd337482e7920c4f88a1219caeeb",
+      "slice_profile_filament_g": "14.09",
+      "slice_profile_estimated_time": "35m 56s"
+    },
+    {
+      "family": "precision-instrument-nests",
+      "variant": "caliper-sled-150",
+      "part": "caliper-tray",
+      "quantity": 1,
+      "dimensions_mm": [
+        261.8,
+        88.80000000000001,
+        24.000000000000053
+      ],
+      "solid_volume_mm3": 136042.40474669804,
+      "stl_sha256": "073d32c1ec9202ec3fc629d66d911678cfcb73887e92139bb45ca8fbbdb37a4f",
+      "step_sha256": "bd94a4597dee28740ebe88bae64904fa9cb9b24a18d69ec958711f552cbbd9b0",
+      "slice_profile_filament_g": "149.17",
+      "slice_profile_estimated_time": "6h 22m 6s"
+    },
+    {
+      "family": "precision-instrument-nests",
+      "variant": "caliper-sled-150",
+      "part": "beam-saddle",
+      "quantity": 2,
+      "dimensions_mm": [
+        13.0000002,
+        28.0000002,
+        9.6
+      ],
+      "solid_volume_mm3": 2511.5119999999993,
+      "stl_sha256": "c73cb69cc64792863a9da86615384f8f6ff99957adf2dc9357d330215786d7b1",
+      "step_sha256": "c85bf91b8e2ea9fc788715648506619af2c323d2f91989eb13aae93915f55a15",
+      "slice_profile_filament_g": "2.60",
+      "slice_profile_estimated_time": "7m 52s"
+    },
+    {
+      "family": "precision-instrument-nests",
+      "variant": "fit-coupon",
+      "part": "seat-coupon",
+      "quantity": 1,
+      "dimensions_mm": [
+        114.0,
+        42.0,
+        12.000000000000007
+      ],
+      "solid_volume_mm3": 32018.538572784633,
+      "stl_sha256": "91381c61ebd9a33c3fb08ffa8fac41c4a0eeebd5fff16540636e171deabb0cd6",
+      "step_sha256": "3716094eaefc59ae5dbce982d015af4bdf81518cbc0e2b6f4bf3501f6c4ddce0",
+      "slice_profile_filament_g": "36.06",
+      "slice_profile_estimated_time": "1h 36m 36s"
+    },
+    {
+      "family": "precision-instrument-nests",
+      "variant": "fit-coupon",
+      "part": "test-saddle",
+      "quantity": 1,
+      "dimensions_mm": [
+        13.0000002,
+        28.0000002,
+        6.8
+      ],
+      "solid_volume_mm3": 1510.4559999999997,
+      "stl_sha256": "ec577cfde4dacfb49095a63169f32d00c9d43662c1eec11b336a065bebabc42e",
+      "step_sha256": "2036547aabc88c93f481ceac04a63dc09b1dfe92bebab573b5653a6d61a900ad",
+      "slice_profile_filament_g": "1.71",
+      "slice_profile_estimated_time": "5m 28s"
+    },
+    {
+      "family": "precision-instrument-nests",
+      "variant": "marking-flightdeck",
+      "part": "marking-deck",
+      "quantity": 1,
+      "dimensions_mm": [
+        236.0,
+        132.0,
+        24.000000000000014
+      ],
+      "solid_volume_mm3": 210203.64173487804,
+      "stl_sha256": "280c00a2ee60c69e05946429dde031458635a31efd17be1bd202af4c96af531a",
+      "step_sha256": "d2326289143f2117354bc6b33ee6275aca52f243330342058a8b79a32e5a341e",
+      "slice_profile_filament_g": "209.44",
+      "slice_profile_estimated_time": "9h 2m 36s"
+    },
+    {
+      "family": "precision-instrument-nests",
+      "variant": "ruler-bridge-300",
+      "part": "left-tray",
+      "quantity": 1,
+      "dimensions_mm": [
+        163.5,
+        96.00000000000001,
+        15.000000000000043
+      ],
+      "solid_volume_mm3": 120314.77279486686,
+      "stl_sha256": "ab6da4defe83e34465e5402144d953facf3ba5dc23386ae8fb384cf7afff680f",
+      "step_sha256": "19c35f251768172a518171b7279dd5d1218d5a1c952c4cb7be63619f3f6a88b1",
+      "slice_profile_filament_g": "101.81",
+      "slice_profile_estimated_time": "4h 10m 6s"
+    },
+    {
+      "family": "precision-instrument-nests",
+      "variant": "ruler-bridge-300",
+      "part": "right-tray",
+      "quantity": 1,
+      "dimensions_mm": [
+        163.5,
+        96.0,
+        15.00000000000005
+      ],
+      "solid_volume_mm3": 122346.71773071581,
+      "stl_sha256": "e17520b642fd7696e33ab430fabe6c8d91a6855e744dc025217ad1e4458cf88c",
+      "step_sha256": "6b09721eca9be294144691c9140edc8c5214faa0d35e9013dd99cf712cfa3d9f",
+      "slice_profile_filament_g": "104.54",
+      "slice_profile_estimated_time": "4h 16m 27s"
+    },
+    {
+      "family": "precision-instrument-nests",
+      "variant": "ruler-bridge-300",
+      "part": "seam-key",
+      "quantity": 1,
+      "dimensions_mm": [
+        46.0,
+        14.0,
+        4.0
+      ],
+      "solid_volume_mm3": 2116.0,
+      "stl_sha256": "763a6d5d708f3b51439a083023b4ece1e291675a101f04beb3c3c840a324ccf5",
+      "step_sha256": "748a418560c8ec16d5f65c646d2d4e0806027eff24f634ec13c2f7a00e6671b0",
+      "slice_profile_filament_g": "2.38",
+      "slice_profile_estimated_time": "6m 32s"
+    },
+    {
+      "family": "precision-instrument-nests",
+      "variant": "ruler-bridge-300",
+      "part": "ruler-saddle",
+      "quantity": 2,
+      "dimensions_mm": [
+        13.0000002,
+        28.0000002,
+        6.8
+      ],
+      "solid_volume_mm3": 1510.4559999999997,
+      "stl_sha256": "ec577cfde4dacfb49095a63169f32d00c9d43662c1eec11b336a065bebabc42e",
+      "step_sha256": "1846aaa4b6ed5eb16e6ed435350ae711b8172c83ada108be5b345fe762a4244d",
+      "slice_profile_filament_g": "1.71",
+      "slice_profile_estimated_time": "5m 28s"
+    },
+    {
+      "family": "industrial-deskware",
+      "variant": "bore-coupon",
+      "part": "inclined-bore-coupon",
+      "quantity": 1,
+      "dimensions_mm": [
+        42.0,
+        66.0,
+        34.000000000000014
+      ],
+      "solid_volume_mm3": 84968.61965868785,
+      "stl_sha256": "f44d6447daaf046cf93e139e68a463814c2415b3704e646e1a0326558b7c8df9",
+      "step_sha256": "ad5792fdad1abeaee765a0164ef02c9371dcaf4fb063deb7b2229ade4e3d589f",
+      "slice_profile_filament_g": "54.56",
+      "slice_profile_estimated_time": "2h 32m 10s"
+    },
+    {
+      "family": "industrial-deskware",
+      "variant": "cartridge-station",
+      "part": "cartridge-receiver",
+      "quantity": 1,
+      "dimensions_mm": [
+        184.0000002,
+        112.0000002,
+        12.000000199999999
+      ],
+      "solid_volume_mm3": 126010.92885341882,
+      "stl_sha256": "968d5bb2b0afc5097a40448dd00cd31c6e481a3b544840cd87feee15f6a73c73",
+      "step_sha256": "892dbb309c2e48369160ae8ab29ff2189f24dda84be1c97f7510cc87a70de00c",
+      "slice_profile_filament_g": "110.77",
+      "slice_profile_estimated_time": "4h 25m 2s"
+    },
+    {
+      "family": "industrial-deskware",
+      "variant": "cartridge-station",
+      "part": "cartridge-tri-bay",
+      "quantity": 1,
+      "dimensions_mm": [
+        84.0000002,
+        98.40000020000001,
+        31.000000200000006
+      ],
+      "solid_volume_mm3": 73369.52819193286,
+      "stl_sha256": "828f7d4f45a722a081441a8f1c164ef4f0b8f2ae7d10c1daf52b298e33c6ccf3",
+      "step_sha256": "25dbef4b70ce341f58947f56efe116e1bcf6d8568dc83322de5916bfa1e9048b",
+      "slice_profile_filament_g": "83.49",
+      "slice_profile_estimated_time": "3h 43m 5s"
+    },
+    {
+      "family": "industrial-deskware",
+      "variant": "cartridge-station",
+      "part": "cartridge-long-parts",
+      "quantity": 1,
+      "dimensions_mm": [
+        84.0000002,
+        98.40000020000001,
+        31.000000200000006
+      ],
+      "solid_volume_mm3": 70124.77619192463,
+      "stl_sha256": "cc3169ec4225151dba2c541a4c5fa6b1a114ccb1a06249e16c3e2faebab0794a",
+      "step_sha256": "95109525d8452aa3580ffa0dce62b2552b96109c04f18e02cb2d559aef5720b4",
+      "slice_profile_filament_g": "79.56",
+      "slice_profile_estimated_time": "3h 30m 6s"
+    },
+    {
+      "family": "industrial-deskware",
+      "variant": "fit-coupons",
+      "part": "keyed-fit-sockets",
+      "quantity": 1,
+      "dimensions_mm": [
+        108.0,
+        38.0,
+        12.0
+      ],
+      "solid_volume_mm3": 34612.51267917253,
+      "stl_sha256": "1074c15d413f17eaa04eaf429397651d75a6dba7720b7ecd5082a04b3ee79cdf",
+      "step_sha256": "a3ec9b35f1c8bd32ededf5f1544fcf72aca0819b4107cdcf41a7803d29d1cf78",
+      "slice_profile_filament_g": "32.97",
+      "slice_profile_estimated_time": "1h 24m 17s"
+    },
+    {
+      "family": "industrial-deskware",
+      "variant": "fit-coupons",
+      "part": "keyed-fit-plug",
+      "quantity": 1,
+      "dimensions_mm": [
+        24.0000002,
+        24.0000002,
+        18.0000001
+      ],
+      "solid_volume_mm3": 5693.509440840899,
+      "stl_sha256": "68a4605fd7749bba88715e8abb7ddae6adc90c00f04f9598c8c376691f6d5659",
+      "step_sha256": "cf1719c944a381b49ffb097cc024c43dcbf4727dc2ddf6033e43e25cfed5fe0b",
+      "slice_profile_filament_g": "5.22",
+      "slice_profile_estimated_time": "17m 14s"
+    },
+    {
+      "family": "industrial-deskware",
+      "variant": "outrigger-tool-dock",
+      "part": "outrigger-tool-dock",
+      "quantity": 1,
+      "dimensions_mm": [
+        158.0000002,
+        182.44268526392173,
+        62.0000002
+      ],
+      "solid_volume_mm3": 226609.47275726736,
+      "stl_sha256": "24b94744ef8b27c361d40848c05bee0edec977962acc973fc387040f763f487e",
+      "step_sha256": "11be3ca26510f21a1262394e8cca6a70d7ea64ea7f17bba063d3d68630a753cf",
+      "slice_profile_filament_g": "229.27",
+      "slice_profile_estimated_time": "11h 56m 46s"
+    },
+    {
+      "family": "industrial-deskware",
+      "variant": "reactor-cup",
+      "part": "reactor-cup",
+      "quantity": 1,
+      "dimensions_mm": [
+        86.0000002,
+        99.30424650061563,
+        96.00000019999999
+      ],
+      "solid_volume_mm3": 129499.14334436593,
+      "stl_sha256": "9f455ea31da76e3bb85635bf82b4af67b37c3266f7422f2fe7544d96a03040ea",
+      "step_sha256": "99c2902f4e66f0c5cc70c5aa05588aed160a659e32fbb60158c74e5558203c1e",
+      "slice_profile_filament_g": "147.63",
+      "slice_profile_estimated_time": "7h 30m 12s"
+    },
+    {
+      "family": "industrial-deskware",
+      "variant": "reactor-cup-clean",
+      "part": "reactor-cup-clean",
+      "quantity": 1,
+      "dimensions_mm": [
+        86.0000002,
+        99.30424650061563,
+        96.00000019999999
+      ],
+      "solid_volume_mm3": 107392.3461453495,
+      "stl_sha256": "f96cec8a7ec829d2860f812ff7773275f037dd8612d3eb9f9173af54bbac5a10",
+      "step_sha256": "4f12ddaad4ef9515621ae35623520972cdcb4fac4c17e02809b1694b0d2257dc",
+      "slice_profile_filament_g": "119.73",
+      "slice_profile_estimated_time": "5h 14m 35s"
+    },
+    {
+      "family": "industrial-deskware",
+      "variant": "section-coupon",
+      "part": "dock-critical-section",
+      "quantity": 1,
+      "dimensions_mm": [
+        60.0000002,
+        30.000000200000002,
+        62.0000002
+      ],
+      "solid_volume_mm3": 27842.503958173103,
+      "stl_sha256": "48d486635969397aed4d7035ab7e7733768eff11b1d5b36315103b52f4ac0673",
+      "step_sha256": "a8e3a9118186580a96b27739333268e993860f5f21c9dbb4cc4fa0909d655da8",
+      "slice_profile_filament_g": "30.99",
+      "slice_profile_estimated_time": "1h 51m 34s"
+    },
+    {
+      "family": "industrial-deskware",
+      "variant": "service-tray",
+      "part": "service-tray",
+      "quantity": 1,
+      "dimensions_mm": [
+        184.0000002,
+        124.0000002,
+        26.000000200000017
+      ],
+      "solid_volume_mm3": 255285.92812336964,
+      "stl_sha256": "c059b3018ba1216ae3716003100d2494b6b4e892857a38c8b6d011973f0b6550",
+      "step_sha256": "52def2addf304154cb2791c6369156fb00ba60c55bc3bb0f57d4aa475da2b000",
+      "slice_profile_filament_g": "209.10",
+      "slice_profile_estimated_time": "8h 40m 6s"
+    }
+  ],
+  "variants": [
+    {
+      "family": "workshop-tool-docks",
+      "variant": "corner-service-dock",
+      "exports_sha256": "a53c7af378bb88e7944dd660f26da84497f74d074ce3e029c2ee4d96b5a11c1c",
+      "common_validation_sha256": "240dd56d1bb633669227b9304f40d319fc8643d9f16068f6f5091df1cdb492d9",
+      "family_validation_sha256": "f92282d4eb8de96b8cd068420e49078b519ba29e00354cffc0240f868cbdba27",
+      "section_views_sha256": {}
+    },
+    {
+      "family": "workshop-tool-docks",
+      "variant": "drill-index",
+      "exports_sha256": "0cfe14c08071967cfda0d02e6e69d70d25123d491d4315f5641c95e8c04535cc",
+      "common_validation_sha256": "082010e78b96f7162012376b031ee82bf0799c89aff4e79b655a8f15138bdfc3",
+      "family_validation_sha256": "ede614d310e70e272e18c0d897d8157df26bfb4c34e83766e161ea8829fbd32d",
+      "section_views_sha256": {}
+    },
+    {
+      "family": "workshop-tool-docks",
+      "variant": "fit-coupons",
+      "exports_sha256": "46e3718a9a33eb32000b76b1443bb00e84c0cb15c0d720a7ea89828584f03dac",
+      "common_validation_sha256": "4e2c9aa7df444dea2ef27aa3765aa7d72dfbbd5cb0cda08006207d4b3b494be2",
+      "family_validation_sha256": "b97586fd17923c98850c84c27c2f62e35ef7515740ae76c036632b95bd03cac0",
+      "section_views_sha256": {}
+    },
+    {
+      "family": "workshop-tool-docks",
+      "variant": "keyed-bit-cassette",
+      "exports_sha256": "0fa110b68b12fd96ed90a7edb62da4ed93fe1e0542f3e2366226b29754f40c5a",
+      "common_validation_sha256": "b5b2f5ae1eaa6d688a7bc60b5637afd3fb5311747686505ed81c6bd1df192a4d",
+      "family_validation_sha256": "b776ba4c40321cd8464848c00fdc9c260b8adf59f01bf7bded5cf86af941d155",
+      "section_views_sha256": {}
+    },
+    {
+      "family": "workshop-tool-docks",
+      "variant": "splayed-access-rail",
+      "exports_sha256": "76392b02ac2780d2c04335a981b701948371df21b793605408419d957f4d66d7",
+      "common_validation_sha256": "92d69b3fe5ee945eeff291c8f2279bf5410eb1d507a7cf8770448d25fbd5105a",
+      "family_validation_sha256": "3cba5564284f14daddddcbc7f368b6114cf90cb2f60e2d0b5c4d0866e8ac1171",
+      "section_views_sha256": {}
+    },
+    {
+      "family": "precision-instrument-nests",
+      "variant": "brass-ruler-caddy",
+      "exports_sha256": "271d9d82e3ad84c51e8d869f71448fcdc914e982daec722db451c22e6631658e",
+      "common_validation_sha256": "6c5d2ecfe5266441d9e2774f83cbf89109930b60deb8f11a3a6ff9ac6c30d0c8",
+      "family_validation_sha256": "df23a8d2efd5bee866144f622bfbc0455bb3ac85d4fbdbb75555886ca703d364",
+      "section_views_sha256": {
+        "cross-sections.svg": "f02cdd609fe242d6bac8224f1a3cc7ba6bd5b236fdf6c56c72b5284b3a2cf469"
+      }
+    },
+    {
+      "family": "precision-instrument-nests",
+      "variant": "caliper-sled-150",
+      "exports_sha256": "08265a2bc4dc6510adfc95fdfb0fb5e4bd3bd41b44e6f4c893e63cec5eb4caa1",
+      "common_validation_sha256": "da6d1565c539f698cc15f6affcd12852495f01a54f61013ff8859789a8c81d82",
+      "family_validation_sha256": "3500636bab5cb857eed33dfbe5c629bf2f8676f547c692eb8c19c61484b7c7fe",
+      "section_views_sha256": {
+        "cross-sections.svg": "c67cb4f1c6f6e372cce807e040f6aad6a833e43d8ad5e13482910dbcac11be86"
+      }
+    },
+    {
+      "family": "precision-instrument-nests",
+      "variant": "fit-coupon",
+      "exports_sha256": "dc3c282818b0b1b2ca6a62ef930b91c35f4e9f0003e0dd7c6a88f5a6bebdb7b4",
+      "common_validation_sha256": "ae2de82660a75f55ba12034c6102fcb2c3f0d6d7c7c277449e11afc1338bab64",
+      "family_validation_sha256": "fef5a5bd7c63eebf6aa774849ab60846d0fbe244899531ea9b0b9de66bb1be60",
+      "section_views_sha256": {
+        "cross-sections.svg": "8126106efd8fc90658c9c14e4c3aafe44f614e637c454434f8c289bed51d6d94"
+      }
+    },
+    {
+      "family": "precision-instrument-nests",
+      "variant": "marking-flightdeck",
+      "exports_sha256": "b2c25959e31cade40b3c021e375ace3cf004764431f492631ba2c075d927353a",
+      "common_validation_sha256": "609f808fab4f13e325c317a344786a5fd85f995dd4fc652fe7c81b6cafe43d4b",
+      "family_validation_sha256": "013e359e652664a86fc1b7624a9074bff3d452ca65f2c084f845328c50ffd807",
+      "section_views_sha256": {
+        "cross-sections.svg": "1683197d5af7ad9e4a2e41f6029acd8cc78eabbbc08dacaf7310a46b5706b2ab"
+      }
+    },
+    {
+      "family": "precision-instrument-nests",
+      "variant": "ruler-bridge-300",
+      "exports_sha256": "133c926648354da2e2c149975c2fbdf1dfe7f9d47e14ce7bc6214c9795a98210",
+      "common_validation_sha256": "e1f07f69afd5acfbe0d85079120e7156d47aabbd5ad7b348fcc8894b04607aa5",
+      "family_validation_sha256": "8b510340e1eff6076e6d8a889240795d629a38a39e2487bcbf9acd9599e1c388",
+      "section_views_sha256": {
+        "cross-sections.svg": "8ca1ebdfb791beed5de5b4b60c2bae40d69952ecf48c852d0bf946f8393b2315"
+      }
+    },
+    {
+      "family": "industrial-deskware",
+      "variant": "bore-coupon",
+      "exports_sha256": "e13b552a57bf094a9b671de912471d532f44d4a3e045dc8fcc7ce4e4806b1540",
+      "common_validation_sha256": "14c83dd99f3a9f8574315b6ac1f49edc1823773c7039c6495d0b977a489e71fc",
+      "family_validation_sha256": "93cbf46585165eb42b16856821c73acc05bb71b0640fcc7c1e7fb6be14fb36e2",
+      "section_views_sha256": {
+        "inclined-bore-coupon-sections.svg": "f64d4f7587d0ecaa500b432e0994c195af8bcbdafb152f7721506e3e0e00ed1e"
+      }
+    },
+    {
+      "family": "industrial-deskware",
+      "variant": "cartridge-station",
+      "exports_sha256": "b5aab53e0d96bd79b2aea0c77e6fc2c0df2150382886801e3037e9e8c7c42ea3",
+      "common_validation_sha256": "e693c6b9510532aaa6ae5d0b53520ac5f9bcd739b17e8ea7e6503b419bc18db9",
+      "family_validation_sha256": "f1a684c4c7a7df95b1eeafa16386a0c1db54d05dc85933c430f242cc5ec0a3f8",
+      "section_views_sha256": {
+        "cartridge-receiver-sections.svg": "66394a76c861b07e6f05bd601c3b79f07430fbfb695747a9804230856d8f6664",
+        "cartridge-tri-bay-sections.svg": "dcbf6afbc2afb24676e7d6d3338f730e19b93e2fbfd118a58295f4907da4d1d3",
+        "cartridge-long-parts-sections.svg": "91cccd3dc7f16b531b41b8db069655949ef948ea4e0284317d9d06e0b26a3485"
+      }
+    },
+    {
+      "family": "industrial-deskware",
+      "variant": "fit-coupons",
+      "exports_sha256": "14b698aa9ca21f1e5db3c7e9b1b9c10c972f2c8706917492d1e12cc47f44e3c4",
+      "common_validation_sha256": "3403f040047a5dde210251ca9bc674dc069c90e99b5aee933fc4e90e5f2c0fc6",
+      "family_validation_sha256": "66b4ff4f6b5fde400273630de02f45a0197bf0eb1e8fa51d43ef83549c415d1a",
+      "section_views_sha256": {
+        "keyed-fit-sockets-sections.svg": "d90520adc7deb46a02a8d62c89419b85574cb89aa6b3e711835bb9d729dd9c2f",
+        "keyed-fit-plug-sections.svg": "45f1eb87465e47f593982defc25610b777e6eb583929a5bf902004553a146c3a"
+      }
+    },
+    {
+      "family": "industrial-deskware",
+      "variant": "outrigger-tool-dock",
+      "exports_sha256": "2fc4434c020f6d7ee87e9691c0fd350bbdce7b942a1ed2f3a52991b7ea480f24",
+      "common_validation_sha256": "40762c325e317cd96c3d643714bfb17753346bdf994ae1c651ba632c76b6872a",
+      "family_validation_sha256": "2c8e1ed59e72863d8915cd7c000bfe2100170a4917a3be9cfcedd86b4ea95cb0",
+      "section_views_sha256": {
+        "outrigger-tool-dock-sections.svg": "95dcd42f30e6c6ffa68317c8fe46494424a11545997cd9bab9be8393ab1ab443"
+      }
+    },
+    {
+      "family": "industrial-deskware",
+      "variant": "reactor-cup",
+      "exports_sha256": "1eeab3a587d080e88ce85fbc08a51245ff33889c131b6d7e8216022f242ec2dd",
+      "common_validation_sha256": "154fac71eb0f3c0b91d90e64404c0177be8a1fcb6cc144662531cc0824e6ba2a",
+      "family_validation_sha256": "aa8a5b37200a0e163f89aa5c0fef17f37caec41a4eeaa0cbc96d89e6b3695f92",
+      "section_views_sha256": {
+        "reactor-cup-sections.svg": "0071ccbfc484d27fdd316de9615ea1372bf8108b87f387396f2cfe0b58ed048a"
+      }
+    },
+    {
+      "family": "industrial-deskware",
+      "variant": "reactor-cup-clean",
+      "exports_sha256": "0d34f257340c1335d3af53c257c1a5142b8fd90e5f6f37a3f1466eb26c327463",
+      "common_validation_sha256": "de4e8cd1402786a674ed32224cf79a8efea25e9a381c35be364157a65d5da2a3",
+      "family_validation_sha256": "247e3559b64e13a0b667734f24cf8206c917a81d40da4566e9886196fd6dd4dc",
+      "section_views_sha256": {
+        "reactor-cup-clean-sections.svg": "ced7bd2990ed01607fc32cbc0b4a02a19ab2b049dc29fbe4c685ab5d6187c419"
+      }
+    },
+    {
+      "family": "industrial-deskware",
+      "variant": "section-coupon",
+      "exports_sha256": "f8002147990a35fb00dc8ed647d024cbd098e38dc25fb065623ef6c3b06eec29",
+      "common_validation_sha256": "1a7c5dcd9681b6e113a7704218c2fb59980595d117d5604c7c070dd6dd9d7386",
+      "family_validation_sha256": "a3958866ca24065371209045459e4cb8fd9fb4cae23b92f6d72cee310da749ee",
+      "section_views_sha256": {
+        "dock-critical-section-sections.svg": "3426b1cc8255cb5cb7af9e92e5c105fb5edbccb4950044168bccab7f486474ed"
+      }
+    },
+    {
+      "family": "industrial-deskware",
+      "variant": "service-tray",
+      "exports_sha256": "73723ee5e89a8b2dd017331ee75462eef404395bdd3b0c2ca44c1d5282a3fd8d",
+      "common_validation_sha256": "b0a76026e116771d39aaffe979a617c8ce703d894220e2e3b5d14825e77e8595",
+      "family_validation_sha256": "9de80ab786e4029b1556ed8bbdde90bf6c61196298f21bf74c8a3f0c0163742b",
+      "section_views_sha256": {
+        "service-tray-sections.svg": "49b828d45687d8f224d3266a5bb5f79d72af29fdce48d63d0870d59b11e73852"
+      }
+    }
+  ],
+  "parameter_trials": [
+    {
+      "cases": [
+        {
+          "common_validation_sha256": "b798b062c82439516b79859fe7338436ac39ea24523c9d592036502676589ea6",
+          "expect": "pass",
+          "family_validation_sha256": "f4929ab66a3c8b1dd8ba53783badecad8331908b79b3d20f626f86194c2d7d8b",
+          "id": "cassette-generous-fit",
+          "overrides": {
+            "pitch_mm": 10.2,
+            "pocket_af_mm": 7.2
+          },
+          "params_sha256": "5de5ed391e529becf66ce73ab65d5d634d1b403682dabc15ca8f2d4ba5e5ddbb",
+          "parts": 2,
+          "purpose": "Enlarge the functional pocket for a calibrated printer while increasing lattice pitch and preserving all final mouth and key ligaments.",
+          "status": "PASS",
+          "variant": "keyed-bit-cassette"
+        },
+        {
+          "common_validation_sha256": "5fe3de8012c942ef917d4de9cda27d4d7640d2cee84cf848933ddf1747be5c5b",
+          "expect": "pass",
+          "family_validation_sha256": "c1e6a1f7f7dd0ffac88b8e84d4f5a5b4ab9c1af06d995d1b55001c94f561fabf",
+          "id": "compact-reduced-splay-rail",
+          "overrides": {
+            "column_pitch_mm": 11,
+            "row_angles_degrees": [
+              -12,
+              0,
+              15
+            ],
+            "row_heights_mm": [
+              15,
+              21,
+              28
+            ],
+            "row_spacing_mm": 20,
+            "tier_depth_mm": 26
+          },
+          "params_sha256": "4f03d953da31483c05db1089a30f8a95fbdf069806bb20c6ca7ec4376c7cb88a",
+          "parts": 1,
+          "purpose": "Demonstrate changed angles, tier heights and packing while the foot derives from the new union envelope and all actual faces remain qualified.",
+          "status": "PASS",
+          "variant": "splayed-access-rail"
+        },
+        {
+          "expect": "reject",
+          "id": "reject-dense-lattice",
+          "observed_rejection": "Nominal lattice clearance fails; mesh check also required",
+          "overrides": {
+            "pitch_mm": 9.2
+          },
+          "params_sha256": "1e6b0db787b2632def742de2e78916e1e79f5c4f4b2286bede9ea5d1e1d4d1eb",
+          "purpose": "Refuse pitch that cannot retain the exposed-face ligament even before projected-mesh qualification.",
+          "status": "PASS_EXPECTED_REJECTION",
+          "variant": "keyed-bit-cassette"
+        },
+        {
+          "expect": "reject",
+          "id": "reject-thin-foot",
+          "observed_rejection": "Foot margin below structural starting point",
+          "overrides": {
+            "foot_margin_mm": 1.0
+          },
+          "params_sha256": "5ffa7312db3e85c36e88e7da35296dfaffbce78dc62f3b51e0b8f7cb847e4142",
+          "purpose": "Prevent a repeat of a visibly narrow structural foot ledge.",
+          "status": "PASS_EXPECTED_REJECTION",
+          "variant": "splayed-access-rail"
+        }
+      ],
+      "definitions_sha256": "ec30a10aaf471fdfe9462250e753340a85613d881ec6459cbdb5b93d0bb8eddc",
+      "family": "workshop-tool-docks",
+      "scope": "Named parameter witnesses only; not arbitrary parameter-space certification",
+      "sources_sha256": {
+        "projects/workshop-tool-docks/keyed-bit-cassette/params.json": "8afe14e49d18bfef5b90640ed5f7cbba1bff2b6adee0c9dd7012e67680be6b56",
+        "projects/workshop-tool-docks/model.py": "dcf9c68bd811c45a075dd8c0ac705527668fc511ee2fdc87ddb620552e95a362",
+        "projects/workshop-tool-docks/parameter-trials.json": "ec30a10aaf471fdfe9462250e753340a85613d881ec6459cbdb5b93d0bb8eddc",
+        "projects/workshop-tool-docks/splayed-access-rail/params.json": "3526a1543f045686178bfdba3c7ca0654d02af7fe2961725e441ba3139b522b6",
+        "projects/workshop-tool-docks/validate.py": "a41cf6ff417bc5d922276dbcacbde701ecd4ae54a9aa433411be630173762843",
+        "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+        "tools/fabrication.py": "e21da2cb4910d9cc871f318f26ca0e7b369854714c2005c74039c41c3a5c3828",
+        "tools/parameter_trials.py": "96ae5801b23174f9bbfbc84298516a9340b144c4cf58de8a851606b9bca63032"
+      },
+      "sources_unchanged_during_run": true,
+      "status": "PASS"
+    },
+    {
+      "cases": [
+        {
+          "common_validation_sha256": "d8f228ee3eb807520b176e03a18dd35d25f5324d165c36df0a6003aa6e6ff064",
+          "expect": "pass",
+          "family_validation_sha256": "9fb6d84f1795767af85d5928e7ac3be2892d6270833a352c328681a765868a07",
+          "id": "wider-long-rule-with-broad-raised-supports",
+          "overrides": {
+            "assumed_load_points": [
+              {
+                "mass_g": 180.0,
+                "xyz_mm": [
+                  0.0,
+                  -29.5,
+                  13.0
+                ]
+              },
+              {
+                "mass_g": 75.0,
+                "xyz_mm": [
+                  -87.5,
+                  24.0,
+                  10.0
+                ]
+              },
+              {
+                "mass_g": 100.0,
+                "xyz_mm": [
+                  90.0,
+                  24.0,
+                  10.0
+                ]
+              }
+            ],
+            "ruler_length": 335.0,
+            "ruler_thickness": 1.4,
+            "ruler_width": 35.0,
+            "support_rise": 8.0,
+            "support_width": 33.0,
+            "width": 106.0
+          },
+          "params_sha256": "561ee93fc20f16741feba5d6f87f2e5f0f3725f954539c0a920dd2b19ef6f1c1",
+          "parts": 4,
+          "purpose": "A longer, wider real-rule envelope requires a wider lane, broader support crowns and enough support rise to keep the underside ramps printable. The split tray, seam key and actual ruler/clearance witness must still qualify. This is a parameter trial, not another counted product.",
+          "status": "PASS",
+          "variant": "ruler-bridge-300"
+        },
+        {
+          "common_validation_sha256": "f99c2705fd36815ef0592591b6967bed3a64ab8e757f4c6a3afea279e4df3266",
+          "expect": "pass",
+          "family_validation_sha256": "265eb8faed7e4b0240f2dc47dfb171e621d5947c242f3e214fe42f004ffe831b",
+          "id": "raised-caliper-with-relocated-slider-and-supports",
+          "overrides": {
+            "assumed_load_points": [
+              {
+                "mass_g": 350.0,
+                "xyz_mm": [
+                  -10.0,
+                  5.0,
+                  20.0
+                ]
+              }
+            ],
+            "clearance_witness": {
+              "beam_height": 3.0,
+              "beam_x": [
+                -105.0,
+                120.0
+              ],
+              "beam_y": [
+                5.0,
+                21.0
+              ],
+              "jaw_top_above_contact": 7.0,
+              "jaw_x": [
+                -120.0,
+                -40.0
+              ],
+              "jaw_y": [
+                -33.0,
+                31.0
+              ],
+              "slider_top_above_contact": 12.0,
+              "slider_x": [
+                -25.0,
+                18.0
+              ],
+              "slider_y": [
+                -3.0,
+                31.0
+              ]
+            },
+            "fit_clearance": 0.35,
+            "height": 26.0,
+            "selected_seats_x": [
+              40.0,
+              100.0
+            ],
+            "support_rise": 9.0,
+            "underside_drop": 5.5
+          },
+          "params_sha256": "07510d593d5c4a5932a6bd16dcc9a60902db612a57d017f5f2ec1e69ff9b423b",
+          "parts": 2,
+          "purpose": "A different explicit slider keep-clear zone requires moving both supports clear of it; a deeper underside projection is accommodated by higher rests, a higher protective rim and a coupon-represented 0.35 mm socket clearance. Actual meshes and STEP insertion paths must qualify.",
+          "status": "PASS",
+          "variant": "caliper-sled-150"
+        },
+        {
+          "expect": "reject",
+          "id": "reject-oversize-key-in-narrow-spine",
+          "observed_rejection": "Key leaves narrow spine walls",
+          "overrides": {
+            "key_width": 18.0
+          },
+          "params_sha256": "23a300d085933cf4e070bac70eef002c9086c3f859ecbc1092939bf08052e032",
+          "purpose": "An enlarged bowtie key would consume the required material beside the central-spine socket.",
+          "status": "PASS_EXPECTED_REJECTION",
+          "variant": "ruler-bridge-300"
+        },
+        {
+          "expect": "reject",
+          "id": "reject-caliper-jaw-drop-beyond-floor-clearance",
+          "observed_rejection": "Jaw/slider could touch floor",
+          "overrides": {
+            "underside_drop": 7.0
+          },
+          "params_sha256": "6796896b04eb8d82b6d78aeebc13b91411bb71c37b85a808e8c586b6bd624f3a",
+          "purpose": "The default 8 mm support rise cannot preserve the required 2 mm underbody clearance with a 7 mm downward jaw/slider envelope.",
+          "status": "PASS_EXPECTED_REJECTION",
+          "variant": "caliper-sled-150"
+        }
+      ],
+      "definitions_sha256": "19cb0c7e692e79483c8f69fd8dcc5bcea4e155fa550056811757dc673bba2079",
+      "family": "precision-instrument-nests",
+      "scope": "Named parameter witnesses only; not arbitrary parameter-space certification",
+      "sources_sha256": {
+        "projects/precision-instrument-nests/caliper-sled-150/params.json": "7df94d83447651f440f9f42fea17112ceebd18ce584a3412d870e94515cd11ce",
+        "projects/precision-instrument-nests/model.py": "e353d40072f6bd0274019b27716f3998acb1c8256da8278cf5a59bbbe747a79e",
+        "projects/precision-instrument-nests/parameter-trials.json": "19cb0c7e692e79483c8f69fd8dcc5bcea4e155fa550056811757dc673bba2079",
+        "projects/precision-instrument-nests/ruler-bridge-300/params.json": "06566f3a4be3fa5d247216bb6ecc93f988065df9e1c7cba2b9038f6b98d0131d",
+        "projects/precision-instrument-nests/verification.py": "ce02e7c824aecb71d84715ec73183d480d92703e101bbe234ca3572e450990ad",
+        "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+        "tools/fabrication.py": "e21da2cb4910d9cc871f318f26ca0e7b369854714c2005c74039c41c3a5c3828",
+        "tools/parameter_trials.py": "96ae5801b23174f9bbfbc84298516a9340b144c4cf58de8a851606b9bca63032"
+      },
+      "sources_unchanged_during_run": true,
+      "status": "PASS"
+    },
+    {
+      "cases": [
+        {
+          "common_validation_sha256": "e2ec832a2b48cd74cbb1bf79cd5ff65bdd171d496d593a6637c921a0471946c0",
+          "expect": "pass",
+          "family_validation_sha256": "c1598233fc9a586db9f5d5085e26a42238e9c319addc6eebb5c65f00cb429192",
+          "id": "larger-round-tool-envelopes",
+          "overrides": {
+            "bore_diameters": [
+              12,
+              14,
+              17,
+              12,
+              14,
+              17
+            ],
+            "tilts": [
+              15,
+              22,
+              27,
+              15,
+              22,
+              27
+            ]
+          },
+          "params_sha256": "d676becc87753700df80fe101dc90bee24ae149d519976830706cbfc7a0404f3",
+          "parts": 1,
+          "purpose": "Qualify substantially larger round handles with paired revised inclinations; retain independent central storage, measured projected-mouth walls and the normal-axis bore fit.",
+          "status": "PASS",
+          "variant": "outrigger-tool-dock"
+        },
+        {
+          "common_validation_sha256": "3d51a395a912c2251cd86d315ff279ad683809bd9d5cb8ec2f9201c1c63449a9",
+          "expect": "pass",
+          "family_validation_sha256": "d571813fdda1e72a1d7c3896570798abfbc5efb19235f04f2adfa8c7fd67ca2d",
+          "id": "deeper-cartridges-tighter-keyed-fit",
+          "overrides": {
+            "cartridge_height": 36,
+            "clearance_per_side": 0.35,
+            "divider_pitch": 36,
+            "long_channel_divider_x": 3
+          },
+          "params_sha256": "91a89220b8cd6a5a8aa251b800c2682f63dc8f9ebd15ae1673ae4c9ab04f78c1",
+          "parts": 3,
+          "purpose": "Qualify a tighter positive full-outline fit, deeper removable bins and changed compartment proportions; verify seated and withdrawal STEP clearances with the unchanged receiver.",
+          "status": "PASS",
+          "variant": "cartridge-station"
+        },
+        {
+          "expect": "reject",
+          "id": "reject-thin-inclined-tube",
+          "observed_rejection": "Tube mouths must retain at least 2.8 mm design wall after lead-in",
+          "overrides": {
+            "tube_wall": 2.5
+          },
+          "params_sha256": "82dcd098be9af1bc22b41c28faaf4460b661e5e5f366514ceeaa4f724f0b4082",
+          "purpose": "Reject a tube wall that would leave only about 1.9 mm after the 0.6 mm lead-in, below this family's admitted structural mouth target.",
+          "status": "PASS_EXPECTED_REJECTION",
+          "variant": "outrigger-tool-dock"
+        },
+        {
+          "expect": "reject",
+          "id": "reject-zero-cartridge-clearance",
+          "observed_rejection": "Qualify fits with the coupon; admitted clearance is 0.25\u20130.8 mm per side",
+          "overrides": {
+            "clearance_per_side": 0
+          },
+          "params_sha256": "160c119f9a6ddf2d86d6edc01621a365595d1fc1d9f4dba382f432ae3e6e0f86",
+          "purpose": "Reject a nominal interference-prone zero-clearance keyed receiver before expensive Boolean or mesh generation.",
+          "status": "PASS_EXPECTED_REJECTION",
+          "variant": "cartridge-station"
+        }
+      ],
+      "definitions_sha256": "2d926899d2318d14453c2b67e3264c6298d46661b19fe7e834a774091873a30d",
+      "family": "industrial-deskware",
+      "scope": "Named parameter witnesses only; not arbitrary parameter-space certification",
+      "sources_sha256": {
+        "projects/industrial-deskware/cartridge-station/params.json": "a939463c3bf89d003e46ece1530e26354b804ba2196cd2418c15a00ea4d3fcb8",
+        "projects/industrial-deskware/model.py": "7e19d20b6bbf3a4e9e674b3793961b1aa04b015e9ff581ef68f2f21270e5a55e",
+        "projects/industrial-deskware/outrigger-tool-dock/params.json": "0b51ba05c5ba9c69f08fece79380084f0eb725d0132ab170fbbd4fab948dcd6e",
+        "projects/industrial-deskware/parameter-trials.json": "2d926899d2318d14453c2b67e3264c6298d46661b19fe7e834a774091873a30d",
+        "projects/industrial-deskware/validate.py": "1aa73ce9301bed5a734ef9e20abd81e17dedef63e049920f485553f99372700a",
+        "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+        "tools/fabrication.py": "e21da2cb4910d9cc871f318f26ca0e7b369854714c2005c74039c41c3a5c3828",
+        "tools/parameter_trials.py": "96ae5801b23174f9bbfbc84298516a9340b144c4cf58de8a851606b9bca63032"
+      },
+      "sources_unchanged_during_run": true,
+      "status": "PASS"
+    }
+  ],
+  "critical_layer_evidence": [
+    {
+      "status": "ACTUAL_GCODE_FEATURES_EXTRACTED",
+      "family": "workshop-tool-docks",
+      "source_run": "48133710593",
+      "source_commit": "b73c6efb11bf8af89086d7154062f44cf37e3a07",
+      "slicer_version": "PrusaSlicer-2.7.2+UNKNOWN based on Slic3r (with GUI support)",
+      "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+      "production_exports_sha256": {
+        "corner-service-dock": "a53c7af378bb88e7944dd660f26da84497f74d074ce3e029c2ee4d96b5a11c1c",
+        "drill-index": "0cfe14c08071967cfda0d02e6e69d70d25123d491d4315f5641c95e8c04535cc",
+        "fit-coupons": "46e3718a9a33eb32000b76b1443bb00e84c0cb15c0d720a7ea89828584f03dac",
+        "keyed-bit-cassette": "0fa110b68b12fd96ed90a7edb62da4ed93fe1e0542f3e2366226b29754f40c5a",
+        "splayed-access-rail": "76392b02ac2780d2c04335a981b701948371df21b793605408419d957f4d66d7"
+      },
+      "authenticated_actual_slices": 22,
+      "sources_sha256": {
+        "tools/reviews/tool_docks.py": "b210f5557bae1782224cbfec3fcd9ca3fd6681a8d873f0c40d19b88f364fd1c1",
+        "tools/reviews/tool_docks_bridges.py": "c87173312dfa0e8a944572d1a1f030e4cfaf2bd0a3ef78b15def2bfb351af9de",
+        "tools/review_fabrication.py": "4cafe4c51fa84dd64dd74da08ca267de0f6163a30c91c56234de243576c3817e",
+        "tools/slice_fabrication.py": "5c96bf1b56be8567e5891c95c3bbf4ea53aa07372020436df6e963d7de17e0f5"
+      },
+      "outputs_sha256": {
+        "bridge-role-previous-layer-review.png": "5eac94c4481dcfdb734f201ed12ac8d7afc7f0c6be24d2a5454239101eed992f",
+        "face-down-first-layer-web-zoom.png": "3f44b740943a329b4955e1c58639c31d490967cf7e51f988cec8d3b8d33a2509",
+        "access-rail-target-layers.png": "4bcc01afae704f83d2ba010a506214301a7d9fa1bd4ab2abcb493eb61f665a03",
+        "dense-ligament-coupon-face-down-target-layers.png": "1bf9404f8906194403f812d3eb6cab5c555adb64ae3ae0788eda770a04bdb596",
+        "actual-toolpaths-review-data.json": "267a86701d9029a61dec4bc1e154b764c89f1edaef065cb4a880afff8db0c5d0",
+        "bridge-layer-review-data.json": "efebe86688c6b435f24a21cb6288ed8c59d3c5239c70deb6b0bd2cf607b69fca",
+        "dock-target-layers.png": "38664d64ae88c8e5edaf2527aa55aeb7ec70ca52b0da5703b7b4fcd18e14767e"
+      },
+      "scope": "Targeted actual deposited paths for visual review; physical fit, fusion and strength untested"
+    },
+    {
+      "status": "ACTUAL_GCODE_FEATURES_EXTRACTED",
+      "family": "precision-instrument-nests",
+      "source_run": "48133710593",
+      "source_commit": "b73c6efb11bf8af89086d7154062f44cf37e3a07",
+      "slicer_version": "PrusaSlicer-2.7.2+UNKNOWN based on Slic3r (with GUI support)",
+      "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+      "production_exports_sha256": {
+        "brass-ruler-caddy": "271d9d82e3ad84c51e8d869f71448fcdc914e982daec722db451c22e6631658e",
+        "caliper-sled-150": "08265a2bc4dc6510adfc95fdfb0fb5e4bd3bd41b44e6f4c893e63cec5eb4caa1",
+        "fit-coupon": "dc3c282818b0b1b2ca6a62ef930b91c35f4e9f0003e0dd7c6a88f5a6bebdb7b4",
+        "marking-flightdeck": "b2c25959e31cade40b3c021e375ace3cf004764431f492631ba2c075d927353a",
+        "ruler-bridge-300": "133c926648354da2e2c149975c2fbdf1dfe7f9d47e14ce7bc6214c9795a98210"
+      },
+      "authenticated_actual_slices": 24,
+      "sources_sha256": {
+        "tools/reviews/precision.py": "3071acfde9f87440ba4f76c36b4b2e8af4060efac735976c14fcfe6a3f885ea9",
+        "tools/review_fabrication.py": "4cafe4c51fa84dd64dd74da08ca267de0f6163a30c91c56234de243576c3817e",
+        "tools/slice_fabrication.py": "5c96bf1b56be8567e5891c95c3bbf4ea53aa07372020436df6e963d7de17e0f5"
+      },
+      "outputs_sha256": {
+        "fit-coupon--test-saddle--critical-layers.png": "7ddd7b96aab73a5cd373ecc0f76628416d1d1b95884ac013311cd10d83941978",
+        "brass-ruler-caddy--brass-saddle--critical-layers.png": "e869e40c9a8d9bbd961385a5ba12a77c3389a34df9d1c67a2965d40454a81a85",
+        "fit-coupon--seat-coupon--critical-layers.png": "37dcbc804a19b7bb8828e61711a1993c43412cad79b615cc35c1c22b6b0a0f2b",
+        "caliper-sled-150--caliper-tray--critical-layers.png": "71a6c605e19dc983865f2351162f25749526d56a9184bb4ef3e0f43fe4583980",
+        "caliper-sled-150--beam-saddle--critical-layers.png": "6db835b00822da799248d1477280ad03139c9646d5064ddd326f4ef703cb2e24",
+        "ruler-bridge-300--ruler-saddle--critical-layers.png": "8f4fa945924b5393abb1ec36f0f286e05c416fc5f4b4189f3b57ef2acc2869d9",
+        "marking-flightdeck--marking-deck--critical-layers.png": "2455fbfbbeb7c0c84393977ba4adecf72e7e62ccb334005b15e7ce566308f30a",
+        "precision-review-evidence.json": "de1d646f03203deec20623c9b08f0bf4ceea279fb4b952eee6b0bd351e1c6255",
+        "brass-ruler-caddy--parts-cup--critical-layers.png": "c9335552017cd43fe08d675c0d3005320f50e97c8780f3765ad07d6668ac1c12"
+      },
+      "scope": "Targeted actual deposited paths for visual review; physical fit, fusion and strength untested"
+    },
+    {
+      "status": "ACTUAL_GCODE_FEATURES_EXTRACTED",
+      "family": "industrial-deskware",
+      "source_run": "48133710593",
+      "source_commit": "b73c6efb11bf8af89086d7154062f44cf37e3a07",
+      "slicer_version": "PrusaSlicer-2.7.2+UNKNOWN based on Slic3r (with GUI support)",
+      "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+      "production_exports_sha256": {
+        "bore-coupon": "e13b552a57bf094a9b671de912471d532f44d4a3e045dc8fcc7ce4e4806b1540",
+        "cartridge-station": "b5aab53e0d96bd79b2aea0c77e6fc2c0df2150382886801e3037e9e8c7c42ea3",
+        "fit-coupons": "14b698aa9ca21f1e5db3c7e9b1b9c10c972f2c8706917492d1e12cc47f44e3c4",
+        "outrigger-tool-dock": "2fc4434c020f6d7ee87e9691c0fd350bbdce7b942a1ed2f3a52991b7ea480f24",
+        "reactor-cup": "1eeab3a587d080e88ce85fbc08a51245ff33889c131b6d7e8216022f242ec2dd",
+        "reactor-cup-clean": "0d34f257340c1335d3af53c257c1a5142b8fd90e5f6f37a3f1466eb26c327463",
+        "section-coupon": "f8002147990a35fb00dc8ed647d024cbd098e38dc25fb065623ef6c3b06eec29",
+        "service-tray": "73723ee5e89a8b2dd017331ee75462eef404395bdd3b0c2ca44c1d5282a3fd8d"
+      },
+      "authenticated_actual_slices": 22,
+      "sources_sha256": {
+        "tools/reviews/industrial.py": "a6e53e57187eb2a76c3c3f35edec6aa19d005b0c86db97619f1d995e61a14b9a",
+        "tools/review_fabrication.py": "4cafe4c51fa84dd64dd74da08ca267de0f6163a30c91c56234de243576c3817e",
+        "tools/slice_fabrication.py": "5c96bf1b56be8567e5891c95c3bbf4ea53aa07372020436df6e963d7de17e0f5"
+      },
+      "outputs_sha256": {
+        "cartridge-tri-bay--lift-lip.png": "9b3f17d145e319408e3d387add415e96ece65dc68f5f3d0b7ec536603a9e707c",
+        "cartridge-tri-bay--label-roof.png": "194693ca3ad7e2bdb9cdd4f0df3c9f15fec4fb6c9aed4ef5ed0883b2c6ce53f2",
+        "all-parts-automatic-support-probes.png": "b4fdaaa2f9e11b66c94c052b27a592f1d04316e5658e27b5e9b2471572aecf86",
+        "cartridge-long-parts--lift-lip.png": "4f8d765b40cfbd8b7506e3e2969f13dc6452bd2381c79c8f6b73616768dff574",
+        "all-parts-highest-bridge-role-layers.png": "7fc9b30a538c718b4dd008faafa4d354ac43fb957d345f450a7798698a740d9f",
+        "toolpath-review.json": "8d4a92ca43b9e6e32d362d6c7d012cf25ef41ea702a992533151fb7ed62577cb",
+        "cartridge-long-parts--label-roof.png": "bef7ac09a8a77f78ab3d7977e80018dd496c39cde38cff164c0469e00e184af2",
+        "all-parts-first-layers.png": "c47cbbf023ddc8d69aca9b19ec58b7fbe78e44a9af7f8faa74c9a94116729437"
+      },
+      "scope": "Targeted actual deposited paths for visual review; physical fit, fusion and strength untested"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "floor": 3.6,
+  "wall": 4,
+  "top_bevel": 0.8,
+  "fit_clearance": 0.25,
+  "seat_depth": 1.6,
+  "support_foot_x": 8,
+  "support_foot_y": 18,
+  "support_length": 13,
+  "support_width": 28,
+  "support_rise": 5.2,
+  "length": 220,
+  "width": 116,
+  "height": 18,
+  "end_clearance": 2,
+  "side_clearance": 2,
+  "ruler_length": 170,
+  "ruler_width": 24,
+  "ruler_thickness": 1.2,
+  "ruler_y": -37,
+  "ruler_rise": 5.2,
+  "caliper_length": 154,
+  "caliper_width": 44,
+  "caliper_y": 29,
+  "scribe_length": 184,
+  "scribe_width": 12,
+  "scribe_y": -12,
+  "cup_outer_length": 38,
+  "cup_outer_width": 47,
+  "cup_fit_clearance": 0.4,
+  "cup_lift_rim": 3.5,
+  "cup_wall": 2.8,
+  "cup_floor": 2.8,
+  "beam_y": 35,
+  "saddle_positions_x": [
+    -44,
+    30
+  ],
+  "underside_drop": 3,
+  "clearance_witness": {
+    "beam_x": [
+      -86,
+      46
+    ],
+    "beam_y": [
+      28,
+      42
+    ],
+    "beam_height": 3,
+    "jaw_x": [
+      -100,
+      -56
+    ],
+    "jaw_y": [
+      10,
+      49
+    ],
+    "jaw_top_above_contact": 5,
+    "slider_x": [
+      -30,
+      8
+    ],
+    "slider_y": [
+      22,
+      48
+    ],
+    "slider_top_above_contact": 7
+  },
+  "assumed_load_points": [
+    {
+      "mass_g": 150,
+      "xyz_mm": [
+        -35,
+        29,
+        13
+      ]
+    },
+    {
+      "mass_g": 75,
+      "xyz_mm": [
+        0,
+        -37,
+        10
+      ]
+    },
+    {
+      "mass_g": 100,
+      "xyz_mm": [
+        86.6,
+        29,
+        14
+      ]
+    }
+  ]
+}

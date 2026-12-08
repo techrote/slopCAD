@@ -1,0 +1,269 @@
+{
+  "status": "VISUAL_REVIEW_PASS_SOURCE_BOUND",
+  "family": "industrial-deskware",
+  "source_run": 48133710593,
+  "source_commit": "b73c6efb11bf8af89086d7154062f44cf37e3a07",
+  "artifact": {
+    "id": 16200689713,
+    "bytes": 51391112,
+    "sha256": "28e953ac527986cfbf2eb7c67c12ebd351ff063344c87b1299059c33874b6e6f",
+    "authentication": "Complete ZIP SHA256 matched before selective extraction; selected file hashes retained; ZIP removed"
+  },
+  "production": [
+    {
+      "variant": "bore-coupon",
+      "parts": 1,
+      "common_status": "PASS",
+      "family_status": "PASS",
+      "exports_sha256": "e13b552a57bf094a9b671de912471d532f44d4a3e045dc8fcc7ce4e4806b1540",
+      "common_validation_sha256": "14c83dd99f3a9f8574315b6ac1f49edc1823773c7039c6495d0b977a489e71fc",
+      "family_validation_sha256": "93cbf46585165eb42b16856821c73acc05bb71b0640fcc7c1e7fb6be14fb36e2"
+    },
+    {
+      "variant": "cartridge-station",
+      "parts": 3,
+      "common_status": "PASS",
+      "family_status": "PASS",
+      "exports_sha256": "b5aab53e0d96bd79b2aea0c77e6fc2c0df2150382886801e3037e9e8c7c42ea3",
+      "common_validation_sha256": "e693c6b9510532aaa6ae5d0b53520ac5f9bcd739b17e8ea7e6503b419bc18db9",
+      "family_validation_sha256": "f1a684c4c7a7df95b1eeafa16386a0c1db54d05dc85933c430f242cc5ec0a3f8"
+    },
+    {
+      "variant": "fit-coupons",
+      "parts": 2,
+      "common_status": "PASS",
+      "family_status": "PASS",
+      "exports_sha256": "14b698aa9ca21f1e5db3c7e9b1b9c10c972f2c8706917492d1e12cc47f44e3c4",
+      "common_validation_sha256": "3403f040047a5dde210251ca9bc674dc069c90e99b5aee933fc4e90e5f2c0fc6",
+      "family_validation_sha256": "66b4ff4f6b5fde400273630de02f45a0197bf0eb1e8fa51d43ef83549c415d1a"
+    },
+    {
+      "variant": "outrigger-tool-dock",
+      "parts": 1,
+      "common_status": "PASS",
+      "family_status": "PASS",
+      "exports_sha256": "2fc4434c020f6d7ee87e9691c0fd350bbdce7b942a1ed2f3a52991b7ea480f24",
+      "common_validation_sha256": "40762c325e317cd96c3d643714bfb17753346bdf994ae1c651ba632c76b6872a",
+      "family_validation_sha256": "2c8e1ed59e72863d8915cd7c000bfe2100170a4917a3be9cfcedd86b4ea95cb0"
+    },
+    {
+      "variant": "reactor-cup",
+      "parts": 1,
+      "common_status": "PASS",
+      "family_status": "PASS",
+      "exports_sha256": "1eeab3a587d080e88ce85fbc08a51245ff33889c131b6d7e8216022f242ec2dd",
+      "common_validation_sha256": "154fac71eb0f3c0b91d90e64404c0177be8a1fcb6cc144662531cc0824e6ba2a",
+      "family_validation_sha256": "aa8a5b37200a0e163f89aa5c0fef17f37caec41a4eeaa0cbc96d89e6b3695f92"
+    },
+    {
+      "variant": "reactor-cup-clean",
+      "parts": 1,
+      "common_status": "PASS",
+      "family_status": "PASS",
+      "exports_sha256": "0d34f257340c1335d3af53c257c1a5142b8fd90e5f6f37a3f1466eb26c327463",
+      "common_validation_sha256": "de4e8cd1402786a674ed32224cf79a8efea25e9a381c35be364157a65d5da2a3",
+      "family_validation_sha256": "247e3559b64e13a0b667734f24cf8206c917a81d40da4566e9886196fd6dd4dc"
+    },
+    {
+      "variant": "section-coupon",
+      "parts": 1,
+      "common_status": "PASS",
+      "family_status": "PASS",
+      "exports_sha256": "f8002147990a35fb00dc8ed647d024cbd098e38dc25fb065623ef6c3b06eec29",
+      "common_validation_sha256": "1a7c5dcd9681b6e113a7704218c2fb59980595d117d5604c7c070dd6dd9d7386",
+      "family_validation_sha256": "a3958866ca24065371209045459e4cb8fd9fb4cae23b92f6d72cee310da749ee"
+    },
+    {
+      "variant": "service-tray",
+      "parts": 1,
+      "common_status": "PASS",
+      "family_status": "PASS",
+      "exports_sha256": "73723ee5e89a8b2dd017331ee75462eef404395bdd3b0c2ca44c1d5282a3fd8d",
+      "common_validation_sha256": "b0a76026e116771d39aaffe979a617c8ce703d894220e2e3b5d14825e77e8595",
+      "family_validation_sha256": "9de80ab786e4029b1556ed8bbdde90bf6c61196298f21bf74c8a3f0c0163742b"
+    }
+  ],
+  "slicing": {
+    "slicer": "PrusaSlicer-2.7.2+UNKNOWN based on Slic3r (with GUI support)",
+    "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+    "status": "SLICED",
+    "actual_cases": 22,
+    "automatic_support_probes": 11,
+    "automatic_support_probes_with_nonzero_deposition": 0,
+    "command_verification_sha256": "e490fe060a507b56147229f125313fc3a68493b5ae3f836ae2980501949027c1",
+    "scope": "Four revised-cartridge G-codes independently reparsed locally; all 22 command/hash identities authenticated by hosted review receipts"
+  },
+  "label_closure": {
+    "finding": "Both revised front label closures progress gradually through the inspected actual deposition layers and generate zero automatic-support paths. The old 3106.7764116755 mm support path per cartridge is eliminated in this evaluation profile.",
+    "flat_label_area_mm": [
+      24,
+      7
+    ],
+    "depth_mm": 0.6,
+    "closure_rise_mm": 1.2,
+    "cad_z_mm": [
+      23,
+      24.2
+    ],
+    "inspected_deposition_z_mm": [
+      22.8,
+      23.28,
+      23.52,
+      23.76,
+      24.24,
+      24.48
+    ],
+    "maximum_successive_outward_centreline_step_mm": 0.12,
+    "layer_step_mm": 0.24,
+    "minimum_sampled_local_wall_mm": 2.600002288818359
+  },
+  "lift_lip": {
+    "finding": "The existing lip expands gradually with no automatic support; the separate 45-degree transition remains unchanged.",
+    "cad_transition_z_mm": [
+      28,
+      29.2
+    ],
+    "inspected_deposition_z_mm": [
+      27.84,
+      28.32,
+      28.56,
+      28.8,
+      29.28,
+      29.52
+    ],
+    "maximum_successive_outward_centreline_step_mm": 0.24,
+    "layer_step_mm": 0.24
+  },
+  "first_layers": {
+    "finding": "All eleven inspected first-layer panels show broad connected perimeter and infill footprints with no detached decorative contact islands observed.",
+    "deposition_z_mm": 0.24,
+    "scope": "Visual commanded-path review, not adhesion or continuous-bead metrology"
+  },
+  "bridge_roles": {
+    "finding": "The inspected highest bridge-role layers concern internal material closures over infill at feet, floors, rims or around bores. No reviewed bridge-role panel spans an open storage cavity. Total Bridge infill path length is not an unsupported air-span measurement."
+  },
+  "gravity_seating": {
+    "method": "OpenCascade STEP intersections; actual gravity-floor contact; seated and four lift positions",
+    "results": [
+      {
+        "gravity_seating": {
+          "centre_of_mass_contact_margin_mm": 39.9222316147209,
+          "centre_of_mass_inside_contact_footprint": true,
+          "contact_floor_z_mm": 4.8,
+          "exact_planar_contact_area_mm2": 7567.857864375987,
+          "method": "OpenCascade STEP distance and exact planar-face intersections; projected contact footprint from those faces",
+          "minimum_surface_distance_mm": 0.0,
+          "module_planar_base_area_mm2": 7567.857864375987,
+          "scope": "Rigid nominal geometry and homogeneous unloaded module; printed fit, infill and loaded handling remain provisional",
+          "supported_base_fraction": 1.0,
+          "unloaded_solid_centre_of_mass_xy_mm": [
+            -44.3777683852791,
+            -0.3721182707903256
+          ]
+        },
+        "part": "cartridge-tri-bay",
+        "samples": [
+          {
+            "intersection_volume_mm3": 0.0,
+            "lift_mm": 0
+          },
+          {
+            "intersection_volume_mm3": 0.0,
+            "lift_mm": 1
+          },
+          {
+            "intersection_volume_mm3": 0.0,
+            "lift_mm": 3
+          },
+          {
+            "intersection_volume_mm3": 0.0,
+            "lift_mm": 6
+          },
+          {
+            "intersection_volume_mm3": 0.0,
+            "lift_mm": 8
+          }
+        ]
+      },
+      {
+        "gravity_seating": {
+          "centre_of_mass_contact_margin_mm": 38.768002471591515,
+          "centre_of_mass_inside_contact_footprint": true,
+          "contact_floor_z_mm": 4.8,
+          "exact_planar_contact_area_mm2": 7567.857864375987,
+          "method": "OpenCascade STEP distance and exact planar-face intersections; projected contact footprint from those faces",
+          "minimum_surface_distance_mm": 0.0,
+          "module_planar_base_area_mm2": 7567.857864375987,
+          "scope": "Rigid nominal geometry and homogeneous unloaded module; printed fit, infill and loaded handling remain provisional",
+          "supported_base_fraction": 1.0,
+          "unloaded_solid_centre_of_mass_xy_mm": [
+            45.53199752840848,
+            -0.3893366003016232
+          ]
+        },
+        "part": "cartridge-long-parts",
+        "samples": [
+          {
+            "intersection_volume_mm3": 0.0,
+            "lift_mm": 0
+          },
+          {
+            "intersection_volume_mm3": 0.0,
+            "lift_mm": 1
+          },
+          {
+            "intersection_volume_mm3": 0.0,
+            "lift_mm": 3
+          },
+          {
+            "intersection_volume_mm3": 0.0,
+            "lift_mm": 6
+          },
+          {
+            "intersection_volume_mm3": 0.0,
+            "lift_mm": 8
+          }
+        ]
+      }
+    ],
+    "scope": "Sampled withdrawal positions; constant/widening socket walls make intermediate vertical motion monotonic"
+  },
+  "parameter_trials": {
+    "status": "PASS",
+    "receipt_sha256": "15f2e96c2303675861bc7875c9e14962c5944a015a4cf752512238af48d85d48",
+    "safe_passes": 2,
+    "expected_rejections": 2
+  },
+  "baseline_comparison": {
+    "run": 48127284382,
+    "artifact_id": 16196489210,
+    "artifact_sha256": "db022c93ee5f0bce464d536c0b75cc68e81110b7641faf9016b7b211c7580004",
+    "old_nonzero_support_parts": 2,
+    "old_support_path_mm_each": 3106.7764116755,
+    "final_nonzero_support_parts": 0,
+    "scope": "Same evaluation slicer/profile; label closure is the bounded geometry correction"
+  },
+  "verified_figure_sha256": {
+    "all-parts-highest-bridge-role-layers.png": "7fc9b30a538c718b4dd008faafa4d354ac43fb957d345f450a7798698a740d9f",
+    "all-parts-automatic-support-probes.png": "b4fdaaa2f9e11b66c94c052b27a592f1d04316e5658e27b5e9b2471572aecf86",
+    "all-parts-first-layers.png": "c47cbbf023ddc8d69aca9b19ec58b7fbe78e44a9af7f8faa74c9a94116729437",
+    "cartridge-long-parts--label-roof.png": "bef7ac09a8a77f78ab3d7977e80018dd496c39cde38cff164c0469e00e184af2",
+    "cartridge-tri-bay--lift-lip.png": "9b3f17d145e319408e3d387add415e96ece65dc68f5f3d0b7ec536603a9e707c",
+    "cartridge-tri-bay--label-roof.png": "194693ca3ad7e2bdb9cdd4f0df3c9f15fec4fb6c9aed4ef5ed0883b2c6ce53f2",
+    "cartridge-long-parts--lift-lip.png": "4f8d765b40cfbd8b7506e3e2969f13dc6452bd2381c79c8f6b73616768dff574"
+  },
+  "feature_review_receipt_sha256": "23f41bc3c38fff9be924a7575aef13614b2a95ef78ab5b9b7fb02aabdec0b284",
+  "toolpath_review_sha256": "8d4a92ca43b9e6e32d362d6c7d012cf25ef41ea702a992533151fb7ed62577cb",
+  "limitations": [
+    "No physical print, fit, surface-finish, creep or strength qualification.",
+    "The generic evaluation G-code is analysis-only and is not ready-to-run machine code.",
+    "A zero-support result is specific to the retained mesh, orientation, slicer and profile.",
+    "Horizontal section sweeps do not establish an exact global normal-thickness minimum.",
+    "Unloaded homogeneous-solid contact and stability are distinct from loaded printed behaviour; use the material/clearance coupons and appropriate handling trials."
+  ],
+  "review_kind": "AI specialist visual inspection of actual model/toolpath images, with scripted identity checks; no physical print testing",
+  "original_specialist_report_sha256": "39dcfaf336a37bcb4261bf910d3836d1cc8326b810e68a6c4988b4c1959c9927",
+  "published_model_commit": "640a727764ec0cd0ffedd180b91b398ae53da4f6",
+  "evidence_path_scope": "Plot and G-code paths identify files in the authenticated family workflow artifact; temporary working paths are provenance, not repository links.",
+  "reviewer": "Specialist C, model-assisted visual inspection"
+}

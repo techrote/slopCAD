@@ -1,0 +1,67 @@
+{
+  "family": "precision-instrument-nests",
+  "cases": [
+    {
+      "id": "wider-long-rule-with-broad-raised-supports",
+      "variant": "ruler-bridge-300",
+      "overrides": {
+        "ruler_length": 335.0,
+        "ruler_width": 35.0,
+        "ruler_thickness": 1.4,
+        "width": 106.0,
+        "support_width": 33.0,
+        "support_rise": 8.0,
+        "assumed_load_points": [
+          {"mass_g": 180.0, "xyz_mm": [0.0, -29.5, 13.0]},
+          {"mass_g": 75.0, "xyz_mm": [-87.5, 24.0, 10.0]},
+          {"mass_g": 100.0, "xyz_mm": [90.0, 24.0, 10.0]}
+        ]
+      },
+      "expect": "pass",
+      "purpose": "A longer, wider real-rule envelope requires a wider lane, broader support crowns and enough support rise to keep the underside ramps printable. The split tray, seam key and actual ruler/clearance witness must still qualify. This is a parameter trial, not another counted product."
+    },
+    {
+      "id": "raised-caliper-with-relocated-slider-and-supports",
+      "variant": "caliper-sled-150",
+      "overrides": {
+        "height": 26.0,
+        "support_rise": 9.0,
+        "underside_drop": 5.5,
+        "fit_clearance": 0.35,
+        "selected_seats_x": [40.0, 100.0],
+        "clearance_witness": {
+          "beam_x": [-105.0, 120.0],
+          "beam_y": [5.0, 21.0],
+          "beam_height": 3.0,
+          "jaw_x": [-120.0, -40.0],
+          "jaw_y": [-33.0, 31.0],
+          "jaw_top_above_contact": 7.0,
+          "slider_x": [-25.0, 18.0],
+          "slider_y": [-3.0, 31.0],
+          "slider_top_above_contact": 12.0
+        },
+        "assumed_load_points": [
+          {"mass_g": 350.0, "xyz_mm": [-10.0, 5.0, 20.0]}
+        ]
+      },
+      "expect": "pass",
+      "purpose": "A different explicit slider keep-clear zone requires moving both supports clear of it; a deeper underside projection is accommodated by higher rests, a higher protective rim and a coupon-represented 0.35 mm socket clearance. Actual meshes and STEP insertion paths must qualify."
+    },
+    {
+      "id": "reject-oversize-key-in-narrow-spine",
+      "variant": "ruler-bridge-300",
+      "overrides": {"key_width": 18.0},
+      "expect": "reject",
+      "purpose": "An enlarged bowtie key would consume the required material beside the central-spine socket.",
+      "error_contains": "Key leaves narrow spine walls"
+    },
+    {
+      "id": "reject-caliper-jaw-drop-beyond-floor-clearance",
+      "variant": "caliper-sled-150",
+      "overrides": {"underside_drop": 7.0},
+      "expect": "reject",
+      "purpose": "The default 8 mm support rise cannot preserve the required 2 mm underbody clearance with a 7 mm downward jaw/slider envelope.",
+      "error_contains": "Jaw/slider could touch floor"
+    }
+  ]
+}

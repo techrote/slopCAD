@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "method": "Independent binary STL decode, SHA256 authentication, coplanar triangle-polygon intersection in pure JavaScript",
+  "repository_commit": "b4ef866672ff9fcd4fee9e2fba8363d263e75d8c",
+  "mesh_sha256": {
+    "cassette": "bfaacd08dbb79ed9780203a63692c3d9af6442878d56411172891be09459755c",
+    "dock": "75a657bce8a17ab8092466fad9114a4ffbee43551d965263937eef11c46673f6"
+  },
+  "assembly_translation_mm": [
+    0,
+    0,
+    3.6
+  ],
+  "cassette_bottom_z_mm": 0,
+  "nominal_dock_floor_z_mm": 3.6,
+  "geometric_contact_tolerance_mm": 0.00002,
+  "cassette_bottom_triangles": 202,
+  "dock_floor_triangles": 26,
+  "triangle_pairs_tested": 573,
+  "cassette_bottom_area_mm2": 2705.8936019869034,
+  "actual_bottom_to_dock_contact_area_mm2": 2705.893601986904,
+  "unsupported_bottom_area_mm2": 0,
+  "contact_fraction": 1.0000000000000002,
+  "scope": "Exact exported triangle surfaces at the declared assembly pose; contact is geometric, not a claim about warped prints, strength or friction."
+}

@@ -9,6 +9,9 @@ Practical CAD experiments and 3D-printable workshop parts, including parametric 
 | [Hex bit stands](projects/hex-bit-stand/) | 1/4-inch hex-bit storage; v1–v20 iteration history | [v20, 271 pockets](projects/hex-bit-stand/v20-continuous-web-271/) |
 | [Hex handles](projects/hex-handles/) | Compact, angular, five-rib 1/4-inch hex-shaft handles | [v1, 32 mm](projects/hex-handles/v1-32mm-five-rib/) |
 | [Fan guards](projects/fan-guards/) | Fan grilles and airflow-oriented patterns | [SweepHex XL family, 60–140 mm](projects/fan-guards/) |
+| [Workshop tool docks](projects/workshop-tool-docks/) | Keyed bit modules, multi-angle access, corner storage and drill indexing | [Keyed cassette](projects/workshop-tool-docks/keyed-bit-cassette/) |
+| [Precision instrument nests](projects/precision-instrument-nests/) | Horizontal ruler, caliper and marking-tool storage with measured fit parameters | [Ruler bridge 300](projects/precision-instrument-nests/ruler-bridge-300/) |
+| [Industrial deskware](projects/industrial-deskware/) | Structural reactor forms, splayed tool tubes, service trays and keyed cartridges | [Outrigger dock](projects/industrial-deskware/outrigger-tool-dock/) |
 
 **[Browse the full project index](projects/README.md)** for the canonical `projects/` layout. Individual family READMEs link every historical version, source file, and printable model.
 
@@ -19,6 +22,38 @@ Practical CAD experiments and 3D-printable workshop parts, including parametric 
 - [Hex handle design history](docs/hex-handles-design-history.md)
 - [Hex handle printing and installation](docs/hex-handles-printing.md)
 - [Contributor and CAD agent guidance](AGENTS.md)
+- [Industrial fabrication standard and qualification scope](docs/industrial-fabrication-standard.md)
+
+## Industrial Fabrication Renaissance
+
+The three new families contain **twelve distinct practical products**, plus a
+clean-surface alternative and manufacturing coupons. Each variant has editable
+CadQuery source/JSON parameters, separate printable STL and STEP parts, print
+orientation, a measurement checklist and geometry receipts. New designs remain
+**Experimental / Draft / HOLD; unprinted**. A geometry pass is not a physical fit
+or strength result.
+
+Use Python 3.12 and install `requirements-fabrication.txt` in a virtual environment.
+For example, from the repository root:
+
+```sh
+python -m venv .venv
+.venv/bin/python -m pip install -r requirements-fabrication.txt
+.venv/bin/python tools/fabrication.py generate --family workshop-tool-docks --variant keyed-bit-cassette --output build/regenerated
+.venv/bin/python tools/check_fabrication_history.py
+```
+
+On Windows, use `.venv\Scripts\python.exe` in place of `.venv/bin/python`.
+Omit `--output` only when deliberately regenerating the new variant's committed
+exports. Its previous experimental export files and receipts will be replaced.
+
+The **Industrial fabrication qualification** workflow regenerates the three
+families, validates actual solids and meshes, runs PrusaSlicer with the archived
+0.6 mm evaluation profile, and produces a visual PDF/HTML catalogue, mesh
+cross-sections, layer-path images and a complete printable collection ZIP.
+Generated previews and ZIPs are workflow artifacts outside Git. Download the
+artifact from the successful run linked in the Draft PR. The evaluation G-code
+has no verified machine startup routine and is provided only as analysis evidence.
 
 ## Repository convention
 

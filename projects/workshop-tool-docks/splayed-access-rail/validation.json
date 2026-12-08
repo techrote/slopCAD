@@ -1,0 +1,108 @@
+{
+  "exports_sha256": "76392b02ac2780d2c04335a981b701948371df21b793605408419d957f4d66d7",
+  "family": "workshop-tool-docks",
+  "parts": [
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 6363.840169944557,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -35.900001525878906,
+            -44.92940902709961,
+            0.0
+          ],
+          [
+            35.900001525878906,
+            47.47719955444336,
+            30.0
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 1.6847237560568828e-06,
+          "volume_relative_error": 5.164937879557548e-09
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          -1.0302174752407464e-09,
+          6.759924159460579,
+          11.930640600629292
+        ],
+        "empty_uniform_solid_stability_margin_mm": 35.90000152484869,
+        "euler_characteristic": -28,
+        "extents_mm": [
+          71.80000305175781,
+          92.40660858154297,
+          30.0
+        ],
+        "mesh_sha256": "ad32a569d3e01c3c27d02c97c0b4df4c32e4125490800ae171e7d3d5c656346c",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 17.22943105910858,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 28587.272469143303,
+        "triangles": 7100,
+        "vertices_after_welding": 3522,
+        "volume_mm3": 117459.94143691358,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "access-rail",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -35.9000001,
+            -44.9294095993,
+            -1.000017313928069e-07
+          ],
+          [
+            35.9000001,
+            47.477201239167,
+            30.0000001
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 858,
+        "extents_mm": [
+          71.8000002,
+          92.406610838467,
+          30.000000200001733
+        ],
+        "faces": 379,
+        "solids": 1,
+        "volume_mm3": 117459.94204358137
+      }
+    }
+  ],
+  "schema": 1,
+  "scope": "Solid/mesh/export checks; family measurements, slicing and physical fit are separate",
+  "sources_sha256": {
+    "projects/workshop-tool-docks/model.py": "dcf9c68bd811c45a075dd8c0ac705527668fc511ee2fdc87ddb620552e95a362",
+    "projects/workshop-tool-docks/splayed-access-rail/params.json": "3526a1543f045686178bfdba3c7ca0654d02af7fe2961725e441ba3139b522b6",
+    "projects/workshop-tool-docks/validate.py": "a41cf6ff417bc5d922276dbcacbde701ecd4ae54a9aa433411be630173762843",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication.py": "e21da2cb4910d9cc871f318f26ca0e7b369854714c2005c74039c41c3a5c3828"
+  },
+  "status": "PASS",
+  "variant": "splayed-access-rail",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

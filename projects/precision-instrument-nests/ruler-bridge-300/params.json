@@ -1,0 +1,56 @@
+{
+  "floor": 3.6,
+  "wall": 4,
+  "top_bevel": 0.8,
+  "fit_clearance": 0.25,
+  "seat_depth": 1.6,
+  "support_foot_x": 8,
+  "support_foot_y": 18,
+  "support_length": 13,
+  "support_width": 28,
+  "support_rise": 5.2,
+  "ruler_length": 315,
+  "ruler_width": 30,
+  "ruler_thickness": 1.2,
+  "small_ruler_length": 160,
+  "small_ruler_width": 24,
+  "small_ruler_thickness": 1.2,
+  "short_ruler_rise": 5.2,
+  "width": 96,
+  "height": 15,
+  "end_clearance": 2,
+  "side_clearance": 2,
+  "spine_width": 20,
+  "support_fraction": 0.32,
+  "key_length": 46,
+  "key_width": 14,
+  "key_throat": 9,
+  "key_height": 4,
+  "key_z_clearance": 0.3,
+  "assumed_load_points": [
+    {
+      "mass_g": 150,
+      "xyz_mm": [
+        0,
+        -27,
+        10
+      ]
+    },
+    {
+      "mass_g": 75,
+      "xyz_mm": [
+        -77.5,
+        24,
+        10
+      ]
+    },
+    {
+      "mass_g": 100,
+      "xyz_mm": [
+        85,
+        24,
+        10
+      ]
+    }
+  ]
+}

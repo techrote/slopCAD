@@ -1,0 +1,139 @@
+{
+  "coordinates": "right handed; X width, +Y rear, +Z print-up; bed Z=0",
+  "disposition": "Experimental / Draft / HOLD; unprinted",
+  "export_settings": {
+    "absolute_linear_deflection_mm": 0.01,
+    "angular_deflection_rad": 0.08,
+    "binary_stl": true,
+    "relative_deflection": false
+  },
+  "family": "precision-instrument-nests",
+  "parameters": {
+    "coupon_clearances": [
+      0.15,
+      0.25,
+      0.35,
+      0.5
+    ],
+    "fit_clearance": 0.25,
+    "floor": 3.6,
+    "height": 12,
+    "seat_depth": 1.6,
+    "support_foot_x": 8,
+    "support_foot_y": 18,
+    "support_length": 13,
+    "support_rise": 5.2,
+    "support_width": 28,
+    "top_bevel": 0.8,
+    "wall": 4
+  },
+  "parts": [
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -57.0,
+            -21.0,
+            0.0
+          ],
+          [
+            57.0,
+            21.0,
+            12.000000000000007
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 232,
+        "extents_mm": [
+          114.0,
+          42.0,
+          12.000000000000007
+        ],
+        "faces": 90,
+        "solids": 1,
+        "volume_mm3": 32018.538572784633
+      },
+      "features": [],
+      "metadata": {
+        "clearance_each_side_mm": [
+          0.15,
+          0.25,
+          0.35,
+          0.5
+        ],
+        "physical_fit": "UNTESTED; measure actual instrument and print the fit coupon",
+        "print_orientation": "Supplied orientation, flat base at Z=0, +Z up",
+        "quantity": 1,
+        "role": "Support-fit seats; clearance increases left to right",
+        "support_policy": "No internal support intended; actual slicer inspection remains required",
+        "units": "mm"
+      },
+      "name": "seat-coupon",
+      "step": "seat-coupon.step",
+      "step_sha256": "3716094eaefc59ae5dbce982d015af4bdf81518cbc0e2b6f4bf3501f6c4ddce0",
+      "stl": "seat-coupon.stl",
+      "stl_sha256": "91381c61ebd9a33c3fb08ffa8fac41c4a0eeebd5fff16540636e171deabb0cd6"
+    },
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -6.5000001,
+            -14.0000001,
+            0.0
+          ],
+          [
+            6.5000001,
+            14.0000001,
+            6.8
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 56,
+        "extents_mm": [
+          13.0000002,
+          28.0000002,
+          6.8
+        ],
+        "faces": 26,
+        "solids": 1,
+        "volume_mm3": 1510.4559999999997
+      },
+      "features": [],
+      "metadata": {
+        "physical_fit": "UNTESTED; measure actual instrument and print the fit coupon",
+        "print_orientation": "Supplied orientation, flat base at Z=0, +Z up",
+        "quantity": 1,
+        "role": "Actual printable sloped-crown support for fit testing",
+        "support_policy": "No internal support intended; actual slicer inspection remains required",
+        "units": "mm"
+      },
+      "name": "test-saddle",
+      "step": "test-saddle.step",
+      "step_sha256": "2036547aabc88c93f481ceac04a63dc09b1dfe92bebab573b5653a6d61a900ad",
+      "stl": "test-saddle.stl",
+      "stl_sha256": "ec577cfde4dacfb49095a63169f32d00c9d43662c1eec11b336a065bebabc42e"
+    }
+  ],
+  "schema": 1,
+  "sources_sha256": {
+    "projects/precision-instrument-nests/fit-coupon/params.json": "00520f54c2b1f1ece2214886077e04a062e0734bd0e1d8380338203971e0ac50",
+    "projects/precision-instrument-nests/model.py": "e353d40072f6bd0274019b27716f3998acb1c8256da8278cf5a59bbbe747a79e",
+    "projects/precision-instrument-nests/verification.py": "ce02e7c824aecb71d84715ec73183d480d92703e101bbe234ca3572e450990ad",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication.py": "e21da2cb4910d9cc871f318f26ca0e7b369854714c2005c74039c41c3a5c3828"
+  },
+  "status": "EXPORTED_PENDING_INDEPENDENT_VALIDATION",
+  "units": "mm",
+  "variant": "fit-coupon",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

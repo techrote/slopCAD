@@ -1,0 +1,191 @@
+{
+  "exports_sha256": "14b698aa9ca21f1e5db3c7e9b1b9c10c972f2c8706917492d1e12cc47f44e3c4",
+  "family": "industrial-deskware",
+  "parts": [
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 4072.0,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -54.0,
+            -19.0,
+            0.0
+          ],
+          [
+            54.0,
+            19.0,
+            12.0
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 0.0,
+          "volume_relative_error": 1.2083342611538566e-09
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          -0.09749025163713868,
+          0.19524286150847805,
+          5.258861185780337
+        ],
+        "empty_uniform_solid_stability_margin_mm": 18.80475713849152,
+        "euler_characteristic": 2,
+        "extents_mm": [
+          108.0,
+          38.0,
+          12.0
+        ],
+        "mesh_sha256": "1074c15d413f17eaa04eaf429397651d75a6dba7720b7ecd5082a04b3ee79cdf",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 0.0,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 13770.58247669554,
+        "triangles": 124,
+        "vertices_after_welding": 64,
+        "volume_mm3": 34612.51263734904,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "keyed-fit-sockets",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -54.0,
+            -19.0,
+            0.0
+          ],
+          [
+            54.0,
+            19.0,
+            12.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 96,
+        "extents_mm": [
+          108.0,
+          38.0,
+          12.0
+        ],
+        "faces": 37,
+        "solids": 1,
+        "volume_mm3": 34612.512679172025
+      }
+    },
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 488.3076130289503,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -12.0,
+            -12.0,
+            0.0
+          ],
+          [
+            12.0,
+            12.0,
+            18.0
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 1e-07,
+          "volume_relative_error": 1.6720377821265867e-10
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          -0.3707800141356498,
+          -0.3707800141356497,
+          6.151215954461409
+        ],
+        "empty_uniform_solid_stability_margin_mm": 11.129219985864351,
+        "euler_characteristic": 2,
+        "extents_mm": [
+          24.0,
+          24.0,
+          18.0
+        ],
+        "mesh_sha256": "68a4605fd7749bba88715e8abb7ddae6adc90c00f04f9598c8c376691f6d5659",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 39.80560036853589,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 2201.443110445861,
+        "triangles": 66,
+        "vertices_after_welding": 35,
+        "volume_mm3": 5693.509439888922,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "keyed-fit-plug",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -12.0000001,
+            -12.0000001,
+            -1e-07
+          ],
+          [
+            12.0000001,
+            12.000000100000001,
+            18.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 52,
+        "extents_mm": [
+          24.0000002,
+          24.000000200000002,
+          18.0000001
+        ],
+        "faces": 23,
+        "solids": 1,
+        "volume_mm3": 5693.509440840897
+      }
+    }
+  ],
+  "schema": 1,
+  "scope": "Solid/mesh/export checks; family measurements, slicing and physical fit are separate",
+  "sources_sha256": {
+    "projects/industrial-deskware/fit-coupons/params.json": "ba3ab808d8e2d832588c2f7719738dc51e1646633fffab6bda26f320292d2db4",
+    "projects/industrial-deskware/model.py": "7e19d20b6bbf3a4e9e674b3793961b1aa04b015e9ff581ef68f2f21270e5a55e",
+    "projects/industrial-deskware/validate.py": "1aa73ce9301bed5a734ef9e20abd81e17dedef63e049920f485553f99372700a",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication.py": "e21da2cb4910d9cc871f318f26ca0e7b369854714c2005c74039c41c3a5c3828"
+  },
+  "status": "PASS",
+  "variant": "fit-coupons",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

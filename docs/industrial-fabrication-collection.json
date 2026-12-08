@@ -1,0 +1,302 @@
+{
+  "title": "SLOPCAD / Industrial Fabrication Renaissance",
+  "disposition": "Experimental / Draft / HOLD - unprinted",
+  "products": [
+    {
+      "family": "workshop-tool-docks",
+      "variant": "keyed-bit-cassette",
+      "title": "Keyed bit cassette",
+      "purpose": "A removable dense bit module with keyed seating, finger access and interlocking desktop docks.",
+      "key_parameters": [
+        {
+          "label": "Axis-normal hex AF",
+          "key": "pocket_af_mm",
+          "unit": "mm"
+        },
+        {
+          "label": "Pitch",
+          "key": "pitch_mm",
+          "unit": "mm"
+        },
+        {
+          "label": "Pocket depth",
+          "key": "pocket_depth_mm",
+          "unit": "mm"
+        },
+        {
+          "label": "Dock clearance per side",
+          "key": "dock_clearance_per_side_mm",
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "family": "workshop-tool-docks",
+      "variant": "splayed-access-rail",
+      "title": "Splayed access rail",
+      "purpose": "Three levels and three bit angles separate short working bits from longer extensions.",
+      "key_parameters": [
+        {
+          "label": "Axis-normal hex AF",
+          "key": "pocket_af_mm",
+          "unit": "mm"
+        },
+        {
+          "label": "Angles",
+          "key": "row_angles_degrees",
+          "unit": "deg"
+        },
+        {
+          "label": "Tier heights",
+          "key": "row_heights_mm",
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "family": "workshop-tool-docks",
+      "variant": "corner-service-dock",
+      "title": "Corner service dock",
+      "purpose": "Two perpendicular bit banks use a bench corner while leaving a diagonal-access fastener well.",
+      "key_parameters": [
+        {
+          "label": "Axis-normal hex AF",
+          "key": "pocket_af_mm",
+          "unit": "mm"
+        },
+        {
+          "label": "Pitch",
+          "key": "pitch_mm",
+          "unit": "mm"
+        },
+        {
+          "label": "Tray floor",
+          "key": "tray_floor_mm",
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "family": "workshop-tool-docks",
+      "variant": "drill-index",
+      "title": "Drill and small-tool index",
+      "purpose": "A stepped drill-size progression with an accessory lane for chuck keys, collars and small tools.",
+      "key_parameters": [
+        {
+          "label": "Nominal shank rows",
+          "key": "nominal_shanks_by_row_mm",
+          "unit": "mm"
+        },
+        {
+          "label": "Diametral clearance",
+          "key": "diametral_clearance_mm",
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "family": "precision-instrument-nests",
+      "variant": "ruler-bridge-300",
+      "title": "Ruler bridge 300",
+      "purpose": "A split-bed horizontal home for long and short rules, with removable saddles and accessory wells.",
+      "key_parameters": [
+        {
+          "label": "Assumed long-rule length",
+          "key": "ruler_length",
+          "unit": "mm"
+        },
+        {
+          "label": "Assumed rule width",
+          "key": "ruler_width",
+          "unit": "mm"
+        },
+        {
+          "label": "Support rise",
+          "key": "support_rise",
+          "unit": "mm"
+        },
+        {
+          "label": "Seat clearance per side",
+          "key": "fit_clearance",
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "family": "precision-instrument-nests",
+      "variant": "caliper-sled-150",
+      "title": "Caliper sled 150",
+      "purpose": "Selectable beam support locations and opposed finger access keep delicate caliper features unloaded.",
+      "key_parameters": [
+        {
+          "label": "Assumed instrument length",
+          "key": "instrument_length",
+          "unit": "mm"
+        },
+        {
+          "label": "Assumed maximum width",
+          "key": "instrument_width",
+          "unit": "mm"
+        },
+        {
+          "label": "Support rise",
+          "key": "support_rise",
+          "unit": "mm"
+        },
+        {
+          "label": "Underbody clearance target",
+          "key": "underside_clearance",
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "family": "precision-instrument-nests",
+      "variant": "brass-ruler-caddy",
+      "title": "Brass caliper and ruler caddy",
+      "purpose": "A compact horizontal instrument station with a separate ruler lane and removable parts cup.",
+      "key_parameters": [
+        {
+          "label": "Assumed caliper body length",
+          "key": "caliper_length",
+          "unit": "mm"
+        },
+        {
+          "label": "Assumed rule length",
+          "key": "ruler_length",
+          "unit": "mm"
+        },
+        {
+          "label": "Cup clearance per side",
+          "key": "cup_fit_clearance",
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "family": "precision-instrument-nests",
+      "variant": "marking-flightdeck",
+      "title": "Marking flightdeck",
+      "purpose": "Grooved crossbars organise marking tools horizontally above protected tip and access wells.",
+      "key_parameters": [
+        {
+          "label": "Groove diameters",
+          "key": "groove_diameters",
+          "unit": "mm"
+        },
+        {
+          "label": "Radial clearance",
+          "key": "radial_clearance",
+          "unit": "mm"
+        },
+        {
+          "label": "Tip clearance target",
+          "key": "minimum_tip_clearance",
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "family": "industrial-deskware",
+      "variant": "reactor-cup",
+      "title": "Reactor cup",
+      "purpose": "A tapered, ribbed hexagonal tool cup with a broad foot and strong structural silhouette.",
+      "key_parameters": [
+        {
+          "label": "Nominal wall",
+          "key": "wall",
+          "unit": "mm"
+        },
+        {
+          "label": "Floor",
+          "key": "floor",
+          "unit": "mm"
+        },
+        {
+          "label": "Body base AF",
+          "key": "body_base_af",
+          "unit": "mm"
+        },
+        {
+          "label": "Mouth lead",
+          "key": "mouth_lead",
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "family": "industrial-deskware",
+      "variant": "outrigger-tool-dock",
+      "title": "Outrigger tool dock",
+      "purpose": "Outward-splayed tool tubes surround an independent central well, with structural buttresses.",
+      "key_parameters": [
+        {
+          "label": "Axis-normal bores",
+          "key": "bore_diameters",
+          "unit": "mm"
+        },
+        {
+          "label": "Outward angles",
+          "key": "tilts",
+          "unit": "deg"
+        },
+        {
+          "label": "Nominal tube wall",
+          "key": "tube_wall",
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "family": "industrial-deskware",
+      "variant": "service-tray",
+      "title": "Industrial service tray",
+      "purpose": "Compartmented fastener storage with broad scoop access and a mechanically articulated perimeter.",
+      "key_parameters": [
+        {
+          "label": "Floor",
+          "key": "floor",
+          "unit": "mm"
+        },
+        {
+          "label": "Front bay width",
+          "key": "front_bay_width",
+          "unit": "mm"
+        },
+        {
+          "label": "Rear channel width",
+          "key": "rear_bay_width",
+          "unit": "mm"
+        },
+        {
+          "label": "Finger radius",
+          "key": "finger_radius",
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "family": "industrial-deskware",
+      "variant": "cartridge-station",
+      "title": "Cartridge station",
+      "purpose": "A faceted equipment base holds removable, keyed cartridges with different storage functions.",
+      "key_parameters": [
+        {
+          "label": "Nominal cartridge wall",
+          "key": "cartridge_wall",
+          "unit": "mm"
+        },
+        {
+          "label": "Cartridge floor",
+          "key": "cartridge_floor",
+          "unit": "mm"
+        },
+        {
+          "label": "Keyed clearance per side",
+          "key": "clearance_per_side",
+          "unit": "mm"
+        }
+      ]
+    }
+  ]
+}

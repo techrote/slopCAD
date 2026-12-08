@@ -1,0 +1,39 @@
+{
+  "pocket_af_mm": 7,
+  "base_mm": 3.2,
+  "pocket_depth_mm": 12,
+  "exit_af_mm": 4.2,
+  "exit_taper_height_mm": 1.6,
+  "mouth_af_growth_mm": 1.2,
+  "mouth_chamfer_mm": 0.8,
+  "minimum_surface_ligament_mm": 1.3,
+  "edge_margin_mm": 4.2,
+  "test_af_mm": [
+    6.8,
+    6.9,
+    7,
+    7.1,
+    7.2
+  ],
+  "fit_pitch_mm": 12,
+  "test_tilt_degrees": 20,
+  "dense_pitch_mm": 9.9,
+  "key_width_mm": 6,
+  "key_depth_mm": 2,
+  "key_clearances_per_side_mm": [
+    0.2,
+    0.35,
+    0.5
+  ],
+  "test_drill_nominal_mm": [
+    2,
+    3,
+    6,
+    10
+  ],
+  "test_drill_clearances_mm": [
+    0.4,
+    0.6,
+    0.8
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "coordinates": "right handed; X width, +Y rear, +Z print-up; bed Z=0",
+  "disposition": "Experimental / Draft / HOLD; unprinted",
+  "export_settings": {
+    "absolute_linear_deflection_mm": 0.01,
+    "angular_deflection_rad": 0.08,
+    "binary_stl": true,
+    "relative_deflection": false
+  },
+  "family": "industrial-deskware",
+  "parameters": {
+    "belt_projection": 2.4,
+    "belt_ramp": 3.2,
+    "belt_z": 18,
+    "body_base_af": 74,
+    "body_top_af": 66,
+    "floor": 4.8,
+    "foot_af": 86,
+    "foot_shoulder_z": 8,
+    "height": 96,
+    "mouth_lead": 0.6,
+    "rib_projection": 4,
+    "rib_width": 8,
+    "ribbed": true,
+    "wall": 3.6
+  },
+  "parts": [
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -43.0000001,
+            -49.65212325030782,
+            -1e-07
+          ],
+          [
+            43.0000001,
+            49.65212325030782,
+            96.0000001
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 324,
+        "extents_mm": [
+          86.0000002,
+          99.30424650061563,
+          96.00000019999999
+        ],
+        "faces": 129,
+        "solids": 1,
+        "volume_mm3": 129499.14334436593
+      },
+      "features": [],
+      "metadata": {
+        "colour": "#d88138",
+        "design_class": "product",
+        "floor_design_mm": 4.8,
+        "insertion": "Open central well; cap sharp points or use a removable liner",
+        "layer_start_mm": 0.24,
+        "loading_assumptions": {
+          "maximum_tool_length_mm": 200,
+          "placement": "Contents distributed around the central well",
+          "total_contents_g": 350
+        },
+        "nozzle_start_mm": 0.6,
+        "physical_status": "Unprinted; fit, loaded stability and printed strength provisional",
+        "print_orientation": "As exported: flat foot/base at Z=0; +Z upward",
+        "purpose": "Tapered, six-facet upright storage for pens, markers and light hand tools",
+        "supports": "Not intended; inspect the actual slice before printing",
+        "wall_design_mm": 3.6
+      },
+      "name": "reactor-cup",
+      "step": "reactor-cup.step",
+      "step_sha256": "99c2902f4e66f0c5cc70c5aa05588aed160a659e32fbb60158c74e5558203c1e",
+      "stl": "reactor-cup.stl",
+      "stl_sha256": "9f455ea31da76e3bb85635bf82b4af67b37c3266f7422f2fe7544d96a03040ea"
+    }
+  ],
+  "schema": 1,
+  "sources_sha256": {
+    "projects/industrial-deskware/model.py": "7e19d20b6bbf3a4e9e674b3793961b1aa04b015e9ff581ef68f2f21270e5a55e",
+    "projects/industrial-deskware/reactor-cup/params.json": "d64628c1abc8c5c61a9fd5886df7ee0d390c97e0e71f7dba750201e86c91f899",
+    "projects/industrial-deskware/validate.py": "1aa73ce9301bed5a734ef9e20abd81e17dedef63e049920f485553f99372700a",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication.py": "e21da2cb4910d9cc871f318f26ca0e7b369854714c2005c74039c41c3a5c3828"
+  },
+  "status": "EXPORTED_PENDING_INDEPENDENT_VALIDATION",
+  "units": "mm",
+  "variant": "reactor-cup",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

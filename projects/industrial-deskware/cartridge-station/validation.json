@@ -1,0 +1,274 @@
+{
+  "exports_sha256": "b5aab53e0d96bd79b2aea0c77e6fc2c0df2150382886801e3037e9e8c7c42ea3",
+  "family": "industrial-deskware",
+  "parts": [
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 20480.0,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -92.0,
+            -56.0,
+            0.0
+          ],
+          [
+            92.0,
+            56.0,
+            12.0
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 1.0000000116860974e-07,
+          "volume_relative_error": 4.4986529938162245e-06
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          0.2800843542209479,
+          0.8468865953678422,
+          3.7150781877030457
+        ],
+        "empty_uniform_solid_stability_margin_mm": 55.15311340463216,
+        "euler_characteristic": 2,
+        "extents_mm": [
+          184.0,
+          112.0,
+          12.0
+        ],
+        "mesh_sha256": "968d5bb2b0afc5097a40448dd00cd31c6e481a3b544840cd87feee15f6a73c73",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 0.0,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 51720.403121515905,
+        "triangles": 648,
+        "vertices_after_welding": 326,
+        "volume_mm3": 126011.49573286116,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "cartridge-receiver",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -92.0000001,
+            -56.0000001,
+            -1e-07
+          ],
+          [
+            92.0000001,
+            56.0000001,
+            12.00000010000185
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 154,
+        "extents_mm": [
+          184.0000002,
+          112.0000002,
+          12.00000020000185
+        ],
+        "faces": 64,
+        "solids": 1,
+        "volume_mm3": 126010.92885341741
+      }
+    },
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 7567.857713169957,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -42.0,
+            -49.20000076293945,
+            0.0
+          ],
+          [
+            42.0,
+            49.20000076293945,
+            31.0
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 6.629394491142193e-07,
+          "volume_relative_error": 8.61951196150804e-08
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          -0.3777683295096873,
+          -0.3721184036954737,
+          11.440308047701736
+        ],
+        "empty_uniform_solid_stability_margin_mm": 39.92223090755087,
+        "euler_characteristic": 2,
+        "extents_mm": [
+          84.0,
+          98.4000015258789,
+          31.0
+        ],
+        "mesh_sha256": "828f7d4f45a722a081441a8f1c164ef4f0b8f2ae7d10c1daf52b298e33c6ccf3",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 45.000387097226536,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 42726.02694757632,
+        "triangles": 518,
+        "vertices_after_welding": 261,
+        "volume_mm3": 73369.53451602811,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "cartridge-tri-bay",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -42.0000001,
+            -49.200000100000004,
+            -1e-07
+          ],
+          [
+            42.00000010000401,
+            49.200000100000004,
+            31.000000100000005
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 160,
+        "extents_mm": [
+          84.00000020000401,
+          98.40000020000001,
+          31.000000200000006
+        ],
+        "faces": 70,
+        "solids": 1,
+        "volume_mm3": 73369.52819193168
+      }
+    },
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 7567.857713169957,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -42.0,
+            -49.20000076293945,
+            0.0
+          ],
+          [
+            42.0,
+            49.20000076293945,
+            31.0
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 6.629394491142193e-07,
+          "volume_relative_error": 8.34663754057386e-08
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          1.5319974215588745,
+          -0.3893367404231114,
+          11.167266249869986
+        ],
+        "empty_uniform_solid_stability_margin_mm": 38.76800181550166,
+        "euler_characteristic": 2,
+        "extents_mm": [
+          84.0,
+          98.4000015258789,
+          31.0
+        ],
+        "mesh_sha256": "cc3169ec4225151dba2c541a4c5fa6b1a114ccb1a06249e16c3e2faebab0794a",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 45.000387097226536,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 40918.32592521755,
+        "triangles": 512,
+        "vertices_after_welding": 258,
+        "volume_mm3": 70124.78204498552,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "cartridge-long-parts",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -42.0000001,
+            -49.200000100000004,
+            -1e-07
+          ],
+          [
+            42.00000010000401,
+            49.200000100000004,
+            31.000000100000005
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 157,
+        "extents_mm": [
+          84.00000020000401,
+          98.40000020000001,
+          31.000000200000006
+        ],
+        "faces": 69,
+        "solids": 1,
+        "volume_mm3": 70124.77619193152
+      }
+    }
+  ],
+  "schema": 1,
+  "scope": "Solid/mesh/export checks; family measurements, slicing and physical fit are separate",
+  "sources_sha256": {
+    "projects/industrial-deskware/cartridge-station/params.json": "a939463c3bf89d003e46ece1530e26354b804ba2196cd2418c15a00ea4d3fcb8",
+    "projects/industrial-deskware/model.py": "7e19d20b6bbf3a4e9e674b3793961b1aa04b015e9ff581ef68f2f21270e5a55e",
+    "projects/industrial-deskware/validate.py": "1aa73ce9301bed5a734ef9e20abd81e17dedef63e049920f485553f99372700a",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication.py": "e21da2cb4910d9cc871f318f26ca0e7b369854714c2005c74039c41c3a5c3828"
+  },
+  "status": "PASS",
+  "variant": "cartridge-station",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "family": "industrial-deskware",
+  "cases": [
+    {
+      "id": "larger-round-tool-envelopes",
+      "variant": "outrigger-tool-dock",
+      "overrides": {
+        "bore_diameters": [
+          12,
+          14,
+          17,
+          12,
+          14,
+          17
+        ],
+        "tilts": [
+          15,
+          22,
+          27,
+          15,
+          22,
+          27
+        ]
+      },
+      "expect": "pass",
+      "purpose": "Qualify substantially larger round handles with paired revised inclinations; retain independent central storage, measured projected-mouth walls and the normal-axis bore fit."
+    },
+    {
+      "id": "deeper-cartridges-tighter-keyed-fit",
+      "variant": "cartridge-station",
+      "overrides": {
+        "clearance_per_side": 0.35,
+        "cartridge_height": 36,
+        "divider_pitch": 36,
+        "long_channel_divider_x": 3
+      },
+      "expect": "pass",
+      "purpose": "Qualify a tighter positive full-outline fit, deeper removable bins and changed compartment proportions; verify seated and withdrawal STEP clearances with the unchanged receiver."
+    },
+    {
+      "id": "reject-thin-inclined-tube",
+      "variant": "outrigger-tool-dock",
+      "overrides": {
+        "tube_wall": 2.5
+      },
+      "expect": "reject",
+      "purpose": "Reject a tube wall that would leave only about 1.9 mm after the 0.6 mm lead-in, below this family's admitted structural mouth target.",
+      "error_contains": "Tube mouths must retain at least 2.8 mm"
+    },
+    {
+      "id": "reject-zero-cartridge-clearance",
+      "variant": "cartridge-station",
+      "overrides": {
+        "clearance_per_side": 0
+      },
+      "expect": "reject",
+      "purpose": "Reject a nominal interference-prone zero-clearance keyed receiver before expensive Boolean or mesh generation.",
+      "error_contains": "admitted clearance is"
+    }
+  ]
+}

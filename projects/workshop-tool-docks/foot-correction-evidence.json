@@ -1,0 +1,161 @@
+{
+  "status": "CORRECTED_GEOMETRY_HOSTED_QUALIFIED",
+  "pre_correction_source_tree": "2454785695e8797ac7c64ac24ac2b48f7977f331",
+  "mesh_sha256": "5fb68da46f4323afe8e135c2f7f43241bf7883d3319cfbfdd791019d3628cbc7",
+  "actual_omitted_face_z_mm": 3.2,
+  "actual_front_ledge_centreline_mm": 0.6705894470214844,
+  "actual_upward_face_components": 3,
+  "actual_core_components_after_0p65mm_erosion": 2,
+  "requirement_mm": 1.3,
+  "previous_gate_limitation": "Previous common and family PASS omitted the exposed foot plane. That PASS did not establish compliance of this ledge.",
+  "correction": "Recompute and recenter the foot from the tier union envelope; automatically discover every horizontal exposed face.",
+  "new_validator_rejects_original_mesh": {
+    "status": "EXPECTED_REJECTION",
+    "error": "access-rail actual face z=3.2: face/section fragments after 0.65 mm erosion"
+  },
+  "dock_key_pre_correction": {
+    "mesh_sha256": "a35b4ff3a05f0b1fa4326d78e14e8a7e804576bccd8377c364947d02b8271687",
+    "actual_omitted_face_z_mm": 3.6,
+    "actual_minimum_key_to_wall_exposed_floor_strip_mm": 0.34999847412109375,
+    "diagnosis": "The orientation key was attached only through the floor and ended short of the rear wall, leaving a narrow surface strip.",
+    "correction": "Extend the key into the rear supporting wall without changing its mating front/side boundaries."
+  },
+  "rail_first_corrected_qualification": {
+    "status": "PASS",
+    "mesh_sha256": "ad32a569d3e01c3c27d02c97c0b4df4c32e4125490800ae171e7d3d5c656346c",
+    "actual_foot_face": {
+      "components_after_half_limit_erosion": [
+        1
+      ],
+      "holes": 1,
+      "material_components": 1,
+      "minimum_hole_to_hole_mm": null,
+      "minimum_hole_to_outer_boundary_mm": 2.26274156492649,
+      "solid_area_mm2": 1098.4477814023267,
+      "z_mm": 3.2
+    },
+    "nearby_sections": [
+      {
+        "components_after_half_limit_erosion": [
+          1
+        ],
+        "holes": 15,
+        "material_components": 1,
+        "minimum_hole_to_hole_mm": 5.0874999195332435,
+        "minimum_hole_to_outer_boundary_mm": 8.443751366436338,
+        "solid_area_mm2": 5955.5224482374215,
+        "z_mm": 3.15
+      },
+      {
+        "components_after_half_limit_erosion": [
+          1
+        ],
+        "holes": 15,
+        "material_components": 1,
+        "minimum_hole_to_hole_mm": 5.001750080167727,
+        "minimum_hole_to_outer_boundary_mm": 8.400876563578652,
+        "solid_area_mm2": 5939.363954499081,
+        "z_mm": 3.199
+      },
+      {
+        "components_after_half_limit_erosion": [
+          1
+        ],
+        "holes": 15,
+        "material_components": 1,
+        "minimum_hole_to_hole_mm": 5.0,
+        "minimum_hole_to_outer_boundary_mm": 4.799999237060547,
+        "solid_area_mm2": 4840.58431789827,
+        "z_mm": 3.201
+      },
+      {
+        "components_after_half_limit_erosion": [
+          1
+        ],
+        "holes": 15,
+        "material_components": 1,
+        "minimum_hole_to_hole_mm": 4.999999999999999,
+        "minimum_hole_to_outer_boundary_mm": 4.799999237060547,
+        "solid_area_mm2": 4840.584318086807,
+        "z_mm": 3.24
+      },
+      {
+        "components_after_half_limit_erosion": [
+          1
+        ],
+        "holes": 15,
+        "material_components": 1,
+        "minimum_hole_to_hole_mm": 4.999999999999999,
+        "minimum_hole_to_outer_boundary_mm": 4.799999237060547,
+        "solid_area_mm2": 4840.584318135136,
+        "z_mm": 3.25
+      }
+    ],
+    "scope": "First measured correction; final source-bound receipt remains authoritative."
+  },
+  "new_validator_rejects_original_dock": {
+    "status": "EXPECTED_REJECTION",
+    "error": "dock actual face z=3.6: minimum_hole_to_outer_boundary_mm=0.349998 < 1.3"
+  },
+  "final_hosted_qualification": {
+    "status": "PASS",
+    "run_id": 48127284382,
+    "job_id": 147693617449,
+    "source_commit": "d0b60f52c4a0b4365f1c60b341c6812b6236328e",
+    "delivered_geometry_commit": "b4ef866672ff9fcd4fee9e2fba8363d263e75d8c",
+    "artifact_id": 16198177067,
+    "artifact_sha256": "49e1b0a92a4703d262ac2284280888c2c6c430e4d8988d2f919411c6d1f626b3",
+    "qualified_scope": [
+      "exact BRep and independent exported STL geometry",
+      "all automatically discovered horizontal exposed faces and neighbouring sections",
+      "actual cassette and coupled-dock interfaces",
+      "two passing parameter trials and two expected rejects",
+      "real PrusaSlicer export with supports off and automatic support probe"
+    ],
+    "physical_qualification": "Pending; fit, strength, warpage and printed surface quality remain untested.",
+    "rail": {
+      "mesh_sha256": "ad32a569d3e01c3c27d02c97c0b4df4c32e4125490800ae171e7d3d5c656346c",
+      "actual_foot_face": {
+        "components_after_half_limit_erosion": [
+          1
+        ],
+        "holes": 1,
+        "material_components": 1,
+        "minimum_hole_to_hole_mm": null,
+        "minimum_hole_to_outer_boundary_mm": 2.26274156492649,
+        "solid_area_mm2": 1098.4477814023267,
+        "z_mm": 3.2
+      },
+      "family_receipt_sha256": "f26607bd3e4bfe8736d6dc39af5d65d5f40c09ae05cc9198ea920c75e58b6731"
+    },
+    "dock": {
+      "mesh_sha256": "75a657bce8a17ab8092466fad9114a4ffbee43551d965263937eef11c46673f6",
+      "actual_floor_face": {
+        "components_after_half_limit_erosion": [
+          1,
+          1,
+          1
+        ],
+        "holes": 0,
+        "material_components": 3,
+        "minimum_hole_to_hole_mm": null,
+        "minimum_hole_to_outer_boundary_mm": null,
+        "solid_area_mm2": 3436.403051286299,
+        "z_mm": 3.6
+      },
+      "key_root_result": "The key now joins the rear supporting wall; the previous narrow isolated exposed floor strip is absent. Every actual floor patch retains one connected core after 0.65 mm erosion.",
+      "measured_side_wall_mm": [
+        3.0,
+        3.0
+      ],
+      "measured_female_connector_rim_mm": [
+        2.517733784613074,
+        2.517733784613074
+      ],
+      "measured_cassette_clearance_mm": 0.3499984741210937,
+      "measured_dovetail_clearance_mm": 0.3499984741211079,
+      "family_receipt_sha256": "f3b5a7242b7e66dd6b5d79b214a7ff35fb781d2893d0cb7dd8087e3cab9457a8"
+    },
+    "slicer_review": "Targeted actual-layer review is retained separately under build/industrial-fabrication/review/workshop-tool-docks; slicing alone is not physical print qualification."
+  }
+}

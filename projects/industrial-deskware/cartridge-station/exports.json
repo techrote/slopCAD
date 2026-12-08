@@ -1,0 +1,234 @@
+{
+  "coordinates": "right handed; X width, +Y rear, +Z print-up; bed Z=0",
+  "disposition": "Experimental / Draft / HOLD; unprinted",
+  "export_settings": {
+    "absolute_linear_deflection_mm": 0.01,
+    "angular_deflection_rad": 0.08,
+    "binary_stl": true,
+    "relative_deflection": false
+  },
+  "family": "industrial-deskware",
+  "parameters": {
+    "cartridge_depth": 96,
+    "cartridge_floor": 3.6,
+    "cartridge_height": 31,
+    "cartridge_wall": 3.2,
+    "cartridge_width": 81.6,
+    "clearance_per_side": 0.5,
+    "divider": 3.6,
+    "divider_pitch": 30.4,
+    "key_corners": [
+      4,
+      4,
+      12,
+      4
+    ],
+    "label_bottom": 16.0,
+    "label_depth": 0.6,
+    "label_flat_height": 7.0,
+    "label_roof_rise": 1.2,
+    "label_width": 24.0,
+    "lip_projection": 1.2,
+    "long_channel_divider_x": 8,
+    "pitch": 88,
+    "receiver_depth": 112,
+    "receiver_floor": 4.8,
+    "receiver_height": 12,
+    "receiver_lead": 0.6,
+    "receiver_width": 184
+  },
+  "parts": [
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -92.0000001,
+            -56.0000001,
+            -1e-07
+          ],
+          [
+            92.0000001,
+            56.0000001,
+            12.0000001
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 154,
+        "extents_mm": [
+          184.0000002,
+          112.0000002,
+          12.000000199999999
+        ],
+        "faces": 64,
+        "solids": 1,
+        "volume_mm3": 126010.92885341882
+      },
+      "features": [],
+      "metadata": {
+        "assembly": {
+          "role": "receiver",
+          "translation_mm": [
+            0,
+            0,
+            0
+          ]
+        },
+        "clearance_design_mm_per_side": 0.5,
+        "colour": "#476875",
+        "design_class": "product_assembly_base",
+        "floor_design_mm": 4.8,
+        "layer_start_mm": 0.24,
+        "loading_assumptions": {
+          "contents_g": 600,
+          "placement": "Desktop; lift cartridges separately"
+        },
+        "nozzle_start_mm": 0.6,
+        "physical_status": "Unprinted; fit, loaded stability and printed strength provisional",
+        "print_orientation": "As exported: flat foot/base at Z=0; +Z upward",
+        "purpose": "Low stable receiver with two keyed vertical-lift sockets and finger scoops",
+        "supports": "Not intended; inspect the actual slice before printing"
+      },
+      "name": "cartridge-receiver",
+      "step": "cartridge-receiver.step",
+      "step_sha256": "892dbb309c2e48369160ae8ab29ff2189f24dda84be1c97f7510cc87a70de00c",
+      "stl": "cartridge-receiver.stl",
+      "stl_sha256": "968d5bb2b0afc5097a40448dd00cd31c6e481a3b544840cd87feee15f6a73c73"
+    },
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -42.0000001,
+            -49.200000100000004,
+            -1e-07
+          ],
+          [
+            42.0000001,
+            49.200000100000004,
+            31.000000100000005
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 160,
+        "extents_mm": [
+          84.0000002,
+          98.40000020000001,
+          31.000000200000006
+        ],
+        "faces": 70,
+        "solids": 1,
+        "volume_mm3": 73369.52819193286
+      },
+      "features": [],
+      "metadata": {
+        "assembly": {
+          "role": "cartridge",
+          "translation_mm": [
+            -44.0,
+            0,
+            4.8
+          ]
+        },
+        "colour": "#d1803d",
+        "design_class": "product_assembly_module",
+        "floor_design_mm": 3.6,
+        "insertion": "Vertical lift; large clipped corner faces the rear-right of its socket",
+        "layer_start_mm": 0.24,
+        "loading_assumptions": {
+          "contents_g": 300,
+          "placement": "No clamping or snap-fit; support loaded cartridge underneath"
+        },
+        "nozzle_start_mm": 0.6,
+        "physical_status": "Unprinted; fit, loaded stability and printed strength provisional",
+        "print_orientation": "As exported: flat foot/base at Z=0; +Z upward",
+        "purpose": "Removable small-parts cartridge",
+        "supports": "Not intended; inspect the actual slice before printing",
+        "wall_design_mm": 3.2
+      },
+      "name": "cartridge-tri-bay",
+      "step": "cartridge-tri-bay.step",
+      "step_sha256": "25dbef4b70ce341f58947f56efe116e1bcf6d8568dc83322de5916bfa1e9048b",
+      "stl": "cartridge-tri-bay.stl",
+      "stl_sha256": "828f7d4f45a722a081441a8f1c164ef4f0b8f2ae7d10c1daf52b298e33c6ccf3"
+    },
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -42.0000001,
+            -49.200000100000004,
+            -1e-07
+          ],
+          [
+            42.0000001,
+            49.200000100000004,
+            31.000000100000005
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 157,
+        "extents_mm": [
+          84.0000002,
+          98.40000020000001,
+          31.000000200000006
+        ],
+        "faces": 69,
+        "solids": 1,
+        "volume_mm3": 70124.77619192463
+      },
+      "features": [],
+      "metadata": {
+        "assembly": {
+          "role": "cartridge",
+          "translation_mm": [
+            44.0,
+            0,
+            4.8
+          ]
+        },
+        "colour": "#7696a2",
+        "design_class": "product_assembly_module",
+        "floor_design_mm": 3.6,
+        "insertion": "Vertical lift; large clipped corner faces the rear-right of its socket",
+        "layer_start_mm": 0.24,
+        "loading_assumptions": {
+          "contents_g": 300,
+          "placement": "No clamping or snap-fit; support loaded cartridge underneath"
+        },
+        "nozzle_start_mm": 0.6,
+        "physical_status": "Unprinted; fit, loaded stability and printed strength provisional",
+        "print_orientation": "As exported: flat foot/base at Z=0; +Z upward",
+        "purpose": "Removable long-tool/parts cartridge with two accessory bays",
+        "supports": "Not intended; inspect the actual slice before printing",
+        "wall_design_mm": 3.2
+      },
+      "name": "cartridge-long-parts",
+      "step": "cartridge-long-parts.step",
+      "step_sha256": "95109525d8452aa3580ffa0dce62b2552b96109c04f18e02cb2d559aef5720b4",
+      "stl": "cartridge-long-parts.stl",
+      "stl_sha256": "cc3169ec4225151dba2c541a4c5fa6b1a114ccb1a06249e16c3e2faebab0794a"
+    }
+  ],
+  "schema": 1,
+  "sources_sha256": {
+    "projects/industrial-deskware/cartridge-station/params.json": "a939463c3bf89d003e46ece1530e26354b804ba2196cd2418c15a00ea4d3fcb8",
+    "projects/industrial-deskware/model.py": "7e19d20b6bbf3a4e9e674b3793961b1aa04b015e9ff581ef68f2f21270e5a55e",
+    "projects/industrial-deskware/validate.py": "1aa73ce9301bed5a734ef9e20abd81e17dedef63e049920f485553f99372700a",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication.py": "e21da2cb4910d9cc871f318f26ca0e7b369854714c2005c74039c41c3a5c3828"
+  },
+  "status": "EXPORTED_PENDING_INDEPENDENT_VALIDATION",
+  "units": "mm",
+  "variant": "cartridge-station",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

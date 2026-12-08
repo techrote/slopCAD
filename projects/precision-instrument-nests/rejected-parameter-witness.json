@@ -1,0 +1,123 @@
+{
+  "disposition": "SUPERSEDED_REJECTED_PARAMETER_WITNESS",
+  "case": {
+    "error": "Closed pocket rim at z=5.999999999999999: 1.0",
+    "expect": "pass",
+    "id": "wider-long-rule-with-broad-raised-supports",
+    "overrides": {
+      "assumed_load_points": [
+        {
+          "mass_g": 180.0,
+          "xyz_mm": [
+            0.0,
+            -29.5,
+            13.0
+          ]
+        },
+        {
+          "mass_g": 75.0,
+          "xyz_mm": [
+            -87.5,
+            24.0,
+            10.0
+          ]
+        },
+        {
+          "mass_g": 100.0,
+          "xyz_mm": [
+            90.0,
+            24.0,
+            10.0
+          ]
+        }
+      ],
+      "ruler_length": 335.0,
+      "ruler_thickness": 1.4,
+      "ruler_width": 35.0,
+      "support_rise": 8.0,
+      "support_width": 33.0,
+      "width": 106.0
+    },
+    "params_sha256": "91724d582ee6040bfaaff82ac3d2b0f5561d87b08e7188e1fcbb7791a05d7b24",
+    "purpose": "A longer, wider real-rule envelope requires a wider lane, broader support crowns and enough support rise to keep the underside ramps printable. The split tray, seam key and actual ruler/clearance witness must still qualify. This is a parameter trial, not another counted product.",
+    "status": "FAIL",
+    "variant": "ruler-bridge-300"
+  },
+  "parameters": {
+    "assumed_load_points": [
+      {
+        "mass_g": 180.0,
+        "xyz_mm": [
+          0.0,
+          -29.5,
+          13.0
+        ]
+      },
+      {
+        "mass_g": 75.0,
+        "xyz_mm": [
+          -87.5,
+          24.0,
+          10.0
+        ]
+      },
+      {
+        "mass_g": 100.0,
+        "xyz_mm": [
+          90.0,
+          24.0,
+          10.0
+        ]
+      }
+    ],
+    "end_clearance": 2,
+    "fit_clearance": 0.25,
+    "floor": 3.6,
+    "height": 15,
+    "key_height": 4,
+    "key_length": 46,
+    "key_throat": 9,
+    "key_width": 14,
+    "key_z_clearance": 0.3,
+    "ruler_length": 335.0,
+    "ruler_thickness": 1.4,
+    "ruler_width": 35.0,
+    "seat_depth": 1.6,
+    "seat_z_clearance": 0.2,
+    "short_ruler_rise": 5.2,
+    "side_clearance": 2,
+    "small_ruler_length": 160,
+    "small_ruler_thickness": 1.2,
+    "small_ruler_width": 24,
+    "spine_width": 20,
+    "support_foot_x": 8,
+    "support_foot_y": 18,
+    "support_fraction": 0.32,
+    "support_length": 13,
+    "support_rise": 8.0,
+    "support_width": 33.0,
+    "top_bevel": 0.8,
+    "wall": 4,
+    "width": 106.0
+  },
+  "source_tree_before_fix": "3794513ce1be1b53824e4a7b233eaeddd9073bb6",
+  "source_sha256": {
+    "model.py": "1379a9ff58b2d1c04b5654809a9a944e34a9fc8e2e033e2b80e7e2592651c4ce",
+    "verification.py": "90edc173ca1cf85750e19dea1679b2d0dface69464e042ec435963b9b741faad"
+  },
+  "failed_exports_sha256": "f05181ff5e941474a6a023edff204cf92629df68228486aeb8e856826975e560",
+  "mesh_sha256": {
+    "left-tray": "df294647f3e8404bd8661f4520f85fd1569fcf9956df03cd115630a306810bce",
+    "right-tray": "dd0564af79a1b7d4ae85f95b978e0d4b40ce8a5540953cb630d4e3f5de6c8adb",
+    "seam-key": "763a6d5d708f3b51439a083023b4ece1e291675a101f04beb3c3c840a324ccf5",
+    "ruler-saddle": "6489d47af45e673f22b839a07c232ff04b23d5d7a91b34c815f114617357279e"
+  },
+  "observed_failure": {
+    "section_z_mm": 6.0,
+    "actual_closed_pocket_rim_mm": 1.0,
+    "required_minimum_mm": 1.3
+  },
+  "cause": "Widening the long-rule lane increased the opposite outer wall; a fixed-depth rear hand cutter stopped 1 mm short of the short-rule well, leaving a thin membrane.",
+  "correction": "Derive hand-recess cutter depth from the real outer-wall and well boundaries. Enforce each outer wall separately for the asymmetric ruler lanes. Production default depths remain unchanged.",
+  "scope": "The trial had valid common solid/mesh/STEP geometry but was correctly rejected by independent manufacturing section checks. These failed trial meshes are not retained products."
+}

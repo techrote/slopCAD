@@ -1,0 +1,274 @@
+{
+  "exports_sha256": "271d9d82e3ad84c51e8d869f71448fcdc914e982daec722db451c22e6631658e",
+  "family": "precision-instrument-nests",
+  "parts": [
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 25470.0,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -110.0,
+            -58.0,
+            0.0
+          ],
+          [
+            110.0,
+            58.0,
+            18.0
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 2.842170943040401e-14,
+          "volume_relative_error": 1.9750199239715475e-08
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          3.1642077498656067,
+          -4.929121803076655,
+          6.893381604000229
+        ],
+        "empty_uniform_solid_stability_margin_mm": 53.07087819692335,
+        "euler_characteristic": 2,
+        "extents_mm": [
+          220.0,
+          116.0,
+          18.0
+        ],
+        "mesh_sha256": "df00aa13c56b4b101cc2d7bcec12e4d448aa0f45700ec2fabe4b3e441d4f7f85",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 0.0,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 80457.86665068852,
+        "triangles": 308,
+        "vertices_after_welding": 156,
+        "volume_mm3": 222401.21527564953,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "caddy-body",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -110.0,
+            -58.00000000000604,
+            0.0
+          ],
+          [
+            110.0,
+            58.00000000000136,
+            18.00000000000056
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 238,
+        "extents_mm": [
+          220.0,
+          116.00000000000739,
+          18.00000000000056
+        ],
+        "faces": 88,
+        "solids": 1,
+        "volume_mm3": 222401.2196681246
+      }
+    },
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 142.71999977111818,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -6.5,
+            -14.0,
+            0.0
+          ],
+          [
+            6.5,
+            14.0,
+            6.800000190734863
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 1.9073486345888568e-07,
+          "volume_relative_error": 5.6382996561303047e-08
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          2.0071083401147173e-16,
+          4.0142166802294346e-16,
+          4.0204538224177915
+        ],
+        "empty_uniform_solid_stability_margin_mm": 4.0,
+        "euler_characteristic": 2,
+        "extents_mm": [
+          13.0,
+          28.0,
+          6.800000190734863
+        ],
+        "mesh_sha256": "ec577cfde4dacfb49095a63169f32d00c9d43662c1eec11b336a065bebabc42e",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 45.000010928304754,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 985.7434282421655,
+        "triangles": 924,
+        "vertices_after_welding": 464,
+        "volume_mm3": 1510.4560851640351,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "brass-saddle",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -6.5000001,
+            -14.0000001,
+            0.0
+          ],
+          [
+            6.5000001,
+            14.0000001,
+            6.8
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 56,
+        "extents_mm": [
+          13.0000002,
+          28.0000002,
+          6.8
+        ],
+        "faces": 26,
+        "solids": 1,
+        "volume_mm3": 1510.4559999999997
+      }
+    },
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 1773.5,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -19.0,
+            -23.5,
+            0.0
+          ],
+          [
+            19.0,
+            23.5,
+            17.899999618530273
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 3.8146972514141453e-07,
+          "volume_relative_error": 1.6500590999990395e-07
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          0.0,
+          0.0,
+          6.492460998659695
+        ],
+        "empty_uniform_solid_stability_margin_mm": 19.0,
+        "euler_characteristic": 2,
+        "extents_mm": [
+          38.0,
+          47.0,
+          17.899999618530273
+        ],
+        "mesh_sha256": "bb8897ca6e0a4a7b2cac3bd709995f09af2c6c7d9949c13f73c281c1dd0ef993",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 0.0,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 8678.522691024038,
+        "triangles": 60,
+        "vertices_after_welding": 32,
+        "volume_mm3": 11521.312098915101,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "parts-cup",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -19.0,
+            -23.5,
+            0.0
+          ],
+          [
+            19.0,
+            23.5,
+            17.9
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 48,
+        "extents_mm": [
+          38.0,
+          47.0,
+          17.9
+        ],
+        "faces": 19,
+        "solids": 1,
+        "volume_mm3": 11521.314000000002
+      }
+    }
+  ],
+  "schema": 1,
+  "scope": "Solid/mesh/export checks; family measurements, slicing and physical fit are separate",
+  "sources_sha256": {
+    "projects/precision-instrument-nests/brass-ruler-caddy/params.json": "7a7dbe44a3ca4bacd57faf0b5651cf04f120d0f6d4dd0d8e183f1bab3731a206",
+    "projects/precision-instrument-nests/model.py": "e353d40072f6bd0274019b27716f3998acb1c8256da8278cf5a59bbbe747a79e",
+    "projects/precision-instrument-nests/verification.py": "ce02e7c824aecb71d84715ec73183d480d92703e101bbe234ca3572e450990ad",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication.py": "e21da2cb4910d9cc871f318f26ca0e7b369854714c2005c74039c41c3a5c3828"
+  },
+  "status": "PASS",
+  "variant": "brass-ruler-caddy",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}
