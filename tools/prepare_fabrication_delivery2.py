@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Bind every retained model to current sources, geometry receipts and real slices."""
-import argparse,csv,hashlib,json,os,subprocess,zipfile
+import argparse,csv,hashlib,json,math,os,subprocess,zipfile
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -18,13 +18,32 @@ def main():
     args=ap.parse_args();args.output.mkdir(parents=True,exist_ok=True)
     products=json.loads((ROOT/"docs/industrial-fabrication-collection-002.json").read_text())["products"]
     expected={(p["family"],p["variant"]) for p in products};present=set()
+    require(len(products)==len(expected)==12,"Collection II must contain exactly twelve distinct product entries")
     slices=[]
     for p in (args.output/"slicing").glob("slicing-summary-*.json"):
         data=json.loads(p.read_text());require(data["status"]=="SLICED",f"Slicing failed: {p}")
         slices.extend(data["parts"])
+    seen_slice_ids=set()
+    for item in slices:
+        identity=(item["family"],item["variant"],item["part"],item["supports_enabled"])
+        require(identity not in seen_slice_ids,"Duplicate delivery slice identity")
+        seen_slice_ids.add(identity)
+        slug="--".join(identity[:3])+("--support-probe" if identity[3] else "")
+        require(digest(args.output/"slicing"/(slug+".gcode"))==item["gcode_sha256"],"Delivered G-code changed")
+        require(item["profile_sha256"]==digest(ROOT/"tools/slicer-evaluation-06.ini"),"Delivered slice profile changed")
+        if identity[3]:
+            require("--support-material" in item["command"] and "--support-material-auto" in item["command"],
+                    "Delivered support probe was not enabled")
     rows=[];stage=[];variants=[]
     trials=[];feature_reviews=[]
     for family in FAMILIES:
+        family_dir=ROOT/"projects"/family
+        require((family_dir/"README.md").is_file(),f"Missing family instructions: {family}")
+        declared={p.parent.name for p in family_dir.glob("*/params.json")}
+        exported={p.parent.name for p in family_dir.glob("*/exports.json")}
+        require(declared==exported,f"Missing or stale default variant exports: {family}")
+        for variant_name in declared:
+            require((family_dir/variant_name/"README.md").is_file(),f"Missing variant instructions: {family}/{variant_name}")
         trial_path=args.output/"parameter-trials"/f"{family}.json"
         trial=json.loads(trial_path.read_text())
         require(trial["status"]=="PASS",f"Parameter trials failed: {family}")
@@ -57,6 +76,16 @@ def main():
                 require(check["exports_sha256"]==digest(manifest),f"Stale receipt {path}")
             stage.extend([manifest,common,local])
             for part in data["parts"]:
+                metadata=part.get("metadata",{})
+                quantity=metadata.get("quantity",1)
+                require(type(quantity) is int and quantity>0,"Component quantity must be a positive integer")
+                poses=metadata.get("assembly_poses")
+                if poses is not None:
+                    require(isinstance(poses,list) and len(poses)==quantity,"Assembly poses disagree with required quantity")
+                    for pose in poses:
+                        for key in ("translate_mm","rotate_xyz_deg"):
+                            values=pose.get(key,[0,0,0])
+                            require(len(values)==3 and all(math.isfinite(float(v)) for v in values),"Invalid assembly pose")
                 for field in ("stl","step"):
                     path=manifest.parent/part[field]
                     require(digest(path)==part[field+"_sha256"],f"Changed export {path}");stage.append(path)

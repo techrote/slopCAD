@@ -113,7 +113,12 @@ def main():
     for m in manifests:
         data=json.loads(m.read_text());dest=a.output/f'{data["family"]}--{data["variant"]}.png'
         row=render(m,dest)
-        if assembly_poses(data,data["parts"][0]) is not None:
+        product_keys={(x["family"],x["variant"]) for x in json.loads((ROOT/"docs/industrial-fabrication-collection-002.json").read_text())["products"]}
+        physical_count=sum(p.get("metadata",{}).get("quantity",1) for p in data["parts"])
+        all_poses=[pose for p in data["parts"] for pose in (assembly_poses(data,p) or [])]
+        reoriented=any(any(abs(float(v))>1e-9 for v in pose.get("rotate_xyz_deg",[0,0,0])) for pose in all_poses)
+        show_assembly=(data["family"],data["variant"]) in product_keys and (physical_count>1 or reoriented)
+        if show_assembly:
             assembled_dest=a.output/f'{data["family"]}--{data["variant"]}--assembled.png'
             assembly=render(m,assembled_dest,assembled=True)
             row["assembled_image"]=assembly["image"]
