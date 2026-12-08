@@ -12,3 +12,13 @@ Projects live under **`projects/` (plural)**, with one index README per project 
 | [Industrial deskware](industrial-deskware/) | Four structurally articulated industrial organisers, clean alternative and coupons | [Outrigger tool dock](industrial-deskware/outrigger-tool-dock/) |
 
 Each family owns its own README, source CAD, printable meshes and relevant visual evidence. Keep unrelated variants separate; do not overwrite historical versions when introducing a new version.
+
+## Industrial Fabrication Renaissance II
+
+| Family | Products |
+| --- | --- |
+| [Tool access systems](tool-access-systems/) | Socket-post cassette; open-throat plier rack; side-entry L-key dock; rotary-cutter vault |
+| [Measurement and assembly fixtures](measurement-assembly-fixtures/) | Square fork nest; micrometer frame cradle; PCB slide cradle; corner clamp fixture |
+| [Bench service systems](bench-service-systems/) | Pour-sort pan; spool payout cradle; cable loom stand; abrasive sheet folio |
+
+All are editable, experimental and unprinted. Their own fitting instructions and physical acceptance checks apply. Coupons and repeat component quantities are separate from the twelve-product count.

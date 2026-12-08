@@ -58,3 +58,13 @@ has no verified machine startup routine and is provided only as analysis evidenc
 ## Repository convention
 
 Use `projects/<family>/<variant>/` for distinct models and their source/mesh files; family indexes live at `projects/<family>/README.md`. The prior singular `project/` tree has been consolidated under `projects/` without removing historical CAD. Actual photos of produced parts are preferred as project cover imagery; renders may be included as supplementary design references.
+
+## Industrial Fabrication Renaissance II
+
+Twelve additional parametric workshop products, developed as a separate Draft / HOLD collection. The first collection and historical files remain unchanged.
+
+- [Tool access systems](projects/tool-access-systems/): socket cassette, open plier rack, side-entry L-key dock and protective rotary-cutter vault.
+- [Measurement and assembly fixtures](projects/measurement-assembly-fixtures/): square nest, micrometer cradle, sliding PCB inspection cradle and corner assembly fixture.
+- [Bench service systems](projects/bench-service-systems/): controlled-pour sorting pan, manual spool cradle, cable loom and abrasive-sheet folio.
+
+[Collection II conventions and reproduction](docs/industrial-fabrication-002-standard.md) · [Collection II product index](docs/industrial-fabrication-collection-002.json)
