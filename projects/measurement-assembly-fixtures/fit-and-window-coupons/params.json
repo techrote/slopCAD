@@ -1,0 +1,40 @@
+{
+  "floor": 5.4,
+  "wall": 4,
+  "top_bevel": 0.6,
+  "foot_x": 8,
+  "foot_y": 14,
+  "rest_x": 14,
+  "rest_y": 20,
+  "rest_rise": 4.8,
+  "seat_depth": 3,
+  "seat_clearance": 0.25,
+  "coupon_height": 12,
+  "coupon_clearances": [
+    0.15,
+    0.25,
+    0.35,
+    0.5
+  ],
+  "gauge_bolt_holes": [
+    3.4,
+    3.6,
+    3.8
+  ],
+  "gauge_nut_pockets": [
+    5.65,
+    5.8,
+    5.95
+  ],
+  "nut_depth": 2.8,
+  "window_coupon": {
+    "floor": 6,
+    "fence_thickness": 6,
+    "fence_height": 32,
+    "outside_reach": 24,
+    "rib_width": 5,
+    "window_width": 20,
+    "window_bottom": 4,
+    "window_straight_height": 10
+  }
+}
