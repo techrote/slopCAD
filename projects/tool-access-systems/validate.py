@@ -192,7 +192,16 @@ def l_key_checks(mesh,solid,features):
         travel=f["short_leg_mm"]+15
         swept=l_key_proxy(f,travel)
         collision=no_overlap(solid,swept,"Continuous forward L-key withdrawal envelope")
+        peak=f["bend_clearance_roof_peak_z_mm"];rear=f["bend_clearance_end_y_mm"]-.02
+        origin=np.array([[x,rear,peak+.001]])
+        require(not mesh.contains(origin)[0],"L-key bend roof overlaps the actual cantilever")
+        hit,_,_=mesh.ray.intersects_location(origin,[[0,0,1]],multiple_hits=True)
+        require(len(hit)>=2,"Actual comb underside is missing above bend clearance")
+        underside=float(min(hit[:,2]));gap=underside-peak
+        require(gap>=2.4-.02,"Actual bend-to-cantilever separation below 2.4 mm")
         rows.append({"entry_sections":widths,"floor":floor_probe(mesh,x,f["short_leg_mm"]-1,f["floor_mm"]+.2,f["floor_mm"]),
+            "bend_transition":{"probe_xy_mm":[x,rear],"clearance_roof_peak_z_mm":peak,
+                "actual_cantilever_underside_z_mm":underside,"actual_vertical_separation_mm":gap},
             "continuous_withdrawal_mm":travel,"swept_intersection_mm3":collision,
             "scope":"Continuous -Y sweep of conservative round-leg plus rectangular-bend envelope; ball ends/coatings require measurement."})
     return rows
@@ -282,7 +291,14 @@ def vault_checks(mesh,solid,cover_mesh,cover_step,row,p):
             lengths=[q.length for q in intervals]
             require(min(lengths)>=2.4-.02,"Actual vault groove remaining wall below 2.4 mm")
             walls.append({"rail_x_mm":x,"z_mm":float(z),"remaining_wall_widths_mm":lengths})
-    return {"tools":results,"groove_remaining_walls":walls}
+    bed=planar_surface(mesh,0,-1)
+    projected=unary_union([Polygon(t[:,:2]) for t in mesh.triangles
+                          if abs(np.cross(t[1,:2]-t[0,:2],t[2,:2]-t[0,:2]))>1e-8])
+    overhang=projected.difference(bed.buffer(.005)).area
+    require(overhang<.01,"Vault wall footprint extends beyond its actual bed support")
+    return {"tools":results,"groove_remaining_walls":walls,
+        "wall_footprint":{"bed_area_mm2":bed.area,"projected_area_mm2":projected.area,
+            "projected_area_outside_bed_buffer_mm2":overhang,"boundary_tolerance_mm":.005}}
 
 def stability(mesh,features,kind):
     if not features:return None

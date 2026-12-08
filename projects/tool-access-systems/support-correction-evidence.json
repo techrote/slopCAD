@@ -1,0 +1,1980 @@
+{
+  "status": "FIRST_CANDIDATE_SUPPORT_REJECTED_CORRECTION_PENDING",
+  "source_commit": "a71e5e03238e6ffb335d2f535858ded6a6523ad7",
+  "source_run": 48189418231,
+  "artifact_id": 16232026206,
+  "archive_sha256": "6c1840e6dcca90052cb755bdb267eda0380534f402bcd460117dcb92292c62c2",
+  "no_slicer_profile_changes": true,
+  "evidence": [
+    {
+      "gcode": "build/industrial-fabrication-002/slicing/tool-access-systems--fit-coupons--l-key-entry-coupon--support-probe.gcode",
+      "gcode_sha256": "0d5c181db8c022b69e92f1d74ab99de6e4be33539217f2f5afa48bddef53d7cd",
+      "support_paths": 1699,
+      "support_xy_length_mm": 4697.894215988524,
+      "layers": [
+        {
+          "z": 4.88,
+          "moves": 61,
+          "bbox_print_offset200_mm": [
+            3.347,
+            -19.007,
+            15.517,
+            -5.587
+          ],
+          "roles": [
+            "Support material interface"
+          ]
+        },
+        {
+          "z": 5.33,
+          "moves": 60,
+          "bbox_print_offset200_mm": [
+            3.347,
+            -18.651,
+            15.517,
+            -6.217
+          ],
+          "roles": [
+            "Support material interface"
+          ]
+        },
+        {
+          "z": 5.779,
+          "moves": 60,
+          "bbox_print_offset200_mm": [
+            3.347,
+            -18.651,
+            15.517,
+            -6.217
+          ],
+          "roles": [
+            "Support material interface"
+          ]
+        },
+        {
+          "z": 6.229,
+          "moves": 25,
+          "bbox_print_offset200_mm": [
+            3.134,
+            -18.625,
+            15.517,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 6.678,
+          "moves": 25,
+          "bbox_print_offset200_mm": [
+            3.134,
+            -18.625,
+            15.517,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 7.128,
+          "moves": 25,
+          "bbox_print_offset200_mm": [
+            3.134,
+            -18.625,
+            15.517,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 7.578,
+          "moves": 25,
+          "bbox_print_offset200_mm": [
+            3.134,
+            -18.625,
+            15.517,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 8.027,
+          "moves": 25,
+          "bbox_print_offset200_mm": [
+            3.134,
+            -18.625,
+            15.517,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 8.477,
+          "moves": 25,
+          "bbox_print_offset200_mm": [
+            3.134,
+            -18.625,
+            15.517,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 8.926,
+          "moves": 25,
+          "bbox_print_offset200_mm": [
+            3.134,
+            -18.625,
+            15.517,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 9.376,
+          "moves": 25,
+          "bbox_print_offset200_mm": [
+            3.134,
+            -18.625,
+            15.517,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 9.826,
+          "moves": 25,
+          "bbox_print_offset200_mm": [
+            3.134,
+            -18.625,
+            15.517,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 10.275,
+          "moves": 25,
+          "bbox_print_offset200_mm": [
+            3.134,
+            -18.625,
+            15.517,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 10.725,
+          "moves": 25,
+          "bbox_print_offset200_mm": [
+            3.134,
+            -18.625,
+            15.517,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 11.174,
+          "moves": 25,
+          "bbox_print_offset200_mm": [
+            3.134,
+            -18.625,
+            15.517,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 11.624,
+          "moves": 25,
+          "bbox_print_offset200_mm": [
+            3.134,
+            -18.625,
+            15.517,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 12.074,
+          "moves": 25,
+          "bbox_print_offset200_mm": [
+            3.134,
+            -18.625,
+            15.517,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 12.523,
+          "moves": 25,
+          "bbox_print_offset200_mm": [
+            3.134,
+            -18.625,
+            15.517,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 12.973,
+          "moves": 25,
+          "bbox_print_offset200_mm": [
+            3.134,
+            -18.625,
+            15.517,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 13.422,
+          "moves": 25,
+          "bbox_print_offset200_mm": [
+            3.134,
+            -18.625,
+            15.517,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 13.872,
+          "moves": 25,
+          "bbox_print_offset200_mm": [
+            3.134,
+            -18.625,
+            15.517,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 14.322,
+          "moves": 25,
+          "bbox_print_offset200_mm": [
+            3.134,
+            -18.625,
+            15.517,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 14.771,
+          "moves": 27,
+          "bbox_print_offset200_mm": [
+            3.134,
+            -18.625,
+            15.517,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 15.221,
+          "moves": 55,
+          "bbox_print_offset200_mm": [
+            3.134,
+            -18.625,
+            15.517,
+            -6.217
+          ],
+          "roles": [
+            "Support material interface",
+            "Support material"
+          ]
+        },
+        {
+          "z": 15.67,
+          "moves": 47,
+          "bbox_print_offset200_mm": [
+            3.134,
+            -18.625,
+            15.517,
+            -6.217
+          ],
+          "roles": [
+            "Support material interface",
+            "Support material"
+          ]
+        },
+        {
+          "z": 16.12,
+          "moves": 47,
+          "bbox_print_offset200_mm": [
+            3.134,
+            -18.625,
+            15.517,
+            -6.217
+          ],
+          "roles": [
+            "Support material interface",
+            "Support material"
+          ]
+        },
+        {
+          "z": 16.36,
+          "moves": 48,
+          "bbox_print_offset200_mm": [
+            3.134,
+            -18.625,
+            15.517,
+            -6.217
+          ],
+          "roles": [
+            "Support material interface",
+            "Support material"
+          ]
+        },
+        {
+          "z": 16.6,
+          "moves": 47,
+          "bbox_print_offset200_mm": [
+            3.134,
+            -18.625,
+            15.517,
+            -6.217
+          ],
+          "roles": [
+            "Support material interface",
+            "Support material"
+          ]
+        },
+        {
+          "z": 16.84,
+          "moves": 22,
+          "bbox_print_offset200_mm": [
+            6.389,
+            -9.325,
+            11.866,
+            -6.217
+          ],
+          "roles": [
+            "Support material interface"
+          ]
+        },
+        {
+          "z": 17.036,
+          "moves": 35,
+          "bbox_print_offset200_mm": [
+            3.134,
+            -18.625,
+            15.517,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 17.473,
+          "moves": 21,
+          "bbox_print_offset200_mm": [
+            3.134,
+            -18.625,
+            15.517,
+            -9.351
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 17.909,
+          "moves": 21,
+          "bbox_print_offset200_mm": [
+            3.134,
+            -18.625,
+            15.517,
+            -9.351
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 18.345,
+          "moves": 25,
+          "bbox_print_offset200_mm": [
+            3.134,
+            -18.625,
+            15.517,
+            -9.351
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 18.782,
+          "moves": 27,
+          "bbox_print_offset200_mm": [
+            3.134,
+            -18.625,
+            15.517,
+            -9.351
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 19.218,
+          "moves": 27,
+          "bbox_print_offset200_mm": [
+            3.134,
+            -18.625,
+            15.517,
+            -9.351
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 19.655,
+          "moves": 27,
+          "bbox_print_offset200_mm": [
+            3.134,
+            -18.625,
+            15.517,
+            -9.351
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 20.091,
+          "moves": 27,
+          "bbox_print_offset200_mm": [
+            3.134,
+            -18.625,
+            15.517,
+            -9.351
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 20.527,
+          "moves": 25,
+          "bbox_print_offset200_mm": [
+            3.134,
+            -18.625,
+            15.517,
+            -9.052
+          ],
+          "roles": [
+            "Support material",
+            "Support material interface"
+          ]
+        },
+        {
+          "z": 20.964,
+          "moves": 34,
+          "bbox_print_offset200_mm": [
+            3.347,
+            -18.625,
+            15.517,
+            -9.052
+          ],
+          "roles": [
+            "Support material",
+            "Support material interface"
+          ]
+        },
+        {
+          "z": 21.4,
+          "moves": 34,
+          "bbox_print_offset200_mm": [
+            3.347,
+            -18.625,
+            15.517,
+            -9.052
+          ],
+          "roles": [
+            "Support material",
+            "Support material interface"
+          ]
+        },
+        {
+          "z": 21.64,
+          "moves": 33,
+          "bbox_print_offset200_mm": [
+            3.347,
+            -18.625,
+            15.517,
+            -9.052
+          ],
+          "roles": [
+            "Support material",
+            "Support material interface"
+          ]
+        },
+        {
+          "z": 21.88,
+          "moves": 38,
+          "bbox_print_offset200_mm": [
+            3.347,
+            -18.625,
+            15.517,
+            -9.351
+          ],
+          "roles": [
+            "Support material interface",
+            "Support material"
+          ]
+        },
+        {
+          "z": 22.12,
+          "moves": 39,
+          "bbox_print_offset200_mm": [
+            3.347,
+            -18.625,
+            15.517,
+            -12.16
+          ],
+          "roles": [
+            "Support material interface",
+            "Support material"
+          ]
+        },
+        {
+          "z": 22.36,
+          "moves": 42,
+          "bbox_print_offset200_mm": [
+            3.347,
+            -18.625,
+            15.517,
+            -12.16
+          ],
+          "roles": [
+            "Support material interface",
+            "Support material"
+          ]
+        },
+        {
+          "z": 22.6,
+          "moves": 42,
+          "bbox_print_offset200_mm": [
+            3.347,
+            -18.625,
+            15.517,
+            -12.16
+          ],
+          "roles": [
+            "Support material interface",
+            "Support material"
+          ]
+        },
+        {
+          "z": 22.84,
+          "moves": 39,
+          "bbox_print_offset200_mm": [
+            3.347,
+            -18.625,
+            15.517,
+            -12.16
+          ],
+          "roles": [
+            "Support material interface",
+            "Support material"
+          ]
+        },
+        {
+          "z": 23.08,
+          "moves": 34,
+          "bbox_print_offset200_mm": [
+            3.347,
+            -18.625,
+            12.408,
+            -12.434
+          ],
+          "roles": [
+            "Support material interface",
+            "Support material"
+          ]
+        },
+        {
+          "z": 23.32,
+          "moves": 34,
+          "bbox_print_offset200_mm": [
+            3.347,
+            -18.625,
+            12.408,
+            -12.434
+          ],
+          "roles": [
+            "Support material interface",
+            "Support material"
+          ]
+        },
+        {
+          "z": 23.56,
+          "moves": 29,
+          "bbox_print_offset200_mm": [
+            3.134,
+            -18.625,
+            12.408,
+            -12.434
+          ],
+          "roles": [
+            "Support material interface",
+            "Support material"
+          ]
+        },
+        {
+          "z": 23.8,
+          "moves": 27,
+          "bbox_print_offset200_mm": [
+            6.243,
+            -18.625,
+            12.408,
+            -12.434
+          ],
+          "roles": [
+            "Support material interface",
+            "Support material"
+          ]
+        },
+        {
+          "z": 24.04,
+          "moves": 26,
+          "bbox_print_offset200_mm": [
+            6.243,
+            -18.625,
+            12.408,
+            -12.434
+          ],
+          "roles": [
+            "Support material interface",
+            "Support material"
+          ]
+        },
+        {
+          "z": 24.28,
+          "moves": 21,
+          "bbox_print_offset200_mm": [
+            6.389,
+            -18.651,
+            11.866,
+            -12.434
+          ],
+          "roles": [
+            "Support material interface"
+          ]
+        },
+        {
+          "z": 24.52,
+          "moves": 20,
+          "bbox_print_offset200_mm": [
+            6.389,
+            -18.651,
+            11.866,
+            -12.434
+          ],
+          "roles": [
+            "Support material interface"
+          ]
+        },
+        {
+          "z": 24.76,
+          "moves": 23,
+          "bbox_print_offset200_mm": [
+            6.389,
+            -18.651,
+            11.866,
+            -12.434
+          ],
+          "roles": [
+            "Support material interface"
+          ]
+        }
+      ],
+      "part": "l-key-entry-coupon",
+      "variant": "fit-coupons",
+      "source_stl_sha256": "cdff7e5e4f945924e60dec4eefc99ca05090f8edb51ed514f77cb4fa534f6547",
+      "source_step_sha256": "dd674947b369e8d90ea0cea93270f23757de7d7ec649a52fe19e29e28578920b",
+      "source_bounds_mm": [
+        [
+          -21.62,
+          -12.0,
+          0.0
+        ],
+        [
+          21.62,
+          53.0,
+          44.0
+        ]
+      ],
+      "slicer_translation_xy_mm": [
+        200.0,
+        179.5
+      ],
+      "upper_segments_sample_print_coordinates_mm": [
+        [
+          208.823,
+          181.349,
+          24.76,
+          208.823,
+          187.566,
+          24.76,
+          "Support material interface"
+        ],
+        [
+          208.823,
+          187.566,
+          24.76,
+          208.215,
+          187.566,
+          24.76,
+          "Support material interface"
+        ],
+        [
+          208.215,
+          187.566,
+          24.76,
+          208.215,
+          181.349,
+          24.76,
+          "Support material interface"
+        ],
+        [
+          208.215,
+          181.349,
+          24.76,
+          207.606,
+          181.349,
+          24.76,
+          "Support material interface"
+        ],
+        [
+          207.606,
+          181.349,
+          24.76,
+          207.606,
+          184.026,
+          24.76,
+          "Support material interface"
+        ],
+        [
+          207.606,
+          184.026,
+          24.76,
+          207.351,
+          184.026,
+          24.76,
+          "Support material interface"
+        ],
+        [
+          207.351,
+          184.026,
+          24.76,
+          206.998,
+          184.026,
+          24.76,
+          "Support material interface"
+        ],
+        [
+          206.998,
+          184.026,
+          24.76,
+          206.998,
+          181.349,
+          24.76,
+          "Support material interface"
+        ],
+        [
+          206.998,
+          181.349,
+          24.76,
+          206.389,
+          181.349,
+          24.76,
+          "Support material interface"
+        ],
+        [
+          206.389,
+          181.349,
+          24.76,
+          206.389,
+          184.3,
+          24.76,
+          "Support material interface"
+        ]
+      ],
+      "diagnosis": "Support beneath the largest bend-clearance/45-degree cantilever intersections. Individually sloped cutters did not guarantee printable combined starts.",
+      "correction": "Raise underside front36\u219248 and comb top44\u219256; preserve footprint and entry paths. Require analytic full-envelope separation and independent exported-mesh transition rays."
+    },
+    {
+      "gcode": "build/industrial-fabrication-002/slicing/tool-access-systems--rotary-cutter-vault--cutter-vault--support-probe.gcode",
+      "gcode_sha256": "a37c022649339fb9cd0596cd624566b4869293778db73c777fd84cc9ace7bc5a",
+      "support_paths": 914,
+      "support_xy_length_mm": 2222.6331537199044,
+      "layers": [
+        {
+          "z": 0.24,
+          "moves": 206,
+          "bbox_print_offset200_mm": [
+            -90.012,
+            -58.927,
+            90.012,
+            58.927
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 0.65,
+          "moves": 40,
+          "bbox_print_offset200_mm": [
+            -87.012,
+            -55.927,
+            87.012,
+            55.927
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 1.06,
+          "moves": 40,
+          "bbox_print_offset200_mm": [
+            -87.012,
+            -55.927,
+            87.012,
+            55.927
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 1.47,
+          "moves": 40,
+          "bbox_print_offset200_mm": [
+            -87.012,
+            -55.927,
+            87.012,
+            55.927
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 1.88,
+          "moves": 40,
+          "bbox_print_offset200_mm": [
+            -87.012,
+            -55.927,
+            87.012,
+            55.927
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 2.29,
+          "moves": 40,
+          "bbox_print_offset200_mm": [
+            -87.012,
+            -55.927,
+            87.012,
+            55.927
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 2.7,
+          "moves": 124,
+          "bbox_print_offset200_mm": [
+            -86.711,
+            -56.227,
+            86.71,
+            56.227
+          ],
+          "roles": [
+            "Support material interface"
+          ]
+        },
+        {
+          "z": 3.11,
+          "moves": 124,
+          "bbox_print_offset200_mm": [
+            -86.711,
+            -56.227,
+            86.71,
+            56.227
+          ],
+          "roles": [
+            "Support material interface"
+          ]
+        },
+        {
+          "z": 3.52,
+          "moves": 124,
+          "bbox_print_offset200_mm": [
+            -86.711,
+            -56.227,
+            86.71,
+            56.227
+          ],
+          "roles": [
+            "Support material interface"
+          ]
+        },
+        {
+          "z": 3.88,
+          "moves": 136,
+          "bbox_print_offset200_mm": [
+            -86.711,
+            -56.227,
+            86.71,
+            56.227
+          ],
+          "roles": [
+            "Support material interface"
+          ]
+        }
+      ],
+      "part": "cutter-vault",
+      "variant": "rotary-cutter-vault",
+      "source_stl_sha256": "2d344287c5abae16478e50cca9128fefde5c02a35df71149d5aecbf9cd8f372c",
+      "source_step_sha256": "d6372f64820ab0dcac7cc733b80ccc94fab553c0b6496c444e92f20a55d08a9a",
+      "source_bounds_mm": [
+        [
+          -84.0,
+          -55.0,
+          0.0
+        ],
+        [
+          84.0,
+          55.0,
+          28.65
+        ]
+      ],
+      "slicer_translation_xy_mm": [
+        200.0,
+        200.0
+      ],
+      "upper_segments_sample_print_coordinates_mm": [
+        [
+          116.162,
+          147.941,
+          3.88,
+          115.723,
+          148.38,
+          3.88,
+          "Support material interface"
+        ],
+        [
+          115.723,
+          148.38,
+          3.88,
+          115.723,
+          144.047,
+          3.88,
+          "Support material interface"
+        ],
+        [
+          115.723,
+          144.047,
+          3.88,
+          115.115,
+          144.047,
+          3.88,
+          "Support material interface"
+        ],
+        [
+          115.115,
+          144.047,
+          3.88,
+          115.115,
+          150.264,
+          3.88,
+          "Support material interface"
+        ],
+        [
+          115.115,
+          150.264,
+          3.88,
+          114.506,
+          150.264,
+          3.88,
+          "Support material interface"
+        ],
+        [
+          114.506,
+          150.264,
+          3.88,
+          114.506,
+          144.047,
+          3.88,
+          "Support material interface"
+        ],
+        [
+          114.506,
+          144.047,
+          3.88,
+          113.898,
+          144.047,
+          3.88,
+          "Support material interface"
+        ],
+        [
+          113.898,
+          144.047,
+          3.88,
+          113.898,
+          150.264,
+          3.88,
+          "Support material interface"
+        ],
+        [
+          113.898,
+          150.264,
+          3.88,
+          113.289,
+          150.264,
+          3.88,
+          "Support material interface"
+        ],
+        [
+          113.289,
+          150.264,
+          3.88,
+          113.289,
+          143.773,
+          3.88,
+          "Support material interface"
+        ]
+      ],
+      "diagnosis": "Supports end below the Z4 floor transition at four exterior corners. Rectangular wall corners began beyond the clipped base footprint; no support occurs at the dovetail roof.",
+      "correction": "Intersect the complete case with the exact floor-outline prism; independently require projected STL footprint containment in the actual bed face."
+    },
+    {
+      "gcode": "build/industrial-fabrication-002/slicing/tool-access-systems--side-entry-l-key-dock--l-key-dock--support-probe.gcode",
+      "gcode_sha256": "497e5056d045823f6ed4b243448ca381f60026db5f8801290f7a3e0d3a3a4fc6",
+      "support_paths": 2020,
+      "support_xy_length_mm": 5948.467433563962,
+      "layers": [
+        {
+          "z": 4.88,
+          "moves": 76,
+          "bbox_print_offset200_mm": [
+            24.644,
+            -19.007,
+            52.635,
+            -5.861
+          ],
+          "roles": [
+            "Support material interface"
+          ]
+        },
+        {
+          "z": 5.33,
+          "moves": 68,
+          "bbox_print_offset200_mm": [
+            25.252,
+            -18.651,
+            52.635,
+            -6.217
+          ],
+          "roles": [
+            "Support material interface"
+          ]
+        },
+        {
+          "z": 5.779,
+          "moves": 68,
+          "bbox_print_offset200_mm": [
+            25.252,
+            -18.651,
+            52.635,
+            -6.217
+          ],
+          "roles": [
+            "Support material interface"
+          ]
+        },
+        {
+          "z": 6.229,
+          "moves": 34,
+          "bbox_print_offset200_mm": [
+            24.894,
+            -18.625,
+            52.819,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 6.678,
+          "moves": 34,
+          "bbox_print_offset200_mm": [
+            24.894,
+            -18.625,
+            52.819,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 7.128,
+          "moves": 34,
+          "bbox_print_offset200_mm": [
+            24.894,
+            -18.625,
+            52.819,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 7.578,
+          "moves": 34,
+          "bbox_print_offset200_mm": [
+            24.894,
+            -18.625,
+            52.819,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 8.027,
+          "moves": 34,
+          "bbox_print_offset200_mm": [
+            24.894,
+            -18.625,
+            52.819,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 8.477,
+          "moves": 34,
+          "bbox_print_offset200_mm": [
+            24.894,
+            -18.625,
+            52.819,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 8.926,
+          "moves": 34,
+          "bbox_print_offset200_mm": [
+            24.894,
+            -18.625,
+            52.819,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 9.376,
+          "moves": 34,
+          "bbox_print_offset200_mm": [
+            24.894,
+            -18.625,
+            52.819,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 9.826,
+          "moves": 34,
+          "bbox_print_offset200_mm": [
+            24.894,
+            -18.625,
+            52.819,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 10.275,
+          "moves": 34,
+          "bbox_print_offset200_mm": [
+            24.894,
+            -18.625,
+            52.819,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 10.725,
+          "moves": 34,
+          "bbox_print_offset200_mm": [
+            24.894,
+            -18.625,
+            52.819,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 11.174,
+          "moves": 34,
+          "bbox_print_offset200_mm": [
+            24.894,
+            -18.625,
+            52.819,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 11.624,
+          "moves": 34,
+          "bbox_print_offset200_mm": [
+            24.894,
+            -18.625,
+            52.819,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 12.074,
+          "moves": 34,
+          "bbox_print_offset200_mm": [
+            24.894,
+            -18.625,
+            52.819,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 12.523,
+          "moves": 34,
+          "bbox_print_offset200_mm": [
+            24.894,
+            -18.625,
+            52.819,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 12.973,
+          "moves": 34,
+          "bbox_print_offset200_mm": [
+            24.894,
+            -18.625,
+            52.819,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 13.422,
+          "moves": 34,
+          "bbox_print_offset200_mm": [
+            24.894,
+            -18.625,
+            52.819,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 13.872,
+          "moves": 34,
+          "bbox_print_offset200_mm": [
+            24.894,
+            -18.625,
+            52.819,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 14.322,
+          "moves": 36,
+          "bbox_print_offset200_mm": [
+            24.894,
+            -18.625,
+            52.819,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 14.771,
+          "moves": 36,
+          "bbox_print_offset200_mm": [
+            24.894,
+            -18.625,
+            52.819,
+            -6.243
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 15.221,
+          "moves": 60,
+          "bbox_print_offset200_mm": [
+            24.894,
+            -18.625,
+            52.819,
+            -5.943
+          ],
+          "roles": [
+            "Support material interface",
+            "Support material"
+          ]
+        },
+        {
+          "z": 15.67,
+          "moves": 52,
+          "bbox_print_offset200_mm": [
+            24.894,
+            -18.625,
+            52.819,
+            -5.943
+          ],
+          "roles": [
+            "Support material interface",
+            "Support material"
+          ]
+        },
+        {
+          "z": 16.12,
+          "moves": 52,
+          "bbox_print_offset200_mm": [
+            24.894,
+            -18.625,
+            52.819,
+            -5.943
+          ],
+          "roles": [
+            "Support material interface",
+            "Support material"
+          ]
+        },
+        {
+          "z": 16.36,
+          "moves": 51,
+          "bbox_print_offset200_mm": [
+            24.894,
+            -18.625,
+            52.819,
+            -5.943
+          ],
+          "roles": [
+            "Support material interface",
+            "Support material"
+          ]
+        },
+        {
+          "z": 16.6,
+          "moves": 49,
+          "bbox_print_offset200_mm": [
+            24.894,
+            -18.625,
+            52.819,
+            -5.943
+          ],
+          "roles": [
+            "Support material interface",
+            "Support material"
+          ]
+        },
+        {
+          "z": 16.84,
+          "moves": 20,
+          "bbox_print_offset200_mm": [
+            40.465,
+            -9.599,
+            49.592,
+            -5.943
+          ],
+          "roles": [
+            "Support material interface"
+          ]
+        },
+        {
+          "z": 17.027,
+          "moves": 36,
+          "bbox_print_offset200_mm": [
+            24.894,
+            -18.625,
+            52.819,
+            -8.3
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 17.453,
+          "moves": 25,
+          "bbox_print_offset200_mm": [
+            24.894,
+            -18.625,
+            52.819,
+            -9.351
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 17.88,
+          "moves": 25,
+          "bbox_print_offset200_mm": [
+            24.894,
+            -18.625,
+            52.819,
+            -9.351
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 18.307,
+          "moves": 29,
+          "bbox_print_offset200_mm": [
+            24.894,
+            -18.625,
+            52.819,
+            -9.351
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 18.733,
+          "moves": 31,
+          "bbox_print_offset200_mm": [
+            24.894,
+            -18.625,
+            52.819,
+            -9.351
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 19.16,
+          "moves": 31,
+          "bbox_print_offset200_mm": [
+            24.894,
+            -18.625,
+            52.819,
+            -9.351
+          ],
+          "roles": [
+            "Support material"
+          ]
+        },
+        {
+          "z": 19.587,
+          "moves": 44,
+          "bbox_print_offset200_mm": [
+            24.894,
+            -18.625,
+            52.819,
+            -9.351
+          ],
+          "roles": [
+            "Support material",
+            "Support material interface"
+          ]
+        },
+        {
+          "z": 20.013,
+          "moves": 38,
+          "bbox_print_offset200_mm": [
+            25.252,
+            -18.625,
+            52.819,
+            -9.351
+          ],
+          "roles": [
+            "Support material",
+            "Support material interface"
+          ]
+        },
+        {
+          "z": 20.44,
+          "moves": 38,
+          "bbox_print_offset200_mm": [
+            25.252,
+            -18.625,
+            52.819,
+            -9.351
+          ],
+          "roles": [
+            "Support material",
+            "Support material interface"
+          ]
+        },
+        {
+          "z": 20.68,
+          "moves": 9,
+          "bbox_print_offset200_mm": [
+            25.252,
+            -12.708,
+            27.686,
+            -11.62
+          ],
+          "roles": [
+            "Support material interface"
+          ]
+        },
+        {
+          "z": 20.76,
+          "moves": 34,
+          "bbox_print_offset200_mm": [
+            24.894,
+            -18.625,
+            52.819,
+            -9.052
+          ],
+          "roles": [
+            "Support material interface",
+            "Support material"
+          ]
+        },
+        {
+          "z": 21.08,
+          "moves": 37,
+          "bbox_print_offset200_mm": [
+            37.328,
+            -18.625,
+            52.819,
+            -9.052
+          ],
+          "roles": [
+            "Support material",
+            "Support material interface"
+          ]
+        },
+        {
+          "z": 21.4,
+          "moves": 37,
+          "bbox_print_offset200_mm": [
+            37.328,
+            -18.625,
+            52.819,
+            -9.052
+          ],
+          "roles": [
+            "Support material",
+            "Support material interface"
+          ]
+        },
+        {
+          "z": 21.64,
+          "moves": 37,
+          "bbox_print_offset200_mm": [
+            37.328,
+            -18.625,
+            52.819,
+            -9.052
+          ],
+          "roles": [
+            "Support material",
+            "Support material interface"
+          ]
+        },
+        {
+          "z": 21.88,
+          "moves": 42,
+          "bbox_print_offset200_mm": [
+            40.436,
+            -18.625,
+            49.71,
+            -9.351
+          ],
+          "roles": [
+            "Support material interface",
+            "Support material"
+          ]
+        },
+        {
+          "z": 22.12,
+          "moves": 34,
+          "bbox_print_offset200_mm": [
+            40.436,
+            -18.625,
+            49.71,
+            -12.16
+          ],
+          "roles": [
+            "Support material",
+            "Support material interface"
+          ]
+        },
+        {
+          "z": 22.36,
+          "moves": 31,
+          "bbox_print_offset200_mm": [
+            40.436,
+            -18.625,
+            49.71,
+            -12.16
+          ],
+          "roles": [
+            "Support material",
+            "Support material interface"
+          ]
+        },
+        {
+          "z": 22.6,
+          "moves": 30,
+          "bbox_print_offset200_mm": [
+            40.436,
+            -18.625,
+            49.71,
+            -12.16
+          ],
+          "roles": [
+            "Support material",
+            "Support material interface"
+          ]
+        },
+        {
+          "z": 22.84,
+          "moves": 29,
+          "bbox_print_offset200_mm": [
+            40.436,
+            -18.625,
+            49.71,
+            -12.16
+          ],
+          "roles": [
+            "Support material",
+            "Support material interface"
+          ]
+        },
+        {
+          "z": 23.08,
+          "moves": 34,
+          "bbox_print_offset200_mm": [
+            40.436,
+            -18.625,
+            49.71,
+            -12.16
+          ],
+          "roles": [
+            "Support material",
+            "Support material interface"
+          ]
+        },
+        {
+          "z": 23.32,
+          "moves": 34,
+          "bbox_print_offset200_mm": [
+            40.436,
+            -18.625,
+            49.71,
+            -12.16
+          ],
+          "roles": [
+            "Support material",
+            "Support material interface"
+          ]
+        },
+        {
+          "z": 23.56,
+          "moves": 32,
+          "bbox_print_offset200_mm": [
+            40.436,
+            -18.625,
+            49.71,
+            -12.16
+          ],
+          "roles": [
+            "Support material",
+            "Support material interface"
+          ]
+        },
+        {
+          "z": 23.8,
+          "moves": 31,
+          "bbox_print_offset200_mm": [
+            40.436,
+            -18.625,
+            49.71,
+            -12.16
+          ],
+          "roles": [
+            "Support material",
+            "Support material interface"
+          ]
+        },
+        {
+          "z": 24.04,
+          "moves": 37,
+          "bbox_print_offset200_mm": [
+            40.436,
+            -18.625,
+            49.71,
+            -12.434
+          ],
+          "roles": [
+            "Support material interface",
+            "Support material"
+          ]
+        },
+        {
+          "z": 24.28,
+          "moves": 29,
+          "bbox_print_offset200_mm": [
+            40.436,
+            -18.651,
+            49.71,
+            -12.434
+          ],
+          "roles": [
+            "Support material interface",
+            "Support material"
+          ]
+        },
+        {
+          "z": 24.52,
+          "moves": 17,
+          "bbox_print_offset200_mm": [
+            40.436,
+            -18.925,
+            49.71,
+            -12.434
+          ],
+          "roles": [
+            "Support material interface",
+            "Support material"
+          ]
+        },
+        {
+          "z": 24.76,
+          "moves": 9,
+          "bbox_print_offset200_mm": [
+            44.116,
+            -18.925,
+            46.55,
+            -12.434
+          ],
+          "roles": [
+            "Support material interface"
+          ]
+        }
+      ],
+      "part": "l-key-dock",
+      "variant": "side-entry-l-key-dock",
+      "source_stl_sha256": "95a3e72bd827d8394f384a9c5ee0e5ef388a409803ffc308c1efbe86229ca3fa",
+      "source_step_sha256": "0e0ad2b1d11f02deed60e4576480e921691c39416f9bc2b5ffe2007c610e7ab9",
+      "source_bounds_mm": [
+        [
+          -57.62,
+          -12.0,
+          0.0
+        ],
+        [
+          57.62,
+          53.0,
+          44.0
+        ]
+      ],
+      "slicer_translation_xy_mm": [
+        200.0,
+        179.5
+      ],
+      "upper_segments_sample_print_coordinates_mm": [
+        [
+          240.436,
+          183.823,
+          24.52,
+          242.885,
+          183.823,
+          24.52,
+          "Support material"
+        ],
+        [
+          246.55,
+          184.3,
+          24.76,
+          246.55,
+          181.349,
+          24.76,
+          "Support material interface"
+        ],
+        [
+          246.55,
+          181.349,
+          24.76,
+          245.941,
+          181.349,
+          24.76,
+          "Support material interface"
+        ],
+        [
+          245.941,
+          181.349,
+          24.76,
+          245.866,
+          187.566,
+          24.76,
+          "Support material interface"
+        ],
+        [
+          245.866,
+          187.566,
+          24.76,
+          245.333,
+          187.566,
+          24.76,
+          "Support material interface"
+        ],
+        [
+          245.333,
+          187.566,
+          24.76,
+          245.333,
+          181.349,
+          24.76,
+          "Support material interface"
+        ],
+        [
+          245.333,
+          181.349,
+          24.76,
+          244.724,
+          181.349,
+          24.76,
+          "Support material interface"
+        ],
+        [
+          244.724,
+          181.349,
+          24.76,
+          244.724,
+          187.566,
+          24.76,
+          "Support material interface"
+        ],
+        [
+          244.724,
+          187.566,
+          24.76,
+          244.134,
+          187.566,
+          24.76,
+          "Support material interface"
+        ],
+        [
+          244.134,
+          187.566,
+          24.76,
+          244.116,
+          181.075,
+          24.76,
+          "Support material interface"
+        ]
+      ],
+      "diagnosis": "Support beneath the largest bend-clearance/45-degree cantilever intersections. Individually sloped cutters did not guarantee printable combined starts.",
+      "correction": "Raise underside front36\u219248 and comb top44\u219256; preserve footprint and entry paths. Require analytic full-envelope separation and independent exported-mesh transition rays."
+    }
+  ],
+  "scope": "Real automatic-support G-code parsed independently. Path lengths are deposited XY lengths, not material volume or unsupported spans. Geometry and actual slicing must be rerun for the correction."
+}

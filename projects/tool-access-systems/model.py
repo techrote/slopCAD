@@ -160,6 +160,7 @@ def l_key_dock(p,coupon=False):
     solid=prism(clipped(width,depth,p["corner_clip_mm"]),floor).translate((0,yc,0))
     back=p["spine_front_y_mm"];front=p["comb_front_y_mm"];uf=p["comb_underside_front_mm"];ub=uf-(back-front)
     require(ub>=floor+maxd+2,"L-key rear tunnel roof would cut short-leg clearance")
+    require(roof-uf>=3.2,"L-key comb front wall below 3.2 mm")
     solid=solid.fuse(block(width,p["wall_mm"]+4,roof-floor,0,back+(p["wall_mm"]+4)/2,floor))
     solid=solid.fuse(prism_x([(front,uf),(back,ub),(back,roof),(front,roof)],-width/2,width/2))
     features=[]
@@ -175,15 +176,22 @@ def l_key_dock(p,coupon=False):
         profile=[(x-a,floor),(x+a,floor),(x+a,spring),(x,spring+a),(x-a,spring)]
         cut=cut.fuse(prism_y(profile,-.1,k["short_leg_mm"]+p["rear_margin_mm"]+1))
         bend=k["outer_bend_radius_mm"]+p["bend_clearance_mm"];bs=floor+bend+dia/2
+        bend_peak=bs+a
+        require(bend<back-.4,"L-key bend clearance enters rear spine")
+        require(uf-(bend-front)-bend_peak>=2.4,"L-key bend roof intersects cantilever transition")
         profile=[(x-a,floor),(x+a,floor),(x+a,bs),(x,bs+a),(x-a,bs)]
         cut=cut.fuse(prism_y(profile,-1,bend))
         solid=solid.cut(cut)
         features.append({"kind":"l_key","index":i,"centre_x_mm":x,"slot_width_mm":gap,"floor_mm":floor,
             "comb_top_mm":roof,"comb_front_y_mm":front,"spine_front_y_mm":back,
-            "short_leg_roof_clearance_mm":p["short_leg_roof_clearance_mm"],**k})
+            "short_leg_roof_clearance_mm":p["short_leg_roof_clearance_mm"],
+            "bend_clearance_roof_peak_z_mm":bend_peak,"bend_clearance_end_y_mm":bend,
+            "comb_underside_front_mm":uf,**k})
     return [part("l-key-entry-coupon" if coupon else "l-key-dock",solid,
         "L-key open-entry comb section" if coupon else "Side-entry upright L-key dock",features=features,
-        fixture_kind="l_key_dock",coupon=coupon,critical_z_mm=[0,floor,ub,uf,roof],assumed_tool_envelopes=features,
+        fixture_kind="l_key_dock",coupon=coupon,
+        critical_z_mm=[0,floor,ub,uf,roof,*[f["bend_clearance_roof_peak_z_mm"] for f in features]],
+        assumed_tool_envelopes=features,
         handling="Short legs point rearward on the base; long legs point up. Slide forward out of the comb, then lift. Measure ball ends, coatings and bend envelopes.")]
 
 def runner_profile(p,centre=0):
@@ -246,6 +254,9 @@ def vault(p):
     require(hole>=3 and p["pull_tab_rim_mm"]>=2.4,"Pull-tab opening leaves narrow rim")
     lid=lid.cut(block(p["pull_tab_width_mm"]-2*p["pull_tab_rim_mm"],hole,p["lid_mm"]+2,0,length/2+p["pull_tab_mm"]/2-1,-1))
     for x in rails:lid=lid.fuse(prism_y(runner_profile(p,x),-rail_len/2,rail_len/2))
+    # Clip the full wall assembly to the bed footprint: rectangular wall corners
+    # must not start over the clipped-away floor corners at Z=floor.
+    base=base.intersect(prism(clipped(width,length,p["corner_clip_mm"]),walltop+1))
     common={"axis_z_mm":axis,"roof_underside_z_mm":roof,"cover_pose_z_mm":pose,"track_bearing_z_mm":bearing,
         "rail_centres_x_mm":rails,"track_clearance_mm":p["track_clearance_mm"],"cover_travel_to_clear_mm":length+2,
         "track_end_stop_y_mm":stop,"runner_length_mm":rail_len}
