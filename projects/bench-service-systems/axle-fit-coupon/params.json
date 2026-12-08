@@ -1,0 +1,31 @@
+{
+  "spool": {
+    "base_width": 114,
+    "base_depth": 98,
+    "base_thickness": 6,
+    "tower_thickness": 7,
+    "tower_depth": 38,
+    "buttress_width": 7,
+    "axis_height": 50,
+    "axle_af": 10,
+    "spool_width": 46,
+    "spool_diameter": 72,
+    "spool_hub_diameter": 16,
+    "spool_side_clearance": 3,
+    "cradle_clearance": 0.35,
+    "keeper_offset": 6.5,
+    "axle_end_margin": 7,
+    "notch_width": 6,
+    "keeper_thickness": 3.2,
+    "keeper_axial_clearance": 0.35,
+    "keeper_side_clearance": 0.3,
+    "keeper_width": 22,
+    "keeper_height": 20,
+    "assessment_spool_mass_g": 250,
+    "assessment_pull_force_n": 0.75,
+    "assessment_modulus_mpa": 1200,
+    "assessment_printed_mass_g": 100
+  },
+  "crop_width": 35,
+  "crop_depth": 48
+}
