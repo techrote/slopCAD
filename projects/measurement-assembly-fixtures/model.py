@@ -239,6 +239,7 @@ def pcb_guard(p,d):
     need(p["post_rise"]-p["component_drop"]>=2,"Board underside envelope reaches the carriage")
     need(p["component_edge_keepout"]>=p["ledge_depth"]+.5,"Board components approach the edge rests")
     need(d["post_y"]-p["post_width"]/2>=8,"Board edge rests overlap at the centre")
+    need(p["board_length"]>=p["carriage_length"]+2,"PCB carriages overlap at the selected board length")
     need(max(abs(x) for x in d["end_centres"])<=d["travel_half"],"Board length exceeds collision-free carriage travel")
     need(p["carriage_length"]/2>=p["post_back"]+2,"Board post overhangs carriage")
     need(d["carriage_bottom_z"]>=3,"Guide cheeks approach the desktop")
