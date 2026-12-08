@@ -42,7 +42,7 @@ The current 9.9 mm lattice and aligned mouths are chosen to leave margin above t
 
 Print both pieces as exported, with their broad bases at Z=0. Seat the cassette by translating it +3.6 mm in Z relative to the dock. Put the rear notch over the key, then lower it without forcing. The nominal adjacent-dock translation is recorded in exports.json; the validator checks that the actual meshes do not collide at that transform and that sloping connector faces retain clearance.
 
-The connectors engage by a vertical drop, not by bending a printed latch. Lift a dock to disconnect it. To remove the cassette, use the side windows and lift vertically; do not pull on the stored bits. The base supports the cassette but does not lock it against inversion or transport.
+The connectors engage by a vertical drop, not by bending a printed latch. Lift a dock to disconnect it. To remove the cassette, use the side windows and lift vertically; do not pull on the stored bits. The key is joined into the rear wall, preserving its front/side mating clearance while removing an unnecessary narrow floor strip behind it. The base supports the cassette but does not lock it against inversion or transport.
 
 The through-exit pocket architecture permits a face-down cassette trial for an effect plate. Start with the separate face-down dense coupon. Check mouth webs, first layers, taper closure and the key notch in the actual slicer before rotating the whole cassette. Supports are not intended inside the bit pockets.
 

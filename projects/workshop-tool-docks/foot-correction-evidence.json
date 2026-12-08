@@ -1,0 +1,96 @@
+{
+  "status": "RAIL_CORRECTION_PASS_DOCK_ROOT_CORRECTION_AWAITING_FINAL_QUALIFICATION",
+  "pre_correction_source_tree": "2454785695e8797ac7c64ac24ac2b48f7977f331",
+  "mesh_sha256": "5fb68da46f4323afe8e135c2f7f43241bf7883d3319cfbfdd791019d3628cbc7",
+  "actual_omitted_face_z_mm": 3.2,
+  "actual_front_ledge_centreline_mm": 0.6705894470214844,
+  "actual_upward_face_components": 3,
+  "actual_core_components_after_0p65mm_erosion": 2,
+  "requirement_mm": 1.3,
+  "previous_gate_limitation": "Previous common and family PASS omitted the exposed foot plane. That PASS did not establish compliance of this ledge.",
+  "correction": "Recompute and recenter the foot from the tier union envelope; automatically discover every horizontal exposed face.",
+  "new_validator_rejects_original_mesh": {
+    "status": "EXPECTED_REJECTION",
+    "error": "access-rail actual face z=3.2: face/section fragments after 0.65 mm erosion"
+  },
+  "dock_key_pre_correction": {
+    "mesh_sha256": "a35b4ff3a05f0b1fa4326d78e14e8a7e804576bccd8377c364947d02b8271687",
+    "actual_omitted_face_z_mm": 3.6,
+    "actual_minimum_key_to_wall_exposed_floor_strip_mm": 0.34999847412109375,
+    "diagnosis": "The orientation key was attached only through the floor and ended short of the rear wall, leaving a narrow surface strip.",
+    "correction": "Extend the key into the rear supporting wall without changing its mating front/side boundaries."
+  },
+  "rail_first_corrected_qualification": {
+    "status": "PASS",
+    "mesh_sha256": "ad32a569d3e01c3c27d02c97c0b4df4c32e4125490800ae171e7d3d5c656346c",
+    "actual_foot_face": {
+      "components_after_half_limit_erosion": [
+        1
+      ],
+      "holes": 1,
+      "material_components": 1,
+      "minimum_hole_to_hole_mm": null,
+      "minimum_hole_to_outer_boundary_mm": 2.26274156492649,
+      "solid_area_mm2": 1098.4477814023267,
+      "z_mm": 3.2
+    },
+    "nearby_sections": [
+      {
+        "components_after_half_limit_erosion": [
+          1
+        ],
+        "holes": 15,
+        "material_components": 1,
+        "minimum_hole_to_hole_mm": 5.0874999195332435,
+        "minimum_hole_to_outer_boundary_mm": 8.443751366436338,
+        "solid_area_mm2": 5955.5224482374215,
+        "z_mm": 3.15
+      },
+      {
+        "components_after_half_limit_erosion": [
+          1
+        ],
+        "holes": 15,
+        "material_components": 1,
+        "minimum_hole_to_hole_mm": 5.001750080167727,
+        "minimum_hole_to_outer_boundary_mm": 8.400876563578652,
+        "solid_area_mm2": 5939.363954499081,
+        "z_mm": 3.199
+      },
+      {
+        "components_after_half_limit_erosion": [
+          1
+        ],
+        "holes": 15,
+        "material_components": 1,
+        "minimum_hole_to_hole_mm": 5.0,
+        "minimum_hole_to_outer_boundary_mm": 4.799999237060547,
+        "solid_area_mm2": 4840.58431789827,
+        "z_mm": 3.201
+      },
+      {
+        "components_after_half_limit_erosion": [
+          1
+        ],
+        "holes": 15,
+        "material_components": 1,
+        "minimum_hole_to_hole_mm": 4.999999999999999,
+        "minimum_hole_to_outer_boundary_mm": 4.799999237060547,
+        "solid_area_mm2": 4840.584318086807,
+        "z_mm": 3.24
+      },
+      {
+        "components_after_half_limit_erosion": [
+          1
+        ],
+        "holes": 15,
+        "material_components": 1,
+        "minimum_hole_to_hole_mm": 4.999999999999999,
+        "minimum_hole_to_outer_boundary_mm": 4.799999237060547,
+        "solid_area_mm2": 4840.584318135136,
+        "z_mm": 3.25
+      }
+    ],
+    "scope": "First measured correction; final source-bound receipt remains authoritative."
+  }
+}

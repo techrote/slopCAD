@@ -23,7 +23,20 @@ def main():
         data=json.loads(p.read_text());require(data["status"]=="SLICED",f"Slicing failed: {p}")
         slices.extend(data["parts"])
     rows=[];stage=[];variants=[]
+    trials=[]
     for family in FAMILIES:
+        trial_path=args.output/"parameter-trials"/f"{family}.json"
+        trial=json.loads(trial_path.read_text())
+        require(trial["status"]=="PASS",f"Parameter trials failed: {family}")
+        require(trial["definitions_sha256"]==digest(ROOT/"projects"/family/"parameter-trials.json"),
+                f"Parameter definitions changed: {family}")
+        definitions=json.loads((ROOT/"projects"/family/"parameter-trials.json").read_text())
+        require({r["id"] for r in trial["cases"]}=={r["id"] for r in definitions["cases"]},
+                f"Incomplete parameter witnesses: {family}")
+        require(bool(trial.get("sources_sha256")),f"Missing parameter witness source binding: {family}")
+        for name,sha in trial["sources_sha256"].items():
+            require(digest(ROOT/name)==sha,f"Parameter witness source changed: {name}")
+        trials.append(trial)
         for manifest in sorted((ROOT/"projects"/family).glob("*/exports.json")):
             data=json.loads(manifest.read_text());variant=data["variant"];present.add((family,variant))
             for name,sha in data["sources_sha256"].items():
@@ -55,7 +68,7 @@ def main():
     result={"status":"GEOMETRY_AND_GENERIC_SLICING_PASS","physical_status":"UNPRINTED; fit/strength/stability provisional",
         "disposition":"Experimental / Draft / HOLD","source_commit":source_head,
         "product_count":len(expected),"variant_count":len(variants),"printable_part_count":len(rows),
-        "parts":rows,"variants":variants}
+        "parts":rows,"variants":variants,"parameter_trials":trials}
     EVIDENCE.parent.mkdir(parents=True,exist_ok=True);EVIDENCE.write_text(json.dumps(result,indent=2)+"\n");stage.append(EVIDENCE)
     (args.output/"delivery-manifest.json").write_text(json.dumps(result,indent=2)+"\n")
     with (args.output/"parts-inventory.csv").open("w",newline="") as f:
@@ -79,6 +92,6 @@ def main():
                 name=str(path.relative_to(ROOT))
                 if name not in seen: z.write(path,name);seen.add(name)
         (args.output/"archive-sha256.txt").write_text(digest(archive)+"  "+archive.name+"\n")
-    print(json.dumps({k:v for k,v in result.items() if k not in ("parts","variants")},indent=2))
+    print(json.dumps({k:v for k,v in result.items() if k not in ("parts","variants","parameter_trials")},indent=2))
 
 if __name__=="__main__": main()

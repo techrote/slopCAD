@@ -37,7 +37,7 @@ All assembly clearances are explicit. The cassette/key gap is 0.35 mm per side, 
 
 ## What is measured
 
-[validate.py](validate.py) independently reloads the STLs and measures exact upward/downward planar faces, 0.24 mm-spaced sections and additional sections 0.001/0.05 mm around floor, taper, chamfer and tier transitions. It checks opening separation, rim width, expected pocket survival and connected material after half-limit erosion. Every hex pocket is independently checked for axis tilt, normal AF, entrance projection and exit AF. Round bores also receive a mesh-ray check of the blind floor.
+[validate.py](validate.py) independently reloads the STLs and automatically discovers and measures every horizontal upward face plus the bed-contact face, 0.24 mm-spaced sections and additional sections 0.001/0.05 mm around floor, taper, chamfer and tier transitions. It checks opening separation, rim width, expected pocket survival and connected material after half-limit erosion. The [rail-foot correction record](foot-correction-evidence.json) documents a real 0.670589 mm ledge that the first manually listed face set missed; the widened/recentered footprint and automatic face discovery close that gap. Every hex pocket is independently checked for axis tilt, normal AF, entrance projection and exit AF. Round bores also receive a mesh-ray check of the blind floor.
 
 The shared checker handles valid single CAD solids, self-interference, independent watertight/manifold positive-volume meshes, invalid triangles, mesh self-intersections, build-plane placement, dimensions and STEP round-trip agreement. The family checks do not claim an exact global all-surface wall minimum.
 

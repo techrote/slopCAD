@@ -1,0 +1,56 @@
+{
+  "family": "workshop-tool-docks",
+  "cases": [
+    {
+      "id": "cassette-generous-fit",
+      "variant": "keyed-bit-cassette",
+      "overrides": {
+        "pocket_af_mm": 7.2,
+        "pitch_mm": 10.2
+      },
+      "expect": "pass",
+      "purpose": "Enlarge the functional pocket for a calibrated printer while increasing lattice pitch and preserving all final mouth and key ligaments."
+    },
+    {
+      "id": "compact-reduced-splay-rail",
+      "variant": "splayed-access-rail",
+      "overrides": {
+        "row_angles_degrees": [
+          -12,
+          0,
+          15
+        ],
+        "row_heights_mm": [
+          15,
+          21,
+          28
+        ],
+        "column_pitch_mm": 11,
+        "row_spacing_mm": 20,
+        "tier_depth_mm": 26
+      },
+      "expect": "pass",
+      "purpose": "Demonstrate changed angles, tier heights and packing while the foot derives from the new union envelope and all actual faces remain qualified."
+    },
+    {
+      "id": "reject-dense-lattice",
+      "variant": "keyed-bit-cassette",
+      "overrides": {
+        "pitch_mm": 9.2
+      },
+      "expect": "reject",
+      "purpose": "Refuse pitch that cannot retain the exposed-face ligament even before projected-mesh qualification.",
+      "error_contains": "Nominal lattice clearance fails"
+    },
+    {
+      "id": "reject-thin-foot",
+      "variant": "splayed-access-rail",
+      "overrides": {
+        "foot_margin_mm": 1.0
+      },
+      "expect": "reject",
+      "purpose": "Prevent a repeat of a visibly narrow structural foot ledge.",
+      "error_contains": "Foot margin below structural starting point"
+    }
+  ]
+}

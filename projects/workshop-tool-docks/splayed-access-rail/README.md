@@ -20,15 +20,16 @@ Use [params.json](params.json) with [../model.py](../model.py). The independentl
 | Tier body depth | 30 mm |
 | Functional AF / lead-in AF | 7.0 / 8.2 mm |
 | Floor zone / exit AF | 3.2 / 4.2 mm |
-| Source construction envelope | approximately 70.6 × 85.8772 × 30 mm |
+| Foot margin / corner clip | 3.6 / 4.0 mm |
+| Source construction envelope | approximately 71.8 × 92.4066 × 30 mm |
 
-The exported dimensions in the receipts take precedence. The tier bodies follow the splayed axes; their rear extent is larger than the nominal foot alone.
+The exported dimensions in the receipts take precedence. The foot is computed from the fully shifted tier envelope and recentered, then expanded by its 3.6 mm margin. Its corner clip is included in the actual exposed-face measurement.
 
 ## Geometry and access
 
 Every tier body is united before any pockets are cut. This avoids a later tier union refilling an already-cut shaft. Shaft and lead-in profiles share one roll orientation. The horizontal openings are intentionally stretched by tilt while the true axis-normal functional AF stays 7.0 mm.
 
-The independent validator measures each exposed tier face, each exit and the adjoining sections. It checks normal AF and tilt from two real shaft sections, then checks projected mouths rather than subtracting nominal AF from pitch. The floor and chamfer transitions are included.
+The independent validator automatically discovers every horizontal exposed face, including the foot at Z=3.2 mm, each tier, each exit and the adjoining sections. The initial fixed foot left a measured 0.670589 mm front ledge that the original manually enumerated face list missed; [the correction evidence](../foot-correction-evidence.json) retains that distinction. It checks normal AF and tilt from two real shaft sections, then checks projected mouths rather than subtracting nominal AF from pitch. The floor and chamfer transitions are included.
 
 A straight 6.35 mm AF tool envelope extending 60 mm above each mouth is checked against the other tools. This does not establish clearance for large bit holders or the user's fingers. The 12 mm column pitch and separate heights provide more access than the cassette, at the expense of footprint.
 

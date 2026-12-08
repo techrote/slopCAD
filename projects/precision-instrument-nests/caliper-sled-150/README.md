@@ -23,7 +23,7 @@ Measure actual safe contact regions before choosing the two support seats. The c
 
 ## Print, fit and use
 
-Print all parts base down as supplied. The main tray needs a **261.8 × 88.8 mm** bed region before brim. Measure your bed; this model is not split. The 0.6 mm nozzle evaluation baseline is described in the [family notes](../README.md).
+Print all parts base down as supplied. The main tray needs a **261.8 × 88.8 mm** bed region before brim. An optional **45° rotation in the bed plane** gives an actual STL envelope of **240.841 × 240.841 mm** because the body has faceted corners. Add the actual printer's margin, brim and skirt allowance; do not scale a fitted instrument tray to make it fit a bed. This model is not split. The 0.6 mm nozzle evaluation baseline is described in the [family notes](../README.md).
 
 Print the [support-fit coupon](../fit-coupon/) first. The sockets have 0.25 mm clearance per side and 0.2 mm vertical bottom clearance. The saddle expands through a 45°-or-shallower ramp and has no horizontal underside ledge.
 

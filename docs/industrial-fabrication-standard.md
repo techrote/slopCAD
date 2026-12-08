@@ -80,6 +80,15 @@ Validate committed exports with python tools/fabrication.py validate.
 Check historical identity with python tools/check_fabrication_history.py.
 Render the actual meshes with python tools/render_fabrication.py.
 
+Each family also defines two materially changed valid parameter witnesses and
+two intended unsafe-setting rejections in parameter-trials.json. Run them with
+python tools/parameter_trials.py --family FAMILY. Valid alternatives receive
+the same exact-solid, exported-mesh and family checks as production defaults.
+A rejected case only passes when its ValueError matches the named geometric
+guard; an import error, crash or missing dependency is never a valid rejection.
+These witnesses demonstrate specific parameter combinations, not arbitrary
+parameter-space certification, and are not counted as additional products.
+
 Physical fit, seam quality, effect-plate finish, loaded stability and strength
 remain unqualified until the owner tests actual prints. This programme does
 not merge, mark Ready, or change Draft / HOLD automatically.

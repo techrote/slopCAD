@@ -84,9 +84,12 @@ def ruler_bridge(p):
     guard(p)
     length=p["ruler_length"]+2*p["end_clearance"]+2*p["wall"]
     width=p["width"]; top=p["height"]
-    require(width>=2*p["wall"]+p["ruler_width"]+p["small_ruler_width"]+p["spine_width"]+4*p["side_clearance"],"Lanes exceed width")
     fw=p["ruler_width"]+2*p["side_clearance"]; rw=p["small_ruler_width"]+2*p["side_clearance"]
     fy=-p["spine_width"]/2-fw/2; ry=p["spine_width"]/2+rw/2
+    front_wall=width/2+fy-fw/2; rear_wall=width/2-ry-rw/2
+    # The lanes have unequal widths about the central spine. Checking only
+    # their sum can silently leave one exterior wall too thin.
+    require(min(front_wall,rear_wall)>=p["wall"]-1e-8,"Ruler lanes leave an inadequate exterior wall")
     require(p["support_width"]<=fw-2,"Saddle too wide for ruler lane")
     require(.2<=p["support_fraction"]<=.43,"Unsupported ruler span")
     require(p["floor"]+p["support_rise"]+p["ruler_thickness"]<top,"Ruler extends above protective rim")
@@ -99,8 +102,8 @@ def ruler_bridge(p):
     for x in (start+bin_l/2,start+1.5*bin_l+p["wall"]):
         body=body.cut(cavity(bin_l,rw,p["floor"],top,x=x,y=ry))
     for x in (-p["ruler_length"]*.2,p["ruler_length"]*.2):
-        body=body.cut(scoop(x,-width/2,top,p["floor"]+1.8,38,8))
-    body=body.cut(scoop(rear_start+rear_l/2,width/2,top,p["floor"]+1.8,38,14))
+        body=body.cut(scoop(x,-width/2,top,p["floor"]+1.8,38,front_wall+4))
+    body=body.cut(scoop(rear_start+rear_l/2,width/2,top,p["floor"]+1.8,38,rear_wall+4))
     # Short-rule supports are integral to avoid a deep, ungraspable channel.
     for fraction in (.22,.78):
         body=body.fuse(prism(p["support_length"],rw+.2,p["short_ruler_rise"]+.05,
@@ -140,7 +143,7 @@ def caliper_sled(p):
     for x in p["seat_positions_x"]:
         require(abs(x)+p["support_length"]/2<il/2-3,"Seat outside well")
         body=body.cut(support_seat(x,p["beam_y"],p))
-    for y in (-width/2,width/2): body=body.cut(scoop(p["grasp_x"],y,p["height"],p["floor"]+3,56,9))
+    for y in (-width/2,width/2): body=body.cut(scoop(p["grasp_x"],y,p["height"],p["floor"]+3,56,p["wall"]+4.6))
     return [part("caliper-tray",body.clean(),"Horizontal caliper tray with protective end walls and selectable unloaded beam rests",
                  design_envelope_mm=[length,width,p["height"]],seat_positions_x_mm=p["seat_positions_x"],
                  support_contact_z_mm=p["floor"]+p["support_rise"],instrument_envelope_is_assumed=True,
@@ -169,8 +172,8 @@ def brass_caddy(p):
     body=body.cut(cavity(p["scribe_length"],p["scribe_width"],p["floor"]+1.5,top,y=p["scribe_y"]))
     c=p["cup_fit_clearance"]
     body=body.cut(cavity(p["cup_outer_length"]+2*c,p["cup_outer_width"]+2*c,p["floor"],top,x=cup_x,y=cy,corner=2.5))
-    body=body.cut(scoop(0,-width/2,top,p["floor"]+2,44,8))
-    body=body.cut(scoop(cx,width/2,top,p["floor"]+2.5,42,8))
+    body=body.cut(scoop(0,-width/2,top,p["floor"]+2,44,width/2+ry-rw/2+1))
+    body=body.cut(scoop(cx,width/2,top,p["floor"]+2.5,42,width/2-cy-cw/2+3))
     # Integral broad rule rests keep the thin instrument above its hand recess.
     for x in (-p["ruler_length"]*.32,p["ruler_length"]*.32):
         body=body.fuse(prism(p["support_length"],rw+.2,p["ruler_rise"]+.05,x,ry,p["floor"]-.05))
@@ -213,7 +216,7 @@ def marking_deck(p):
     start=max(p["crossbar_positions_x"])+p["crossbar_length"]/2+6; end=il/2
     for a,b in zip(p["lane_centres_y"],p["lane_centres_y"][1:]):
         body=body.fuse(prism(end-start,p["tip_divider"],p["tip_divider_height"],x=(start+end)/2,y=(a+b)/2,z=p["floor"]-.05))
-    for y in (-width/2,width/2): body=body.cut(scoop(p["grasp_x"],y,top,p["floor"]+1.8,p["grasp_width"],8))
+    for y in (-width/2,width/2): body=body.cut(scoop(p["grasp_x"],y,top,p["floor"]+1.8,p["grasp_width"],p["wall"]+3.6))
     return [part("marking-deck",body.clean(),"Horizontal marking shafts on grooved crossbars, open protected tip wells and opposed hand access",
                  design_envelope_mm=[length,width,top],groove_diameters_mm=p["groove_diameters"],
                  groove_clearance_radial_mm=p["radial_clearance"],lane_centres_y_mm=p["lane_centres_y"],

@@ -19,7 +19,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 from PIL import Image as PILImage, ImageDraw
 from reportlab.lib import colors
-from reportlab.lib.pagesizes import A4
+from reportlab.lib.pagesizes import A4,landscape
 from reportlab.pdfgen import canvas
 from reportlab.lib.utils import ImageReader
 from reportlab.platypus import Paragraph
@@ -120,16 +120,20 @@ def main():
         col,row=i%3,i//3;x=42+col*(cw+6);y=top-row*ch
         c.drawImage(ImageReader(str(r["preview"])),x,y-94,width=cw,height=94,preserveAspectRatio=True,anchor="c")
         paragraph(c,r["product"]["title"],x,y-98,cw,size=8.5,color=INK)
-    paragraph(c,"Each image is rendered from the delivered STL triangles. Multiple parts are shown as a separated print kit; page views use independent scales. Coupons and the clean-surface alternative follow the twelve products.",42,115,W-84,size=9)
+    paragraph(c,"Each image is rendered from the delivered STL triangles. Views show one of each unique printable part; repeat quantities are in the part tables. Page views use independent scales. Coupons and the clean alternative follow the twelve products.",42,115,W-84,size=9)
     footer(1);c.showPage()
     for page,r in enumerate(records,2):
         data=r["manifest"];product=r["product"];family,variant=r["key"]
         c.setFillColor(TEAL);c.setFont("Helvetica",9);c.drawString(42,H-42,family.upper().replace("-"," "))
-        c.setFillColor(INK);c.setFont("Helvetica-Bold",22);c.drawString(42,H-73,product["title"])
+        title_size=22
+        while c.stringWidth(product["title"],"Helvetica-Bold",title_size)>W-84: title_size-=.5
+        c.setFillColor(INK);c.setFont("Helvetica-Bold",title_size);c.drawString(42,H-73,product["title"])
         paragraph(c,product["purpose"],42,H-91,W-84,size=10)
-        c.drawImage(ImageReader(str(r["preview"])),42,H-450,width=W-84,height=330,preserveAspectRatio=True,anchor="c")
-        paragraph(c,"STL-derived CAD view. Separate printable pieces; no photographed print is implied.",42,H-454,W-84,size=8)
-        y=H-483;c.setFillColor(INK);c.rect(42,y-18,W-84,20,fill=1,stroke=0)
+        image_height=(280 if r["is_product"] else 300)-max(0,len(data["parts"])-3)*24
+        image_bottom=H-125-image_height
+        c.drawImage(ImageReader(str(r["preview"])),42,image_bottom,width=W-84,height=image_height,preserveAspectRatio=True,anchor="c")
+        paragraph(c,"STL-derived CAD view. One of each unique part; see quantities below. This is not a photograph.",42,image_bottom-5,W-84,size=8)
+        y=image_bottom-31;c.setFillColor(INK);c.rect(42,y-18,W-84,20,fill=1,stroke=0)
         c.setFillColor(colors.white);c.setFont("Helvetica-Bold",9)
         c.drawString(48,y-12,"Printable part / quantity");c.drawString(255,y-12,"X x Y x Z / mm");c.drawRightString(W-48,y-12,"Solid cm3")
         y-=24
@@ -146,18 +150,56 @@ def main():
         notes=[]
         for part in data["parts"]:
             meta=part.get("metadata",{})
-            for k in ("handling","effect_plate_orientation","insertion","support_assumption","contact"):
+            for k in ("handling","effect_plate_orientation","insertion","join","support_assumption","contact","support_policy"):
                 if k in meta and str(meta[k]) not in notes: notes.append(str(meta[k]))
-        for note in notes[:2]: y=paragraph(c,note,42,y-8,W-84,size=8.5)
+        for note in notes[:1 if r["is_product"] else 2]: y=paragraph(c,note,42,y-8,W-84,size=8.5)
+        selected=[]
+        for item in product.get("key_parameters",[]):
+            value=data["parameters"][item["key"]]
+            formatted=json.dumps(value,separators=(", ",": ")) if isinstance(value,(list,dict)) else str(value)
+            selected.append(f'{item["label"]}: {formatted} {item["unit"]}')
+        if selected:
+            y=paragraph(c,"Configuration: "+"; ".join(selected)+". These are source settings; measured clearances are in the validation receipt.",42,y-8,W-84,size=8.5)
         if r["slices"]:
-            y=paragraph(c,"Actual generic 0.6 mm PrusaSlicer evaluation is included in the slicing appendix. Material/time estimates apply to that profile only; inspect its layer views before trial printing.",42,y-8,W-84,size=8.5)
+            base_slices={s["part"]:s for s in r["slices"] if not s["supports_enabled"]}
+            masses=[]
+            for part in data["parts"]:
+                value=base_slices.get(part["name"],{}).get("slicer_filament_used_g")
+                try: masses.append(float(value)*part.get("metadata",{}).get("quantity",1))
+                except (TypeError,ValueError): break
+            mass_note=f" Complete listed quantities: {sum(masses):.1f} g estimated, supports disabled." if len(masses)==len(data["parts"]) else ""
+            y=paragraph(c,"Actual generic 0.6 mm PrusaSlicer evaluation is included in the delivery's slicing directory."+mass_note+" Profile-specific estimates and layer views require review before printing.",42,y-8,W-84,size=8.5)
         else:
             y=paragraph(c,"No slicer result is included for this page at generation time. Mesh checks are not slicer qualification.",42,y-8,W-84,size=8.5)
-        paragraph(c,"Measure the real tools, set params.json, and print the relevant coupon first. Fit, loaded stability, impact/creep resistance and strength require physical testing.",42,min(y-10,125),W-84,size=8.5)
+        text_bottom=paragraph(c,"Measure the real tools, set params.json, and print the relevant coupon first. Fit, loaded stability, impact/creep resistance and strength require physical testing.",42,min(y-10,125),W-84,size=8.5)
+        if text_bottom<82: raise ValueError(f"Catalogue content overlaps footer: {family}/{variant}")
         link=f"https://github.com/techrote/slopCAD/tree/renaissance/industrial-fabrication-001/projects/{family}/{variant}"
         c.setFillColor(TEAL);c.setFont("Helvetica",8);c.drawString(42,66,"Source, parameters, instructions and per-part validation receipts")
         c.linkURL(link,(42,63,W-42,77),relative=0)
         footer(page);c.showPage()
+    page=len(records)+2
+    # Landscape evidence pages retain legible labels on the actual multi-panel
+    # slice plots. All other per-part plots remain in the delivery directories.
+    evidence=[
+        ("workshop-tool-docks","fit-coupons","dense-ligament-coupon-face-down",
+         "Effect-plate coupon: inspect first-layer webs and the taper toward the exits."),
+        ("precision-instrument-nests","caliper-sled-150","caliper-tray",
+         "Caliper sled: inspect the broad first layer, support sockets and raised jaw clearances."),
+        ("industrial-deskware","cartridge-station","cartridge-tri-bay",
+         "Removable cartridge: inspect the shallow label recess roof and continuous first-layer floor."),
+    ]
+    for family,variant,part,caption in evidence:
+        stem=f"{family}--{variant}--{part}"
+        for kind,path in (("Actual slicer layers",args.output/"slicing"/(stem+"-layers.png")),
+                          ("Representative mesh sections",sections/(stem+".png"))):
+            if not path.exists(): continue
+            W,H=landscape(A4);c.setPageSize((W,H))
+            c.setFillColor(TEAL);c.setFont("Helvetica",9);c.drawString(42,H-36,family.upper().replace("-"," "))
+            c.setFillColor(INK);c.setFont("Helvetica-Bold",19);c.drawString(42,H-64,kind+" / "+part)
+            paragraph(c,caption,42,H-80,W-84,size=9)
+            c.drawImage(ImageReader(str(path)),42,92,width=W-84,height=H-205,preserveAspectRatio=True,anchor="c")
+            paragraph(c,"The complete delivery contains per-part plots and hash-bound receipts. These images show computed geometry/toolpaths; physical print performance is untested.",42,79,W-84,size=8.5)
+            footer(page);page+=1;c.showPage()
     c.save()
     # A self-contained visual index complements the portable PDF.
     cards=[]

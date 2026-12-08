@@ -1,6 +1,6 @@
 # Brass & Ruler Caddy
 
-A compact working station for an approximately 80 mm-capacity brass caliper, a 150 mm-class rule, a scribe or pencil, and small loose accessories. Each instrument has its own horizontal bay. A raised-rim cup lifts out for sorting or cleaning.
+A compact working station for a small brass caliper, a 150 mm-class rule, a scribe or pencil, and small loose accessories. Approximately 80 mm-class brass instruments can be accommodated after measuring their full body and positioning the supports. Each instrument has its own horizontal bay. A raised-rim cup lifts out for sorting or cleaning.
 
 **Experimental / Draft / HOLD. The supplied dimensions are configurable design envelopes, not manufacturer measurements.**
 
@@ -18,7 +18,7 @@ Source: [model.py](../model.py) and [params.json](params.json). Views: [actual S
 
 The caddy body is **220 × 116 × 18 mm**. The cup's grasp rim reaches **21.5 mm** when seated. It is 38 × 47 mm externally, with 2.8 mm walls and floor and 0.4 mm receiver clearance on each side.
 
-The small-caliper design envelope is **154 × 44 mm**. “80 mm” describes the intended measuring-capacity class; it is not an invented overall length. The demonstrated 150-class rule is **170 × 24 × 1.2 mm** overall. The separate scribe channel is **184 × 12 mm**.
+The small-caliper design envelope is **154 × 44 mm**. An “80 mm” description alone does not establish the instrument's whole-body dimensions; measure the actual caliper and change both the bay and the support positions as needed. The demonstrated 150-class rule is **170 × 24 × 1.2 mm** overall. The separate scribe channel is **184 × 12 mm**.
 
 The caliper rests at Z=8.8 mm on two removable saddles at X=−44 and 30 mm, Y=35 mm. The assumed 3 mm downward head/slider projection leaves 2.2 mm above the floor. The rule also sits at Z=8.8 mm on broad integral transverse rests; its thin edge remains reachable through the front hand opening.
 

@@ -25,6 +25,24 @@ def polygons(value):
     if value.geom_type=="Polygon":return [value]
     return [p for p in value.geoms if p.geom_type=="Polygon"]
 
+def exposed_horizontal_heights(mesh):
+    """Discover every upward horizontal face in the actual mesh.
+
+    Do not rely on a design's manually listed tier heights: that omitted a
+    real 0.67 mm foot ledge in the initial splayed-rail implementation.
+    """
+    mask=(mesh.face_normals[:,2]>1-1e-6)&(np.ptp(mesh.triangles[:,:,2],axis=1)<2e-5)
+    return sorted(set([0.0,*np.round(mesh.triangles_center[mask,2],5).tolist()]))
+
+def exposed_face_checks(mesh,minimum,name):
+    faces=[]
+    for z in exposed_horizontal_heights(mesh):
+        material=polygons(planar_surface(mesh,z,-1 if z==0 else 1))
+        metrics=section_metrics(material,minimum)
+        assert_metrics(metrics,minimum,f"{name} actual face z={z}")
+        faces.append({"z_mm":z,**metrics})
+    return faces
+
 def section_metrics(parts,minimum):
     holes=[];rim=[];components=[]
     for poly in parts:
@@ -193,15 +211,18 @@ def loaded_screen(mesh,features):
 def analyse_part(directory,row,minimum):
     mesh=normalise_inspection_mesh(load_mesh(directory/row["stl"]),row["metadata"])
     meta=row["metadata"];features=meta.get("pockets",[])
+    faces=exposed_face_checks(mesh,minimum,row["name"])
     if not features:
         return {"name":row["name"],"status":"PASS",
-                "scope":"Common geometry plus separate interface checks; no hex-pocket ligament claim"}
+                "mesh_sha256":hashlib.sha256((directory/row["stl"]).read_bytes()).hexdigest(),
+                "exact_exported_planar_faces":faces,
+                "scope":"Common geometry, all automatically discovered horizontal exposed faces, and separate interface checks; no hex-pocket AF claim"}
     cache={}
     def sections(z):
         key=round(float(z),7)
         if key not in cache:cache[key]=section_polygons(mesh,float(z))
         return cache[key]
-    maxz=float(mesh.bounds[1,2]);heights=meta.get("section_z_mm",[0,maxz])
+    maxz=float(mesh.bounds[1,2]);heights=sorted(set([*meta.get("section_z_mm",[0,maxz]),*[f["z_mm"] for f in faces]]))
     special=[0,maxz,*heights]
     for f in features:
         special.extend([f["floor_z_mm"],f["top_z_mm"]-f["chamfer_height_mm"]])
@@ -218,12 +239,6 @@ def analyse_part(directory,row,minimum):
         expected=sum((f["kind"]=="hex" or z>f["floor_z_mm"]) and z<f["top_z_mm"] for f in features)
         require(metrics["holes"]>=expected,f"{row['name']}: pocket merged or broke through at z={z}")
         measured.append({"z_mm":z,**metrics})
-    faces=[]
-    for z in sorted(set(heights)):
-        face=polygons(planar_surface(mesh,z,-1 if z==0 else 1))
-        metrics=section_metrics(face,minimum)
-        assert_metrics(metrics,minimum,f"{row['name']} actual face z={z}")
-        faces.append({"z_mm":z,**metrics})
     checks=feature_checks(mesh,features,sections);allmetrics=measured+faces
     return {"name":row["name"],"status":"PASS",
             "mesh_sha256":hashlib.sha256((directory/row["stl"]).read_bytes()).hexdigest(),

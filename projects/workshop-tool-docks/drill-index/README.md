@@ -20,8 +20,11 @@ The editable source is [params.json](params.json) plus [../model.py](../model.py
 | Blind bore floor | 4 mm |
 | Column / row pitch | 16 / 18 mm |
 | Side-wall starting target | 3 mm |
+| Exterior corner clips | 2 mm |
 | Front accessory lane | 14 mm internal width, 9 mm top height |
 | Source construction envelope | 88 × 74 × 34 mm |
+
+Broad exterior corner clips remove sharp handling corners and articulate the side steps. Their small exposed notch floors are included in automatic horizontal-face checks.
 
 The default diameters are generic size selections, not a manufacturer's drill-body specification. A 6 mm nominal position has a 6.6 mm bore, before the 0.7 mm entrance chamfer. The complete exported opening is wider and is included in the spacing/rim check. Exact mesh dimensions are recorded in the receipt.
 

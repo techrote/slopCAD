@@ -122,7 +122,11 @@ def cassette(p):
     window=float(p["finger_window_mm"])
     require(16 <= window < width/2-3, "Finger window too small or removes keyed wall")
     dock=dock.cut(block(window,dd+2,rail+1,0,0,floor))
-    dock=dock.fuse(block(key_width-2*gap,key_depth-gap,rail,key_x,depth/2-key_depth/2+gap/2,floor))
+    # Keep the same mating front/side boundaries, but join the key into the
+    # rear wall. Ending it short left a 0.35 mm exposed floor strip behind it.
+    key_overlap=.30
+    dock=dock.fuse(block(key_width-2*gap,key_depth+key_overlap,rail,key_x,
+                         depth/2+gap-key_depth/2+key_overlap/2,floor))
     join_depth=float(p["join_depth_mm"]); join_root=float(p["join_root_mm"]); join_tip=float(p["join_tip_mm"])
     require(join_root>=5 and join_tip>=join_root+2, "Dovetail root/tip too small")
     male=[(dw/2-1,-join_root/2),(dw/2+join_depth,-join_tip/2),
@@ -160,8 +164,17 @@ def splayed(p):
     row_spacing=float(p["row_spacing_mm"]); tier_depth=float(p["tier_depth_mm"])
     require(tier_depth>=row_spacing and row_spacing>=18,"Tiers must meet and leave finger separation")
     width=(cols-1)*pitch+2*p["edge_margin_mm"]+p["pocket_af_mm"]+p["mouth_af_growth_mm"]
-    depth=2*row_spacing+tier_depth
-    solid=polygon_prism(clipped_rectangle(width+6,depth+6,4),p["base_mm"])
+    # Derive the foot from the *shifted tier union*, not the unshifted row
+    # centres. A centred fixed-depth foot left a 0.67 mm exposed front ledge.
+    limits=[]
+    for row,(angle,height) in enumerate(zip(angles,heights)):
+        yc=(row-1)*row_spacing+(height-p["base_mm"])*math.tan(math.radians(angle))/2
+        limits.append((yc-tier_depth/2,yc+tier_depth/2))
+    ymin=min(y[0] for y in limits);ymax=max(y[1] for y in limits)
+    margin=float(p["foot_margin_mm"]);clip=float(p["foot_corner_clip_mm"])
+    require(margin>=2.4,"Foot margin below structural starting point")
+    require(clip>=1.3 and 2*margin-clip>=1.3*math.sqrt(2)+.1,"Foot corner clips jeopardise exposed-face ligaments")
+    solid=polygon_prism(clipped_rectangle(width+2*margin,ymax-ymin+2*margin,clip),p["base_mm"]).translate((0,(ymin+ymax)/2,0))
     pockets=[];cutters=[]
     for row,(angle,height) in enumerate(zip(angles,heights)):
         yc=(row-1)*row_spacing
@@ -175,7 +188,8 @@ def splayed(p):
     for cutter in cutters:solid=solid.cut(cutter)
     return [part("access-rail",solid,"Three-tier splayed access rail",pockets,
                  functional_capacity=cols*3,row_angles_degrees=angles,row_heights_mm=heights,
-                 section_z_mm=[0,*heights],minimum_base_mm=p["base_mm"],
+                 section_z_mm=[0,p["base_mm"],*heights],minimum_base_mm=p["base_mm"],
+                 foot_margin_mm=margin,foot_corner_clip_mm=clip,
                  effect_plate_orientation="Base-down only for the stepped rail; use the flat dense coupon for plate trials",
                  handling="Front row leans forward; rear row backward. Longer bits belong at the rear. Lift along each axis.",
                  support_assumption="Stepped top, inclined open shafts, tapered exits; no hidden roof")]
@@ -232,17 +246,19 @@ def drill_index(p):
     require(all(row and all(d>0 for d in row) for row in sizes),"Every drill row needs positive nominal diameters")
     cols=max(map(len,sizes));pitch=float(p["column_pitch_mm"]);row_pitch=float(p["row_pitch_mm"])
     require(p["diametral_clearance_mm"]>=.2,"Use a printed fit check before smaller diametral allowances")
+    clip=float(p["exterior_corner_clip_mm"])
+    require(1.6<=clip<=wall,"Drill exterior corner clips must preserve printable side-notch floors and rims")
     width=(cols-1)*pitch+max(max(a) for a in sizes)+2*wall+8
     depth=3*row_pitch+p["accessory_lane_width_mm"]+2*wall
     solid=polygon_prism(clipped_rectangle(width,depth,4),floor)
     features=[];cutters=[]
     front=-depth/2;lane=p["accessory_lane_width_mm"];laneh=float(p["accessory_lane_height_mm"])
-    rim=block(width,lane+2*wall,laneh,0,front+(lane+2*wall)/2)
+    rim=polygon_prism(clipped_rectangle(width,lane+2*wall,clip),laneh).translate((0,front+(lane+2*wall)/2,0))
     rim=rim.cut(block(width-2*wall,lane,laneh+1,0,front+wall+lane/2,floor))
     solid=solid.fuse(rim)
     for r,(row,height) in enumerate(zip(sizes,heights)):
         y=front+2*wall+lane+(r+.5)*row_pitch
-        solid=solid.fuse(block(width,row_pitch,height,0,y))
+        solid=solid.fuse(polygon_prism(clipped_rectangle(width,row_pitch,clip),height).translate((0,y,0)))
         for i,nominal in enumerate(row):
             d=float(nominal)+p["diametral_clearance_mm"];x=(i-(len(row)-1)/2)*pitch
             cutters.append(round_cutter(x,y,height,d,floor,p["mouth_chamfer_mm"]))

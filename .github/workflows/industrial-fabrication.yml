@@ -67,6 +67,10 @@ jobs:
         env:
           FAB_FAMILY: ${{ matrix.family }}
         run: xvfb-run -a python tools/slice_fabrication.py --family "$FAB_FAMILY" --support-probe
+      - name: Qualify named parameter changes and unsafe-setting guards
+        env:
+          FAB_FAMILY: ${{ matrix.family }}
+        run: python tools/parameter_trials.py --family "$FAB_FAMILY"
       - name: Upload source, geometry and slicing evidence
         if: always()
         uses: actions/upload-artifact@v4
@@ -75,6 +79,7 @@ jobs:
           path: |
             projects/${{ matrix.family }}/
             build/industrial-fabrication/slicing/
+            build/industrial-fabrication/parameter-trials/
             build/industrial-fabrication/summary-*.json
           if-no-files-found: error
           retention-days: 90

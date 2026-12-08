@@ -97,8 +97,18 @@ def main():
     p.add_argument("--support-probe",action="store_true")
     args=p.parse_args();args.output.mkdir(parents=True,exist_ok=True)
     env=dict(os.environ,LIBGL_ALWAYS_SOFTWARE="1")
-    v=subprocess.run([args.slicer,"--version"],capture_output=True,text=True,check=True,env=env)
-    version=(v.stdout+v.stderr).strip()
+    # PrusaSlicer packages expose their version in --help; --version is not
+    # accepted by every packaged CLI. Keep the actual banner as evidence.
+    v=subprocess.run([args.slicer,"--help"],capture_output=True,text=True,env=env)
+    banner=(v.stdout+v.stderr).strip()
+    (args.output/"slicer-help-banner.txt").write_text(banner+"\n")
+    if v.returncode:
+        raise RuntimeError(f"Slicer --help failed ({v.returncode}): {banner[-3000:]}")
+    match=re.search(r"PrusaSlicer[^\r\n]*\d[^\r\n]*",banner)
+    if not match:
+        raise RuntimeError("Cannot identify actual PrusaSlicer version from --help banner")
+    version=match.group(0)
+    print("Actual slicer:",version,flush=True)
     rows=[];failures=[]
     families=FAMILIES if args.family=="all" else [args.family]
     for family in families:

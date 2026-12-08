@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Render actual binary STL triangles with a bounded-memory orthographic z-buffer.
-Separate parts are a disassembled print kit; no conceptual or reconstructed geometry.
+One of each unique printable part is shown. Repeat quantities are in the BOM.
+No conceptual or reconstructed geometry is used.
 """
 import argparse,hashlib,json
 from pathlib import Path
@@ -72,7 +73,7 @@ def render(manifest,destination,size=(1500,1000)):
     pixels[edge]=(pixels[edge]*.83).astype(np.uint8)
     Image.fromarray(pixels).save(destination)
     return {"family":data["family"],"variant":data["variant"],"image":destination.name,
-        "view":"Actual STL geometry; disassembled printable-part layout",
+        "view":"Actual STL geometry; one of each unique printable part, quantities in BOM",
         "renderer":"Orthographic triangle z-buffer; no reconstructed surfaces",
         "triangles":len(triangles),"image_sha256":hashlib.sha256(destination.read_bytes()).hexdigest(),
         "stl_sha256":{r["stl"]:r["stl_sha256"] for r in data["parts"]}}

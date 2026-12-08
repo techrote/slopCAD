@@ -207,6 +207,8 @@ def run(variant,p,directory):
             material.append(material_probe(m,1,[x,-p["width"]/2+1,p["height"]-.05],"Front rim away from hand recess",2.4))
             material.append(material_probe(m,1,[x,0,p["height"]-.05],"Central spine away from key",p["spine_width"]-.02))
             openings.append(gap_probe(m,1,[x,fy,p["height"]-2],"Long-rule channel width",p["ruler_width"]+2*p["side_clearance"]))
+        for name,x in [("left-tray",-p["ruler_length"]*.2),("right-tray",p["ruler_length"]*.2)]:
+            material.append(material_probe(meshes[name],2,[x,-p["width"]/2+2,1],"Floor below open long-rule hand recess",p["floor"]))
         kz=p["height"]-p["key_height"]-p["key_z_clearance"]+.15
         paths.append(extraction(solids["seam-key"],[0,0,kz],[solids["left-tray"],solids["right-tray"]],"seam-key"))
         slot=cavity_at([meshes["left-tray"],meshes["right-tray"]],p["height"]-1,[0,0])
@@ -221,6 +223,7 @@ def run(variant,p,directory):
         witnesses.append({"kind":"Assumed rectangular long ruler","dimensions_mm":[p["ruler_length"],p["ruler_width"],p["ruler_thickness"]],"maximum_overlap_mm3":ov})
         length=p["ruler_length"]+2*p["end_clearance"]+2*p["wall"]; rear_start=-length/2+p["wall"]
         rear_centre=rear_start+(p["small_ruler_length"]+2*p["end_clearance"])/2
+        material.append(material_probe(meshes["left-tray"],2,[rear_centre,p["width"]/2-2,1],"Floor below open short-rule hand recess",p["floor"]))
         sc=p["floor"]+p["short_ruler_rise"]
         short=block([rear_centre-p["small_ruler_length"]/2,rear_centre+p["small_ruler_length"]/2],
                     [ry-p["small_ruler_width"]/2,ry+p["small_ruler_width"]/2],[sc,sc+p["small_ruler_thickness"]])
@@ -233,6 +236,8 @@ def run(variant,p,directory):
         material.append(material_probe(m,2,[-80,-15,1],"Jaw relief floor",p["floor"]-.02))
         material.append(material_probe(m,0,[-length/2+1,0,p["height"]-.05],"Protective end rim",2.4))
         material.append(material_probe(m,1,[-90,-width/2+1,p["height"]-.05],"Side rim outside scoop",2.4))
+        for y in (-width/2+2,width/2-2):
+            material.append(material_probe(m,2,[p["grasp_x"],y,1],"Floor below open caliper hand recess",p["floor"]))
         openings.append(gap_probe(m,1,[-90,0,p["height"]-2],"Caliper bay width",p["instrument_width"]+2*p["side_clearance"]))
         openings.append(gap_probe(m,0,[0,-15,10],"Caliper bay length",p["instrument_length"]+2*p["end_clearance"]))
         witnesses.append(caliper_witness(p,solids,"caliper-tray","beam-saddle",locations))
@@ -242,7 +247,12 @@ def run(variant,p,directory):
         material.append(material_probe(m,2,[0,p["ruler_y"],1],"Ruler-well floor away from raised rests",p["floor"]-.02))
         material.append(material_probe(m,1,[55,-p["width"]/2+1,p["height"]-.05],"Caddy front rim",2.4))
         material.append(material_probe(m,1,[0,-20.5,p["height"]-.05],"Ruler/scribe separator",2.4))
-        openings.append(gap_probe(m,1,[0,p["ruler_y"],10],"Short-rule channel width",p["ruler_width"]+2*p["side_clearance"]))
+        material.append(material_probe(m,2,[0,-p["width"]/2+2,1],"Floor below open caddy ruler hand recess",p["floor"]))
+        hand_low=p["floor"]+2
+        shoulder=min((p["height"]-hand_low)*.55,44*.22)
+        expected_hand_width=44-2*shoulder+2*shoulder*(10-hand_low)/(p["height"]+1-hand_low)
+        openings.append(gap_probe(m,0,[0,-p["width"]/2+2,10],"Actual projected hand-opening width at Z10",expected_hand_width))
+        openings.append(gap_probe(m,1,[40,p["ruler_y"],10],"Short-rule channel width outside hand opening",p["ruler_width"]+2*p["side_clearance"]))
         openings.append(gap_probe(m,1,[20,p["scribe_y"],10],"Scribe channel width",p["scribe_width"]))
         cx=p["length"]/2-p["wall"]-p["cup_outer_length"]/2-p["cup_fit_clearance"]; cy=p["caliper_y"]
         openings.append(gap_probe(m,0,[cx,cy,p["floor"]+2],"Cup receiver X",p["cup_outer_length"]+2*p["cup_fit_clearance"]))
@@ -267,6 +277,8 @@ def run(variant,p,directory):
         material.append(material_probe(m,2,[-14,0,1],"Access-well floor",p["floor"]-.02))
         material.append(material_probe(m,2,[87,44,1],"Protected tip-well floor",p["floor"]-.02))
         material.append(material_probe(m,0,[p["length"]/2-1,0,p["height"]-.05],"Protective tip-end rim",2.4))
+        for y in (-p["width"]/2+2,p["width"]/2-2):
+            material.append(material_probe(m,2,[p["grasp_x"],y,1],"Floor below open marking-deck hand recess",p["floor"]))
         for x in p["crossbar_positions_x"]:
             for y,d in zip(p["lane_centres_y"],p["groove_diameters"]):
                 radius=d/2+p["radial_clearance"]; expected=float(2*np.sqrt(radius**2-1))
@@ -290,6 +302,14 @@ def run(variant,p,directory):
     else: raise ValueError(variant)
 
     sections={}; surfaces={}
+    bed_layout=None
+    if variant=="caliper-sled-150":
+        xy=meshes["caliper-tray"].vertices[:,:2]
+        rotation=np.array([[1,-1],[1,1]],dtype=float)/np.sqrt(2)
+        rotated=xy@rotation.T
+        bed_layout={"part":"caliper-tray","alternative_in_plane_rotation_degrees":45,
+                    "actual_rotated_xy_envelope_mm":np.ptp(rotated,axis=0).tolist(),
+                    "scope":"Measured from the exported STL; add the actual printer's bed margin, brim and skirt allowance"}
     for name,m in meshes.items():
         h=float(m.bounds[1,2])
         zs=sorted(set([.001,.12,.24,p["floor"]-.001,p["floor"]+.001,h-.801,h-.2,h-.001]+list(np.arange(.6,h,.6))))
@@ -302,7 +322,7 @@ def run(variant,p,directory):
             "mesh_sha256":{name:digest(directory/f"{name}.stl") for name in meshes},
             "material_probes":material,"opening_probes":openings,"assembly_clearances":fit,
             "vertical_insertion_removal_checks":paths,"assumed_instrument_witnesses":witnesses,
-            "sections":sections,"exposed_planar_faces":surfaces,
+            "sections":sections,"exposed_planar_faces":surfaces,"alternative_plate_layout":bed_layout,
             "cross_sections":section_svg(directory,variant,p,manifest,meshes),
             "loaded_stability_screen":static_load_screen(p,manifest,meshes),
             "limitations":["No manufacturer model or measured instrument has been supplied.",
