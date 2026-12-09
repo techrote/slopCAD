@@ -53,5 +53,38 @@
       "mesh_inspection": "Eight isolated right-triangular exposed floor patches, each 0.5 mm2 with 1 mm legs, where faceted guard toes met square base corners",
       "correction": "Use flush square guard toes. Keep all exposed-face checks unchanged."
     }
+  },
+  "third_candidate": {
+    "source_commit": "50ab0ff95c2d315b53ab99ca2c5ed0a83ee0dd16",
+    "run_id": 48193759084,
+    "job_id": 147928035067,
+    "artifact_id": 16231159979,
+    "artifact_sha256": "12f790686772c136639f5ffbdeb1d5e20cd0525517c505387ca335080744c88e",
+    "status": "DIGITAL_GEOMETRY_AND_PARAMETER_TRIALS_PASS",
+    "parts": 13,
+    "actual_slices": 26,
+    "nonzero_support_probe": {
+      "part": "sliding-carriage",
+      "support_path_mm": 2672.0611283183744,
+      "bounds_print_coordinates_mm": [
+        [
+          -6.083,
+          -65.144,
+          0.24
+        ],
+        [
+          6.083,
+          65.144,
+          15.4
+        ]
+      ],
+      "base_mass_g": 30.06,
+      "probe_mass_g": 30.73,
+      "base_time": "1h 30m 13s",
+      "probe_time": "1h 32m 47s",
+      "decision": "Retain compact geometry and accessible local supports; support may begin on the model as well as bed. Add an actual crown-down interface coupon and mating rail to test cleanup and fit before the full carriage."
+    },
+    "micrometer_transition_review": "Actual layers at Z5.28, 5.52 and 5.76 show fully backed flush guard starts, no outward shelf; automatic support probe is zero",
+    "new_coupon_qualification": "New section and rail require a fresh full family run; no physical printing has been performed"
   }
 }

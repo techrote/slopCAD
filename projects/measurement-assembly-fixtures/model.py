@@ -11,6 +11,12 @@ import cadquery as cq
 VARIANTS = ["square-fork-nest", "micrometer-frame-cradle", "pcb-slide-cradle",
             "corner-clamp-fixture", "fit-and-window-coupons"]
 PRODUCT_VARIANTS = VARIANTS[:4]
+SIDE_CLAMP_SUPPORT_POLICY = (
+    "Local removable support recommended at the horizontal side nut/screw roofs. "
+    "Allow support from the model as well as the bed; build-plate-only support "
+    "can miss the internal rail-channel starts. Print crown-down as exported. "
+    "Remove all support before inserting nuts or fitting rails, then check full "
+    "nut backing contact, bolt passage and free sliding. Test the actual-interface coupon first.")
 
 
 def need(condition, message):
@@ -318,6 +324,7 @@ def pcb_cradle(p):
                  [p["carriage_plate"],h-p["guide_depth"]/2-(p["nut_af"]+2*p["nut_fit"])/2,
                   h-p["guide_depth"]/2+(p["nut_af"]+2*p["nut_fit"])/2,h],
                  assembly_instruction="Rotate X180; rotate the right carriage Z180. Install nuts from the open rail channels before fitting.",
+                 support_policy=SIDE_CLAMP_SUPPORT_POLICY,
                  hardware_is_measured_assumption=hardware),
             part("board-edge-rest",pcb_post(p),"Four bolted edge rests; backside components stay above the crossbars",posts,
                  [p["post_rise"],p["post_rise"]+p["post_stop_height"]-p["nut_depth"],p["post_rise"]+p["post_stop_height"]],
@@ -392,6 +399,19 @@ def coupons(p):
                  block(42,w,q["fence_height"]+.05,y=-w/2,z=f-.05),
                  gusset_y(-16,q),gusset_y(16,q))
     section=section.cut(clamp_window(q["window_width"],f+q["window_bottom"],q["window_straight_height"],w)).clean()
+    # The small clamp coupon is a true crop of the production carriage helper,
+    # with its entire interface parameter set bound in this variant's JSON.
+    c=p["side_clamp"];d=pcb_layout(c);pcb_guard(c,d)
+    need(18<=p["side_section_length"]<=c["carriage_length"],"Clamp coupon length is outside the representative range")
+    need(p["side_rail_length"]>=p["side_section_length"]+12,"Coupon rail has inadequate travel")
+    need(0<p["side_travel_half"]<=(p["side_rail_length"]-p["side_section_length"])/2-2,
+         "Coupon travel approaches the rail-end bevel")
+    width=2*(d["slot_half"]+c["guide_wall"]);height=d["carriage_local_top"]
+    clamp=pcb_carriage(c,d).intersect(block(p["side_section_length"],width,height+2,y=d["rail_y"],z=-1))
+    clamp=clamp.translate((0,-d["rail_y"],0)).clean();clamp,height=upside_down(clamp)
+    rail=block(p["side_rail_length"],c["rail_width"],c["rail_height"],corner=1.5)
+    clamp_layers=[c["carriage_plate"],height-c["guide_depth"]/2-(c["nut_af"]+2*c["nut_fit"])/2,
+                  height-c["guide_depth"]/2+(c["nut_af"]+2*c["nut_fit"])/2,height]
     return [part("seat-gauge",gauge.clean(),"Four real locating sockets, clearances increase left to right",
                  critical=[p["floor"]-p["seat_depth"],p["floor"],p["coupon_height"]],
                  clearance_each_side_mm=p["coupon_clearances"]),
@@ -401,7 +421,16 @@ def coupons(p):
                  [pose(0,60,0)],[8-p["nut_depth"],8],bolt_holes_mm=p["gauge_bolt_holes"],nut_pockets_af_mm=p["gauge_nut_pockets"]),
             part("window-section",section,"Full-height gabled access window and gusset print section",
                  [pose(90,0,0)],[f,f+q["window_bottom"],f+q["window_bottom"]+q["window_straight_height"],
-                                f+q["window_bottom"]+q["window_straight_height"]+q["window_width"]/2])]
+                                f+q["window_bottom"]+q["window_straight_height"]+q["window_width"]/2]),
+            part("side-clamp-section",clamp,"Actual single-channel crop of the crown-down carriage; horizontal hardware and support-removal test",
+                 [pose(90,60,d["carriage_bottom_z"]+height,rx=180)],clamp_layers,
+                 support_policy=SIDE_CLAMP_SUPPORT_POLICY,interface_parameters=c,
+                 section_length_mm=p["side_section_length"],
+                 assembly_instruction="Invert X180 onto the mating coupon rail. Install one measured side nut/screw only after support removal."),
+            part("mating-rail",rail,"Short actual rail profile for the carriage-section fit and bearing test",
+                 [pose(90,60,0)],[c["rail_height"]],
+                 support_policy="Print base-down as exported; no supports are intended for the upright rail.",
+                 interface_parameters=c,rail_length_mm=p["side_rail_length"],trial_travel_half_mm=p["side_travel_half"])]
 
 
 def build(variant, params):

@@ -396,7 +396,51 @@ def coupon(p,s,m,rows):
            opening(m["window-section"],[0,-w/2,f+q["window_bottom"]+q["window_straight_height"]+q["window_width"]/4],
                    [1,0,0],q["window_width"]/2,"Coupon diagonal roof section"),
            material(m["window-section"],[0,12,2],[0,0,1],6,"Window coupon floor",f)]
-    return {"seat_fits":checks,"hardware_fits":hardware,"window_section":ports,
+    c=p["side_clamp"];g=c["guide_depth"];h=g+c["carriage_plate"];bottom=c["rail_height"]-g
+    slot=c["rail_width"]/2+c["slide_clearance"];outer=slot+c["guide_wall"]
+    section_pose=rows["side-clamp-section"]["metadata"]["assembly_poses"][0]
+    rail_pose=rows["mating-rail"]["metadata"]["assembly_poses"][0]
+    expected_section={"rotate_xyz_deg":[180,0,0],"translate_mm":[90,60,bottom+h]}
+    expected_rail={"rotate_xyz_deg":[0,0,0],"translate_mm":[90,60,0]}
+    require(np.allclose(pose_matrix(section_pose),pose_matrix(expected_section)),"Coupon section is not seated in its documented pose")
+    require(np.allclose(pose_matrix(rail_pose),pose_matrix(expected_rail)),"Coupon rail pose differs from the contact fixture")
+    rail=pose_shape(s["mating-rail"],rail_pose);section=pose_shape(s["side-clamp-section"],section_pose)
+    area=p["side_section_length"]*c["rail_width"]
+    contact=bearing_witness(rail,section,area-.01,area)
+    travel=[]
+    for dx in (-p["side_travel_half"],0,p["side_travel_half"]):
+        moved=section.translate((dx,0,0))
+        travel.append({"offset_x_mm":dx,"bearing":bearing_witness(rail,moved,area-.01,area)})
+    inverse={"rotate_xyz_deg":[180,0,0],"translate_mm":[0,0,h]}
+    original=pose_shape(s["side-clamp-section"],inverse);om=posed_mesh(m["side-clamp-section"],inverse)
+    nstart=slot+c["nut_depth"]-c["nut_thickness"]
+    nut=hexagon(c["nut_af"],c["nut_thickness"],(0,nstart,g/2),1,"y")
+    nut=nut.cut(cylinder(c["bolt_diameter"]/2,c["nut_thickness"]+.2,(0,nstart-.1,g/2),(0,1,0)))
+    rotated={"rotate_xyz_deg":[-90,0,0],"translate_mm":[0,0,0]}
+    nut_area=math.sqrt(3)/2*c["nut_af"]**2-math.pi*(c["bolt_clearance_d"]/2)**2
+    nut_contact=bearing_witness(pose_shape(original,rotated),pose_shape(nut,rotated),nut_area-.01,nut_area)
+    bolt=cylinder(c["bolt_diameter"]/2,c["thumb_bolt_length"],(0,c["rail_width"]/2,g/2),(0,1,0))
+    bolt=bolt.fuse(cylinder(c["thumb_head_diameter"]/2,c["thumb_head_height"],
+                            (0,c["rail_width"]/2+c["thumb_bolt_length"],g/2),(0,1,0)))
+    no_overlap(original,bolt,"Coupon horizontal bolt passage");no_overlap(nut,bolt,"Coupon nut/bolt envelopes")
+    installed=bolt.translate((90,60,bottom));no_overlap(rail,installed,"Coupon screw active rail contact")
+    require(exact_distance(rail,installed)<1e-6,"Coupon screw does not reach its rail")
+    advanced=overlap(rail,installed.translate((0,-.05,0)))
+    require(advanced>1e-6,"Coupon screw lacks a real inward rail stop")
+    release=exact_distance(rail,installed.translate((0,.6,0)))
+    require(release>=.59,"Coupon released screw still reaches rail")
+    interface_probes=[opening(om,[8,0,g/2],[0,1,0],2*slot,"Coupon actual rail channel"),
+                      opening(om,[0,slot+.5,g/2],[0,0,1],c["nut_af"]+2*c["nut_fit"],"Coupon horizontal nut AF"),
+                      opening(om,[0,outer-1,g/2],[1,0,0],c["bolt_clearance_d"],"Coupon horizontal bolt diameter"),
+                      material(om,[2.8,slot+c["nut_depth"]+.6,g/2],[0,1,0],2,"Coupon nut backing wall",c["guide_wall"]-c["nut_depth"]),
+                      material(om,[0,0,g+c["carriage_plate"]/2],[0,0,1],5,"Coupon crown plate",c["carriage_plate"]),
+                      material(m["mating-rail"],[0,0,3],[0,1,0],10,"Coupon mating rail width",c["rail_width"]),
+                      material(m["mating-rail"],[0,0,3],[0,0,1],12,"Coupon mating rail height",c["rail_height"])]
+    interface={"seating":contact,"travel":travel,"withdrawal":insertion_witness(rail,section,distances=(0,.2,1,6,18)),
+               "nut_backing":nut_contact,"screw_inward_probe_intersection_mm3":advanced,"screw_released_gap_mm":release,
+               "named_mesh_probes":interface_probes,
+               "support_removal_scope":"Geometric access and actual slicer support are reviewed separately. Removal force and resulting fit need this coupon to be printed."}
+    return {"seat_fits":checks,"hardware_fits":hardware,"window_section":ports,"actual_carriage_interface":interface,
             "limits":"Choose fit only after printing in the intended material and orientation. Coupon dimensions are actual CAD/STL dimensions, not predicted printed fit."}
 
 

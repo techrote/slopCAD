@@ -72,10 +72,12 @@ thin structural sections and inadequate hardware recesses.
 
 ## Assembly sequence
 
-1. Print the hardware and socket coupons, then select measured fit dimensions.
+1. Print the hardware gauge and the actual `side-clamp-section` plus
+   `mating-rail` coupons. Select measured fit dimensions only after testing the
+   horizontal pocket roofs, support removal, nut seating and rail travel.
 2. Print both carriages crown-down as supplied. Remove any first-layer lip at
    the guide openings only after comparing the coupon and actual rail fit.
-3. Insert two side nuts from each carriage's rail channels. Insert the side
+3. Remove every local hardware-pocket support. Insert two side nuts from each carriage's rail channels. Insert the side
    screws from outside, leaving their tips at least 0.6 mm clear of the rail.
 4. Bolt two edge rests to each carriage. Fit screws from below and nuts from
    the top recesses. The fastener heads bear on the plate underside. Tighten
@@ -103,6 +105,31 @@ approach and actual STL guide widths, hex AF, bolt bores and pocket walls.
 Physical sliding friction, nut retention, clamp grip, creep, electrical/ESD
 behaviour, thermal performance and loaded stability remain untested. Remove
 the board from this fixture before powered or hot work.
+
+## Local support and fit qualification
+
+**Use local removable supports at the horizontal side nut/screw openings,
+allowing starts on the model as well as on the bed.** The crown-down plate is a
+sound print base, but its horizontal hardware roofs are separate features.
+Build-plate-only support can omit the supports that start on the crown plate
+inside the open rail channel. Keep the supplied orientation and inspect both
+the outside scaffold and the internal pocket supports in the owner's slicer.
+
+The authenticated PrusaSlicer 2.7.2 evaluation in run `48193759084` generated
+2672.061 mm of support-role deposition for one carriage, confined to the two
+clamp openings and their access regions. The normal slice estimated 30.06 g and
+1 h 30 min 13 s; the support probe estimated 30.73 g and 1 h 32 min 47 s. The
+increment is **0.67 g and 2 min 34 s per carriage**. These are generic-profile
+estimates, not a physical print result or a machine-ready G-code recommendation.
+
+The 3.5 mm nut recess opens into a 12.7 mm rail channel. The remaining 2.5 mm
+backing wall's bore is reachable from outside. Supports are therefore accessible
+for removal, but their release force and surface damage remain physical tests.
+Do not force a metal nut against residual support or scrape away the backing
+face to make it fit. The actual-section coupon reproduces these dimensions and
+the crown-down orientation; remove its support first, verify full nut backing
+contact and free passage of the measured 4 mm shank, then test sliding and the
+0.6 mm screw-release gap with the short mating rail.
 
 ## Retained rejection and geometry correction
 

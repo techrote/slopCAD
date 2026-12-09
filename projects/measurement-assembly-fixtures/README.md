@@ -15,7 +15,7 @@ metrology, clamp force, electrical safety, ESD performance or a load rating.
 | [Micrometer frame cradle](micrometer-frame-cradle/) | Three removable frame-only rests surrounding an open measuring region | 2 / 4 |
 | [PCB slide cradle](pcb-slide-cradle/) | Two rail-guided carriages with captive metal nuts, separate bolted edge rests and underside component clearance | 3 / 7 |
 | [Corner clamp fixture](corner-clamp-fixture/) | Braced reference fences, separate external-clamp access, corner relief and glue escape channels | 1 / 1 |
-| [Fit and window coupons](fit-and-window-coupons/) | Four foot/socket fits, bolt/nut fits and a complete diagonal access-port section | 4 / 4 |
+| [Fit and window coupons](fit-and-window-coupons/) | Four foot/socket fits, vertical hardware gauge, actual crown-down side-clamp section with mating rail, and diagonal access-port section | 6 / 6 |
 
 ## Source, coordinates and generation
 
@@ -61,6 +61,14 @@ transitions and the gabled access roofs. Do not invert bases to seek a particula
 plate finish: this would put broad horizontal cavities above the bed. Optional
 surface pads alter instrument support heights and must be included in the fit
 model. No adhesive or soft pad is included in the qualified geometry.
+
+The PCB carriage and its actual-interface coupon require special support
+attention. The evaluation profile generates removable local supports at their
+horizontal hardware pockets. **Allow support from the model as well as from the
+bed**; a build-plate-only restriction can miss the internal channel supports.
+Remove it before inserting nuts or fitting rails. The separate vertical hardware
+gauge cannot establish horizontal roof quality. The part metadata records this
+`support_policy` explicitly for the catalogue and inventory.
 
 ## Parameter qualification and physical checks
 
