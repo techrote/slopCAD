@@ -115,3 +115,9 @@ slices, and source-bound critical-layer evidence. Its catalogue distinguishes
 empty printed-component envelopes from real tools, workpieces and hardware.
 Print the relevant fit coupons before full assemblies. Both earlier collections
 and their historical receipts retain their identities.
+
+The [completed Collection III engineering review](docs/evidence/industrial-fabrication-003/parent-review.md)
+records the retained design corrections, physical-fit priorities, successful
+hosted qualification and verified catalogue/archive identities. The
+[delivery audit](docs/evidence/industrial-fabrication-003/delivery-review.json)
+binds the twelve product kits to their published sources and printable models.
