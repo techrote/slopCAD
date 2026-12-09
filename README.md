@@ -84,3 +84,7 @@ use removable local supports; follow each variant's instructions and print its
 matching coupon. The evaluation G-code is evidence for analysis, not a verified
 machine program. See the [collection qualification receipt](docs/evidence/industrial-fabrication-002/qualification.json)
 for the exact generating source and per-part identities.
+
+The [completed Collection II engineering review](docs/evidence/industrial-fabrication-002/parent-review.md)
+records the assembled dimensions, retained design corrections, supported
+interfaces, physical-fit checklist and verified catalogue/archive downloads.

@@ -1,0 +1,449 @@
+{
+  "status": "PASS",
+  "qualified_source_commit": "3c45193d621f7000ba4607fa3b48c9c0010bae57",
+  "scope": "Independent binary STL identity, source bindings, rigid-pose bounds and authenticated common/family receipt checks. Does not repeat the hosted CAD kernel or mesh intersection algorithms.",
+  "product_count": 12,
+  "variant_count": 17,
+  "exported_part_entries": 41,
+  "total_exported_triangles": 26082,
+  "product_printed_quantity": 35,
+  "coupon_printed_quantity": 22,
+  "source_sha256": {
+    "projects/tool-access-systems/fit-coupons/params.json": "f50a70f21402225a4b6955a4f787186bfc431aac71614e2fc35395b51774cad8",
+    "projects/tool-access-systems/model.py": "df494349da1178c9717834ffdefbced4971e6bfca74513af5739095f433d48f1",
+    "projects/tool-access-systems/validate.py": "d3dcdfb615a9b255729d1e4f2a4ef440a43c7f5e0a1d9032f17f2479c5b7087d",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication2.py": "78012f09fcdbdd40e094d722a16f78d82cc2f48c9a0f301d51a68ecfdb3edcb7",
+    "projects/tool-access-systems/open-throat-plier-rack/params.json": "ab94f7c465b7f122944ad953bc70d4bf63ef4af6aa6e8f0a40f84a69578a84c9",
+    "projects/tool-access-systems/rotary-cutter-vault/params.json": "424a7aecdf59129a49509e3077bcadc73c47fb8a469aa08e53485c6f6897525b",
+    "projects/tool-access-systems/side-entry-l-key-dock/params.json": "9cbb88d1b78e7a7707e54c0795fc0f1eb29a1b63c69d656302a3db9e8305c17f",
+    "projects/tool-access-systems/socket-post-cassette/params.json": "817d06efc3d4d62ebbc5c2aab74bf6659aaaf34d8ded09b6e4049cf14cf0eaba",
+    "projects/measurement-assembly-fixtures/corner-clamp-fixture/params.json": "368433e20dc60c191073621e4741c193bd9847c7767a55088783ca38d69de8b6",
+    "projects/measurement-assembly-fixtures/model.py": "41b65418a6dc2b605af41ad513f22c975f92b32a214af3199a7036c3dabb07f8",
+    "projects/measurement-assembly-fixtures/verification.py": "28275934c35071e98ffe25219d3437cefef607e08cff8da068b45797e42b7eae",
+    "projects/measurement-assembly-fixtures/fit-and-window-coupons/params.json": "ec9938d449a4c4a2aef435b5d0dd41874f41fa571d55123451f7be349c50fae2",
+    "projects/measurement-assembly-fixtures/micrometer-frame-cradle/params.json": "5cd61bc40dee88af946d480ed9e5a3fea47fce20d8cbdcef6f169b1e0121c734",
+    "projects/measurement-assembly-fixtures/pcb-slide-cradle/params.json": "4d50e6b04702e3a751320cb228de516ee099b0a29241678dc050f2eb7115cba6",
+    "projects/measurement-assembly-fixtures/square-fork-nest/params.json": "df986c7fd82d768c87903e73582206f2d6abbce4832c7014645cf8326fea40c6",
+    "projects/bench-service-systems/abrasive-sheet-folio/params.json": "feab5fc4ce9a529dcb4816c70b076283cd70fddfca83567df007b20c09221c9c",
+    "projects/bench-service-systems/model.py": "2679a7374adfa469d64632d3c2ea1ee43644a6405cb4ff573b945568f3706588",
+    "projects/bench-service-systems/validate.py": "1053d1c5908171f0b906dab5ef375de21d00b48f52e51091dcf51da01c8af4c9",
+    "projects/bench-service-systems/axle-fit-coupon/params.json": "96f2ef3739eb1c4d8ee2fc84cf705c2d53719bfae02a2d156dd7aac9ec8166cb",
+    "projects/bench-service-systems/cable-loom-stand/params.json": "9a76d01e2344f76107602c044f709d168383d8220dc21078d62703daf1341b8c",
+    "projects/bench-service-systems/interface-coupons/params.json": "36d0052055e87a78bc0d909e13b9682a045ef0b441376097a5d8c1d8db9ebfed",
+    "projects/bench-service-systems/pour-section/params.json": "4d6e3058d265b92d70b1b39dc0bfc68d2b3124d854cfa2a6489a1c260b688fe9",
+    "projects/bench-service-systems/pour-sort-pan/params.json": "7b96b5802cf4e4c7b833d2e09be449b73ead8f612538518dbde30c223b8507d4",
+    "projects/bench-service-systems/spool-payout-cradle/params.json": "4d19b12c6df66c40625d32bb2383d712283d4ad286ae22096344a0170d13f6a5"
+  },
+  "variants": [
+    {
+      "family": "tool-access-systems",
+      "variant": "fit-coupons",
+      "kind": "coupon configuration",
+      "exported_entries": 5,
+      "printed_quantity": 5,
+      "assembled_printed_bounds_mm": [
+        [
+          -91.6200008392334,
+          -77.0,
+          0.0
+        ],
+        [
+          60.0,
+          83.0,
+          56.0
+        ]
+      ],
+      "assembled_printed_envelope_mm": [
+        151.6200008392334,
+        160.0,
+        56.0
+      ]
+    },
+    {
+      "family": "tool-access-systems",
+      "variant": "open-throat-plier-rack",
+      "kind": "product",
+      "exported_entries": 1,
+      "printed_quantity": 1,
+      "assembled_printed_bounds_mm": [
+        [
+          -90.0,
+          -85.0,
+          0.0
+        ],
+        [
+          90.0,
+          125.0,
+          22.0
+        ]
+      ],
+      "assembled_printed_envelope_mm": [
+        180.0,
+        210.0,
+        22.0
+      ]
+    },
+    {
+      "family": "tool-access-systems",
+      "variant": "rotary-cutter-vault",
+      "kind": "product",
+      "exported_entries": 2,
+      "printed_quantity": 2,
+      "assembled_printed_bounds_mm": [
+        [
+          -84.0,
+          -67.0,
+          0.0
+        ],
+        [
+          84.0,
+          55.0,
+          32.00000000000001
+        ]
+      ],
+      "assembled_printed_envelope_mm": [
+        168.0,
+        122.0,
+        32.00000000000001
+      ]
+    },
+    {
+      "family": "tool-access-systems",
+      "variant": "side-entry-l-key-dock",
+      "kind": "product",
+      "exported_entries": 1,
+      "printed_quantity": 1,
+      "assembled_printed_bounds_mm": [
+        [
+          -57.619998931884766,
+          -12.0,
+          0.0
+        ],
+        [
+          57.619998931884766,
+          53.0,
+          56.0
+        ]
+      ],
+      "assembled_printed_envelope_mm": [
+        115.23999786376953,
+        65.0,
+        56.0
+      ]
+    },
+    {
+      "family": "tool-access-systems",
+      "variant": "socket-post-cassette",
+      "kind": "product",
+      "exported_entries": 2,
+      "printed_quantity": 2,
+      "assembled_printed_bounds_mm": [
+        [
+          -65.44999694824219,
+          -38.95000076293945,
+          0.0
+        ],
+        [
+          65.44999694824219,
+          38.95000076293945,
+          19.6
+        ]
+      ],
+      "assembled_printed_envelope_mm": [
+        130.89999389648438,
+        77.9000015258789,
+        19.6
+      ]
+    },
+    {
+      "family": "measurement-assembly-fixtures",
+      "variant": "corner-clamp-fixture",
+      "kind": "product",
+      "exported_entries": 1,
+      "printed_quantity": 1,
+      "assembled_printed_bounds_mm": [
+        [
+          -24.0,
+          -24.0,
+          0.0
+        ],
+        [
+          120.0,
+          120.0,
+          38.0
+        ]
+      ],
+      "assembled_printed_envelope_mm": [
+        144.0,
+        144.0,
+        38.0
+      ]
+    },
+    {
+      "family": "measurement-assembly-fixtures",
+      "variant": "fit-and-window-coupons",
+      "kind": "coupon configuration",
+      "exported_entries": 6,
+      "printed_quantity": 6,
+      "assembled_printed_bounds_mm": [
+        [
+          -57.0,
+          -24.0,
+          0.0
+        ],
+        [
+          114.0,
+          74.0,
+          38.0
+        ]
+      ],
+      "assembled_printed_envelope_mm": [
+        171.0,
+        98.0,
+        38.0
+      ]
+    },
+    {
+      "family": "measurement-assembly-fixtures",
+      "variant": "micrometer-frame-cradle",
+      "kind": "product",
+      "exported_entries": 2,
+      "printed_quantity": 4,
+      "assembled_printed_bounds_mm": [
+        [
+          -55.0,
+          -55.0,
+          0.0
+        ],
+        [
+          111.0,
+          18.0,
+          26.0
+        ]
+      ],
+      "assembled_printed_envelope_mm": [
+        166.0,
+        73.0,
+        26.0
+      ]
+    },
+    {
+      "family": "measurement-assembly-fixtures",
+      "variant": "pcb-slide-cradle",
+      "kind": "product",
+      "exported_entries": 3,
+      "printed_quantity": 7,
+      "assembled_printed_bounds_mm": [
+        [
+          -100.0,
+          -61.349998474121094,
+          0.0
+        ],
+        [
+          100.0,
+          61.349998474121094,
+          33.0
+        ]
+      ],
+      "assembled_printed_envelope_mm": [
+        200.0,
+        122.69999694824219,
+        33.0
+      ]
+    },
+    {
+      "family": "measurement-assembly-fixtures",
+      "variant": "square-fork-nest",
+      "kind": "product",
+      "exported_entries": 3,
+      "printed_quantity": 4,
+      "assembled_printed_bounds_mm": [
+        [
+          -18.0,
+          -56.0,
+          0.0
+        ],
+        [
+          188.0,
+          56.0,
+          22.0
+        ]
+      ],
+      "assembled_printed_envelope_mm": [
+        206.0,
+        112.0,
+        22.0
+      ]
+    },
+    {
+      "family": "bench-service-systems",
+      "variant": "abrasive-sheet-folio",
+      "kind": "product",
+      "exported_entries": 2,
+      "printed_quantity": 6,
+      "assembled_printed_bounds_mm": [
+        [
+          -72.0999984741211,
+          -40.0,
+          0.0
+        ],
+        [
+          81.5,
+          40.0,
+          114.0
+        ]
+      ],
+      "assembled_printed_envelope_mm": [
+        153.5999984741211,
+        80.0,
+        114.0
+      ]
+    },
+    {
+      "family": "bench-service-systems",
+      "variant": "axle-fit-coupon",
+      "kind": "coupon configuration",
+      "exported_entries": 3,
+      "printed_quantity": 3,
+      "assembled_printed_bounds_mm": [
+        [
+          -17.5,
+          -24.0,
+          0.0
+        ],
+        [
+          17.5,
+          24.0,
+          65.0
+        ]
+      ],
+      "assembled_printed_envelope_mm": [
+        35.0,
+        48.0,
+        65.0
+      ]
+    },
+    {
+      "family": "bench-service-systems",
+      "variant": "cable-loom-stand",
+      "kind": "product",
+      "exported_entries": 2,
+      "printed_quantity": 2,
+      "assembled_printed_bounds_mm": [
+        [
+          -89.0,
+          -48.0,
+          0.0
+        ],
+        [
+          89.0,
+          48.0,
+          106.0
+        ]
+      ],
+      "assembled_printed_envelope_mm": [
+        178.0,
+        96.0,
+        106.0
+      ]
+    },
+    {
+      "family": "bench-service-systems",
+      "variant": "interface-coupons",
+      "kind": "coupon configuration",
+      "exported_entries": 3,
+      "printed_quantity": 7,
+      "assembled_printed_bounds_mm": [
+        [
+          -54.0,
+          -33.0,
+          0.0
+        ],
+        [
+          54.0,
+          33.0,
+          28.8
+        ]
+      ],
+      "assembled_printed_envelope_mm": [
+        108.0,
+        66.0,
+        28.8
+      ]
+    },
+    {
+      "family": "bench-service-systems",
+      "variant": "pour-section",
+      "kind": "coupon configuration",
+      "exported_entries": 1,
+      "printed_quantity": 1,
+      "assembled_printed_bounds_mm": [
+        [
+          -31.0,
+          0.0,
+          0.0
+        ],
+        [
+          31.0,
+          49.0,
+          27.15913963317871
+        ]
+      ],
+      "assembled_printed_envelope_mm": [
+        62.0,
+        49.0,
+        27.15913963317871
+      ]
+    },
+    {
+      "family": "bench-service-systems",
+      "variant": "pour-sort-pan",
+      "kind": "product",
+      "exported_entries": 1,
+      "printed_quantity": 1,
+      "assembled_printed_bounds_mm": [
+        [
+          -94.19999694824219,
+          -104.0,
+          0.0
+        ],
+        [
+          94.19999694824219,
+          64.4000015258789,
+          28.0
+        ]
+      ],
+      "assembled_printed_envelope_mm": [
+        188.39999389648438,
+        168.4000015258789,
+        28.0
+      ]
+    },
+    {
+      "family": "bench-service-systems",
+      "variant": "spool-payout-cradle",
+      "kind": "product",
+      "exported_entries": 3,
+      "printed_quantity": 4,
+      "assembled_printed_bounds_mm": [
+        [
+          -57.0,
+          -49.0,
+          0.0
+        ],
+        [
+          57.0,
+          49.0,
+          65.0
+        ]
+      ],
+      "assembled_printed_envelope_mm": [
+        114.0,
+        98.0,
+        65.0
+      ]
+    }
+  ]
+}
