@@ -1,0 +1,376 @@
+{
+  "coordinates": "right handed; X width, +Y rear, +Z print-up; bed Z=0",
+  "disposition": "Experimental / Draft / HOLD; unprinted",
+  "export_settings": {
+    "absolute_linear_deflection_mm": 0.01,
+    "angular_deflection_rad": 0.08,
+    "binary_stl": true,
+    "relative_deflection": false
+  },
+  "family": "finishing-bench-systems",
+  "parameters": {
+    "angles": [
+      20,
+      45,
+      70
+    ],
+    "assumed_solid_density_g_cc": 1.25,
+    "base_depth": 196,
+    "base_floor": 6,
+    "base_width": 172,
+    "cradle_length": 140,
+    "cradle_width": 148,
+    "default_angle": 45,
+    "fit_clearance": 0.35,
+    "panel_height": 160,
+    "panel_mass_g": 150,
+    "panel_thickness": 3,
+    "panel_width": 140,
+    "plate_thickness": 6,
+    "pocket_back": 3.6,
+    "pocket_depth": 6.4,
+    "rail_width": 18,
+    "receiver_height": 50,
+    "receiver_length": 180,
+    "receiver_thickness": 10,
+    "receiver_x": 73,
+    "seat_length": 24,
+    "slot_clearance": 0.35,
+    "station_y": [
+      -50,
+      0,
+      50
+    ],
+    "tab_centres": [
+      -45,
+      45
+    ],
+    "tab_depth": 12,
+    "tab_length": 36,
+    "toe_depth": 6,
+    "toe_height": 22,
+    "toe_y": 33,
+    "window_height": 65,
+    "window_width": 50,
+    "window_x": 35,
+    "window_y": 87.5
+  },
+  "parts": [
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -86.0,
+            -98.0,
+            0.0
+          ],
+          [
+            86.0,
+            98.0,
+            18.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 96,
+        "extents_mm": [
+          172.0,
+          196.0,
+          18.0
+        ],
+        "faces": 40,
+        "solids": 1,
+        "volume_mm3": 260210.88000000012
+      },
+      "features": [],
+      "metadata": {
+        "assembly_poses": [
+          {
+            "rotate_xyz_deg": [
+              0,
+              0,
+              0
+            ],
+            "translate_mm": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "colour": "#687e83",
+        "critical_z_mm": [
+          6,
+          18
+        ],
+        "design_class": "product",
+        "layer_start_mm": 0.24,
+        "nozzle_start_mm": 0.6,
+        "physical_status": "Experimental / Draft / HOLD; unprinted",
+        "print_orientation": "As exported; broad Z=0 face on bed; +Z up",
+        "purpose": "Broad freestanding foot with two removable cheek receivers",
+        "quantity": 1,
+        "supports": "None intended; retained orientation requires actual slicer inspection"
+      },
+      "name": "easel-foot",
+      "step": "easel-foot.step",
+      "step_sha256": "ae36dd3070b9b55e6be9b0dada4b4b0108a06943c0683efac50b8bc47d2ffce3",
+      "stl": "easel-foot.stl",
+      "stl_sha256": "922775f7517c9c8d86620b09a55a54f92c63b3a222c55f89f1e6fa0414db6e9e"
+    },
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -90.0,
+            -12.0,
+            0.0
+          ],
+          [
+            90.0,
+            50.00000000000003,
+            10.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 72,
+        "extents_mm": [
+          180.0,
+          62.00000000000003,
+          10.0
+        ],
+        "faces": 26,
+        "solids": 1,
+        "volume_mm3": 96081.53662617464
+      },
+      "features": [],
+      "metadata": {
+        "assembly_poses": [
+          {
+            "rotate_xyz_deg": [
+              90,
+              0,
+              90
+            ],
+            "translate_mm": [
+              -78.0,
+              0,
+              18
+            ]
+          }
+        ],
+        "colour": "#a26643",
+        "critical_z_mm": [
+          3.6,
+          10
+        ],
+        "design_class": "product",
+        "layer_start_mm": 0.24,
+        "nozzle_start_mm": 0.6,
+        "physical_status": "Experimental / Draft / HOLD; unprinted",
+        "print_orientation": "As exported; broad Z=0 face on bed; +Z up",
+        "purpose": "Flat printed left cheek with three substantial blind indexed slots",
+        "quantity": 1,
+        "supports": "None intended; retained orientation requires actual slicer inspection"
+      },
+      "name": "left-receiver",
+      "step": "left-receiver.step",
+      "step_sha256": "1419703718af6de0767e1737b3556b231597d9ab09a0778407e0b946537a08a9",
+      "stl": "left-receiver.stl",
+      "stl_sha256": "c56a42922ac4db9293ac4c28a6fca5053f3f7b2650d398eb57b683c71a8533b9"
+    },
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -90.0,
+            -12.0,
+            0.0
+          ],
+          [
+            90.0,
+            50.00000000000003,
+            10.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 72,
+        "extents_mm": [
+          180.0,
+          62.00000000000003,
+          10.0
+        ],
+        "faces": 26,
+        "solids": 1,
+        "volume_mm3": 96081.53662617462
+      },
+      "features": [],
+      "metadata": {
+        "assembly_poses": [
+          {
+            "rotate_xyz_deg": [
+              90,
+              0,
+              -90
+            ],
+            "translate_mm": [
+              78.0,
+              0,
+              18
+            ]
+          }
+        ],
+        "colour": "#a26643",
+        "critical_z_mm": [
+          3.6,
+          10
+        ],
+        "design_class": "product",
+        "layer_start_mm": 0.24,
+        "nozzle_start_mm": 0.6,
+        "physical_status": "Experimental / Draft / HOLD; unprinted",
+        "print_orientation": "As exported; broad Z=0 face on bed; +Z up",
+        "purpose": "Mirrored right cheek; pockets face inward in assembly",
+        "quantity": 1,
+        "supports": "None intended; retained orientation requires actual slicer inspection"
+      },
+      "name": "right-receiver",
+      "step": "right-receiver.step",
+      "step_sha256": "83a94b868fad1c11a8d4fccf8ef1f2d722ce20162eefcf8fff35414004b1a5f1",
+      "stl": "right-receiver.stl",
+      "stl_sha256": "a8e90e584a5d46565e3747ae29bdbbb68a015b2ae59e9f20c9be775e3adfa4e5"
+    },
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -74.0,
+            0.0,
+            0.0
+          ],
+          [
+            74.0,
+            140.0,
+            22.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 48,
+        "extents_mm": [
+          148.0,
+          140.0,
+          22.0
+        ],
+        "faces": 18,
+        "solids": 1,
+        "volume_mm3": 99528.00000000001
+      },
+      "features": [],
+      "metadata": {
+        "angle_poses": {
+          "20": {
+            "rotate_xyz_deg": [
+              20,
+              0,
+              0
+            ],
+            "translate_mm": [
+              0,
+              -72.43291584869782,
+              59.46262414290888
+            ]
+          },
+          "45": {
+            "rotate_xyz_deg": [
+              45,
+              0,
+              0
+            ],
+            "translate_mm": [
+              0,
+              -16.72307537506185,
+              50.781949878107575
+            ]
+          },
+          "70": {
+            "rotate_xyz_deg": [
+              70,
+              0,
+              0
+            ],
+            "translate_mm": [
+              0,
+              42.12040897745902,
+              45.32767005097422
+            ]
+          }
+        },
+        "assembly_poses": [
+          {
+            "rotate_xyz_deg": [
+              45,
+              0,
+              0
+            ],
+            "translate_mm": [
+              0,
+              -16.72307537506185,
+              50.781949878107575
+            ]
+          }
+        ],
+        "colour": "#d19141",
+        "critical_z_mm": [
+          6,
+          22
+        ],
+        "design_class": "product",
+        "layer_start_mm": 0.24,
+        "loading_assumptions": {
+          "panel_height_mm": 160,
+          "panel_mass_g": 150,
+          "panel_thickness_mm": 3,
+          "panel_width_mm": 140,
+          "scope": "Cold light manual layout or gentle finishing only; no clamping, machining or rated force"
+        },
+        "nozzle_start_mm": 0.6,
+        "physical_status": "Experimental / Draft / HOLD; unprinted",
+        "print_orientation": "As exported; broad Z=0 face on bed; +Z up",
+        "purpose": "Open structural support frame and positive lower toe for a measured light panel",
+        "quantity": 1,
+        "supports": "None intended; retained orientation requires actual slicer inspection"
+      },
+      "name": "panel-cradle",
+      "step": "panel-cradle.step",
+      "step_sha256": "e58a64b7de8ab63b469a627857f6f21fcb25fe057b39380d16308a0cbe81b3fc",
+      "stl": "panel-cradle.stl",
+      "stl_sha256": "932456ecf48fec12400475c96ca64dc0a4c0273dd116b030d101ffbdec692af3"
+    }
+  ],
+  "schema": 1,
+  "sources_sha256": {
+    "projects/finishing-bench-systems/indexed-panel-easel/params.json": "a114d61a40de5093fefdf963c60b31180c0e0b9ed8583a7209a9633c6938fe9d",
+    "projects/finishing-bench-systems/model.py": "30a32ffa676d79515d2b66ca7277aea3b95faaced0f57d25a322ba20059ffec3",
+    "projects/finishing-bench-systems/verify.py": "47364244cb5246f0f0cbcb324917ad212813ff75eaf1268aaab73d0eeb86057e",
+    "requirements-fabrication.txt": "077e310843d78b42740577e6892c8bf5bfcdbe20b823735e674a1a600d1051c8",
+    "requirements-fabrication3.txt": "1e94dc3a3f6001bad4afdeb0ff56b44ea84cf2888a89ba5d3f4606085d8db45a",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fab3lib.py": "67a953ab3035e6a56e45f0fa3ecb1e37ecda486466df4422336ae088ee2b24cc",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication3.py": "9de3ee8f9d783791c4be50077c72ee6620dd012464582f33fbb0c511e9701df9"
+  },
+  "status": "EXPORTED_PENDING_INDEPENDENT_VALIDATION",
+  "units": "mm",
+  "variant": "indexed-panel-easel",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

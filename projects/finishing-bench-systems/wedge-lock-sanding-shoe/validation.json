@@ -1,0 +1,195 @@
+{
+  "exports_sha256": "d13e51497e76600dbccb4b64dffce1a455436fc9effc8aa625f5d2495820a891",
+  "family": "finishing-bench-systems",
+  "parts": [
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 8400.0,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -35.0,
+            -60.0,
+            0.0
+          ],
+          [
+            35.0,
+            60.0,
+            34.0
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 1.0000000116860974e-07,
+          "volume_relative_error": 9.308779362392865e-09
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          0.0,
+          1.2437263032792075e-15,
+          13.140657042666728
+        ],
+        "empty_uniform_solid_stability_margin_mm": 35.0,
+        "euler_characteristic": 2,
+        "extents_mm": [
+          70.0,
+          120.0,
+          34.0
+        ],
+        "mesh_sha256": "cbcf454db7436f38ea2ea841c8c8ed0af701385ecb0289acb7fec0bbc3e471e2",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 0.0,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 32841.10473907608,
+        "triangles": 1860,
+        "vertices_after_welding": 932,
+        "volume_mm3": 187204.08424264131,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "sanding-shoe",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -35.0000001,
+            -60.0,
+            0.0
+          ],
+          [
+            35.0000001,
+            60.0,
+            34.0000001
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 78,
+        "extents_mm": [
+          70.0000002,
+          120.0,
+          34.0000001
+        ],
+        "faces": 30,
+        "solids": 1,
+        "volume_mm3": 187204.08250000383
+      }
+    },
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 312.0,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -26.0,
+            0.0,
+            0.0
+          ],
+          [
+            26.0,
+            10.800000190734863,
+            24.0
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 1.9073486257070726e-07,
+          "volume_relative_error": 1.382136687275311e-08
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          0.0,
+          4.739130507495017,
+          13.159420319901521
+        ],
+        "empty_uniform_solid_stability_margin_mm": 1.260869492504983,
+        "euler_characteristic": 2,
+        "extents_mm": [
+          52.0,
+          10.800000190734863,
+          24.0
+        ],
+        "mesh_sha256": "7ad57ab6ddbdeeb9b675cb156a22ee688a17f47c0adf509b1343176724fa27c5",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 16.69924486061648,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 3847.833520413064,
+        "triangles": 16,
+        "vertices_after_welding": 10,
+        "volume_mm3": 11481.600158691406,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "tapered-clamp-wedge",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -26.0,
+            0.0,
+            0.0
+          ],
+          [
+            26.0,
+            10.8,
+            24.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 15,
+        "extents_mm": [
+          52.0,
+          10.8,
+          24.0
+        ],
+        "faces": 7,
+        "solids": 1,
+        "volume_mm3": 11481.59999999957
+      }
+    }
+  ],
+  "schema": 1,
+  "scope": "Solid/mesh/export checks; family measurements, slicing and physical fit are separate",
+  "sources_sha256": {
+    "projects/finishing-bench-systems/model.py": "30a32ffa676d79515d2b66ca7277aea3b95faaced0f57d25a322ba20059ffec3",
+    "projects/finishing-bench-systems/verify.py": "47364244cb5246f0f0cbcb324917ad212813ff75eaf1268aaab73d0eeb86057e",
+    "projects/finishing-bench-systems/wedge-lock-sanding-shoe/params.json": "1725c2db67013b6500ae52fc983976a663060fdd50c7a8db8b0d97018a652a85",
+    "requirements-fabrication.txt": "077e310843d78b42740577e6892c8bf5bfcdbe20b823735e674a1a600d1051c8",
+    "requirements-fabrication3.txt": "1e94dc3a3f6001bad4afdeb0ff56b44ea84cf2888a89ba5d3f4606085d8db45a",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fab3lib.py": "67a953ab3035e6a56e45f0fa3ecb1e37ecda486466df4422336ae088ee2b24cc",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication3.py": "9de3ee8f9d783791c4be50077c72ee6620dd012464582f33fbb0c511e9701df9"
+  },
+  "status": "PASS",
+  "variant": "wedge-lock-sanding-shoe",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

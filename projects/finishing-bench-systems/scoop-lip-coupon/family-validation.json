@@ -1,0 +1,64 @@
+{
+  "checks": {
+    "actual_horizontal_leading_land_mm": 3.200000047683716,
+    "floor_columns": [
+      {
+        "bottom_z_mm": 0.0,
+        "thickness_mm": 2.4,
+        "top_z_mm": 2.4,
+        "xy_mm": [
+          0.0,
+          1.6
+        ]
+      },
+      {
+        "bottom_z_mm": 0.0,
+        "thickness_mm": 3.9,
+        "top_z_mm": 3.9,
+        "xy_mm": [
+          0.0,
+          8.4
+        ]
+      },
+      {
+        "bottom_z_mm": 0.0,
+        "thickness_mm": 5.4,
+        "top_z_mm": 5.4,
+        "xy_mm": [
+          0.0,
+          15.600000000000001
+        ]
+      }
+    ],
+    "nose_thickness_mm": 2.4,
+    "source_profile": "Independent final STL triangles and ray hits"
+  },
+  "exports_sha256": "c9f67ec9239dd497eec4e918ff135358c02ef2e8bd4e88f43793d53f2e37e18f",
+  "family": "finishing-bench-systems",
+  "limitations": [
+    "Finite sections and rays are not a global minimum-normal-thickness proof.",
+    "Declared item, abrasive and panel dimensions are configured envelopes, not manufacturer measurements.",
+    "No printed fit, friction, flow, wear, strength or creep certification."
+  ],
+  "mesh_sha256": {
+    "lip-section": "22875f2f65bf3791ceffdf5071db3188f8d90510065174ea54ed15ea0f085d66"
+  },
+  "schema": 1,
+  "scope": "Actual exported STL measurements and exact posed STEP contact/finite-path witnesses. Slicing and physical trials are separate gates.",
+  "sources_sha256": {
+    "projects/finishing-bench-systems/model.py": "30a32ffa676d79515d2b66ca7277aea3b95faaced0f57d25a322ba20059ffec3",
+    "projects/finishing-bench-systems/scoop-lip-coupon/params.json": "db573ea99651744079565cb593675c85d846c8bd6eb5aeb15d3fc46ab0e641ce",
+    "projects/finishing-bench-systems/verify.py": "47364244cb5246f0f0cbcb324917ad212813ff75eaf1268aaab73d0eeb86057e",
+    "requirements-fabrication.txt": "077e310843d78b42740577e6892c8bf5bfcdbe20b823735e674a1a600d1051c8",
+    "requirements-fabrication3.txt": "1e94dc3a3f6001bad4afdeb0ff56b44ea84cf2888a89ba5d3f4606085d8db45a",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fab3lib.py": "67a953ab3035e6a56e45f0fa3ecb1e37ecda486466df4422336ae088ee2b24cc",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication3.py": "9de3ee8f9d783791c4be50077c72ee6620dd012464582f33fbb0c511e9701df9"
+  },
+  "status": "PASS",
+  "step_sha256": {
+    "lip-section": "d551d87567cd7eb7418a540c2f41d8f6354b2feab6fba13af276a07fe19e1133"
+  },
+  "variant": "scoop-lip-coupon"
+}

@@ -1,0 +1,195 @@
+{
+  "exports_sha256": "48f7974d20f4757423a649d02bf98554095258da348ade22af0395c7aabbf041",
+  "family": "finishing-bench-systems",
+  "parts": [
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 2112.0,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            64.0,
+            33.0,
+            10.0
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 1.4210854715202004e-14,
+          "volume_relative_error": 5.98562981852834e-09
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          32.511189170377754,
+          16.098631118563393,
+          4.9198366635503
+        ],
+        "empty_uniform_solid_stability_margin_mm": 16.098631118563393,
+        "euler_characteristic": 2,
+        "extents_mm": [
+          64.0,
+          33.0,
+          10.0
+        ],
+        "mesh_sha256": "34f571d62360d214ef13f531280892b806799a02aeeccd94581bc419dac1da1f",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 0.0,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 6415.038509890301,
+        "triangles": 28,
+        "vertices_after_welding": 16,
+        "volume_mm3": 20219.51987897344,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "angle-seat-section",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            64.0,
+            33.000000000000504,
+            10.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 24,
+        "extents_mm": [
+          64.0,
+          33.000000000000504,
+          10.0
+        ],
+        "faces": 10,
+        "solids": 1,
+        "volume_mm3": 20219.52000000001
+      }
+    },
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 384.0,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -6.0,
+            0.0,
+            0.0
+          ],
+          [
+            6.0,
+            32.0,
+            6.0
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 0.0,
+          "volume_relative_error": 0.0
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          0.0,
+          16.0,
+          3.0
+        ],
+        "empty_uniform_solid_stability_margin_mm": 6.0,
+        "euler_characteristic": 2,
+        "extents_mm": [
+          12.0,
+          32.0,
+          6.0
+        ],
+        "mesh_sha256": "b958a2b69f8eb6304fc7330c87a3a614cd887a563a76a1f6e7d55198aa8a2376",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 0.0,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 1296.0,
+        "triangles": 12,
+        "vertices_after_welding": 8,
+        "volume_mm3": 2304.0,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "cradle-root-section",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -6.0,
+            0.0,
+            0.0
+          ],
+          [
+            6.0,
+            32.0,
+            6.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 12,
+        "extents_mm": [
+          12.0,
+          32.0,
+          6.0
+        ],
+        "faces": 6,
+        "solids": 1,
+        "volume_mm3": 2304.0
+      }
+    }
+  ],
+  "schema": 1,
+  "scope": "Solid/mesh/export checks; family measurements, slicing and physical fit are separate",
+  "sources_sha256": {
+    "projects/finishing-bench-systems/easel-seat-coupon/params.json": "a114d61a40de5093fefdf963c60b31180c0e0b9ed8583a7209a9633c6938fe9d",
+    "projects/finishing-bench-systems/model.py": "30a32ffa676d79515d2b66ca7277aea3b95faaced0f57d25a322ba20059ffec3",
+    "projects/finishing-bench-systems/verify.py": "47364244cb5246f0f0cbcb324917ad212813ff75eaf1268aaab73d0eeb86057e",
+    "requirements-fabrication.txt": "077e310843d78b42740577e6892c8bf5bfcdbe20b823735e674a1a600d1051c8",
+    "requirements-fabrication3.txt": "1e94dc3a3f6001bad4afdeb0ff56b44ea84cf2888a89ba5d3f4606085d8db45a",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fab3lib.py": "67a953ab3035e6a56e45f0fa3ecb1e37ecda486466df4422336ae088ee2b24cc",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication3.py": "9de3ee8f9d783791c4be50077c72ee6620dd012464582f33fbb0c511e9701df9"
+  },
+  "status": "PASS",
+  "variant": "easel-seat-coupon",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

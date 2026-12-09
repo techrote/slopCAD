@@ -1,0 +1,195 @@
+{
+  "exports_sha256": "2652cc1a5c3bcb9c39c9d16e9a2f6ab33bcf36598e01f35220cad2392986b4d1",
+  "family": "layout-assist-fixtures",
+  "parts": [
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 12382.0,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -39.0,
+            -80.0,
+            0.0
+          ],
+          [
+            39.0,
+            80.0,
+            12.0
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 0.0,
+          "volume_relative_error": 5.634143490439371e-09
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          -1.0805706526199406e-15,
+          -2.593369566287857e-15,
+          4.035019219246436
+        ],
+        "empty_uniform_solid_stability_margin_mm": 39.0,
+        "euler_characteristic": 2,
+        "extents_mm": [
+          78.0,
+          160.0,
+          12.0
+        ],
+        "mesh_sha256": "262caac4c998fba6473cde7fdf638b30fa107df807d44c47c49fdff5a82f3bfd",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 0.0,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 32665.45799421836,
+        "triangles": 172,
+        "vertices_after_welding": 88,
+        "volume_mm3": 89779.19949417115,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "spacing-base",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -39.0,
+            -80.0,
+            0.0
+          ],
+          [
+            39.0,
+            80.0,
+            12.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 132,
+        "extents_mm": [
+          78.0,
+          160.0,
+          12.0
+        ],
+        "faces": 52,
+        "solids": 1,
+        "volume_mm3": 89779.20000000004
+      }
+    },
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 884.0,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -29.0,
+            -13.0,
+            0.0
+          ],
+          [
+            29.0,
+            13.0,
+            40.0
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 0.0,
+          "volume_relative_error": 4.420509486379811e-09
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          0.0,
+          0.0,
+          19.22346091539692
+        ],
+        "empty_uniform_solid_stability_margin_mm": 13.0,
+        "euler_characteristic": 2,
+        "extents_mm": [
+          58.0,
+          26.0,
+          40.0
+        ],
+        "mesh_sha256": "97d2ee65cb16b78eb3bb7db8d63632fa207a2166d12b88c228958097ada54c4d",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 45.00000000000001,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 8418.97313726398,
+        "triangles": 44,
+        "vertices_after_welding": 24,
+        "volume_mm3": 42910.39981031418,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "v-saddle",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -29.0,
+            -13.0,
+            0.0
+          ],
+          [
+            29.0,
+            13.0,
+            40.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 36,
+        "extents_mm": [
+          58.0,
+          26.0,
+          40.0
+        ],
+        "faces": 14,
+        "solids": 1,
+        "volume_mm3": 42910.399999999994
+      }
+    }
+  ],
+  "schema": 1,
+  "scope": "Solid/mesh/export checks; family measurements, slicing and physical fit are separate",
+  "sources_sha256": {
+    "projects/layout-assist-fixtures/model.py": "062e8a2b4a2c8b8904ed76e0be3e40af875da91db6c33d4720207271e3aa6293",
+    "projects/layout-assist-fixtures/twin-v-saddles/params.json": "e247cf24d0962893df7b4ee318f3943be1d20b6789d71b9aa68e4cae403c9bd1",
+    "projects/layout-assist-fixtures/verification.py": "fe266cddf2fc2d29cbc9fd972507e8bbd4a14d6841d20576bb2e77362e3c9bda",
+    "requirements-fabrication.txt": "077e310843d78b42740577e6892c8bf5bfcdbe20b823735e674a1a600d1051c8",
+    "requirements-fabrication3.txt": "1e94dc3a3f6001bad4afdeb0ff56b44ea84cf2888a89ba5d3f4606085d8db45a",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fab3lib.py": "67a953ab3035e6a56e45f0fa3ecb1e37ecda486466df4422336ae088ee2b24cc",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication3.py": "9de3ee8f9d783791c4be50077c72ee6620dd012464582f33fbb0c511e9701df9"
+  },
+  "status": "PASS",
+  "variant": "twin-v-saddles",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

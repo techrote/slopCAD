@@ -1,0 +1,148 @@
+{
+  "checks": {
+    "actual_wedge_bed_nose_width_mm": 6.0,
+    "actual_wedge_cap_width_mm": 10.800000190734863,
+    "clamps": [
+      {
+        "abrasive_segment_contact_areas_mm2": [
+          699.9999999999998,
+          699.9999999999998
+        ],
+        "abrasive_segment_overlap_mm3": [
+          0.0,
+          0.0
+        ],
+        "actual_channel_width_mm": 52.70000076293945,
+        "finger_approach_probes": [
+          {
+            "centre_y_mm": 0.3999999999999986,
+            "depth_mm": 12,
+            "intersection_mm3": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "centre_y_mm": 23.200000190734862,
+            "depth_mm": 12,
+            "intersection_mm3": [
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "inclined_ramp_contact": {
+          "contact_kind": "planar",
+          "gap_mm": 5.973764185307615e-13,
+          "planar_contact_area_mm2": 760.0543138486881,
+          "planar_contact_patches": [
+            {
+              "area_mm2": 760.0543138486881,
+              "fixed_face_centre_mm": [
+                2.3020239666309876e-15,
+                14.199999999997702,
+                16.00000000000069
+              ],
+              "normal_from_fixed": [
+                0.0,
+                -0.957826285221234,
+                0.2873478855660702
+              ]
+            }
+          ],
+          "press_direction": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "press_intersection_mm3": 10.958999998714248,
+          "press_mm": 0.05,
+          "release_direction": [
+            -0.0,
+            -0.0,
+            1.0
+          ],
+          "release_mm": 0.2,
+          "released_gap_mm": 0.057469577112615355,
+          "released_negative_rejected": true,
+          "scope": "Exact configured geometric contact and finite directional probes. Tangent contact is not positive-area bearing. No friction, calibration, strength or physical-fit claim.",
+          "seated_intersection_mm3": 0.0,
+          "status": "PASS"
+        },
+        "index": 0,
+        "side_cheek_widths_mm": [
+          8.649999618530273,
+          8.649999618530273
+        ],
+        "side_clearance_mm": 0.35000038146972656,
+        "withdrawal_samples": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "samples": [
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.2
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 2.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 8.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 20.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 35.0
+            }
+          ],
+          "scope": "Named finite sample positions, not a continuous swept-volume proof",
+          "status": "PASS"
+        }
+      }
+    ],
+    "retention": "Geometric downward wedge stop; compression/friction and abrasive wrap require physical trials. No positive pull-out retention.",
+    "scope": "Rigid ideal abrasive segment, not abrasive compression or friction proof."
+  },
+  "exports_sha256": "6b5a8524c8afeacdd76314c5d085ce45f1d80e8016417379bf2fb6db30b41e8d",
+  "family": "finishing-bench-systems",
+  "limitations": [
+    "Finite sections and rays are not a global minimum-normal-thickness proof.",
+    "Declared item, abrasive and panel dimensions are configured envelopes, not manufacturer measurements.",
+    "No printed fit, friction, flow, wear, strength or creep certification."
+  ],
+  "mesh_sha256": {
+    "clamp-section": "512d85b693044c8eb046b00813bf6604e3456aac38449da418bdcf4646a82304",
+    "clamp-wedge": "7ad57ab6ddbdeeb9b675cb156a22ee688a17f47c0adf509b1343176724fa27c5"
+  },
+  "schema": 1,
+  "scope": "Actual exported STL measurements and exact posed STEP contact/finite-path witnesses. Slicing and physical trials are separate gates.",
+  "sources_sha256": {
+    "projects/finishing-bench-systems/model.py": "30a32ffa676d79515d2b66ca7277aea3b95faaced0f57d25a322ba20059ffec3",
+    "projects/finishing-bench-systems/sanding-clamp-coupon/params.json": "1725c2db67013b6500ae52fc983976a663060fdd50c7a8db8b0d97018a652a85",
+    "projects/finishing-bench-systems/verify.py": "47364244cb5246f0f0cbcb324917ad212813ff75eaf1268aaab73d0eeb86057e",
+    "requirements-fabrication.txt": "077e310843d78b42740577e6892c8bf5bfcdbe20b823735e674a1a600d1051c8",
+    "requirements-fabrication3.txt": "1e94dc3a3f6001bad4afdeb0ff56b44ea84cf2888a89ba5d3f4606085d8db45a",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fab3lib.py": "67a953ab3035e6a56e45f0fa3ecb1e37ecda486466df4422336ae088ee2b24cc",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication3.py": "9de3ee8f9d783791c4be50077c72ee6620dd012464582f33fbb0c511e9701df9"
+  },
+  "status": "PASS",
+  "step_sha256": {
+    "clamp-section": "790db86407eb5dd564297b1e90d2f9556682287de5dabbc4bb4626f6d833945b",
+    "clamp-wedge": "8f8635de8286a2ed1ca427a5ec6e0fb9df90cfc6f6f9936f886480a06fa6e19c"
+  },
+  "variant": "sanding-clamp-coupon"
+}

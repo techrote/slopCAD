@@ -1,0 +1,278 @@
+{
+  "exports_sha256": "e83c4b42e3ffd257ce84b2aa2653604ea50355c1d1fe36cac47c0c584a517a31",
+  "family": "layout-assist-fixtures",
+  "parts": [
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 13554.600059509277,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -22.0,
+            -39.0,
+            0.0
+          ],
+          [
+            160.0,
+            39.0,
+            40.0
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 0.0,
+          "volume_relative_error": 9.035554409856419e-10
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          83.1170581882686,
+          -0.430272204416887,
+          8.206970098059713
+        ],
+        "empty_uniform_solid_stability_margin_mm": 38.56972779558311,
+        "euler_characteristic": 0,
+        "extents_mm": [
+          182.0,
+          78.0,
+          40.0
+        ],
+        "mesh_sha256": "0b9930972972b05fb0e811038cc0f898f3efe88f910fff21be93aac5ea5d26aa",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 90.0,
+          "nonbed_downward_area_over_45deg_mm2": 243.799898147583,
+          "nonbed_downward_area_over_60deg_mm2": 243.799898147583,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 41451.96195161075,
+        "triangles": 176,
+        "vertices_after_welding": 88,
+        "volume_mm3": 117423.80294579688,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "station-base",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -22.0,
+            -39.0,
+            0.0
+          ],
+          [
+            160.0,
+            39.0,
+            40.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 132,
+        "extents_mm": [
+          182.0,
+          78.0,
+          40.0
+        ],
+        "faces": 52,
+        "solids": 1,
+        "volume_mm3": 117423.80305189923
+      }
+    },
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 2472.798699158886,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -10.0,
+            -26.0,
+            0.0
+          ],
+          [
+            38.0,
+            26.0,
+            41.0
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 0.0,
+          "volume_relative_error": 1.137835488248643e-06
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          10.376027478412324,
+          -0.07768687041931362,
+          11.223225228121692
+        ],
+        "empty_uniform_solid_stability_margin_mm": 20.376027478412325,
+        "euler_characteristic": 0,
+        "extents_mm": [
+          48.0,
+          52.0,
+          41.0
+        ],
+        "mesh_sha256": "e84e9407d9f5dacbafe7533e6905c9e13f991b1f7d6ccfd7f5132d5c4a2e4403",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 0.0,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 11759.66084221809,
+        "triangles": 728,
+        "vertices_after_welding": 364,
+        "volume_mm3": 42265.58438990663,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "collar-stop",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -10.0,
+            -26.0,
+            0.0
+          ],
+          [
+            38.0,
+            26.0,
+            41.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 77,
+        "extents_mm": [
+          48.0,
+          52.0,
+          41.0
+        ],
+        "faces": 30,
+        "solids": 1,
+        "volume_mm3": 42265.53629867706
+      }
+    },
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 728.0,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -14.0,
+            -26.0,
+            0.0
+          ],
+          [
+            0.0,
+            26.0,
+            41.599998474121094
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 1.5258789076710855e-06,
+          "volume_relative_error": 2.7723090389829568e-08
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          -4.6666667036307885,
+          0.0,
+          16.971782299043127
+        ],
+        "empty_uniform_solid_stability_margin_mm": 4.6666667036307885,
+        "euler_characteristic": 2,
+        "extents_mm": [
+          14.0,
+          52.0,
+          41.599998474121094
+        ],
+        "mesh_sha256": "6fba9f43834d1287313578b32c6c7c16b7c6377898bd84a31928c0bed7cead02",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 0.0,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 6150.453783099116,
+        "triangles": 20,
+        "vertices_after_welding": 12,
+        "volume_mm3": 17887.999504089355,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "tip-datum",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -14.0,
+            -26.0,
+            0.0
+          ],
+          [
+            0.0,
+            26.0,
+            41.6
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 18,
+        "extents_mm": [
+          14.0,
+          52.0,
+          41.6
+        ],
+        "faces": 8,
+        "solids": 1,
+        "volume_mm3": 17888.000000002994
+      }
+    }
+  ],
+  "schema": 1,
+  "scope": "Solid/mesh/export checks; family measurements, slicing and physical fit are separate",
+  "sources_sha256": {
+    "projects/layout-assist-fixtures/depth-collar-setting-station/params.json": "b2146827cbd2aa59475477d28409ba7c9173a51bf13d0a44df7a9935583da8ed",
+    "projects/layout-assist-fixtures/model.py": "062e8a2b4a2c8b8904ed76e0be3e40af875da91db6c33d4720207271e3aa6293",
+    "projects/layout-assist-fixtures/verification.py": "fe266cddf2fc2d29cbc9fd972507e8bbd4a14d6841d20576bb2e77362e3c9bda",
+    "requirements-fabrication.txt": "077e310843d78b42740577e6892c8bf5bfcdbe20b823735e674a1a600d1051c8",
+    "requirements-fabrication3.txt": "1e94dc3a3f6001bad4afdeb0ff56b44ea84cf2888a89ba5d3f4606085d8db45a",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fab3lib.py": "67a953ab3035e6a56e45f0fa3ecb1e37ecda486466df4422336ae088ee2b24cc",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication3.py": "9de3ee8f9d783791c4be50077c72ee6620dd012464582f33fbb0c511e9701df9"
+  },
+  "status": "PASS",
+  "variant": "depth-collar-setting-station",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}
