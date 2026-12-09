@@ -225,6 +225,8 @@ def vault(p):
     xs=[(i-(len(tools)-1)/2)*pitch for i in range(len(tools))]
     for i,t in enumerate(tools):
         require(t["head_diameter_mm"]>=t["shank_diameter_mm"],"Cutter head envelope smaller than shank")
+        require(p["support_side_mm"]-.5-t["shank_diameter_mm"]*(math.sqrt(2)-1)/2>=2.4,
+            "Cutter V-rest top lands below 2.4 mm")
         if i:require(pitch-(t["head_diameter_mm"]+tools[i-1]["head_diameter_mm"])/2>=p["minimum_head_gap_mm"],"Cutter heads overlap or lose access gap")
         rear=p["tail_y_mm"]-(t["overall_length_mm"]-t["head_length_mm"])
         require(rear+p["head_shank_gap_mm"]<=min(p["support_y_mm"])-p["support_depth_mm"]/2,"Cutter head intersects front shank support")

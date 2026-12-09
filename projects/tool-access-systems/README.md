@@ -38,7 +38,7 @@ Products print base-down. The cover prints broad outer roof face down with runne
 
 Common checks cover exact CAD validity/self-interference, one positive solid, exported-mesh topology/triangle quality, dimensions/volume and STEP reimport. Family checks add all actual horizontal exposed faces, complete opening boundaries, offset material cores, 0.6 mm section sweeps and sections neighbouring discovered/declared transitions.
 
-Functional witnesses measure square-post AF and annular socket bearing; plier throats, shoulder supports, tip-floor gaps and lift windows; complete L-key entries and a continuous conservative side-withdrawal sweep; actual V-rest surfaces, cutter head clearances, remaining groove walls and normal track flank fit.
+Functional witnesses measure square-post AF and annular socket bearing; plier throats, shoulder supports, tip-floor gaps, actual handle-seat heights and lift windows; complete L-key entries and solid finger widths and a continuous conservative side-withdrawal sweep; actual V-rest surfaces and top-land widths, cutter head clearances, remaining groove walls and normal track flank fit.
 
 Removable parts must have a real gravity stop. Imported-STEP contact checks require positive horizontal bearing, no seated penetration, a downward stop and rejection of a raised pose. Actual mesh bearing patches and empty-part COM are checked as well. Other withdrawal checks report their finite sample positions. Neither finite sections nor rays constitute a global minimum-wall theorem.
 

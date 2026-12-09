@@ -155,12 +155,17 @@ def plier_checks(mesh,solid,features,p):
         area,_=horizontal_contact_area(solid,proxy)
         required=(f["body_bearing_width_mm"]-width)*f["body_bearing_length_mm"]
         require(area>=required-.05,"Plier hinge shoulders have insufficient measured bearing")
+        handle_seats=[]
+        for sign in (-1,1):
+            hx=x+sign*f["handle_center_spacing_mm"]/2
+            handle_seats.append(floor_probe(mesh,hx,f["handle_y_mm"],f["handle_support_z_mm"]+.1,f["handle_support_z_mm"]))
         tip_floor=floor_probe(mesh,x,y-f["head_length_mm"]+.5,z-f["underbody_drop_mm"]-.1,p["floor_mm"])
         window=f["finger_window_xy_bounds_mm"]
         actual=void_width(mesh,p["floor_mm"]/2,x,(window[1]+window[3])/2,p["lane_pitch_mm"]/2-.1)[0]
         require(actual>=p["finger_window_width_mm"]-.02,"Plier lifting window is obstructed")
         result.append({"actual_throat_width_mm":width,"throat_probe_bounds_mm":bounds,
             "assumed_hinge_contact_area_mm2":area,"actual_lifting_window_width_mm":actual,
+            "actual_handle_supports":handle_seats,
             "tip_floor":tip_floor,"tip_vertical_clearance_mm":z-f["underbody_drop_mm"]-tip_floor["measured_floor_z_mm"],
             "withdrawal":insertion_witness(solid,proxy,distances=(0,1,8,30)),
             "scope":"Closed-tool bounding head/shoulders and circular handles with measured support datums. Actual hinge/handle shapes must be measured."})
@@ -179,7 +184,15 @@ def l_key_proxy(f,travel=0):
     return corner.fuse(vertical).fuse(horizontal)
 
 def l_key_checks(mesh,solid,features):
-    rows=[]
+    rows=[];material_sections=[]
+    z=features[0]["comb_top_mm"]-.05
+    for y in (features[0]["comb_front_y_mm"]+.02,-1.,0.):
+        cross=LineString([(mesh.bounds[0,0]-.1,y),(mesh.bounds[1,0]+.1,y)])
+        material=lines(section(mesh,z).intersection(cross))
+        require(len(material)==len(features)+1,"L-key comb section lost a finger or exterior boundary")
+        widths=[r.length for r in material]
+        require(min(widths)>=3.2-.02,"Actual L-key comb finger below 3.2 mm")
+        material_sections.append({"z_mm":z,"y_mm":y,"actual_solid_interval_widths_mm":widths})
     for f in features:
         x=f["centre_x_mm"];z=f["comb_top_mm"]-.05
         widths=[]
@@ -204,6 +217,7 @@ def l_key_checks(mesh,solid,features):
                 "actual_cantilever_underside_z_mm":underside,"actual_vertical_separation_mm":gap},
             "continuous_withdrawal_mm":travel,"swept_intersection_mm3":collision,
             "scope":"Continuous -Y sweep of conservative round-leg plus rectangular-bend envelope; ball ends/coatings require measurement."})
+    rows[0]["complete_comb_material_sections"]=material_sections
     return rows
 
 def xz_section(mesh,y=0):
@@ -263,8 +277,15 @@ def vault_checks(mesh,solid,cover_mesh,cover_step,row,p):
         head=cq.Solid.makeCylinder(f["head_diameter_mm"]/2,rear-front,cq.Vector(x,front,axis),cq.Vector(0,1,0))
         tool=shank.fuse(head)
         no_overlap(solid,tool,"Assumed cutter in V rests");no_overlap(cover_step,tool,"Cutter head/closed cover")
-        apexes=[]
+        apexes=[];lands=[]
         for y in f["support_y_mm"]:
+            half=f["shank_diameter_mm"]/2+p["support_side_mm"]
+            topface=planar_surface(mesh,axis+.5,1)
+            intervals=lines(topface.intersection(LineString([(x-half-.01,y),(x+half+.01,y)])))
+            require(len(intervals)==2,"V rest lost one of its actual top lands")
+            widths=[r.length for r in intervals]
+            require(min(widths)>=2.4-.02,"Actual V-rest top land below 2.4 mm")
+            lands.append({"support_y_mm":y,"actual_top_land_widths_mm":widths})
             for dx in (-.2,.2):
                 hit,_,_=mesh.ray.intersects_location([[x+dx,y,axis+10]],[[0,0,-1]],multiple_hits=True)
                 require(len(hit)>=2,"V support probe has no solid")
@@ -277,7 +298,8 @@ def vault_checks(mesh,solid,cover_mesh,cover_step,row,p):
         require(len(hit)>=2,"Closed cover is missing above cutter head")
         underside=float(min(hit[:,2]));headgap=underside-axis-f["head_diameter_mm"]/2
         require(headgap>=p["head_roof_clearance_mm"]-.02,"Actual head-to-cover gap below target")
-        results.append({"measured_v_apex_z_mm":apexes,"head_floor":floor,"actual_head_to_roof_gap_mm":headgap,
+        results.append({"measured_v_apex_z_mm":apexes,"actual_v_top_lands":lands,
+            "head_floor":floor,"actual_head_to_roof_gap_mm":headgap,
             "withdrawal_cover_removed":insertion_witness(solid,tool,distances=(0,1,5,25)),
             "scope":"Cylindrical bounding head/shank and flat end planes; no manufacturer cutter shape assumption."})
     # Measure the two actual walls left beside each female dovetail at many heights.

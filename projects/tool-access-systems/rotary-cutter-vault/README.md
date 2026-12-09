@@ -27,7 +27,7 @@ Tool records expose shank diameter, head diameter/length, full length and assume
 
 ## Seating, cover and clearance
 
-The maximum head diameter sets a shared axis height. Notch apexes place each cylindrical shank on its V surfaces. Independent mesh probes verify those surfaces; cylindrical head/shank envelopes are checked against the actual case and posed cover.
+The maximum head diameter sets a shared axis height. Notch apexes place each cylindrical shank on its V surfaces. Independent mesh probes verify those surfaces and require at least 2.4 mm actual material on each top land; cylindrical head/shank envelopes are checked against the actual case and posed cover.
 
 Print the cover outer roof face down with runners upward. Its declared pose rotates 180 degrees about X and raises it over the case. Actual runner feet fully contact the track floors; side fit remains a separate gap. A rear stop establishes closure. Pull toward −Y to remove it.
 
