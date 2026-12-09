@@ -1,0 +1,471 @@
+{
+  "checks": {
+    "actual_socket_fit": {
+      "insert_profile_area_mm2": 1254.639991459846,
+      "measured_minimum_xy_clearance_mm_per_side": 0.3499984741210937,
+      "nominal_mm_per_side": 0.35,
+      "socket_profile_area_mm2": 1369.5236769800686,
+      "z_mm": 8
+    },
+    "actual_top_teeth_mm": [
+      21.25,
+      16.5,
+      15.5,
+      14.5,
+      13.5,
+      12.5,
+      19.25
+    ],
+    "frame_face_ligaments": {
+      "required_mm": 5,
+      "samples": [
+        {
+          "closed_voids": 4,
+          "material_area_mm2": 8785.121043957679,
+          "minimum_closed_void_wall_mm": 7.315832475273996,
+          "minimum_intervoid_solid_web_mm": 7.999998590163497,
+          "solid_regions": 1,
+          "z_mm": 0.002
+        },
+        {
+          "closed_voids": 4,
+          "material_area_mm2": 8793.46505114149,
+          "minimum_closed_void_wall_mm": 7.601539370829679,
+          "minimum_intervoid_solid_web_mm": 7.999998590163497,
+          "solid_regions": 1,
+          "z_mm": 0.3
+        },
+        {
+          "closed_voids": 4,
+          "material_area_mm2": 8807.465063194888,
+          "minimum_closed_void_wall_mm": 8.000541687011719,
+          "minimum_intervoid_solid_web_mm": 7.999998590163497,
+          "solid_regions": 1,
+          "z_mm": 0.8
+        },
+        {
+          "closed_voids": 4,
+          "material_area_mm2": 8821.465075248265,
+          "minimum_closed_void_wall_mm": 8.000541687011719,
+          "minimum_intervoid_solid_web_mm": 7.999998590163495,
+          "solid_regions": 1,
+          "z_mm": 1.3
+        },
+        {
+          "closed_voids": 4,
+          "material_area_mm2": 8835.465086634067,
+          "minimum_closed_void_wall_mm": 8.000541687011719,
+          "minimum_intervoid_solid_web_mm": 7.999998590163495,
+          "solid_regions": 1,
+          "z_mm": 1.8
+        },
+        {
+          "closed_voids": 4,
+          "material_area_mm2": 8842.465086634062,
+          "minimum_closed_void_wall_mm": 8.000541687011719,
+          "minimum_intervoid_solid_web_mm": 7.999998590163492,
+          "solid_regions": 1,
+          "z_mm": 2.3
+        },
+        {
+          "closed_voids": 4,
+          "material_area_mm2": 8849.46508663407,
+          "minimum_closed_void_wall_mm": 8.000541687011719,
+          "minimum_intervoid_solid_web_mm": 7.999998590163495,
+          "solid_regions": 1,
+          "z_mm": 2.8
+        },
+        {
+          "closed_voids": 4,
+          "material_area_mm2": 8852.26508663408,
+          "minimum_closed_void_wall_mm": 8.000541687011719,
+          "minimum_intervoid_solid_web_mm": 7.999998590163495,
+          "solid_regions": 1,
+          "z_mm": 3.3
+        },
+        {
+          "closed_voids": 4,
+          "material_area_mm2": 8852.26508663408,
+          "minimum_closed_void_wall_mm": 8.000541687011719,
+          "minimum_intervoid_solid_web_mm": 7.999998590163497,
+          "solid_regions": 1,
+          "z_mm": 3.8
+        },
+        {
+          "closed_voids": 4,
+          "material_area_mm2": 8852.26508663408,
+          "minimum_closed_void_wall_mm": 8.000541687011719,
+          "minimum_intervoid_solid_web_mm": 7.999998590163495,
+          "solid_regions": 1,
+          "z_mm": 4.3
+        },
+        {
+          "closed_voids": 4,
+          "material_area_mm2": 8852.265086634085,
+          "minimum_closed_void_wall_mm": 8.000541687011719,
+          "minimum_intervoid_solid_web_mm": 7.999998590163497,
+          "solid_regions": 1,
+          "z_mm": 4.8
+        },
+        {
+          "closed_voids": 4,
+          "material_area_mm2": 8852.265086634066,
+          "minimum_closed_void_wall_mm": 8.000541687011719,
+          "minimum_intervoid_solid_web_mm": 7.999998590163495,
+          "solid_regions": 1,
+          "z_mm": 5.3
+        },
+        {
+          "closed_voids": 4,
+          "material_area_mm2": 8852.265086634068,
+          "minimum_closed_void_wall_mm": 8.000541687011719,
+          "minimum_intervoid_solid_web_mm": 7.999998590163497,
+          "solid_regions": 1,
+          "z_mm": 5.8
+        },
+        {
+          "closed_voids": 4,
+          "material_area_mm2": 8849.465076842995,
+          "minimum_closed_void_wall_mm": 8.000541687011717,
+          "minimum_intervoid_solid_web_mm": 7.999998590163497,
+          "solid_regions": 1,
+          "z_mm": 6.3
+        },
+        {
+          "closed_voids": 4,
+          "material_area_mm2": 8835.46505459062,
+          "minimum_closed_void_wall_mm": 8.000541687011719,
+          "minimum_intervoid_solid_web_mm": 7.999998590163495,
+          "solid_regions": 1,
+          "z_mm": 6.8
+        },
+        {
+          "closed_voids": 4,
+          "material_area_mm2": 8821.465032338217,
+          "minimum_closed_void_wall_mm": 8.000541687011719,
+          "minimum_intervoid_solid_web_mm": 7.999998590163495,
+          "solid_regions": 1,
+          "z_mm": 7.3
+        },
+        {
+          "closed_voids": 4,
+          "material_area_mm2": 8807.465010085805,
+          "minimum_closed_void_wall_mm": 8.000541687011719,
+          "minimum_intervoid_solid_web_mm": 7.999998590163495,
+          "solid_regions": 1,
+          "z_mm": 7.8
+        },
+        {
+          "closed_voids": 4,
+          "material_area_mm2": 8801.921001273862,
+          "minimum_closed_void_wall_mm": 8.000541687011719,
+          "minimum_intervoid_solid_web_mm": 7.999998590163495,
+          "solid_regions": 1,
+          "z_mm": 7.998
+        }
+      ],
+      "scope": "Final-mesh in-plane closed-void distances; open mouths and all-surface normal thickness need separate checks"
+    },
+    "gravity_seating": {
+      "centre_of_mass_xy_mm": [
+        -0.7769980543437799,
+        -0.0015828700413759282
+      ],
+      "contact_area_mm2": 1256.3245757722664,
+      "contact_patches": [
+        {
+          "area_mm2": 0.10419480834221496,
+          "z_mm": 20.0
+        },
+        {
+          "area_mm2": 0.1041948083431518,
+          "z_mm": 20.0
+        },
+        {
+          "area_mm2": 1.3719913472374823,
+          "z_mm": 20.0
+        },
+        {
+          "area_mm2": 0.10419480834315159,
+          "z_mm": 20.0
+        },
+        {
+          "area_mm2": 1254.6400000000003,
+          "z_mm": 6.0
+        }
+      ],
+      "downward_intersection_mm3": 62.821744793300695,
+      "downward_probe_mm": 0.05,
+      "expected_contact_fraction": 1.0013426766022653,
+      "gap_mm": 0.0,
+      "lifted_horizontal_contact_area_mm2": 0.0,
+      "lifted_negative_rejected": true,
+      "negative_lift_mm": 0.2,
+      "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+      "seated_intersection_mm3": 0.0,
+      "status": "PASS",
+      "support_hull_scope": "Convex hull of actual contact patches; appropriate to a rigid axle bridging two supports",
+      "unloaded_contact_hull_margin_mm": 3.9984171299586633
+    },
+    "illustrative_loading": {
+      "assessed_cable_mass_g": 240,
+      "assumed_printed_mass_g": 120,
+      "pull_overturning_moment_nmm": 53.0,
+      "scope": "Scenario with assumed printed mass and tail position; no handling, friction, strain-relief or load rating",
+      "static_restoring_moment_nmm": 134.154972,
+      "tail_offset_y_mm": 15
+    },
+    "open_cable_channels": [
+      {
+        "index": 0,
+        "measured_cable_envelope_mm": 4,
+        "mouth_width_mm": 5.5,
+        "open_loading_samples": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "samples": [
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 1.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 5.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 21.0
+            }
+          ],
+          "scope": "Named finite sample positions, not a continuous swept-volume proof",
+          "status": "PASS"
+        }
+      },
+      {
+        "index": 1,
+        "measured_cable_envelope_mm": 4,
+        "mouth_width_mm": 5.5,
+        "open_loading_samples": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "samples": [
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 1.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 5.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 21.0
+            }
+          ],
+          "scope": "Named finite sample positions, not a continuous swept-volume proof",
+          "status": "PASS"
+        }
+      },
+      {
+        "index": 2,
+        "measured_cable_envelope_mm": 6,
+        "mouth_width_mm": 7.5,
+        "open_loading_samples": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "samples": [
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 1.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 5.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 21.0
+            }
+          ],
+          "scope": "Named finite sample positions, not a continuous swept-volume proof",
+          "status": "PASS"
+        }
+      },
+      {
+        "index": 3,
+        "measured_cable_envelope_mm": 6,
+        "mouth_width_mm": 7.5,
+        "open_loading_samples": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "samples": [
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 1.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 5.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 21.0
+            }
+          ],
+          "scope": "Named finite sample positions, not a continuous swept-volume proof",
+          "status": "PASS"
+        }
+      },
+      {
+        "index": 4,
+        "measured_cable_envelope_mm": 8,
+        "mouth_width_mm": 9.5,
+        "open_loading_samples": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "samples": [
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 1.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 5.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 21.0
+            }
+          ],
+          "scope": "Named finite sample positions, not a continuous swept-volume proof",
+          "status": "PASS"
+        }
+      },
+      {
+        "index": 5,
+        "measured_cable_envelope_mm": 8,
+        "mouth_width_mm": 9.5,
+        "open_loading_samples": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "samples": [
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 1.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 5.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 21.0
+            }
+          ],
+          "scope": "Named finite sample positions, not a continuous swept-volume proof",
+          "status": "PASS"
+        }
+      }
+    ],
+    "withdrawal": {
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": [
+        {
+          "intersection_mm3": 0.0,
+          "travel_mm": 0.0
+        },
+        {
+          "intersection_mm3": 0.0,
+          "travel_mm": 0.2
+        },
+        {
+          "intersection_mm3": 0.0,
+          "travel_mm": 3.0
+        },
+        {
+          "intersection_mm3": 0.0,
+          "travel_mm": 14.0
+        },
+        {
+          "intersection_mm3": 0.0,
+          "travel_mm": 16.0
+        }
+      ],
+      "scope": "Named finite sample positions, not a continuous swept-volume proof",
+      "status": "PASS"
+    }
+  },
+  "exports_sha256": "8bd6a62899a0579ed5e0ac2b3a6284c7775f7e85fac4dd29e182b1bbed50a7f1",
+  "family": "bench-service-systems",
+  "limitations": [
+    "Section/ray probes are finite samples, not a global minimum-normal-thickness proof.",
+    "Virtual spool/cable/sheet envelopes are configured assumptions, not manufacturer measurements.",
+    "Contact/clearance geometry does not qualify material strength, long-term creep, adhesion or printed fit."
+  ],
+  "mesh_sha256": {
+    "cable-loom-comb": "8c4a85f252b3a6df4936228ebb44a6e03cfaf127d670f2fc0cd5d5cb28f53fa4",
+    "cable-loom-foot": "92962a7f09ca375de56126dcce4652753d3f0ddb42b8c3685fef491244a5b460"
+  },
+  "schema": 1,
+  "scope": "Final exported geometry and exact posed STEP witnesses; physical printing and actual slicing are separate gates",
+  "sources_sha256": {
+    "projects/bench-service-systems/cable-loom-stand/params.json": "9a76d01e2344f76107602c044f709d168383d8220dc21078d62703daf1341b8c",
+    "projects/bench-service-systems/model.py": "2679a7374adfa469d64632d3c2ea1ee43644a6405cb4ff573b945568f3706588",
+    "projects/bench-service-systems/validate.py": "1053d1c5908171f0b906dab5ef375de21d00b48f52e51091dcf51da01c8af4c9",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication2.py": "78012f09fcdbdd40e094d722a16f78d82cc2f48c9a0f301d51a68ecfdb3edcb7"
+  },
+  "status": "PASS",
+  "step_sha256": {
+    "cable-loom-comb": "d29828ebac04f9d4d73d13ded26a0daa1e460404d23738a2f21ece015fa6a35f",
+    "cable-loom-foot": "7b9bf16c848c31bfe7e86153b90da494b775e60b65e3d02baf8aa5a810ae4703"
+  },
+  "variant": "cable-loom-stand"
+}

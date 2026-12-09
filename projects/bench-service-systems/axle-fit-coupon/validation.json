@@ -1,0 +1,275 @@
+{
+  "exports_sha256": "e21281dce8047c26749b55810624621441ab6a49f5192bedc1f7101755144e2b",
+  "family": "bench-service-systems",
+  "parts": [
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 1680.0,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -17.5,
+            -24.0,
+            0.0
+          ],
+          [
+            17.5,
+            24.0,
+            61.0
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 0.0,
+          "volume_relative_error": 2.4735373145712932e-09
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          0.0,
+          0.0,
+          20.592201407846982
+        ],
+        "empty_uniform_solid_stability_margin_mm": 17.5,
+        "euler_characteristic": 2,
+        "extents_mm": [
+          35.0,
+          48.0,
+          61.0
+        ],
+        "mesh_sha256": "880a08d55fa85e0c71465a59044f8a400c148f4ef5f1caa945858fecc906813b",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 0.0,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 10051.47269352761,
+        "triangles": 60,
+        "vertices_after_welding": 32,
+        "volume_mm3": 26727.979244232178,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "axle-seat-section",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -17.5,
+            -24.0,
+            0.0
+          ],
+          [
+            17.5,
+            24.0,
+            61.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 48,
+        "extents_mm": [
+          35.0,
+          48.0,
+          61.0
+        ],
+        "faces": 18,
+        "solids": 1,
+        "volume_mm3": 26727.979310343522
+      }
+    },
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 142.90367889404297,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -17.0,
+            -5.0,
+            0.0
+          ],
+          [
+            17.5,
+            5.0,
+            10.0
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 3.552713678800501e-15,
+          "volume_relative_error": 3.148947995354398e-09
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          0.6055525962852694,
+          1.097526335686963e-16,
+          5.0
+        ],
+        "empty_uniform_solid_stability_margin_mm": 2.0710678100585938,
+        "euler_characteristic": 2,
+        "extents_mm": [
+          34.5,
+          10.0,
+          10.0
+        ],
+        "mesh_sha256": "38d1f023f719504702de9b16c5887e4f40b8ffc3f7790a6e1d71f853fa9eee68",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 45.00000000000001,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 1345.1284799895532,
+        "triangles": 60,
+        "vertices_after_welding": 32,
+        "volume_mm3": 2762.2562733423547,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "axle-test-bar",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -17.0,
+            -5.0,
+            -8.881784197001252e-16
+          ],
+          [
+            17.5,
+            5.000000000000002,
+            10.000000000000002
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 48,
+        "extents_mm": [
+          34.5,
+          10.000000000000002,
+          10.000000000000004
+        ],
+        "faces": 18,
+        "solids": 1,
+        "volume_mm3": 2762.2562646439887
+      }
+    },
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 365.0000009536743,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -11.0,
+            0.0,
+            0.0
+          ],
+          [
+            11.0,
+            20.0,
+            3.200000047683716
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 4.7683715642676816e-08,
+          "volume_relative_error": 1.7513967579099998e-08
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          0.0,
+          10.682191765975452,
+          1.600000023841858
+        ],
+        "empty_uniform_solid_stability_margin_mm": 9.317808234024548,
+        "euler_characteristic": 2,
+        "extents_mm": [
+          22.0,
+          20.0,
+          3.200000047683716
+        ],
+        "mesh_sha256": "051972bdae36108d3110c77500e173d6ed57fa2961d9f76ea9c63804d7032672",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 0.0,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 1051.5529070964237,
+        "triangles": 36,
+        "vertices_after_welding": 20,
+        "volume_mm3": 1168.0000204563141,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "axle-test-keeper",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -11.0,
+            0.0,
+            0.0
+          ],
+          [
+            11.0,
+            20.0,
+            3.2
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 30,
+        "extents_mm": [
+          22.0,
+          20.0,
+          3.2
+        ],
+        "faces": 12,
+        "solids": 1,
+        "volume_mm3": 1168.0
+      }
+    }
+  ],
+  "schema": 1,
+  "scope": "Solid/mesh/export checks; family measurements, slicing and physical fit are separate",
+  "sources_sha256": {
+    "projects/bench-service-systems/axle-fit-coupon/params.json": "96f2ef3739eb1c4d8ee2fc84cf705c2d53719bfae02a2d156dd7aac9ec8166cb",
+    "projects/bench-service-systems/model.py": "2679a7374adfa469d64632d3c2ea1ee43644a6405cb4ff573b945568f3706588",
+    "projects/bench-service-systems/validate.py": "1053d1c5908171f0b906dab5ef375de21d00b48f52e51091dcf51da01c8af4c9",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication2.py": "78012f09fcdbdd40e094d722a16f78d82cc2f48c9a0f301d51a68ecfdb3edcb7"
+  },
+  "status": "PASS",
+  "variant": "axle-fit-coupon",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

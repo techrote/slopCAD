@@ -1,0 +1,275 @@
+{
+  "exports_sha256": "66581a02a4b5e8bf7b1314cdd8ec299e3789f088905d5bff1f12f532a5c17bc2",
+  "family": "bench-service-systems",
+  "parts": [
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 7056.0,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -54.0,
+            -33.0,
+            0.0
+          ],
+          [
+            54.0,
+            33.0,
+            16.0
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 0.0,
+          "volume_relative_error": 5.373511336469763e-09
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          -0.08402559788343945,
+          -0.3850524631613899,
+          7.8302877199240895
+        ],
+        "empty_uniform_solid_stability_margin_mm": 32.61494753683861,
+        "euler_characteristic": 2,
+        "extents_mm": [
+          108.0,
+          66.0,
+          16.0
+        ],
+        "mesh_sha256": "82bc6f895aca669792332cdddbfb0714aaba924c6d282fbcc8ee6a02c759dbcb",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 0.0,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 22544.617604422747,
+        "triangles": 220,
+        "vertices_after_welding": 112,
+        "volume_mm3": 105439.97583381501,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "interface-fit-block",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -54.0,
+            -33.0,
+            0.0
+          ],
+          [
+            54.0,
+            33.0,
+            16.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 168,
+        "extents_mm": [
+          108.0,
+          66.0,
+          16.0
+        ],
+        "faces": 64,
+        "solids": 1,
+        "volume_mm3": 105439.97640039457
+      }
+    },
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 381.59999084472656,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -9.0,
+            -1.77635686587003e-16,
+            0.0
+          ],
+          [
+            9.0,
+            24.0,
+            3.200000047683716
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 4.768371297814156e-08,
+          "volume_relative_error": 1.021275008814815e-08
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          -0.07965170134444104,
+          11.999999999999998,
+          1.6100218311621466
+        ],
+        "empty_uniform_solid_stability_margin_mm": 7.779651510609577,
+        "euler_characteristic": 2,
+        "extents_mm": [
+          18.0,
+          24.0,
+          3.200000047683716
+        ],
+        "mesh_sha256": "fd810281e966b72a2593c991faa22d19723ccb0d834f408ff0eabae4d7ca3880",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 45.00000640330164,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 1077.1721633259274,
+        "triangles": 28,
+        "vertices_after_welding": 16,
+        "volume_mm3": 1339.0800136756895,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "folio-fit-blade",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -9.0,
+            -1.7763568394e-16,
+            0.0
+          ],
+          [
+            9.0,
+            24.0,
+            3.200000000000003
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 24,
+        "extents_mm": [
+          18.0,
+          24.0,
+          3.200000000000003
+        ],
+        "faces": 10,
+        "solids": 1,
+        "volume_mm3": 1339.08
+      }
+    },
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 316.7999954223633,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -9.0,
+            -4.440892098500626e-16,
+            0.0
+          ],
+          [
+            9.0,
+            24.0,
+            8.0
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 3.552713678800501e-15,
+          "volume_relative_error": 6.056087178142039e-09
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          -0.16631015416769226,
+          11.999999999999998,
+          4.059358276762365
+        ],
+        "empty_uniform_solid_stability_margin_mm": 6.166310154167691,
+        "euler_characteristic": 2,
+        "extents_mm": [
+          18.0,
+          24.0,
+          8.0
+        ],
+        "mesh_sha256": "c62c8455a7fa6463b70024ece8202c7cb99cf3b54db8a1af93891d6361f26588",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 45.00000379454943,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 1399.1854461750288,
+        "triangles": 28,
+        "vertices_after_welding": 16,
+        "volume_mm3": 3231.359980430602,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "comb-fit-blade",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -9.0,
+            -4.440892098501e-16,
+            -4.440892098500626e-16
+          ],
+          [
+            9.0,
+            24.0,
+            8.000000000000002
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 24,
+        "extents_mm": [
+          18.0,
+          24.0,
+          8.000000000000002
+        ],
+        "faces": 10,
+        "solids": 1,
+        "volume_mm3": 3231.36
+      }
+    }
+  ],
+  "schema": 1,
+  "scope": "Solid/mesh/export checks; family measurements, slicing and physical fit are separate",
+  "sources_sha256": {
+    "projects/bench-service-systems/interface-coupons/params.json": "36d0052055e87a78bc0d909e13b9682a045ef0b441376097a5d8c1d8db9ebfed",
+    "projects/bench-service-systems/model.py": "2679a7374adfa469d64632d3c2ea1ee43644a6405cb4ff573b945568f3706588",
+    "projects/bench-service-systems/validate.py": "1053d1c5908171f0b906dab5ef375de21d00b48f52e51091dcf51da01c8af4c9",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication2.py": "78012f09fcdbdd40e094d722a16f78d82cc2f48c9a0f301d51a68ecfdb3edcb7"
+  },
+  "status": "PASS",
+  "variant": "interface-coupons",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

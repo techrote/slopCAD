@@ -1,0 +1,192 @@
+{
+  "exports_sha256": "3a64fbf2160c6c289af64acec790dbb6e2344c8082cb6ce141151a0948ed97a7",
+  "family": "tool-access-systems",
+  "parts": [
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 8536.0,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -61.5,
+            -35.0,
+            0.0
+          ],
+          [
+            61.5,
+            35.0,
+            16.0
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 1.0000000116860974e-07,
+          "volume_relative_error": 2.830857366822578e-05
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          0.4132316758054101,
+          1.2966673246189078,
+          3.2243445552327525
+        ],
+        "empty_uniform_solid_stability_margin_mm": 33.70333267538109,
+        "euler_characteristic": 2,
+        "extents_mm": [
+          123.0,
+          70.0,
+          16.0
+        ],
+        "mesh_sha256": "6ab29078b93dc5221098d0439606d6d1ae3641e2b0b8e292036cfa51ec68d978",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 0.0,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 21645.219391533563,
+        "triangles": 5980,
+        "vertices_after_welding": 2992,
+        "volume_mm3": 43294.10443344224,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "socket-cassette",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -61.5,
+            -35.0,
+            0.0
+          ],
+          [
+            61.5,
+            35.0,
+            16.0000001
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 208,
+        "extents_mm": [
+          123.0,
+          70.0,
+          16.0000001
+        ],
+        "faces": 98,
+        "solids": 1,
+        "volume_mm3": 43295.330062482804
+      }
+    },
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 10066.12474144285,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -65.44999694824219,
+            -38.95000076293945,
+            0.0
+          ],
+          [
+            65.44999694824219,
+            38.95000076293945,
+            8.0
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 3.0517578295530257e-06,
+          "volume_relative_error": 2.781400658435537e-09
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          -0.5145358049133718,
+          -0.29621180604710773,
+          2.3129516056021164
+        ],
+        "empty_uniform_solid_stability_margin_mm": 38.65378895689234,
+        "euler_characteristic": 2,
+        "extents_mm": [
+          130.89999389648438,
+          77.9000015258789,
+          8.0
+        ],
+        "mesh_sha256": "9d9a563aec890e4e24bc37738624151277250b706cca277485b119c4be0c35ac",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 0.0,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 24598.766932885803,
+        "triangles": 92,
+        "vertices_after_welding": 48,
+        "volume_mm3": 41568.73608404171,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "socket-nest",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -65.45,
+            -38.95,
+            0.0
+          ],
+          [
+            65.45,
+            38.95000000000201,
+            8.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 72,
+        "extents_mm": [
+          130.9,
+          77.90000000000201,
+          8.0
+        ],
+        "faces": 26,
+        "solids": 1,
+        "volume_mm3": 41568.73619966144
+      }
+    }
+  ],
+  "schema": 1,
+  "scope": "Solid/mesh/export checks; family measurements, slicing and physical fit are separate",
+  "sources_sha256": {
+    "projects/tool-access-systems/model.py": "df494349da1178c9717834ffdefbced4971e6bfca74513af5739095f433d48f1",
+    "projects/tool-access-systems/socket-post-cassette/params.json": "817d06efc3d4d62ebbc5c2aab74bf6659aaaf34d8ded09b6e4049cf14cf0eaba",
+    "projects/tool-access-systems/validate.py": "d3dcdfb615a9b255729d1e4f2a4ef440a43c7f5e0a1d9032f17f2479c5b7087d",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication2.py": "78012f09fcdbdd40e094d722a16f78d82cc2f48c9a0f301d51a68ecfdb3edcb7"
+  },
+  "status": "PASS",
+  "variant": "socket-post-cassette",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

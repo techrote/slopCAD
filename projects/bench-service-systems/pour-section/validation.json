@@ -1,0 +1,109 @@
+{
+  "exports_sha256": "3d91013b654ac99f18153994f3b66053ffc3b4fe7b3184684af7ec0213d88c44",
+  "family": "bench-service-systems",
+  "parts": [
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 2273.175584793091,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -31.0,
+            0.0,
+            0.0
+          ],
+          [
+            31.0,
+            49.0,
+            27.15913963317871
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 2.517675312674328e-07,
+          "volume_relative_error": 8.361910171817803e-08
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          -2.7733378139052366e-16,
+          27.43381753779606,
+          6.136557884538859
+        ],
+        "empty_uniform_solid_stability_margin_mm": 21.566182462203937,
+        "euler_characteristic": 2,
+        "extents_mm": [
+          62.0,
+          49.0,
+          27.15913963317871
+        ],
+        "mesh_sha256": "e94c85781034cd1d6d9148d9a2e4a44856bde48b6c78b7c568b363dcfed8e5c6",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 0.0,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 8895.551665581253,
+        "triangles": 112,
+        "vertices_after_welding": 58,
+        "volume_mm3": 17490.25446930772,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "pour-throat-section",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -31.000000100025638,
+            -1e-07,
+            -1e-07
+          ],
+          [
+            31.0000001,
+            49.00000010000002,
+            27.159139884946
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 62,
+        "extents_mm": [
+          62.00000020002564,
+          49.000000200000024,
+          27.159139984946002
+        ],
+        "faces": 24,
+        "solids": 1,
+        "volume_mm3": 17490.25300678981
+      }
+    }
+  ],
+  "schema": 1,
+  "scope": "Solid/mesh/export checks; family measurements, slicing and physical fit are separate",
+  "sources_sha256": {
+    "projects/bench-service-systems/model.py": "2679a7374adfa469d64632d3c2ea1ee43644a6405cb4ff573b945568f3706588",
+    "projects/bench-service-systems/pour-section/params.json": "4d6e3058d265b92d70b1b39dc0bfc68d2b3124d854cfa2a6489a1c260b688fe9",
+    "projects/bench-service-systems/validate.py": "1053d1c5908171f0b906dab5ef375de21d00b48f52e51091dcf51da01c8af4c9",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication2.py": "78012f09fcdbdd40e094d722a16f78d82cc2f48c9a0f301d51a68ecfdb3edcb7"
+  },
+  "status": "PASS",
+  "variant": "pour-section",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

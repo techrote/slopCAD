@@ -1,0 +1,832 @@
+{
+  "checks": {
+    "central_panel": {
+      "bottom_z_mm": 0.0,
+      "thickness_mm": 3.2,
+      "top_z_mm": 3.2,
+      "xy_mm": [
+        0.0,
+        -54.0
+      ]
+    },
+    "exposed_foot_ledges": {
+      "faces": [
+        {
+          "bands": [
+            {
+              "area_mm2": 95.99990844726562,
+              "bounds_xy_mm": [
+                -72.0999984741211,
+                -30.0,
+                -70.5,
+                30.0
+              ],
+              "minimum_planar_width_mm": 1.5999984741210938
+            },
+            {
+              "area_mm2": 95.99990844726562,
+              "bounds_xy_mm": [
+                70.5,
+                -30.0,
+                72.0999984741211,
+                30.0
+              ],
+              "minimum_planar_width_mm": 1.5999984741210938
+            }
+          ],
+          "face": "ledge_top",
+          "normal_sign": 1,
+          "z_mm": 6
+        },
+        {
+          "bands": [
+            {
+              "area_mm2": 95.99990844726562,
+              "bounds_xy_mm": [
+                -72.0999984741211,
+                -30.0,
+                -70.5,
+                30.0
+              ],
+              "minimum_planar_width_mm": 1.5999984741210938
+            },
+            {
+              "area_mm2": 95.99990844726562,
+              "bounds_xy_mm": [
+                70.5,
+                -30.0,
+                72.0999984741211,
+                30.0
+              ],
+              "minimum_planar_width_mm": 1.5999984741210938
+            }
+          ],
+          "face": "bed_face",
+          "normal_sign": -1,
+          "z_mm": 0
+        }
+      ],
+      "method": "Final STL horizontal triangles minus the measured main-body convex outline immediately above the step; each complete exterior band is measured independently on top and bed",
+      "required_minimum_width_mm": 1.3,
+      "scope": "Both exterior folio foot ledges; socket rims, panel thickness and structural floors have separate checks"
+    },
+    "separator_seats": [
+      {
+        "bearing": {
+          "centre_of_mass_xy_mm": [
+            1.2417475106701275,
+            -26.307525862868246
+          ],
+          "contact_area_mm2": 404.6236417766859,
+          "contact_patches": [
+            {
+              "area_mm2": 0.028641776686182546,
+              "z_mm": 16.0
+            },
+            {
+              "area_mm2": 404.5949999999997,
+              "z_mm": 6.0
+            }
+          ],
+          "downward_intersection_mm3": 20.231646844881254,
+          "downward_probe_mm": 0.05,
+          "expected_contact_fraction": 1.0000707912274898,
+          "gap_mm": 0.0,
+          "lifted_horizontal_contact_area_mm2": 0.0,
+          "lifted_negative_rejected": true,
+          "negative_lift_mm": 0.2,
+          "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+          "seated_intersection_mm3": 0.0,
+          "status": "PASS",
+          "support_hull_scope": "Convex hull of actual contact patches; appropriate to a rigid axle bridging two supports",
+          "unloaded_contact_hull_margin_mm": 1.5075258628682455
+        },
+        "fit": {
+          "insert_profile_area_mm2": 404.59500743031504,
+          "measured_minimum_xy_clearance_mm_per_side": 0.3499984741210937,
+          "nominal_mm_per_side": 0.35,
+          "socket_profile_area_mm2": 495.38227918391203,
+          "z_mm": 8
+        },
+        "index": 0,
+        "withdrawal": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "samples": [
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.2
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 3.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 10.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 12.0
+            }
+          ],
+          "scope": "Named finite sample positions, not a continuous swept-volume proof",
+          "status": "PASS"
+        }
+      },
+      {
+        "bearing": {
+          "centre_of_mass_xy_mm": [
+            1.2417475106701268,
+            -13.107525862868243
+          ],
+          "contact_area_mm2": 404.6236417766859,
+          "contact_patches": [
+            {
+              "area_mm2": 0.028641776686182542,
+              "z_mm": 16.0
+            },
+            {
+              "area_mm2": 404.5949999999997,
+              "z_mm": 6.0
+            }
+          ],
+          "downward_intersection_mm3": 20.231646844881027,
+          "downward_probe_mm": 0.05,
+          "expected_contact_fraction": 1.0000707912274898,
+          "gap_mm": 0.0,
+          "lifted_horizontal_contact_area_mm2": 0.0,
+          "lifted_negative_rejected": true,
+          "negative_lift_mm": 0.2,
+          "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+          "seated_intersection_mm3": 0.0,
+          "status": "PASS",
+          "support_hull_scope": "Convex hull of actual contact patches; appropriate to a rigid axle bridging two supports",
+          "unloaded_contact_hull_margin_mm": 1.5075258628682453
+        },
+        "fit": {
+          "insert_profile_area_mm2": 404.59500743031504,
+          "measured_minimum_xy_clearance_mm_per_side": 0.34999847412109375,
+          "nominal_mm_per_side": 0.35,
+          "socket_profile_area_mm2": 495.38227894549334,
+          "z_mm": 8
+        },
+        "index": 1,
+        "withdrawal": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "samples": [
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.2
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 3.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 10.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 12.0
+            }
+          ],
+          "scope": "Named finite sample positions, not a continuous swept-volume proof",
+          "status": "PASS"
+        }
+      },
+      {
+        "bearing": {
+          "centre_of_mass_xy_mm": [
+            1.2417475106701314,
+            0.09247413713175484
+          ],
+          "contact_area_mm2": 404.6236417766859,
+          "contact_patches": [
+            {
+              "area_mm2": 0.028641776686182226,
+              "z_mm": 16.0
+            },
+            {
+              "area_mm2": 404.5949999999997,
+              "z_mm": 6.0
+            }
+          ],
+          "downward_intersection_mm3": 20.231646844876366,
+          "downward_probe_mm": 0.05,
+          "expected_contact_fraction": 1.0000707912274898,
+          "gap_mm": 0.0,
+          "lifted_horizontal_contact_area_mm2": 0.0,
+          "lifted_negative_rejected": true,
+          "negative_lift_mm": 0.2,
+          "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+          "seated_intersection_mm3": 0.0,
+          "status": "PASS",
+          "support_hull_scope": "Convex hull of actual contact patches; appropriate to a rigid axle bridging two supports",
+          "unloaded_contact_hull_margin_mm": 1.507525862868245
+        },
+        "fit": {
+          "insert_profile_area_mm2": 404.59500743031504,
+          "measured_minimum_xy_clearance_mm_per_side": 0.3499984741210937,
+          "nominal_mm_per_side": 0.35,
+          "socket_profile_area_mm2": 495.38233891705823,
+          "z_mm": 8
+        },
+        "index": 2,
+        "withdrawal": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "samples": [
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.2
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 3.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 10.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 12.0
+            }
+          ],
+          "scope": "Named finite sample positions, not a continuous swept-volume proof",
+          "status": "PASS"
+        }
+      },
+      {
+        "bearing": {
+          "centre_of_mass_xy_mm": [
+            1.2417475106701283,
+            13.29247413713175
+          ],
+          "contact_area_mm2": 404.6236417766859,
+          "contact_patches": [
+            {
+              "area_mm2": 0.02864177668618203,
+              "z_mm": 16.0
+            },
+            {
+              "area_mm2": 404.5949999999997,
+              "z_mm": 6.0
+            }
+          ],
+          "downward_intersection_mm3": 20.23164684487648,
+          "downward_probe_mm": 0.05,
+          "expected_contact_fraction": 1.0000707912274898,
+          "gap_mm": 0.0,
+          "lifted_horizontal_contact_area_mm2": 0.0,
+          "lifted_negative_rejected": true,
+          "negative_lift_mm": 0.2,
+          "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+          "seated_intersection_mm3": 0.0,
+          "status": "PASS",
+          "support_hull_scope": "Convex hull of actual contact patches; appropriate to a rigid axle bridging two supports",
+          "unloaded_contact_hull_margin_mm": 1.5075258628682509
+        },
+        "fit": {
+          "insert_profile_area_mm2": 404.59500743031504,
+          "measured_minimum_xy_clearance_mm_per_side": 0.34999847412109375,
+          "nominal_mm_per_side": 0.35,
+          "socket_profile_area_mm2": 495.38227894549334,
+          "z_mm": 8
+        },
+        "index": 3,
+        "withdrawal": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "samples": [
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.2
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 3.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 10.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 12.0
+            }
+          ],
+          "scope": "Named finite sample positions, not a continuous swept-volume proof",
+          "status": "PASS"
+        }
+      },
+      {
+        "bearing": {
+          "centre_of_mass_xy_mm": [
+            1.241747510670131,
+            26.49247413713174
+          ],
+          "contact_area_mm2": 404.6236417766859,
+          "contact_patches": [
+            {
+              "area_mm2": 0.02864177668618203,
+              "z_mm": 16.0
+            },
+            {
+              "area_mm2": 404.5949999999997,
+              "z_mm": 6.0
+            }
+          ],
+          "downward_intersection_mm3": 20.231646844876593,
+          "downward_probe_mm": 0.05,
+          "expected_contact_fraction": 1.0000707912274898,
+          "gap_mm": 0.0,
+          "lifted_horizontal_contact_area_mm2": 0.0,
+          "lifted_negative_rejected": true,
+          "negative_lift_mm": 0.2,
+          "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+          "seated_intersection_mm3": 0.0,
+          "status": "PASS",
+          "support_hull_scope": "Convex hull of actual contact patches; appropriate to a rigid axle bridging two supports",
+          "unloaded_contact_hull_margin_mm": 1.5075258628682562
+        },
+        "fit": {
+          "insert_profile_area_mm2": 404.59500743031504,
+          "measured_minimum_xy_clearance_mm_per_side": 0.3499984741210937,
+          "nominal_mm_per_side": 0.35,
+          "socket_profile_area_mm2": 495.3822787070749,
+          "z_mm": 8
+        },
+        "index": 4,
+        "withdrawal": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "samples": [
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.2
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 3.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 10.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 12.0
+            }
+          ],
+          "scope": "Named finite sample positions, not a continuous swept-volume proof",
+          "status": "PASS"
+        }
+      }
+    ],
+    "sheet_stack_envelopes": [
+      {
+        "bay": 0,
+        "clear_sheet_envelope_mm": [
+          115,
+          8,
+          140
+        ],
+        "exposed_sheet_edge_height_mm": 42.0,
+        "floor_bearing": {
+          "contact_area_mm2": 920.0,
+          "contact_patches": [
+            {
+              "area_mm2": 920.0,
+              "z_mm": 16.0
+            }
+          ],
+          "downward_intersection_mm3": 46.000000000000654,
+          "downward_probe_mm": 0.05,
+          "expected_contact_fraction": 1.0,
+          "gap_mm": 0.0,
+          "lifted_horizontal_contact_area_mm2": 0.0,
+          "lifted_negative_rejected": true,
+          "negative_lift_mm": 0.2,
+          "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+          "seated_intersection_mm3": 0.0,
+          "status": "PASS"
+        },
+        "separator_intersection_volumes_mm3": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "bay": 1,
+        "clear_sheet_envelope_mm": [
+          115,
+          8,
+          140
+        ],
+        "exposed_sheet_edge_height_mm": 42.0,
+        "floor_bearing": {
+          "contact_area_mm2": 920.0,
+          "contact_patches": [
+            {
+              "area_mm2": 920.0,
+              "z_mm": 16.0
+            }
+          ],
+          "downward_intersection_mm3": 46.000000000000654,
+          "downward_probe_mm": 0.05,
+          "expected_contact_fraction": 1.0,
+          "gap_mm": 0.0,
+          "lifted_horizontal_contact_area_mm2": 0.0,
+          "lifted_negative_rejected": true,
+          "negative_lift_mm": 0.2,
+          "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+          "seated_intersection_mm3": 0.0,
+          "status": "PASS"
+        },
+        "separator_intersection_volumes_mm3": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "bay": 2,
+        "clear_sheet_envelope_mm": [
+          115,
+          8,
+          140
+        ],
+        "exposed_sheet_edge_height_mm": 42.0,
+        "floor_bearing": {
+          "contact_area_mm2": 920.0,
+          "contact_patches": [
+            {
+              "area_mm2": 920.0,
+              "z_mm": 16.0
+            }
+          ],
+          "downward_intersection_mm3": 46.000000000000654,
+          "downward_probe_mm": 0.05,
+          "expected_contact_fraction": 1.0,
+          "gap_mm": 0.0,
+          "lifted_horizontal_contact_area_mm2": 0.0,
+          "lifted_negative_rejected": true,
+          "negative_lift_mm": 0.2,
+          "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+          "seated_intersection_mm3": 0.0,
+          "status": "PASS"
+        },
+        "separator_intersection_volumes_mm3": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "bay": 3,
+        "clear_sheet_envelope_mm": [
+          115,
+          8,
+          140
+        ],
+        "exposed_sheet_edge_height_mm": 42.0,
+        "floor_bearing": {
+          "contact_area_mm2": 920.0,
+          "contact_patches": [
+            {
+              "area_mm2": 920.0,
+              "z_mm": 16.0
+            }
+          ],
+          "downward_intersection_mm3": 46.00000000000065,
+          "downward_probe_mm": 0.05,
+          "expected_contact_fraction": 1.0,
+          "gap_mm": 0.0,
+          "lifted_horizontal_contact_area_mm2": 0.0,
+          "lifted_negative_rejected": true,
+          "negative_lift_mm": 0.2,
+          "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+          "seated_intersection_mm3": 0.0,
+          "status": "PASS"
+        },
+        "separator_intersection_volumes_mm3": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "socket_floor_columns": [
+      {
+        "bottom_z_mm": 0.0,
+        "thickness_mm": 6.0,
+        "top_z_mm": 6.0,
+        "xy_mm": [
+          0.0,
+          -26.4
+        ]
+      },
+      {
+        "bottom_z_mm": 0.0,
+        "thickness_mm": 6.0,
+        "top_z_mm": 6.0,
+        "xy_mm": [
+          0.0,
+          -13.2
+        ]
+      },
+      {
+        "bottom_z_mm": 0.0,
+        "thickness_mm": 6.0,
+        "top_z_mm": 6.0,
+        "xy_mm": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "bottom_z_mm": 0.0,
+        "thickness_mm": 6.0,
+        "top_z_mm": 6.0,
+        "xy_mm": [
+          0.0,
+          13.2
+        ]
+      },
+      {
+        "bottom_z_mm": 0.0,
+        "thickness_mm": 6.0,
+        "top_z_mm": 6.0,
+        "xy_mm": [
+          0.0,
+          26.4
+        ]
+      }
+    ],
+    "socket_wall_sections": {
+      "required_mm": 3.2,
+      "samples": [
+        {
+          "closed_voids": 5,
+          "material_area_mm2": 8675.088545300967,
+          "minimum_closed_void_wall_mm": 6.650001525878905,
+          "minimum_intervoid_solid_web_mm": 9.299999952316284,
+          "solid_regions": 1,
+          "z_mm": 6.002
+        },
+        {
+          "closed_voids": 5,
+          "material_area_mm2": 8675.088545300967,
+          "minimum_closed_void_wall_mm": 6.650001525878906,
+          "minimum_intervoid_solid_web_mm": 9.299999952316284,
+          "solid_regions": 1,
+          "z_mm": 6.25
+        },
+        {
+          "closed_voids": 5,
+          "material_area_mm2": 8675.088545300969,
+          "minimum_closed_void_wall_mm": 6.650001525878905,
+          "minimum_intervoid_solid_web_mm": 9.299999952316284,
+          "solid_regions": 1,
+          "z_mm": 6.75
+        },
+        {
+          "closed_voids": 5,
+          "material_area_mm2": 8675.088545300969,
+          "minimum_closed_void_wall_mm": 6.650001525878906,
+          "minimum_intervoid_solid_web_mm": 9.299999952316284,
+          "solid_regions": 1,
+          "z_mm": 7.25
+        },
+        {
+          "closed_voids": 5,
+          "material_area_mm2": 8675.088545300969,
+          "minimum_closed_void_wall_mm": 6.650001525878906,
+          "minimum_intervoid_solid_web_mm": 9.299999952316284,
+          "solid_regions": 1,
+          "z_mm": 7.75
+        },
+        {
+          "closed_voids": 5,
+          "material_area_mm2": 8675.088545300969,
+          "minimum_closed_void_wall_mm": 6.650001525878906,
+          "minimum_intervoid_solid_web_mm": 9.299999952316284,
+          "solid_regions": 1,
+          "z_mm": 8.25
+        },
+        {
+          "closed_voids": 5,
+          "material_area_mm2": 8675.088545300967,
+          "minimum_closed_void_wall_mm": 6.650001525878906,
+          "minimum_intervoid_solid_web_mm": 9.299999952316284,
+          "solid_regions": 1,
+          "z_mm": 8.75
+        },
+        {
+          "closed_voids": 5,
+          "material_area_mm2": 8675.088545300967,
+          "minimum_closed_void_wall_mm": 6.650001525878905,
+          "minimum_intervoid_solid_web_mm": 9.299999952316284,
+          "solid_regions": 1,
+          "z_mm": 9.25
+        },
+        {
+          "closed_voids": 5,
+          "material_area_mm2": 8675.088545300969,
+          "minimum_closed_void_wall_mm": 6.650001525878906,
+          "minimum_intervoid_solid_web_mm": 9.299999952316284,
+          "solid_regions": 1,
+          "z_mm": 9.75
+        },
+        {
+          "closed_voids": 5,
+          "material_area_mm2": 8675.08854530097,
+          "minimum_closed_void_wall_mm": 6.650001525878905,
+          "minimum_intervoid_solid_web_mm": 9.299999952316284,
+          "solid_regions": 1,
+          "z_mm": 10.25
+        },
+        {
+          "closed_voids": 5,
+          "material_area_mm2": 8675.08854530097,
+          "minimum_closed_void_wall_mm": 6.650001525878905,
+          "minimum_intervoid_solid_web_mm": 9.299999952316284,
+          "solid_regions": 1,
+          "z_mm": 10.75
+        },
+        {
+          "closed_voids": 5,
+          "material_area_mm2": 8675.088545300967,
+          "minimum_closed_void_wall_mm": 6.650001525878906,
+          "minimum_intervoid_solid_web_mm": 9.299999952316284,
+          "solid_regions": 1,
+          "z_mm": 11.25
+        },
+        {
+          "closed_voids": 5,
+          "material_area_mm2": 8675.088545300969,
+          "minimum_closed_void_wall_mm": 6.650001525878906,
+          "minimum_intervoid_solid_web_mm": 9.299999952316284,
+          "solid_regions": 1,
+          "z_mm": 11.75
+        },
+        {
+          "closed_voids": 5,
+          "material_area_mm2": 8675.088545300969,
+          "minimum_closed_void_wall_mm": 6.650001525878906,
+          "minimum_intervoid_solid_web_mm": 9.299999952316284,
+          "solid_regions": 1,
+          "z_mm": 12.25
+        },
+        {
+          "closed_voids": 5,
+          "material_area_mm2": 8675.088545300969,
+          "minimum_closed_void_wall_mm": 6.650001525878906,
+          "minimum_intervoid_solid_web_mm": 9.299999952316284,
+          "solid_regions": 1,
+          "z_mm": 12.75
+        },
+        {
+          "closed_voids": 5,
+          "material_area_mm2": 8675.088545300969,
+          "minimum_closed_void_wall_mm": 6.650001525878905,
+          "minimum_intervoid_solid_web_mm": 9.299999952316284,
+          "solid_regions": 1,
+          "z_mm": 13.25
+        },
+        {
+          "closed_voids": 5,
+          "material_area_mm2": 8675.088545300967,
+          "minimum_closed_void_wall_mm": 6.650001525878906,
+          "minimum_intervoid_solid_web_mm": 9.299999952316284,
+          "solid_regions": 1,
+          "z_mm": 13.75
+        },
+        {
+          "closed_voids": 5,
+          "material_area_mm2": 8675.088545300969,
+          "minimum_closed_void_wall_mm": 6.650001525878905,
+          "minimum_intervoid_solid_web_mm": 9.299999952316284,
+          "solid_regions": 1,
+          "z_mm": 14.25
+        },
+        {
+          "closed_voids": 5,
+          "material_area_mm2": 8675.088545300969,
+          "minimum_closed_void_wall_mm": 6.650001525878906,
+          "minimum_intervoid_solid_web_mm": 9.299999952316284,
+          "solid_regions": 1,
+          "z_mm": 14.75
+        },
+        {
+          "closed_voids": 5,
+          "material_area_mm2": 8675.088545300967,
+          "minimum_closed_void_wall_mm": 6.650001525878907,
+          "minimum_intervoid_solid_web_mm": 9.299999952316284,
+          "solid_regions": 1,
+          "z_mm": 15.25
+        },
+        {
+          "closed_voids": 5,
+          "material_area_mm2": 8479.301778144301,
+          "minimum_closed_void_wall_mm": 6.499998331075631,
+          "minimum_intervoid_solid_web_mm": 9.000000625848912,
+          "solid_regions": 1,
+          "z_mm": 15.75
+        },
+        {
+          "closed_voids": 5,
+          "material_area_mm2": 8153.964802234271,
+          "minimum_closed_void_wall_mm": 6.251999971389751,
+          "minimum_intervoid_solid_web_mm": 8.503999060630814,
+          "solid_regions": 1,
+          "z_mm": 15.998
+        }
+      ],
+      "scope": "Final-mesh in-plane closed-void distances; open mouths and all-surface normal thickness need separate checks"
+    },
+    "top_floor_strip_widths_mm": [
+      11.252000000000002,
+      8.503999060630814,
+      8.504000478029253,
+      8.504000478029253,
+      8.503999060630814,
+      11.252000000000002
+    ]
+  },
+  "exports_sha256": "cb0b98679a7c846a1ab568a93a72806835c3ac0515ec247971c81126e5585f15",
+  "family": "bench-service-systems",
+  "limitations": [
+    "Section/ray probes are finite samples, not a global minimum-normal-thickness proof.",
+    "Virtual spool/cable/sheet envelopes are configured assumptions, not manufacturer measurements.",
+    "Contact/clearance geometry does not qualify material strength, long-term creep, adhesion or printed fit."
+  ],
+  "mesh_sha256": {
+    "abrasive-folio-base": "29020a21422571d6c844b0610f098251c70f66bc8175390e969d6aef41f45499",
+    "abrasive-folio-divider": "a50ac4f4119f1832d27db7e86116198bdc4e17def623aaba9f4f9ace2ef23d02"
+  },
+  "schema": 1,
+  "scope": "Final exported geometry and exact posed STEP witnesses; physical printing and actual slicing are separate gates",
+  "sources_sha256": {
+    "projects/bench-service-systems/abrasive-sheet-folio/params.json": "feab5fc4ce9a529dcb4816c70b076283cd70fddfca83567df007b20c09221c9c",
+    "projects/bench-service-systems/model.py": "2679a7374adfa469d64632d3c2ea1ee43644a6405cb4ff573b945568f3706588",
+    "projects/bench-service-systems/validate.py": "1053d1c5908171f0b906dab5ef375de21d00b48f52e51091dcf51da01c8af4c9",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication2.py": "78012f09fcdbdd40e094d722a16f78d82cc2f48c9a0f301d51a68ecfdb3edcb7"
+  },
+  "status": "PASS",
+  "step_sha256": {
+    "abrasive-folio-base": "7e93ee5efa5febea258859b2e1513b6295a60ce294b283e61953a3ae044a459a",
+    "abrasive-folio-divider": "913a60614434552d2967bdbb525bd87011c48ee01ae45146eaaa92e370c45685"
+  },
+  "variant": "abrasive-sheet-folio"
+}

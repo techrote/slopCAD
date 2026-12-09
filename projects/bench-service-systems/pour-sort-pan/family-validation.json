@@ -1,0 +1,173 @@
+{
+  "checks": {
+    "floor_columns": [
+      {
+        "bottom_z_mm": 0.0,
+        "thickness_mm": 4.866503,
+        "top_z_mm": 4.866503,
+        "xy_mm": [
+          0.0,
+          -101.0
+        ]
+      },
+      {
+        "bottom_z_mm": 0.0,
+        "thickness_mm": 5.354187,
+        "top_z_mm": 5.354187,
+        "xy_mm": [
+          0.0,
+          -79.0
+        ]
+      },
+      {
+        "bottom_z_mm": 0.0,
+        "thickness_mm": 6.662069,
+        "top_z_mm": 6.662069,
+        "xy_mm": [
+          0.0,
+          -20.0
+        ]
+      },
+      {
+        "bottom_z_mm": 0.0,
+        "thickness_mm": 7.548768,
+        "top_z_mm": 7.548768,
+        "xy_mm": [
+          0.0,
+          20.0
+        ]
+      },
+      {
+        "bottom_z_mm": 0.0,
+        "thickness_mm": 8.13399,
+        "top_z_mm": 8.13399,
+        "xy_mm": [
+          0.0,
+          46.4
+        ]
+      }
+    ],
+    "measured_floor_slope": 0.022167487684729065,
+    "open_throat_and_cheeks": [
+      {
+        "clear_route_width_mm": 24.0,
+        "solid_side_widths_mm": [
+          3.6000003814697266,
+          3.6000003814697266
+        ],
+        "y_mm": -101,
+        "z_mm": 6.866502463054187
+      },
+      {
+        "clear_route_width_mm": 24.0,
+        "solid_side_widths_mm": [
+          3.6000003814697266,
+          3.6000003814697266
+        ],
+        "y_mm": -79,
+        "z_mm": 7.354187192118227
+      },
+      {
+        "clear_route_width_mm": 172.8000030517578,
+        "solid_side_widths_mm": [
+          3.5999984741210938,
+          3.5999984741210938
+        ],
+        "y_mm": -20,
+        "z_mm": 8.662068965517241
+      },
+      {
+        "clear_route_width_mm": 172.8000030517578,
+        "solid_side_widths_mm": [
+          7.131992582168067,
+          7.131992582168067
+        ],
+        "y_mm": 20,
+        "z_mm": 9.548768472906403
+      },
+      {
+        "clear_route_width_mm": 172.8000030517578,
+        "solid_side_widths_mm": [
+          3.5999984741210938,
+          3.5999984741210938
+        ],
+        "y_mm": 46.4,
+        "z_mm": 10.133990147783251
+      }
+    ],
+    "sampled_item_envelope_probes": [
+      {
+        "centre_mm": [
+          0,
+          -101,
+          12.266502463054186
+        ],
+        "diameter_mm": 14.0,
+        "intersection_mm3": 0.0
+      },
+      {
+        "centre_mm": [
+          0,
+          -79,
+          12.754187192118227
+        ],
+        "diameter_mm": 14.0,
+        "intersection_mm3": 0.0
+      },
+      {
+        "centre_mm": [
+          0,
+          -20,
+          14.062068965517241
+        ],
+        "diameter_mm": 14.0,
+        "intersection_mm3": 0.0
+      },
+      {
+        "centre_mm": [
+          0,
+          20,
+          14.948768472906403
+        ],
+        "diameter_mm": 14.0,
+        "intersection_mm3": 0.0
+      },
+      {
+        "centre_mm": [
+          0,
+          46.4,
+          15.533990147783252
+        ],
+        "diameter_mm": 14.0,
+        "intersection_mm3": 0.0
+      }
+    ],
+    "scope": "Sampled exported floors/open-route sections and exact envelope collisions; flow, jams and every-surface thickness remain untested",
+    "top_rear_rim_width_mm": 3.5999984741210938
+  },
+  "exports_sha256": "abe83e1bdc4bdbe351407e7b29a548c98df2c665ee17cd4c94ca97e65d099634",
+  "family": "bench-service-systems",
+  "limitations": [
+    "Section/ray probes are finite samples, not a global minimum-normal-thickness proof.",
+    "Virtual spool/cable/sheet envelopes are configured assumptions, not manufacturer measurements.",
+    "Contact/clearance geometry does not qualify material strength, long-term creep, adhesion or printed fit."
+  ],
+  "mesh_sha256": {
+    "pour-sort-pan": "fdef235f6adad6f8fcd061a3160432691e50fb1bbc80018fda9339ee6b59d598"
+  },
+  "schema": 1,
+  "scope": "Final exported geometry and exact posed STEP witnesses; physical printing and actual slicing are separate gates",
+  "sources_sha256": {
+    "projects/bench-service-systems/model.py": "2679a7374adfa469d64632d3c2ea1ee43644a6405cb4ff573b945568f3706588",
+    "projects/bench-service-systems/pour-sort-pan/params.json": "7b96b5802cf4e4c7b833d2e09be449b73ead8f612538518dbde30c223b8507d4",
+    "projects/bench-service-systems/validate.py": "1053d1c5908171f0b906dab5ef375de21d00b48f52e51091dcf51da01c8af4c9",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication2.py": "78012f09fcdbdd40e094d722a16f78d82cc2f48c9a0f301d51a68ecfdb3edcb7"
+  },
+  "status": "PASS",
+  "step_sha256": {
+    "pour-sort-pan": "0ab62b28b73ce647197e03fe5dd99a20b1b332ac4d0d6a481f923e7fdf0b2bc4"
+  },
+  "variant": "pour-sort-pan"
+}

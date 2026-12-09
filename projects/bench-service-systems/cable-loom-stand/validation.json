@@ -1,0 +1,192 @@
+{
+  "exports_sha256": "8bd6a62899a0579ed5e0ac2b3a6284c7775f7e85fac4dd29e182b1bbed50a7f1",
+  "family": "bench-service-systems",
+  "parts": [
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 16888.0,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -89.0,
+            -48.0,
+            0.0
+          ],
+          [
+            89.0,
+            48.0,
+            20.0
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 1.0000000116860974e-07,
+          "volume_relative_error": 1.357161582005964e-08
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          -0.04076316612457352,
+          -0.005275945699480047,
+          5.848461387582425
+        ],
+        "empty_uniform_solid_stability_margin_mm": 47.99472405430052,
+        "euler_characteristic": 2,
+        "extents_mm": [
+          178.0,
+          96.0,
+          20.0
+        ],
+        "mesh_sha256": "92962a7f09ca375de56126dcce4652753d3f0ddb42b8c3685fef491244a5b460",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 0.0,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 48561.32374686026,
+        "triangles": 192,
+        "vertices_after_welding": 98,
+        "volume_mm3": 145323.58114305363,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "cable-loom-foot",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -89.0,
+            -48.0,
+            0.0
+          ],
+          [
+            89.0,
+            48.0,
+            20.0000001
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 142,
+        "extents_mm": [
+          178.0,
+          96.0,
+          20.0000001
+        ],
+        "faces": 54,
+        "solids": 1,
+        "volume_mm3": 145323.57917078657
+      }
+    },
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 8785.06504390946,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -79.0,
+            -4.440892098500626e-16,
+            0.0
+          ],
+          [
+            79.0,
+            100.0,
+            8.0
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 1.0658141036401503e-14,
+          "volume_relative_error": 4.130506685848312e-06
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          -0.7769330396277122,
+          50.971920931274205,
+          4.0015828614396645
+        ],
+        "empty_uniform_solid_stability_margin_mm": 49.028079068725795,
+        "euler_characteristic": -6,
+        "extents_mm": [
+          158.0,
+          100.0,
+          8.0
+        ],
+        "mesh_sha256": "8c4a85f252b3a6df4936228ebb44a6e03cfaf127d670f2fc0cd5d5cb28f53fa4",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 45.000049329102865,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 29465.75286892531,
+        "triangles": 2084,
+        "vertices_after_welding": 1036,
+        "volume_mm3": 70687.08057351036,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "cable-loom-comb",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -79.0,
+            -4.440892098501e-16,
+            -4.440892098500626e-16
+          ],
+          [
+            79.0,
+            100.0,
+            8.000000000000009
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 150,
+        "extents_mm": [
+          158.0,
+          100.0,
+          8.000000000000009
+        ],
+        "faces": 52,
+        "solids": 1,
+        "volume_mm3": 70686.78860125756
+      }
+    }
+  ],
+  "schema": 1,
+  "scope": "Solid/mesh/export checks; family measurements, slicing and physical fit are separate",
+  "sources_sha256": {
+    "projects/bench-service-systems/cable-loom-stand/params.json": "9a76d01e2344f76107602c044f709d168383d8220dc21078d62703daf1341b8c",
+    "projects/bench-service-systems/model.py": "2679a7374adfa469d64632d3c2ea1ee43644a6405cb4ff573b945568f3706588",
+    "projects/bench-service-systems/validate.py": "1053d1c5908171f0b906dab5ef375de21d00b48f52e51091dcf51da01c8af4c9",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication2.py": "78012f09fcdbdd40e094d722a16f78d82cc2f48c9a0f301d51a68ecfdb3edcb7"
+  },
+  "status": "PASS",
+  "variant": "cable-loom-stand",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

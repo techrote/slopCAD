@@ -1,0 +1,201 @@
+{
+  "coordinates": "right handed; X width, +Y rear, +Z print-up; bed Z=0",
+  "disposition": "Experimental / Draft / HOLD; unprinted",
+  "export_settings": {
+    "absolute_linear_deflection_mm": 0.01,
+    "angular_deflection_rad": 0.08,
+    "binary_stl": true,
+    "relative_deflection": false
+  },
+  "family": "bench-service-systems",
+  "parameters": {
+    "assessment_cable_mass_each_g": 40,
+    "assessment_printed_mass_g": 120,
+    "assessment_pull_force_n": 0.5,
+    "assessment_tail_offset_y_mm": 15,
+    "base_depth": 96,
+    "base_floor": 6,
+    "base_margin": 10,
+    "cable_diameters": [
+      4,
+      4,
+      6,
+      6,
+      8,
+      8
+    ],
+    "cable_radial_clearance": 0.75,
+    "centre_post_width": 12,
+    "clearance": 0.35,
+    "comb_height": 100,
+    "comb_thickness": 8,
+    "comb_width": 158,
+    "lead": 0.6,
+    "post_width": 10,
+    "rail_height": 28,
+    "receiver_wall": 7,
+    "root_corners": [
+      1.8,
+      1.8,
+      3,
+      1.8
+    ],
+    "seat_depth": 14,
+    "slot_depth": 20,
+    "slot_pitch": 22,
+    "strut_width": 8
+  },
+  "parts": [
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -89.0,
+            -48.0,
+            0.0
+          ],
+          [
+            89.0,
+            48.0,
+            20.0000001
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 142,
+        "extents_mm": [
+          178.0,
+          96.0,
+          20.0000001
+        ],
+        "faces": 54,
+        "solids": 1,
+        "volume_mm3": 145323.57917077784
+      },
+      "features": [],
+      "metadata": {
+        "assembly_poses": [
+          {
+            "rotate_xyz_deg": [
+              0,
+              0,
+              0
+            ],
+            "translate_mm": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "colour": "#596b72",
+        "critical_z_mm": [
+          6,
+          19.4,
+          20
+        ],
+        "design_class": "product_base",
+        "layer_start_mm": 0.24,
+        "nozzle_start_mm": 0.6,
+        "physical_status": "Unprinted; fit, flow, loads and stability provisional",
+        "print_orientation": "As exported: flat face or foot on Z=0; +Z upward",
+        "purpose": "Broad faceted foot with braced keyed gravity receiver",
+        "quantity": 1,
+        "supports": "Not intended; inspect actual slicer output for the retained orientation"
+      },
+      "name": "cable-loom-foot",
+      "step": "cable-loom-foot.step",
+      "step_sha256": "7b9bf16c848c31bfe7e86153b90da494b775e60b65e3d02baf8aa5a810ae4703",
+      "stl": "cable-loom-foot.stl",
+      "stl_sha256": "92962a7f09ca375de56126dcce4652753d3f0ddb42b8c3685fef491244a5b460"
+    },
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -79.0,
+            -4.440892098500626e-16,
+            0.0
+          ],
+          [
+            79.0,
+            100.0,
+            8.00000000000001
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 150,
+        "extents_mm": [
+          158.0,
+          100.0,
+          8.00000000000001
+        ],
+        "faces": 52,
+        "solids": 1,
+        "volume_mm3": 70686.78860125745
+      },
+      "features": [],
+      "metadata": {
+        "assembly_poses": [
+          {
+            "rotate_xyz_deg": [
+              90,
+              0,
+              0
+            ],
+            "translate_mm": [
+              0,
+              4.0,
+              6
+            ]
+          }
+        ],
+        "colour": "#337383",
+        "critical_z_mm": [
+          1.8,
+          3,
+          8
+        ],
+        "design_class": "product_component",
+        "layer_start_mm": 0.24,
+        "loading_assumptions": {
+          "cable_mass_each_g": 40,
+          "pull_force_n": 0.5,
+          "scope": "Drape light cables with balanced tails; no clamp, pull-strain relief or carry rating"
+        },
+        "nozzle_start_mm": 0.6,
+        "physical_status": "Unprinted; fit, flow, loads and stability provisional",
+        "print_orientation": "As exported: flat face or foot on Z=0; +Z upward",
+        "purpose": "Removable trussed comb with six open-loading rounded cable channels",
+        "quantity": 1,
+        "supports": "Not intended; inspect actual slicer output for the retained orientation"
+      },
+      "name": "cable-loom-comb",
+      "step": "cable-loom-comb.step",
+      "step_sha256": "d29828ebac04f9d4d73d13ded26a0daa1e460404d23738a2f21ece015fa6a35f",
+      "stl": "cable-loom-comb.stl",
+      "stl_sha256": "8c4a85f252b3a6df4936228ebb44a6e03cfaf127d670f2fc0cd5d5cb28f53fa4"
+    }
+  ],
+  "schema": 1,
+  "sources_sha256": {
+    "projects/bench-service-systems/cable-loom-stand/params.json": "9a76d01e2344f76107602c044f709d168383d8220dc21078d62703daf1341b8c",
+    "projects/bench-service-systems/model.py": "2679a7374adfa469d64632d3c2ea1ee43644a6405cb4ff573b945568f3706588",
+    "projects/bench-service-systems/validate.py": "1053d1c5908171f0b906dab5ef375de21d00b48f52e51091dcf51da01c8af4c9",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication2.py": "78012f09fcdbdd40e094d722a16f78d82cc2f48c9a0f301d51a68ecfdb3edcb7"
+  },
+  "status": "EXPORTED_PENDING_INDEPENDENT_VALIDATION",
+  "units": "mm",
+  "variant": "cable-loom-stand",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

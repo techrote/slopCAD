@@ -1,0 +1,126 @@
+{
+  "coordinates": "right handed; X width, +Y rear, +Z print-up; bed Z=0",
+  "disposition": "Experimental / Draft / HOLD; unprinted",
+  "export_settings": {
+    "absolute_linear_deflection_mm": 0.01,
+    "angular_deflection_rad": 0.08,
+    "binary_stl": true,
+    "relative_deflection": false
+  },
+  "family": "bench-service-systems",
+  "parameters": {
+    "assessment_contents_g": 400,
+    "assessment_item_diameter": 14,
+    "floor": 4.8,
+    "foot_flare": 2.4,
+    "funnel_start_y": -24,
+    "height": 28,
+    "rear_corner": 10,
+    "rear_floor_rise": 3.6,
+    "rear_y": 62,
+    "rib_projection": 4.5,
+    "rib_width": 5.4,
+    "rib_y": [
+      -8,
+      20,
+      40
+    ],
+    "spout_end_y": -104,
+    "spout_height": 14.4,
+    "throat_start_y": -76,
+    "throat_width": 24,
+    "wall": 3.6,
+    "width": 180
+  },
+  "parts": [
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -94.2000001,
+            -104.0000001,
+            -1e-07
+          ],
+          [
+            94.2000001,
+            64.4000001,
+            28.000000000000004
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 230,
+        "extents_mm": [
+          188.4000002,
+          168.4000002,
+          28.000000100000005
+        ],
+        "faces": 84,
+        "solids": 1,
+        "volume_mm3": 202628.74637370108
+      },
+      "features": [],
+      "metadata": {
+        "assembly_poses": [
+          {
+            "rotate_xyz_deg": [
+              0,
+              0,
+              0
+            ],
+            "translate_mm": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "colour": "#b56b34",
+        "critical_z_mm": [
+          4.8,
+          8.4,
+          14.4,
+          28
+        ],
+        "design_class": "product",
+        "layer_start_mm": 0.24,
+        "loading_assumptions": {
+          "contents_g": 400,
+          "item_diameter_mm": 14,
+          "scope": "Manual desktop sorting and tilted pouring; no metering, flow or carry rating"
+        },
+        "nozzle_start_mm": 0.6,
+        "physical_status": "Unprinted; fit, flow, loads and stability provisional",
+        "print_orientation": "As exported: flat face or foot on Z=0; +Z upward",
+        "purpose": "Faceted sorting basin with a continuous sloped floor, converging funnel and open pour throat",
+        "quantity": 1,
+        "supports": "Not intended; inspect actual slicer output for the retained orientation"
+      },
+      "name": "pour-sort-pan",
+      "step": "pour-sort-pan.step",
+      "step_sha256": "0ab62b28b73ce647197e03fe5dd99a20b1b332ac4d0d6a481f923e7fdf0b2bc4",
+      "stl": "pour-sort-pan.stl",
+      "stl_sha256": "fdef235f6adad6f8fcd061a3160432691e50fb1bbc80018fda9339ee6b59d598"
+    }
+  ],
+  "schema": 1,
+  "sources_sha256": {
+    "projects/bench-service-systems/model.py": "2679a7374adfa469d64632d3c2ea1ee43644a6405cb4ff573b945568f3706588",
+    "projects/bench-service-systems/pour-sort-pan/params.json": "7b96b5802cf4e4c7b833d2e09be449b73ead8f612538518dbde30c223b8507d4",
+    "projects/bench-service-systems/validate.py": "1053d1c5908171f0b906dab5ef375de21d00b48f52e51091dcf51da01c8af4c9",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication2.py": "78012f09fcdbdd40e094d722a16f78d82cc2f48c9a0f301d51a68ecfdb3edcb7"
+  },
+  "status": "EXPORTED_PENDING_INDEPENDENT_VALIDATION",
+  "units": "mm",
+  "variant": "pour-sort-pan",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

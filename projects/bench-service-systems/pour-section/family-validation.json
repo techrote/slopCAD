@@ -1,0 +1,93 @@
+{
+  "checks": {
+    "derivation": "Literal final-pan crop, with intentionally exposed inspection faces",
+    "floor_columns": [
+      {
+        "bottom_z_mm": 0.0,
+        "thickness_mm": 4.866503,
+        "top_z_mm": 4.866503,
+        "xy_mm": [
+          0.0,
+          3.0
+        ]
+      },
+      {
+        "bottom_z_mm": 0.0,
+        "thickness_mm": 5.354187,
+        "top_z_mm": 5.354187,
+        "xy_mm": [
+          0.0,
+          25.0
+        ]
+      }
+    ],
+    "measured_floor_slope": 0.022167487684729065,
+    "open_throat_and_cheeks": [
+      {
+        "clear_route_width_mm": 24.0,
+        "solid_side_widths_mm": [
+          3.6000003814697266,
+          3.6000003814697266
+        ],
+        "y_mm": 3,
+        "z_mm": 6.866502463054187
+      },
+      {
+        "clear_route_width_mm": 24.0,
+        "solid_side_widths_mm": [
+          3.6000003814697266,
+          3.6000003814697266
+        ],
+        "y_mm": 25,
+        "z_mm": 7.354187192118227
+      }
+    ],
+    "sampled_item_envelope_probes": [
+      {
+        "centre_mm": [
+          0,
+          3,
+          12.266502463054186
+        ],
+        "diameter_mm": 14.0,
+        "intersection_mm3": 0.0
+      },
+      {
+        "centre_mm": [
+          0,
+          25,
+          12.754187192118227
+        ],
+        "diameter_mm": 14.0,
+        "intersection_mm3": 0.0
+      }
+    ],
+    "scope": "Sampled exported floors/open-route sections and exact envelope collisions; flow, jams and every-surface thickness remain untested",
+    "top_rear_rim_width_mm": null
+  },
+  "exports_sha256": "3d91013b654ac99f18153994f3b66053ffc3b4fe7b3184684af7ec0213d88c44",
+  "family": "bench-service-systems",
+  "limitations": [
+    "Section/ray probes are finite samples, not a global minimum-normal-thickness proof.",
+    "Virtual spool/cable/sheet envelopes are configured assumptions, not manufacturer measurements.",
+    "Contact/clearance geometry does not qualify material strength, long-term creep, adhesion or printed fit."
+  ],
+  "mesh_sha256": {
+    "pour-throat-section": "e94c85781034cd1d6d9148d9a2e4a44856bde48b6c78b7c568b363dcfed8e5c6"
+  },
+  "schema": 1,
+  "scope": "Final exported geometry and exact posed STEP witnesses; physical printing and actual slicing are separate gates",
+  "sources_sha256": {
+    "projects/bench-service-systems/model.py": "2679a7374adfa469d64632d3c2ea1ee43644a6405cb4ff573b945568f3706588",
+    "projects/bench-service-systems/pour-section/params.json": "4d6e3058d265b92d70b1b39dc0bfc68d2b3124d854cfa2a6489a1c260b688fe9",
+    "projects/bench-service-systems/validate.py": "1053d1c5908171f0b906dab5ef375de21d00b48f52e51091dcf51da01c8af4c9",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication2.py": "78012f09fcdbdd40e094d722a16f78d82cc2f48c9a0f301d51a68ecfdb3edcb7"
+  },
+  "status": "PASS",
+  "step_sha256": {
+    "pour-throat-section": "2062fb8de1f9f3fd204176e071befdb0f4386e991f3ad2ad86289a4169408b5f"
+  },
+  "variant": "pour-section"
+}

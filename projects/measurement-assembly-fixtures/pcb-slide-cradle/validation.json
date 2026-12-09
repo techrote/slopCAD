@@ -1,0 +1,275 @@
+{
+  "exports_sha256": "f3a96191e142802ff2aa123ceb3aac3427a7e01b908dfec8590c99920570f2a2",
+  "family": "measurement-assembly-fixtures",
+  "parts": [
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 6859.5,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -100.0,
+            -55.0,
+            0.0
+          ],
+          [
+            100.0,
+            55.0,
+            16.0
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 0.0,
+          "volume_relative_error": 4.556631900597825e-09
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          0.0,
+          0.0,
+          7.357840163525727
+        ],
+        "empty_uniform_solid_stability_margin_mm": 55.0,
+        "euler_characteristic": 0,
+        "extents_mm": [
+          200.0,
+          110.0,
+          16.0
+        ],
+        "mesh_sha256": "051bc7179c4dfd74b29e582ed4a40b457d5e47a79caaedda8219368ad5b7b0b1",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 0.0,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 28612.199710507186,
+        "triangles": 80,
+        "vertices_after_welding": 40,
+        "volume_mm3": 86584.80039453506,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "rail-base",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -100.0,
+            -55.0,
+            0.0
+          ],
+          [
+            100.0,
+            55.0,
+            16.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 60,
+        "extents_mm": [
+          200.0,
+          110.0,
+          16.0
+        ],
+        "faces": 21,
+        "solids": 1,
+        "volume_mm3": 86584.8
+      }
+    },
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 3895.9973008456636,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -16.0,
+            -61.349998474121094,
+            -7.105427357601002e-15
+          ],
+          [
+            16.0,
+            61.349998474121094,
+            18.0
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 1.5258789076710855e-06,
+          "volume_relative_error": 2.099442369992243e-06
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          0.036831120401844136,
+          2.1697064032159316e-14,
+          5.464903809817133
+        ],
+        "empty_uniform_solid_stability_margin_mm": 15.963168879598154,
+        "euler_characteristic": -6,
+        "extents_mm": [
+          32.0,
+          122.69999694824219,
+          18.000000000000007
+        ],
+        "mesh_sha256": "419044cbe13bfb0a63ac3f0a2346976129d48c00405e4bc2c8e1ea4621901d2d",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 90.0,
+          "nonbed_downward_area_over_45deg_mm2": 46.99892327431897,
+          "nonbed_downward_area_over_60deg_mm2": 40.87521094140215,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 13647.580585741902,
+        "triangles": 2652,
+        "vertices_after_welding": 1320,
+        "volume_mm3": 32192.923887135443,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "sliding-carriage",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -16.0,
+            -61.35,
+            -7.92098886793269e-15
+          ],
+          [
+            16.0,
+            61.35,
+            18.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 96,
+        "extents_mm": [
+          32.0,
+          122.7,
+          18.000000000000007
+        ],
+        "faces": 36,
+        "solids": 1,
+        "volume_mm3": 32192.85630008895
+      }
+    },
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 214.51869833943107,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -13.0,
+            -7.0,
+            0.0
+          ],
+          [
+            3.5,
+            7.0,
+            11.0
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 0.0,
+          "volume_relative_error": 1.427857877230568e-05
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          -4.971723434702141,
+          3.421508660210788e-16,
+          5.027553719357986
+        ],
+        "empty_uniform_solid_stability_margin_mm": 7.0,
+        "euler_characteristic": 0,
+        "extents_mm": [
+          16.5,
+          14.0,
+          11.0
+        ],
+        "mesh_sha256": "a9212b545fb88c8908a020b4310c791199cfd66e6ca58524cca343f0ac3a30c2",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 0.0,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 1250.5912343512823,
+        "triangles": 704,
+        "vertices_after_welding": 352,
+        "volume_mm3": 2104.383505664458,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "board-edge-rest",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -13.0,
+            -7.000000000000001,
+            0.0
+          ],
+          [
+            3.5,
+            7.0,
+            11.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 57,
+        "extents_mm": [
+          16.5,
+          14.0,
+          11.0
+        ],
+        "faces": 22,
+        "solids": 1,
+        "volume_mm3": 2104.35345848791
+      }
+    }
+  ],
+  "schema": 1,
+  "scope": "Solid/mesh/export checks; family measurements, slicing and physical fit are separate",
+  "sources_sha256": {
+    "projects/measurement-assembly-fixtures/model.py": "41b65418a6dc2b605af41ad513f22c975f92b32a214af3199a7036c3dabb07f8",
+    "projects/measurement-assembly-fixtures/pcb-slide-cradle/params.json": "4d50e6b04702e3a751320cb228de516ee099b0a29241678dc050f2eb7115cba6",
+    "projects/measurement-assembly-fixtures/verification.py": "28275934c35071e98ffe25219d3437cefef607e08cff8da068b45797e42b7eae",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication2.py": "78012f09fcdbdd40e094d722a16f78d82cc2f48c9a0f301d51a68ecfdb3edcb7"
+  },
+  "status": "PASS",
+  "variant": "pcb-slide-cradle",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}
