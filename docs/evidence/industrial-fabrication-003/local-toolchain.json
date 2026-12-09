@@ -1,0 +1,22 @@
+{
+  "scope": "Local development and independent slicing toolchain; final delivery records the exact generating source and CI run separately.",
+  "python": "3.12.16",
+  "packages": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "trimesh": "4.11.1",
+    "shapely": "2.1.2",
+    "pymeshlab": "2025.7",
+    "reportlab": "4.4.9",
+    "Pillow": "12.3.0"
+  },
+  "slicer": {
+    "source": "https://github.com/prusa3d/PrusaSlicer/releases/download/version_2.7.2/PrusaSlicer-2.7.2%2Blinux-x64-GTK3-202402291307.tar.bz2",
+    "expected_release_size_bytes": 83015570,
+    "observed_sha256": "2c2a1f5addad12e24820d5680ee68b3e99a5618c74badc545e0a8504ea8e8bfc",
+    "upstream_digest_published": false
+  },
+  "slicer_banner": "PrusaSlicer-2.7.2+linux-x64-GTK3-202402291307 based on Slic3r (with GUI support)",
+  "execution": "Official Linux executable invoked headlessly. Archive checksum is locally observed, not an upstream signature."
+}

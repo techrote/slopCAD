@@ -1,0 +1,1599 @@
+{
+  "family": "layout-assist-fixtures",
+  "collection": "industrial-fabrication-003",
+  "review_date": "2026-12-09",
+  "record_kind": "FIXED_LOCAL_INSPECTION_NARRATIVE",
+  "review_basis": "Dated local inspection of exact bound source/export/G-code and selected actual model/toolpath images. Regeneration is not a new visual review and does not automatically qualify changed hosted-CI artifacts.",
+  "status": "DIGITAL_CHECKS_PASS_PHYSICAL_TESTS_PENDING",
+  "disposition": "UNPRINTED / Experimental / Draft / HOLD",
+  "product_count": 4,
+  "variant_count": 5,
+  "export_entries": 16,
+  "distinct_stl_hashes": 16,
+  "physical_product_pieces": 12,
+  "coupon_pieces": 6,
+  "models": [
+    {
+      "variant": "centre-finding-square",
+      "part": "centre-head",
+      "quantity": 1,
+      "stl_sha256": "bca2b3282f18a64647c3995e74ec3dd5a3a12231c7a5180dd3c6ae1cf078b7d3",
+      "step_sha256": "fc20af6324478d9cfab47363807fe19080357a641bc31a0be69dcce556f8cc2a",
+      "dimensions_mm": [
+        140.8111831820431,
+        126.66904755831214,
+        18.0
+      ],
+      "volume_mm3": 46188.64935404648,
+      "print_orientation": "As exported; the supplied flat face is on Z=0",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "critical_z_mm": [
+        0,
+        2.5,
+        6.0,
+        18.0
+      ],
+      "support_policy": null,
+      "common_status": "PASS",
+      "first_layer_estimated_bead_footprint": {
+        "components": 1,
+        "area_mm2": 5289.043719026365,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode": "build/industrial-fabrication-003/slicing/layout-assist-fixtures--centre-finding-square--centre-head.gcode",
+          "gcode_sha256": "520bb79b1859641e9cf38c1f90e107ba62914706f84079fd526ea13e600a9786",
+          "slice_receipt_sha256": "b4488066b633d3c3b4975f6b35dca00b69271ad156ae1ab58de2ce148838adcd",
+          "filament_g": 41.0,
+          "estimated_time": "1h 46m 27s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 18.0
+        },
+        {
+          "supports_enabled": true,
+          "gcode": "build/industrial-fabrication-003/slicing/layout-assist-fixtures--centre-finding-square--centre-head--support-probe.gcode",
+          "gcode_sha256": "dc2ec4b14fa6e65a917d7e55487208b3891ed1ffb7334e254e3dbbb4a7974f63",
+          "slice_receipt_sha256": "e6c4a8319237a57eddc604581ff57cb8fce356c70359da984c8cf42b982ab6f9",
+          "filament_g": 41.0,
+          "estimated_time": "1h 46m 27s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 18.0
+        }
+      ]
+    },
+    {
+      "variant": "centre-finding-square",
+      "part": "rule-clamp",
+      "quantity": 1,
+      "stl_sha256": "1804067cc563e0f9c7a4b8b83b9b66d5f30525a1d2c05105e67b384c01222a83",
+      "step_sha256": "7ddbe9dc3bace28088a63de2169e8e6be526f2a281e8f77993c589d63d34c403",
+      "dimensions_mm": [
+        55.154328932550705,
+        55.15432893255071,
+        6.5
+      ],
+      "volume_mm3": 8858.580990236132,
+      "print_orientation": "As exported; the supplied flat face is on Z=0",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            -6.8
+          ]
+        }
+      ],
+      "critical_z_mm": [
+        0,
+        6.0,
+        6.5
+      ],
+      "support_policy": null,
+      "common_status": "PASS",
+      "first_layer_estimated_bead_footprint": {
+        "components": 1,
+        "area_mm2": 1397.7488571597794,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode": "build/industrial-fabrication-003/slicing/layout-assist-fixtures--centre-finding-square--rule-clamp.gcode",
+          "gcode_sha256": "5e13a39974b4b4ea0a369aa021e71f0a0a467941dfee638480f71f3b6474a11e",
+          "slice_receipt_sha256": "a51794a1ff57afe1a9292ec3d81555551e3a080931e100c099cd2c3d6f18569b",
+          "filament_g": 7.94,
+          "estimated_time": "24m 1s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 6.48
+        },
+        {
+          "supports_enabled": true,
+          "gcode": "build/industrial-fabrication-003/slicing/layout-assist-fixtures--centre-finding-square--rule-clamp--support-probe.gcode",
+          "gcode_sha256": "767c665c0835fe6f5f0feeb32462285e7b599d60c65828598ce614a46f11a86b",
+          "slice_receipt_sha256": "e231089f016400b23f9f82f0e734bb55f8b4d9b8567d8eabfd6fb27e33983e60",
+          "filament_g": 7.94,
+          "estimated_time": "24m 1s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 6.48
+        }
+      ]
+    },
+    {
+      "variant": "beam-compass-heads",
+      "part": "pivot-head",
+      "quantity": 1,
+      "stl_sha256": "d250c797d50843ddef4318c206b431037711380cea3dfaa634b989c7354ac2d9",
+      "step_sha256": "add9647cb7e9f841201d43132d5ddf6ee5854eba3d945c0a3ac68a6e59c7d129",
+      "dimensions_mm": [
+        34.0,
+        70.5,
+        14.2
+      ],
+      "volume_mm3": 23423.091265530795,
+      "print_orientation": "As exported; the supplied flat face is on Z=0",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "critical_z_mm": [
+        0,
+        2.8853430349157314,
+        5,
+        4.8999999999999995,
+        9.3,
+        14.2
+      ],
+      "support_policy": {
+        "coupon": "interface-and-contact-coupons/side-clamp-pod.stl",
+        "policy": "Evaluate with supports; horizontal side-clamp hardware passages may need local support",
+        "removal_access": "The nut loads from the open top and the screw enters from the outside; the vertical tool bore stays open. Print side-clamp-pod coupon first; clear support without enlarging its backing wall."
+      },
+      "common_status": "PASS",
+      "first_layer_estimated_bead_footprint": {
+        "components": 1,
+        "area_mm2": 2107.992759670319,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode": "build/industrial-fabrication-003/slicing/layout-assist-fixtures--beam-compass-heads--pivot-head.gcode",
+          "gcode_sha256": "bd869b7ed333c73fa6af945c91ef8218a7ba45f0bb6fd5d79905318f2c551e79",
+          "slice_receipt_sha256": "9ebf17e7b82eeceeb9e3b91d69c2b14e1853ccaf4cfba6eb12b56ce9d03d1436",
+          "filament_g": 20.19,
+          "estimated_time": "1h 3m 51s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 14.16
+        },
+        {
+          "supports_enabled": true,
+          "gcode": "build/industrial-fabrication-003/slicing/layout-assist-fixtures--beam-compass-heads--pivot-head--support-probe.gcode",
+          "gcode_sha256": "4f6b9f0690ebbad2a703aa97e5f21de98301e53604d751c0156d456407ff4b35",
+          "slice_receipt_sha256": "5f03008865050e633f7491ee7f245569010123b98eef6c6922f44f035a47372d",
+          "filament_g": 20.51,
+          "estimated_time": "1h 4m 57s",
+          "support_path_mm": 1352.0946217847227,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 14.16
+        }
+      ]
+    },
+    {
+      "variant": "beam-compass-heads",
+      "part": "pencil-head",
+      "quantity": 1,
+      "stl_sha256": "0a18364318864634ca351babe1563bf755c5416f9fa053ea98d33ac21fd2322d",
+      "step_sha256": "e025480c9abf1ea6f36be2153782563d6f26f621439bfbfcd4c46fcddbef9e2f",
+      "dimensions_mm": [
+        34.0,
+        70.5,
+        14.200000199999998
+      ],
+      "volume_mm3": 23053.54235798911,
+      "print_orientation": "As exported; the supplied flat face is on Z=0",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            120,
+            0,
+            0
+          ]
+        }
+      ],
+      "critical_z_mm": [
+        0,
+        2.8853430349157314,
+        5,
+        4.8999999999999995,
+        9.3,
+        14.2
+      ],
+      "support_policy": {
+        "coupon": "interface-and-contact-coupons/side-clamp-pod.stl",
+        "policy": "Evaluate with supports; horizontal side-clamp hardware passages may need local support",
+        "removal_access": "The nut loads from the open top and the screw enters from the outside; the vertical tool bore stays open. Print side-clamp-pod coupon first; clear support without enlarging its backing wall."
+      },
+      "common_status": "PASS",
+      "first_layer_estimated_bead_footprint": {
+        "components": 1,
+        "area_mm2": 2079.777848595593,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode": "build/industrial-fabrication-003/slicing/layout-assist-fixtures--beam-compass-heads--pencil-head.gcode",
+          "gcode_sha256": "30660f1bc7a64943ac4fcbbb0595c5bc3e6a1fcc4f34e20961da6ab085a5d78a",
+          "slice_receipt_sha256": "43cf5d27a24a9d598c40ed3a89fd2b07154f049e487af1843f917effcdf8a226",
+          "filament_g": 20.15,
+          "estimated_time": "1h 3m 56s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 14.16
+        },
+        {
+          "supports_enabled": true,
+          "gcode": "build/industrial-fabrication-003/slicing/layout-assist-fixtures--beam-compass-heads--pencil-head--support-probe.gcode",
+          "gcode_sha256": "04a98dc174aabd1f89e2081b940070f57d76f359d864d757da3002efc8dc4f93",
+          "slice_receipt_sha256": "34121e715b21bff29b3c2df9326307460391ac666faeb069827bce951877fe4f",
+          "filament_g": 20.41,
+          "estimated_time": "1h 4m 53s",
+          "support_path_mm": 1135.8144751286482,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 14.16
+        }
+      ]
+    },
+    {
+      "variant": "beam-compass-heads",
+      "part": "beam-cap",
+      "quantity": 2,
+      "stl_sha256": "8c9b0b1f56e566eac2ba6b2e33d952ce4c0923918ca70d7f5946252552e9b00f",
+      "step_sha256": "b0a661441d2b42e483d990413ebeb6c65b6c31b277619f3d42ab5c4d47bfae11",
+      "dimensions_mm": [
+        34.0,
+        48.0,
+        6.0
+      ],
+      "volume_mm3": 9284.920001409419,
+      "print_orientation": "As exported; the supplied flat face is on Z=0",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            15
+          ]
+        },
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            120,
+            0,
+            15
+          ]
+        }
+      ],
+      "critical_z_mm": [
+        0,
+        2.5,
+        6
+      ],
+      "support_policy": null,
+      "common_status": "PASS",
+      "first_layer_estimated_bead_footprint": {
+        "components": 1,
+        "area_mm2": 1570.397306776509,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode": "build/industrial-fabrication-003/slicing/layout-assist-fixtures--beam-compass-heads--beam-cap.gcode",
+          "gcode_sha256": "6435c299c1ee05e9943898a1d8315e364a9e899e2a42ecacdf0f0ba967089b3c",
+          "slice_receipt_sha256": "ca637f5d29566fb9fbe31855812a2af5ba12a8f8e65ffbdea22316a322b70c51",
+          "filament_g": 8.23,
+          "estimated_time": "23m 41s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 6.0
+        },
+        {
+          "supports_enabled": true,
+          "gcode": "build/industrial-fabrication-003/slicing/layout-assist-fixtures--beam-compass-heads--beam-cap--support-probe.gcode",
+          "gcode_sha256": "c9d4bd0d0a8bdc2fcc8dc0fa400933c6fccf70f755c78c01f99a6c00c7f26b5e",
+          "slice_receipt_sha256": "b58fd4e86d1bb38aa62b9bb4bb2f8bca7e032209774f71222b1faa730b9b6b8e",
+          "filament_g": 8.23,
+          "estimated_time": "23m 41s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 6.0
+        }
+      ]
+    },
+    {
+      "variant": "twin-v-saddles",
+      "part": "spacing-base",
+      "quantity": 1,
+      "stl_sha256": "262caac4c998fba6473cde7fdf638b30fa107df807d44c47c49fdff5a82f3bfd",
+      "step_sha256": "5945e2a13dd499c65e40af162a7941992cf343cc3c36ee3c8c2b9fdffe03016b",
+      "dimensions_mm": [
+        78.0,
+        160.0,
+        12.0
+      ],
+      "volume_mm3": 89779.20000000004,
+      "print_orientation": "As exported; the supplied flat face is on Z=0",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "critical_z_mm": [
+        0,
+        6,
+        12
+      ],
+      "support_policy": null,
+      "common_status": "PASS",
+      "first_layer_estimated_bead_footprint": {
+        "components": 1,
+        "area_mm2": 12354.740821042264,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode": "build/industrial-fabrication-003/slicing/layout-assist-fixtures--twin-v-saddles--spacing-base.gcode",
+          "gcode_sha256": "c75ffa6aa3033652762986eae75bd4fdf3a7d1a5eb021ec4afaec62de8891b4f",
+          "slice_receipt_sha256": "8f83ecd2288cfb216c9ce50fbca3becfdbef9e5cd918ba1e1683fd086b744756",
+          "filament_g": 72.34,
+          "estimated_time": "2h 55m 56s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 12.0
+        },
+        {
+          "supports_enabled": true,
+          "gcode": "build/industrial-fabrication-003/slicing/layout-assist-fixtures--twin-v-saddles--spacing-base--support-probe.gcode",
+          "gcode_sha256": "2d380f337d85f2a02083782c2db6c69a14b427a26bd85243005820d2bbd5688f",
+          "slice_receipt_sha256": "8071070e36ea17034c9b4f20f8d7e0c70a171d8ed64808a89bbf535167432145",
+          "filament_g": 72.34,
+          "estimated_time": "2h 55m 56s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 12.0
+        }
+      ]
+    },
+    {
+      "variant": "twin-v-saddles",
+      "part": "v-saddle",
+      "quantity": 2,
+      "stl_sha256": "97d2ee65cb16b78eb3bb7db8d63632fa207a2166d12b88c228958097ada54c4d",
+      "step_sha256": "677ccb6630d85b48e44104a9b7775f4e8c0a4d34b473d7f5f2761771c2dca6fe",
+      "dimensions_mm": [
+        58.0,
+        26.0,
+        40.0
+      ],
+      "volume_mm3": 42910.40000000001,
+      "print_orientation": "As exported; the supplied flat face is on Z=0",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            -52,
+            6
+          ]
+        },
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            52,
+            6
+          ]
+        }
+      ],
+      "critical_z_mm": [
+        0,
+        6,
+        18,
+        22,
+        40
+      ],
+      "support_policy": null,
+      "common_status": "PASS",
+      "first_layer_estimated_bead_footprint": {
+        "components": 1,
+        "area_mm2": 876.519329759945,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode": "build/industrial-fabrication-003/slicing/layout-assist-fixtures--twin-v-saddles--v-saddle.gcode",
+          "gcode_sha256": "33fd603d01b736c581195351cac9339f05bc38f13d9c78e004acfd25f9918509",
+          "slice_receipt_sha256": "c513642a0dfef552cadc1ca66032f2a7eec61cb04e794d6aee022c65e2701c1e",
+          "filament_g": 28.32,
+          "estimated_time": "1h 14m 15s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 40.08
+        },
+        {
+          "supports_enabled": true,
+          "gcode": "build/industrial-fabrication-003/slicing/layout-assist-fixtures--twin-v-saddles--v-saddle--support-probe.gcode",
+          "gcode_sha256": "73419e34d13fb67f73ad539ffde215a162265c50a9675252baee340aaa5f2225",
+          "slice_receipt_sha256": "6533fe34d0804ed6b1eba1e6067a8406833c4e49aec8294fb025f00b3234e361",
+          "filament_g": 28.32,
+          "estimated_time": "1h 14m 15s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 40.08
+        }
+      ]
+    },
+    {
+      "variant": "depth-collar-setting-station",
+      "part": "station-base",
+      "quantity": 1,
+      "stl_sha256": "0b9930972972b05fb0e811038cc0f898f3efe88f910fff21be93aac5ea5d26aa",
+      "step_sha256": "d3a8a3ba88efbf78d99d8ced8f33dc103aeca57ca002fab40b0c53f37494a409",
+      "dimensions_mm": [
+        182.0,
+        78.0,
+        40.0
+      ],
+      "volume_mm3": 117423.8030518958,
+      "print_orientation": "As exported; the supplied flat face is on Z=0",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "critical_z_mm": [
+        0,
+        2.4,
+        3.5,
+        6,
+        14,
+        29.25166604983954,
+        40
+      ],
+      "support_policy": "Evaluate the underside nut-channel roof and 1.45 mm upper ledges in this orientation. Any support is removable from the open underside before nut installation. Print station-channel-section coupon first.",
+      "common_status": "PASS",
+      "first_layer_estimated_bead_footprint": {
+        "components": 1,
+        "area_mm2": 13512.49136904517,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode": "build/industrial-fabrication-003/slicing/layout-assist-fixtures--depth-collar-setting-station--station-base.gcode",
+          "gcode_sha256": "df72d6cbcd7314953246cf2b9c4160d05708394e3e94eed0921d2b642cf6a4e4",
+          "slice_receipt_sha256": "587d587f22461901f197827a018d6b55ec0045d6c75c153f9249ad69a683c381",
+          "filament_g": 95.53,
+          "estimated_time": "4h 7m 41s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 40.08
+        },
+        {
+          "supports_enabled": true,
+          "gcode": "build/industrial-fabrication-003/slicing/layout-assist-fixtures--depth-collar-setting-station--station-base--support-probe.gcode",
+          "gcode_sha256": "42752e56fab9aea813314a3c65ff3a9ef31bac0a7413fa947f8b3044d27f5229",
+          "slice_receipt_sha256": "3ea5c14e7ce87e2f71d492bb0e65ee59fdf3eecf6c573481277c6d02ea95070f",
+          "filament_g": 96.82,
+          "estimated_time": "4h 10m 6s",
+          "support_path_mm": 4875.274006841973,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 40.08
+        }
+      ]
+    },
+    {
+      "variant": "depth-collar-setting-station",
+      "part": "collar-stop",
+      "quantity": 1,
+      "stl_sha256": "e84e9407d9f5dacbafe7533e6905c9e13f991b1f7d6ccfd7f5132d5c4a2e4403",
+      "step_sha256": "6cda81a6ebf9257db551328d5aae27c30008e8a6603198516408a4e9d11fc91a",
+      "dimensions_mm": [
+        48.0,
+        52.0,
+        41.0
+      ],
+      "volume_mm3": 42265.5362986795,
+      "print_orientation": "As exported; the supplied flat face is on Z=0",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            32,
+            0,
+            6
+          ]
+        }
+      ],
+      "critical_z_mm": [
+        0,
+        12,
+        24.0,
+        29,
+        41.0
+      ],
+      "support_policy": null,
+      "common_status": "PASS",
+      "first_layer_estimated_bead_footprint": {
+        "components": 1,
+        "area_mm2": 2458.7969378258595,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode": "build/industrial-fabrication-003/slicing/layout-assist-fixtures--depth-collar-setting-station--collar-stop.gcode",
+          "gcode_sha256": "032551639a59a63b761ca89758c07fb3703c38fb613476d3252fd1787432c8b2",
+          "slice_receipt_sha256": "d754058065d580fb396d55c1be7c8778c88f91cb2d6d1bbde1c4ca73e50c88a2",
+          "filament_g": 33.69,
+          "estimated_time": "1h 50m 0s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 41.04
+        },
+        {
+          "supports_enabled": true,
+          "gcode": "build/industrial-fabrication-003/slicing/layout-assist-fixtures--depth-collar-setting-station--collar-stop--support-probe.gcode",
+          "gcode_sha256": "c7664f3e4a71bd89a655bc1c909bb921163650379998e36aaa26c94da39ee095",
+          "slice_receipt_sha256": "60b4fc606b81a09ba56531f375d6365cd26ce894a7e9f7622487ce7bb9415f51",
+          "filament_g": 33.69,
+          "estimated_time": "1h 50m 0s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 41.04
+        }
+      ]
+    },
+    {
+      "variant": "depth-collar-setting-station",
+      "part": "tip-datum",
+      "quantity": 1,
+      "stl_sha256": "6fba9f43834d1287313578b32c6c7c16b7c6377898bd84a31928c0bed7cead02",
+      "step_sha256": "432f3b147243b114cca89a978c620a7817ee3bc675bf59c028abaf744df65c25",
+      "dimensions_mm": [
+        14.0,
+        52.0,
+        41.6
+      ],
+      "volume_mm3": 17887.999999999996,
+      "print_orientation": "As exported; the supplied flat face is on Z=0",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            2.4
+          ]
+        }
+      ],
+      "critical_z_mm": [
+        0,
+        3.6,
+        20,
+        41.6
+      ],
+      "support_policy": null,
+      "common_status": "PASS",
+      "first_layer_estimated_bead_footprint": {
+        "components": 1,
+        "area_mm2": 719.6739612017772,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode": "build/industrial-fabrication-003/slicing/layout-assist-fixtures--depth-collar-setting-station--tip-datum.gcode",
+          "gcode_sha256": "d57b9a56a2e69238772659ef718b266f3bc46c10385526333e51d07557f1ba43",
+          "slice_receipt_sha256": "3b17c057b1a793e6adc118f196433587d71e5642e408bf7137fba5e458435456",
+          "filament_g": 18.41,
+          "estimated_time": "47m 55s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 41.52
+        },
+        {
+          "supports_enabled": true,
+          "gcode": "build/industrial-fabrication-003/slicing/layout-assist-fixtures--depth-collar-setting-station--tip-datum--support-probe.gcode",
+          "gcode_sha256": "a48608dd5f234b80d9cb58ded64881968abf4f67ace2dc668310675b4d12d777",
+          "slice_receipt_sha256": "ab7a1a99239be3a6d15de19ded8e5f1228f152e81de0a019d50b6065136db56f",
+          "filament_g": 18.41,
+          "estimated_time": "47m 55s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 41.52
+        }
+      ]
+    },
+    {
+      "variant": "interface-and-contact-coupons",
+      "part": "rule-fit-strip",
+      "quantity": 1,
+      "stl_sha256": "bf20fd99828a881be8dd22f0d216d011047a8582337256798ac1b39f2988f1ce",
+      "step_sha256": "a376471846cd75a08c8b1063b234e9de420233d501c8913087b9c867da572eba",
+      "dimensions_mm": [
+        40.0,
+        90.0,
+        6.5
+      ],
+      "volume_mm3": 22184.0,
+      "print_orientation": "As exported; the supplied flat face is on Z=0",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "critical_z_mm": [
+        0,
+        6.0,
+        6.5
+      ],
+      "support_policy": null,
+      "common_status": "PASS",
+      "first_layer_estimated_bead_footprint": {
+        "components": 1,
+        "area_mm2": 3583.9303619509387,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode": "build/industrial-fabrication-003/slicing/layout-assist-fixtures--interface-and-contact-coupons--rule-fit-strip.gcode",
+          "gcode_sha256": "4ec15c1a3030e43af750fd9bf60663aa072a5d8d5542b35438bd34bbef813845",
+          "slice_receipt_sha256": "5f9a72a42fc21ebf8e3e014630806f8167075345719456b4570ea01008b214cb",
+          "filament_g": 17.48,
+          "estimated_time": "42m 47s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 6.48
+        },
+        {
+          "supports_enabled": true,
+          "gcode": "build/industrial-fabrication-003/slicing/layout-assist-fixtures--interface-and-contact-coupons--rule-fit-strip--support-probe.gcode",
+          "gcode_sha256": "f20cbb43461b24904d496d707ec3bb0c4478e98d99fbf05c56016b326db597ee",
+          "slice_receipt_sha256": "6e4bf36aef3bf031782a7606f0f6a9e80f1e20551a349d7b59b35e772a9501e8",
+          "filament_g": 17.48,
+          "estimated_time": "42m 47s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 6.48
+        }
+      ]
+    },
+    {
+      "variant": "interface-and-contact-coupons",
+      "part": "saddle-fit-strip",
+      "quantity": 1,
+      "stl_sha256": "85c14d9bc4ae31d2b82cf8911cb5bc18e245dd705ddba5a9ffe2a5fc562b3a66",
+      "step_sha256": "043d5b1484d418d0c342128404c45dde7eea5491c4958b8c18be90dd984fd812",
+      "dimensions_mm": [
+        152.0,
+        40.0,
+        12.0
+      ],
+      "volume_mm3": 56393.039999999986,
+      "print_orientation": "As exported; the supplied flat face is on Z=0",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            130,
+            0
+          ]
+        }
+      ],
+      "critical_z_mm": [
+        0,
+        6,
+        12
+      ],
+      "support_policy": null,
+      "common_status": "PASS",
+      "first_layer_estimated_bead_footprint": {
+        "components": 1,
+        "area_mm2": 6056.370543038352,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode": "build/industrial-fabrication-003/slicing/layout-assist-fixtures--interface-and-contact-coupons--saddle-fit-strip.gcode",
+          "gcode_sha256": "4d201b6b72de265cca888db9c47be4884affc6f10cf7adaf5c1af4e06211c80f",
+          "slice_receipt_sha256": "0b3ea7b5cbd038ff3362a6201aa6fb0660d4cf624598ecd479f3e0b1d3754305",
+          "filament_g": 46.13,
+          "estimated_time": "1h 54m 8s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 12.0
+        },
+        {
+          "supports_enabled": true,
+          "gcode": "build/industrial-fabrication-003/slicing/layout-assist-fixtures--interface-and-contact-coupons--saddle-fit-strip--support-probe.gcode",
+          "gcode_sha256": "91feb62a00bd5781e5759ff3cf8f37c1b3bc8b9e8084923a0b134e378754bc9c",
+          "slice_receipt_sha256": "8826a88affcf3381be38ea1dc48f83d748831224b2387a1598ed08c392477c6d",
+          "filament_g": 46.13,
+          "estimated_time": "1h 54m 8s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 12.0
+        }
+      ]
+    },
+    {
+      "variant": "interface-and-contact-coupons",
+      "part": "saddle-foot-gauge",
+      "quantity": 1,
+      "stl_sha256": "e3b73e620aa539e6d9c37f3d8d13a95d359b6fad0eafc6e6256a74de40c5037c",
+      "step_sha256": "67d19423a1626cdcd7c6756421bce0797d8e8cda7bff56fa4a7febac4bafa2bc",
+      "dimensions_mm": [
+        34.0,
+        26.0,
+        6.0
+      ],
+      "volume_mm3": 5304.0,
+      "print_orientation": "As exported; the supplied flat face is on Z=0",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            130,
+            6
+          ]
+        }
+      ],
+      "critical_z_mm": [
+        0,
+        6
+      ],
+      "support_policy": null,
+      "common_status": "PASS",
+      "first_layer_estimated_bead_footprint": {
+        "components": 1,
+        "area_mm2": 876.519329759945,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode": "build/industrial-fabrication-003/slicing/layout-assist-fixtures--interface-and-contact-coupons--saddle-foot-gauge.gcode",
+          "gcode_sha256": "a48fa24e443724f7477dda088eacef1271e8a893442402ab473bf1c9300554ee",
+          "slice_receipt_sha256": "3185753e053806634716030f27e13be52c073c5861ffc605a69e39314773c35c",
+          "filament_g": 4.63,
+          "estimated_time": "11m 51s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 6.0
+        },
+        {
+          "supports_enabled": true,
+          "gcode": "build/industrial-fabrication-003/slicing/layout-assist-fixtures--interface-and-contact-coupons--saddle-foot-gauge--support-probe.gcode",
+          "gcode_sha256": "b67d02ae300f2d69e87e6deaa93139ebbf5716481d621771a94264f3dbe72e67",
+          "slice_receipt_sha256": "5bf7bb6f4d5b0c0caccd02901a84d09d18b680f04c05863796951393d328666c",
+          "filament_g": 4.63,
+          "estimated_time": "11m 51s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 6.0
+        }
+      ]
+    },
+    {
+      "variant": "interface-and-contact-coupons",
+      "part": "side-clamp-pod",
+      "quantity": 1,
+      "stl_sha256": "309e8cda18d85e6c57e3c8a0bb375c68d820c755c9aad60b2b80a8a3753bfa23",
+      "step_sha256": "0e255e07f472d29ea495aa4518077bc53051c9f4a5b114f5b7f41f2d18767662",
+      "dimensions_mm": [
+        25.0,
+        25.0,
+        14.200000199999998
+      ],
+      "volume_mm3": 7835.192837224636,
+      "print_orientation": "As exported; the supplied flat face is on Z=0",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            70,
+            0,
+            0
+          ]
+        }
+      ],
+      "critical_z_mm": [
+        0,
+        2.8853430349157314,
+        4.8999999999999995,
+        7.1,
+        9.3,
+        14.2
+      ],
+      "support_policy": "Inspect side screw bore roof. If the slicer or printer needs local support, remove it through the outside screw mouth and open top nut slot before hardware fitting.",
+      "common_status": "PASS",
+      "first_layer_estimated_bead_footprint": {
+        "components": 1,
+        "area_mm2": 569.2296639091871,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode": "build/industrial-fabrication-003/slicing/layout-assist-fixtures--interface-and-contact-coupons--side-clamp-pod.gcode",
+          "gcode_sha256": "e86b994c6488d89b7ab03245837ca6b02f6b2a6774f2430668be9449a2701bce",
+          "slice_receipt_sha256": "75ec8c0a18617742470e91848180641c58975e28e822ee899bd8463a9366a6cb",
+          "filament_g": 7.45,
+          "estimated_time": "23m 46s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 14.16
+        },
+        {
+          "supports_enabled": true,
+          "gcode": "build/industrial-fabrication-003/slicing/layout-assist-fixtures--interface-and-contact-coupons--side-clamp-pod--support-probe.gcode",
+          "gcode_sha256": "e2b18204831dcf7906f56fa57633c2fd4ed16cb76477b30a47807a44d16d7f0d",
+          "slice_receipt_sha256": "dc138c1282550f5fee0b24763a58616881e903c90f2a781f6a5e55180902298d",
+          "filament_g": 7.74,
+          "estimated_time": "24m 42s",
+          "support_path_mm": 1289.655515892743,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 14.16
+        }
+      ]
+    },
+    {
+      "variant": "interface-and-contact-coupons",
+      "part": "station-channel-section",
+      "quantity": 1,
+      "stl_sha256": "0cade986b8789830327bff1213313ae547ae35361392d7aeab5f87cf046d0e97",
+      "step_sha256": "cf8cca63277ca404d4f09b7b674729ce27f90293904574205cb948fc839f959c",
+      "dimensions_mm": [
+        80.0,
+        78.0,
+        14.0
+      ],
+      "volume_mm3": 42121.100000000006,
+      "print_orientation": "As exported; the supplied flat face is on Z=0",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            230,
+            0
+          ]
+        }
+      ],
+      "critical_z_mm": [
+        0,
+        3.5,
+        6,
+        14
+      ],
+      "support_policy": "Evaluate underside channel ledges and the closed-end roof as exported. Support is removable from the open underside before nut installation; validate this coupon first.",
+      "common_status": "PASS",
+      "first_layer_estimated_bead_footprint": {
+        "components": 1,
+        "area_mm2": 5642.329522338808,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode": "build/industrial-fabrication-003/slicing/layout-assist-fixtures--interface-and-contact-coupons--station-channel-section.gcode",
+          "gcode_sha256": "6e979f6c27fc68aa5d0d978a5429f8f269e369881c5e8ffbe35cf3a36f40bfb7",
+          "slice_receipt_sha256": "94a3d492a0173200e996bacdf7f32cf7e039a5aa6b3f05a402b648c04a2e3809",
+          "filament_g": 36.68,
+          "estimated_time": "1h 31m 49s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 13.92
+        },
+        {
+          "supports_enabled": true,
+          "gcode": "build/industrial-fabrication-003/slicing/layout-assist-fixtures--interface-and-contact-coupons--station-channel-section--support-probe.gcode",
+          "gcode_sha256": "29b74e0075606e64ca96ba9c5e41049348660e488b01ce7bb90a7beb9bb65407",
+          "slice_receipt_sha256": "988a8434b4076bf7116a76ea6be10199946e61e8f3aaa2a9eb5cf9952075987a",
+          "filament_g": 38.0,
+          "estimated_time": "1h 34m 15s",
+          "support_path_mm": 5013.7977243550595,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 13.92
+        }
+      ]
+    },
+    {
+      "variant": "interface-and-contact-coupons",
+      "part": "station-clamp-bridge",
+      "quantity": 1,
+      "stl_sha256": "d81c4f910a20da4d7db7f66fbbf8b37c9c3217daad288882ada50fd2f34fdf32",
+      "step_sha256": "bfaa7816c395e590615ddd9420a00123129100e1a37aab1f111875407ee8b5c0",
+      "dimensions_mm": [
+        48.0,
+        52.0,
+        12.0
+      ],
+      "volume_mm3": 29673.536298679504,
+      "print_orientation": "As exported; the supplied flat face is on Z=0",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            230,
+            6
+          ]
+        }
+      ],
+      "critical_z_mm": [
+        0,
+        12
+      ],
+      "support_policy": null,
+      "common_status": "PASS",
+      "first_layer_estimated_bead_footprint": {
+        "components": 1,
+        "area_mm2": 2458.8040861478953,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode": "build/industrial-fabrication-003/slicing/layout-assist-fixtures--interface-and-contact-coupons--station-clamp-bridge.gcode",
+          "gcode_sha256": "60f311dc03450e9ab2c8055b951f8e64c444e60f562b081189b018991aa04a66",
+          "slice_receipt_sha256": "26ded8ebaaef8ea4e1d6a73778a1a3fba512e264a9ec3450d36a84ce0944e321",
+          "filament_g": 18.8,
+          "estimated_time": "48m 52s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 12.0
+        },
+        {
+          "supports_enabled": true,
+          "gcode": "build/industrial-fabrication-003/slicing/layout-assist-fixtures--interface-and-contact-coupons--station-clamp-bridge--support-probe.gcode",
+          "gcode_sha256": "b6c7a951c42ff1890f7c10e67b5501e7cc5c018da3939c2c7e61543485151c28",
+          "slice_receipt_sha256": "4f2b095cb5f7647beb013f158e534de19dc1617a2bc2b35a4ca38685b1060cbe",
+          "filament_g": 18.8,
+          "estimated_time": "48m 52s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 12.0
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "variant": "centre-finding-square",
+      "status": "PASS",
+      "files_sha256": {
+        "projects/layout-assist-fixtures/centre-finding-square/exports.json": "1214eeb76ba70d47b9df276330f99b413204985d758ed269f5643a0af963cc58",
+        "projects/layout-assist-fixtures/centre-finding-square/validation.json": "2f5b08a330d9e2ea5c2ddcb2e7217d6f253c4a532c586dd35f7c3565fd203fb8",
+        "projects/layout-assist-fixtures/centre-finding-square/family-validation.json": "7b70cf132fe1c888440843d03142bb5a2a1a2321d332f7d9608b7c71440c0a36",
+        "projects/layout-assist-fixtures/centre-finding-square/params.json": "d373a79e15961ce8dd26d94cf253dca6c1de6c446611638f57acfb48d4f90322"
+      }
+    },
+    {
+      "variant": "beam-compass-heads",
+      "status": "PASS",
+      "files_sha256": {
+        "projects/layout-assist-fixtures/beam-compass-heads/exports.json": "272e5d495beb32f94f8077bd21346c2bc1d0acc30214a93a532e80b1b059cb7a",
+        "projects/layout-assist-fixtures/beam-compass-heads/validation.json": "957b53a84b413fcaa9e0cd44b2c622640598a60b8a70597a4f64480fa85274dd",
+        "projects/layout-assist-fixtures/beam-compass-heads/family-validation.json": "4190b6e241e6717c4629e5c90779caafc0696244544ce10fa297e8dee2e2df21",
+        "projects/layout-assist-fixtures/beam-compass-heads/params.json": "832ea54e4c81e6e3ff7ababe01aeecd66489be70b5a335eb423696eaaeb2aeeb"
+      }
+    },
+    {
+      "variant": "twin-v-saddles",
+      "status": "PASS",
+      "files_sha256": {
+        "projects/layout-assist-fixtures/twin-v-saddles/exports.json": "9430496ee540e2b5f644a95bf54b8b5e09aa0a846ed5d0caae6760abe3474c34",
+        "projects/layout-assist-fixtures/twin-v-saddles/validation.json": "5df7c6b67e6428ab3b409ab63064a2c8d82797a307d1338939e398feece6fd30",
+        "projects/layout-assist-fixtures/twin-v-saddles/family-validation.json": "a682eb61f85d2c5a3e701db6c26ed645646e8d6e1f02f9b6a73b406fa7824fc7",
+        "projects/layout-assist-fixtures/twin-v-saddles/params.json": "e247cf24d0962893df7b4ee318f3943be1d20b6789d71b9aa68e4cae403c9bd1"
+      }
+    },
+    {
+      "variant": "depth-collar-setting-station",
+      "status": "PASS",
+      "files_sha256": {
+        "projects/layout-assist-fixtures/depth-collar-setting-station/exports.json": "8ae0eb28139e1d0b9854867156a45c9a1f50efe3777e2350f9b1a250ef439256",
+        "projects/layout-assist-fixtures/depth-collar-setting-station/validation.json": "993f178a4bca338bf1da6a37a4f289f6b01fe31fff4f1a53d7c7a4e0b3f28ac0",
+        "projects/layout-assist-fixtures/depth-collar-setting-station/family-validation.json": "9e7c283caeb1e497ba9fa8811816b17c683098520f7ee0b54b0d25f0838ca1e9",
+        "projects/layout-assist-fixtures/depth-collar-setting-station/params.json": "b2146827cbd2aa59475477d28409ba7c9173a51bf13d0a44df7a9935583da8ed"
+      }
+    },
+    {
+      "variant": "interface-and-contact-coupons",
+      "status": "PASS",
+      "files_sha256": {
+        "projects/layout-assist-fixtures/interface-and-contact-coupons/exports.json": "72d56c0a2d3a90e3a87440e0e66de29d2855d7524505da7ec92a0051746df6a3",
+        "projects/layout-assist-fixtures/interface-and-contact-coupons/validation.json": "8d9084c38e11bd2dd527def504f1ffd58ccd54130a211a629d175500d8bee4e2",
+        "projects/layout-assist-fixtures/interface-and-contact-coupons/family-validation.json": "fdad0905406076db5a5eb1f361887eaaeb68446226709730b836237d086fdda4",
+        "projects/layout-assist-fixtures/interface-and-contact-coupons/params.json": "216699fb83e3a4454e1d4e70d776b30d0ee51e7d66f8f34b47feababc83abfad"
+      }
+    }
+  ],
+  "sources_sha256": {
+    "projects/layout-assist-fixtures/centre-finding-square/params.json": "d373a79e15961ce8dd26d94cf253dca6c1de6c446611638f57acfb48d4f90322",
+    "projects/layout-assist-fixtures/model.py": "062e8a2b4a2c8b8904ed76e0be3e40af875da91db6c33d4720207271e3aa6293",
+    "projects/layout-assist-fixtures/verification.py": "fe266cddf2fc2d29cbc9fd972507e8bbd4a14d6841d20576bb2e77362e3c9bda",
+    "requirements-fabrication.txt": "077e310843d78b42740577e6892c8bf5bfcdbe20b823735e674a1a600d1051c8",
+    "requirements-fabrication3.txt": "1e94dc3a3f6001bad4afdeb0ff56b44ea84cf2888a89ba5d3f4606085d8db45a",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fab3lib.py": "67a953ab3035e6a56e45f0fa3ecb1e37ecda486466df4422336ae088ee2b24cc",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication3.py": "9de3ee8f9d783791c4be50077c72ee6620dd012464582f33fbb0c511e9701df9",
+    "projects/layout-assist-fixtures/beam-compass-heads/params.json": "832ea54e4c81e6e3ff7ababe01aeecd66489be70b5a335eb423696eaaeb2aeeb",
+    "projects/layout-assist-fixtures/twin-v-saddles/params.json": "e247cf24d0962893df7b4ee318f3943be1d20b6789d71b9aa68e4cae403c9bd1",
+    "projects/layout-assist-fixtures/depth-collar-setting-station/params.json": "b2146827cbd2aa59475477d28409ba7c9173a51bf13d0a44df7a9935583da8ed",
+    "projects/layout-assist-fixtures/interface-and-contact-coupons/params.json": "216699fb83e3a4454e1d4e70d776b30d0ee51e7d66f8f34b47feababc83abfad"
+  },
+  "documentation_sha256": {
+    "projects/layout-assist-fixtures/README.md": "9037c0e4de08c50485e64ab9873a2fba02712ca105982c3598440476942b6ea8",
+    "projects/layout-assist-fixtures/qualification-review.md": "cff90ce1308305108c2b69f5f5a094b84ddbf42d10ee83f20348b5aed8c31406",
+    "projects/layout-assist-fixtures/centre-finding-square/README.md": "20e6b7da34b3557a017308a7a389b3bebd0f9112509a9787cc3a79606374f54c",
+    "projects/layout-assist-fixtures/beam-compass-heads/README.md": "e16e30b246aa2dd10b433c81690d40e4a3bbeaa6b633e416ed2c70411d037c7d",
+    "projects/layout-assist-fixtures/twin-v-saddles/README.md": "ce6837161e98387c62227114481bc00d98733f9eaa58d38c29e190f93377126c",
+    "projects/layout-assist-fixtures/depth-collar-setting-station/README.md": "0c56ac8d17ab017f05c2a49042e97de25300de08f8cd2316f72f177d2c9623c8",
+    "projects/layout-assist-fixtures/interface-and-contact-coupons/README.md": "583352c5a287d608534125928c5efb8b490ad774ea3ada9311d683ca1baad901"
+  },
+  "parameter_trials": {
+    "report": "build/industrial-fabrication-003/parameter-trials/layout-assist-fixtures.json",
+    "report_sha256": "ea6f27a349e34d6db43f215226c8c4ee65fd7e8f11a77b45f728e91a79b28ca6",
+    "status": "PASS",
+    "sources_unchanged_during_run": true,
+    "positive_cases": 10,
+    "expected_rejections": 10,
+    "cases": [
+      {
+        "common_validation_sha256": "d010fdd7f1160356d5053053304cacba1878a5a83df165a6e5857bf8c4085c4c",
+        "expect": "pass",
+        "family_validation_sha256": "86db0a2cca38f8799b239c6d96200599f010b2698a8d430cadfc887f1c533361",
+        "id": "centre-wider-rule",
+        "overrides": {
+          "rule_width": 25
+        },
+        "params_sha256": "9b7f669b329882b581db8edcacfb872f3b6b19fe7bb40a2d762dcb98999318e5",
+        "parts": 2,
+        "purpose": "A wider measured rule changes the tongue and underside datum cap while preserving actual edge-to-axis geometry.",
+        "status": "PASS",
+        "variant": "centre-finding-square"
+      },
+      {
+        "common_validation_sha256": "d539cb23681838e57e9acc40bd0d09ffe2890a1ba730311f10c2c7434026801b",
+        "expect": "pass",
+        "family_validation_sha256": "b1ae41f68dec1999dcd5f00c78f46e40b9df1853ea5b250aaba5dd8639ee1ab1",
+        "id": "centre-thicker-rule",
+        "overrides": {
+          "rule_thickness": 1.2
+        },
+        "params_sha256": "9278daadcd7f55e588f0a803bbd7487daf58427c0bcf96090e2e2ee481a79e50",
+        "parts": 2,
+        "purpose": "Retain a thicker measured rule and a correspondingly deeper underside cap pose/side rail while keeping the working face at the stock end plane.",
+        "status": "PASS",
+        "variant": "centre-finding-square"
+      },
+      {
+        "expect": "reject",
+        "id": "centre-reject-no-clamp-gap",
+        "observed_rejection": "Rule clamp requires a positive practical cap-to-head gap",
+        "overrides": {
+          "cap_to_head_gap": 0
+        },
+        "params_sha256": "9527dc80a1dd00cc352f35263933c04c1334d1a467826c158f07051508e7f517",
+        "purpose": "Reject adjacent printed lands bottoming before the rule can be compressed.",
+        "status": "PASS_EXPECTED_REJECTION",
+        "variant": "centre-finding-square"
+      },
+      {
+        "expect": "reject",
+        "id": "centre-reject-light-clamp",
+        "observed_rejection": "Rule-clamp side ligaments are too small",
+        "overrides": {
+          "tongue_margin": 6
+        },
+        "params_sha256": "bcfef6ecaf7caf4d7f05c8411d5ddd98c6b0578eda20507e118c469dc3fcbf55",
+        "purpose": "Reject reduced cap/tongue side ligaments before export.",
+        "status": "PASS_EXPECTED_REJECTION",
+        "variant": "centre-finding-square"
+      },
+      {
+        "common_validation_sha256": "99d29d4e5213d329a759038c2bc1804d447e8663b1402381444701eab431156a",
+        "expect": "pass",
+        "family_validation_sha256": "2536736f6efb3aafe965d943958cd5a1702d359bcd17f0e2cfd2bf5f468994dc",
+        "id": "compass-wider-taller-beam",
+        "overrides": {
+          "beam_bolt_y": 19.6,
+          "beam_height": 12,
+          "beam_width": 22,
+          "head_width": 52
+        },
+        "params_sha256": "66ed464aacdf65e9c3a6654f53891e3c65b4b16ff3c096a362cd084d8a96aa75",
+        "parts": 3,
+        "purpose": "Change actual beam section, cap span and fastener placement while preserving compression gap and real contact.",
+        "status": "PASS",
+        "variant": "beam-compass-heads"
+      },
+      {
+        "common_validation_sha256": "7d7885fd27311e9dd1b4010017fa6ebe878b75bbdf3d73153b00211d6106275b",
+        "expect": "pass",
+        "family_validation_sha256": "729aba5264bd0224852d3ebfa275220340a020026979e3ee12700eed034467bd",
+        "id": "compass-slimmer-pencil",
+        "overrides": {
+          "pencil_diameter": 6
+        },
+        "params_sha256": "0e081c453155e3a6d31d5658393f9b45991486e15e8b225fa71a8432fcdca8a4",
+        "parts": 3,
+        "purpose": "Change pencil bore and side-screw contact point while retaining released extraction and point separation.",
+        "status": "PASS",
+        "variant": "beam-compass-heads"
+      },
+      {
+        "expect": "reject",
+        "id": "compass-reject-backing",
+        "observed_rejection": "Side screw nut backing against the pencil bore is too thin",
+        "overrides": {
+          "pencil_diameter": 12
+        },
+        "params_sha256": "93d86a0bb322894211eb8d78fbc109f620d248769472dcdedff160f8200d69d8",
+        "purpose": "Reject a bore that consumes the captive side-nut inner wall.",
+        "status": "PASS_EXPECTED_REJECTION",
+        "variant": "beam-compass-heads"
+      },
+      {
+        "expect": "reject",
+        "id": "compass-reject-no-gap",
+        "observed_rejection": "Beam clamp requires a positive open compression gap",
+        "overrides": {
+          "clamp_gap": 0
+        },
+        "params_sha256": "257d6f01af2f15d36aa5d49a05850f6c9c8280ec22303fbf1e8feb91a9004024",
+        "purpose": "Reject cap bottoming on printed walls instead of compressing the beam.",
+        "status": "PASS_EXPECTED_REJECTION",
+        "variant": "beam-compass-heads"
+      },
+      {
+        "common_validation_sha256": "a692e2ad040421ef8c6031fb658d3f3d80e01fb519f0975a87cdcf10d06af297",
+        "expect": "pass",
+        "family_validation_sha256": "c00d368186aae79cd25f3324b63b20a05ffb3d613048b317111215cb9c9fad6f",
+        "id": "saddles-deeper-longer",
+        "overrides": {
+          "base_length": 178,
+          "saddle_depth": 30,
+          "stations_y": [
+            -58,
+            0,
+            58
+          ],
+          "stock_length": 200
+        },
+        "params_sha256": "f52f1a4280c2a7b7b4b962db42a018addb18d6a19c001de97264012805d02423",
+        "parts": 2,
+        "purpose": "Deeper contact lengths and wider station spacing with matching larger base and work envelope.",
+        "status": "PASS",
+        "variant": "twin-v-saddles"
+      },
+      {
+        "common_validation_sha256": "700ad2d49103c37e82e11a26c26d1eb323faa99777314ca4e553a91081604859",
+        "expect": "pass",
+        "family_validation_sha256": "a3a1ca3413baa4104a7b3d51c3edecfe21896387f817d886778233271ba30d2c",
+        "id": "saddles-wider-foot",
+        "overrides": {
+          "saddle_body_width": 60,
+          "saddle_foot_width": 36
+        },
+        "params_sha256": "8fc9d3143da281668c23ced29b2b44a5d156df0d79c79095c6e0c93619c13358",
+        "parts": 2,
+        "purpose": "Change structural foot/body widths while preserving 45-degree shoulders, contact lips and socket clearances.",
+        "status": "PASS",
+        "variant": "twin-v-saddles"
+      },
+      {
+        "expect": "reject",
+        "id": "saddles-reject-root-contact",
+        "observed_rejection": "Stock bottoms against the V root rather than both faces",
+        "overrides": {
+          "v_root_width": 12
+        },
+        "params_sha256": "6cf9d8dded287ef0ccef3cdb82372f69193f25e1bbc0109fc54cf4bf18d06569",
+        "purpose": "Reject small stock bottoming on the root instead of the two V faces.",
+        "status": "PASS_EXPECTED_REJECTION",
+        "variant": "twin-v-saddles"
+      },
+      {
+        "expect": "reject",
+        "id": "saddles-reject-short-stock",
+        "observed_rejection": "Stock does not reach both saddles with end margins",
+        "overrides": {
+          "stock_length": 100
+        },
+        "params_sha256": "bb8b29c43a8d911180e562706474b9f45ee4bbc7381a3de1a38588966930e747",
+        "purpose": "Reject a workpiece that cannot span both retained saddles with end margins.",
+        "status": "PASS_EXPECTED_REJECTION",
+        "variant": "twin-v-saddles"
+      },
+      {
+        "common_validation_sha256": "bc6f63f9d62b77a423f98db48332120cc4e21dbacb5b9b809c1b33fe6030a786",
+        "expect": "pass",
+        "family_validation_sha256": "23a58b561f150f25d48ff538c7c54736772798fa8d057fe50be780930b91328f",
+        "id": "station-larger-tool-collar",
+        "overrides": {
+          "collar_diameter": 22,
+          "fork_opening": 12,
+          "tool_diameter": 10
+        },
+        "params_sha256": "3988bb2f83d5c759b7351236af7a51488545a5e3afd611918f87b0368e8c2f04",
+        "parts": 3,
+        "purpose": "Recalculate V planes, collar fork and tip envelope for a larger measured tool/collar set.",
+        "status": "PASS",
+        "variant": "depth-collar-setting-station"
+      },
+      {
+        "common_validation_sha256": "673855cde20e1ef0a7f29c94980a956d7057de3a46fb82b4229e15120140fb89",
+        "expect": "pass",
+        "family_validation_sha256": "2d3dd0dcf0bf01533bd2aa3255c4ff2470f80dedb1d1373e1e8ed4a923c43a3f",
+        "id": "station-longer-setting",
+        "overrides": {
+          "base_width": 82,
+          "datum_width": 56,
+          "depth": 45
+        },
+        "params_sha256": "f188504a280c49feb57eb9c5339f64a69a7a619700fc99d4325f64f1fdbdef2e",
+        "parts": 3,
+        "purpose": "Move the working collar stop and widen the datum/measuring wings while retaining exact setting planes and hardware access.",
+        "status": "PASS",
+        "variant": "depth-collar-setting-station"
+      },
+      {
+        "expect": "reject",
+        "id": "station-reject-overtravel",
+        "observed_rejection": "Requested collar setting exceeds retained travel",
+        "overrides": {
+          "depth": 60
+        },
+        "params_sha256": "9f6b5d7b5215cbf71a4c65326eff53ab33820c867cb31abcbfaa32f354f83425",
+        "purpose": "Reject a collar setting beyond retained guide and rest clearances.",
+        "status": "PASS_EXPECTED_REJECTION",
+        "variant": "depth-collar-setting-station"
+      },
+      {
+        "expect": "reject",
+        "id": "station-reject-flute-support",
+        "observed_rejection": "Support would bear on an unspecified flute or delicate region",
+        "overrides": {
+          "plain_shank_start": 110
+        },
+        "params_sha256": "9a3467056ddc93973bcbe1392ba79e14da767de95664a14c2539ab3658f8657c",
+        "purpose": "Reject support on an unspecified fluted/delicate region without changing the assumed tool.",
+        "status": "PASS_EXPECTED_REJECTION",
+        "variant": "depth-collar-setting-station"
+      },
+      {
+        "common_validation_sha256": "19833fa6ca8dfe4283b08e09b8b666dfaf47b5259dac972d4052c645797d30f4",
+        "expect": "pass",
+        "family_validation_sha256": "7c1ec1eae8b6eaa79a258e2aadb9ba7a9ce6b251a4b5342955fe6c77df955a14",
+        "id": "coupons-tight-ladder",
+        "overrides": {
+          "foot_clearances": [
+            0.15,
+            0.25,
+            0.35
+          ],
+          "rule_allowances": [
+            0.15,
+            0.2,
+            0.3
+          ]
+        },
+        "params_sha256": "916e9b5f57279db1ace33d9574f6f3d92df392683014d92029b41b13533486d9",
+        "parts": 6,
+        "purpose": "Retain an alternative physically printable fit ladder with unchanged measured mating parts.",
+        "status": "PASS",
+        "variant": "interface-and-contact-coupons"
+      },
+      {
+        "common_validation_sha256": "b8d41279a2ea04081cf5eeb0f4893c12bf38d67a6948d6007fb4319932188faf",
+        "expect": "pass",
+        "family_validation_sha256": "4f76c6c0c9fbbb0bd0c28b060702ca82e00dc91ff48807f2f4c87f06d8e135e7",
+        "id": "coupons-loose-ladder",
+        "overrides": {
+          "foot_clearances": [
+            0.25,
+            0.35,
+            0.5
+          ],
+          "rule_allowances": [
+            0.25,
+            0.35,
+            0.5
+          ]
+        },
+        "params_sha256": "ceccf350885ab0e8197ae93fae3e223232c12020237218a6a458a4602cc988a1",
+        "parts": 6,
+        "purpose": "Explore a larger tolerance ladder without reducing socket wall features.",
+        "status": "PASS",
+        "variant": "interface-and-contact-coupons"
+      },
+      {
+        "expect": "reject",
+        "id": "coupons-reject-negative-rule",
+        "observed_rejection": "Rule coupon needs three practical side allowances",
+        "overrides": {
+          "rule_allowances": [
+            -0.1,
+            0.25,
+            0.4
+          ]
+        },
+        "params_sha256": "7d0e5f3a133813b72cd9d8204278286aeeeb228d64d5824a5333e44967e8798d",
+        "purpose": "Reject a deliberate interference fit in the rule allowance ladder.",
+        "status": "PASS_EXPECTED_REJECTION",
+        "variant": "interface-and-contact-coupons"
+      },
+      {
+        "expect": "reject",
+        "id": "coupons-reject-loose-foot",
+        "observed_rejection": "Foot coupon needs three practical side clearances",
+        "overrides": {
+          "foot_clearances": [
+            0.2,
+            0.3,
+            0.9
+          ]
+        },
+        "params_sha256": "3f99a75155160e620fd32562ebe645f3d4dc40447fe05ccba419199652341a1c",
+        "purpose": "Reject a fit ladder outside the bounded practical family allowance.",
+        "status": "PASS_EXPECTED_REJECTION",
+        "variant": "interface-and-contact-coupons"
+      }
+    ]
+  },
+  "actual_slicing": {
+    "slicer_version": "PrusaSlicer-2.7.2+linux-x64-GTK3-202402291307 based on Slic3r (with GUI support)",
+    "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+    "authenticated_cases": 32,
+    "support_cases_with_nonzero_paths": 5,
+    "unique_parts_with_zero_auto_support": 11,
+    "all16_baseline_first_layer_components": 1,
+    "first_layer_scope": "Swept-bead footprint reconstructions, not measured physical adhesion or fusion.",
+    "kit_estimated_mass_g": [
+      {
+        "variant": "centre-finding-square",
+        "physical_pieces": 2,
+        "baseline_g": 48.94,
+        "support_probe_g": 48.94
+      },
+      {
+        "variant": "beam-compass-heads",
+        "physical_pieces": 4,
+        "baseline_g": 56.8,
+        "support_probe_g": 57.38
+      },
+      {
+        "variant": "twin-v-saddles",
+        "physical_pieces": 3,
+        "baseline_g": 128.98,
+        "support_probe_g": 128.98
+      },
+      {
+        "variant": "depth-collar-setting-station",
+        "physical_pieces": 3,
+        "baseline_g": 147.63,
+        "support_probe_g": 148.92
+      },
+      {
+        "variant": "interface-and-contact-coupons",
+        "physical_pieces": 6,
+        "baseline_g": 131.17,
+        "support_probe_g": 132.78
+      }
+    ],
+    "summary_sha256": "36d71b6fb36a1cfa850db716474dc412261617e9b099a3e4b4e28d45d5dddff9",
+    "standard_review_receipt_sha256": "c6399fc2cd136336d804903cf7282f50f4a512ee3fae8655cfaf79429d8037b8",
+    "supplementary_detail_receipt_sha256": "9d0ffb676a2b3d13bf9aff1eaddb6b1ea74908faad97e2368b42bae8f48405e9",
+    "machine_use": "ANALYSIS ONLY"
+  },
+  "visual_inspection": {
+    "selected_image_count": 28,
+    "images_sha256": {
+      "build/industrial-fabrication-003/review/layout-assist-fixtures/layout-assist-fixtures--centre-finding-square--centre-head--critical-1.png": "e42bb9d5a7cfc4bcc281cae36a4ca927bd86b178a517f210b9b4e400ba0fb45d",
+      "build/industrial-fabrication-003/review/layout-assist-fixtures/layout-assist-fixtures--centre-finding-square--rule-clamp--critical-1.png": "811360be3da5c175890dba994f033b4736f7d835d027263e5fee18ed1235138e",
+      "build/industrial-fabrication-003/review/layout-assist-fixtures/layout-assist-fixtures--beam-compass-heads--pivot-head--critical-1.png": "5d571505afa33b293d915a474f8a9f3aa6d763c8cb117bbb5f3e55efa7de479f",
+      "build/industrial-fabrication-003/review/layout-assist-fixtures/layout-assist-fixtures--beam-compass-heads--pencil-head--critical-1.png": "6db8f4ac149536ff30bae811fcdabd1c0d34f2a0d04a852bdb2ef2ec4b6f31c8",
+      "build/industrial-fabrication-003/review/layout-assist-fixtures/layout-assist-fixtures--beam-compass-heads--beam-cap--critical-1.png": "3de1174376544ea206b46c2f6580e7112a02ca26dbe14af184219f37c86fa11c",
+      "build/industrial-fabrication-003/review/layout-assist-fixtures/layout-assist-fixtures--twin-v-saddles--spacing-base--critical-1.png": "f2122a8e5c4255ea91a93b6bd342dffeb628ed34a625bd8bf33bfc88bcb4eac3",
+      "build/industrial-fabrication-003/review/layout-assist-fixtures/layout-assist-fixtures--twin-v-saddles--v-saddle--critical-1.png": "715faaf5bb73498f9d6fda851e2ec17a59f48d373814cab097eed66f8b0e37c7",
+      "build/industrial-fabrication-003/review/layout-assist-fixtures/layout-assist-fixtures--depth-collar-setting-station--station-base--critical-1.png": "36c19e840c9eaaa600dd390f0561315b99f8aff0fb580199574b26e0b3151164",
+      "build/industrial-fabrication-003/review/layout-assist-fixtures/layout-assist-fixtures--depth-collar-setting-station--collar-stop--critical-1.png": "f3a6241b9177ec4b4a9918f4dde833431102dfa4b190d06f23d1b0cc517cdba6",
+      "build/industrial-fabrication-003/review/layout-assist-fixtures/layout-assist-fixtures--depth-collar-setting-station--tip-datum--critical-1.png": "66b76091d6fef492494c99224bff5aae6ad484735cdb88ae7379a71fc2705ca9",
+      "build/industrial-fabrication-003/review/layout-assist-fixtures/layout-assist-fixtures--interface-and-contact-coupons--rule-fit-strip--critical-1.png": "6c4d8b7a05fb71a39318d68c736250b8a079ecd92667180c2d4790ab6db85719",
+      "build/industrial-fabrication-003/review/layout-assist-fixtures/layout-assist-fixtures--interface-and-contact-coupons--saddle-fit-strip--critical-1.png": "8d6759025793ba72098e28fd55d2efb1938f9bb273a61481b8102b59b8f4350f",
+      "build/industrial-fabrication-003/review/layout-assist-fixtures/layout-assist-fixtures--interface-and-contact-coupons--saddle-foot-gauge--critical-1.png": "d2ab5fde93de0d5a8bbab01175a23d09f7fea9de73c600060a3e477eee1e0dd7",
+      "build/industrial-fabrication-003/review/layout-assist-fixtures/layout-assist-fixtures--interface-and-contact-coupons--side-clamp-pod--critical-1.png": "ee6b2564a1f44eafa2d5265093f9a133f5c634f978a25bac1b17585015d98734",
+      "build/industrial-fabrication-003/review/layout-assist-fixtures/layout-assist-fixtures--interface-and-contact-coupons--station-channel-section--critical-1.png": "821c1863b26458737449a08304ba0fc699133e435daf637fbb8f65d00d291da1",
+      "build/industrial-fabrication-003/review/layout-assist-fixtures/layout-assist-fixtures--interface-and-contact-coupons--station-clamp-bridge--critical-1.png": "c12121522b1b740206f5a6ca84f7e5ffea5e4c6efb7128beac168c8b79caf514",
+      "build/industrial-fabrication-003/review/layout-assist-fixtures/layout-assist-fixtures--centre-finding-square--centre-head--critical-2.png": "b387efe0704635f1d14cdfa184c88ad554cad20ec089a363c272b2bd6b6c652b",
+      "build/industrial-fabrication-003/review/layout-assist-fixtures/layout-assist-fixtures--twin-v-saddles--v-saddle--critical-2.png": "7011061147c1feeadb3dbe9925ffe5ab461ecda622a6f51d1196f3601317e960",
+      "build/industrial-fabrication-003/review/layout-assist-fixtures/layout-assist-fixtures--depth-collar-setting-station--collar-stop--critical-2.png": "80e1f7c229bfeaa35c9f6a702d2548c5522cd34436ca85c1479f69a07243f5ae",
+      "build/industrial-fabrication-003/review/layout-assist-fixtures/layout-assist-fixtures--beam-compass-heads--pivot-head--support-probe--critical-2.png": "6bd7ef5136ff4dc7d4a3e22ea7043fbca2087591e1db5fd1d6472d8788dd61ee",
+      "build/industrial-fabrication-003/review/layout-assist-fixtures/layout-assist-fixtures--depth-collar-setting-station--station-base--support-probe--critical-1.png": "60058772c4242576401e5300e707474c6e21db7296e231a5ac4bbd2a5df47c5e",
+      "build/industrial-fabrication-003/review/layout-assist-fixtures/layout-mechanism-sections.png": "bb5749c4b31c9989772f6ce8a077660f5eb5919f8e9beca44d6c549e4cb9353a",
+      "build/industrial-fabrication-003/review/layout-assist-fixtures/layout-critical-feature-enlargements.png": "3b7210e5c067c710adcd7ac593c4e63d9874d1ff70805153eab06cbde7f9e46c",
+      "build/industrial-fabrication-003/previews/layout-assist-fixtures--centre-finding-square--assembled.png": "ee1a1292809a1b0c17290cbed27cd314048232410e866bcdbe2899ebaa027881",
+      "build/industrial-fabrication-003/previews/layout-assist-fixtures--beam-compass-heads--assembled.png": "eada806e11d4554e4c41e674a8aff5ca214920be161f6b8b1ed13c51350c8b25",
+      "build/industrial-fabrication-003/previews/layout-assist-fixtures--twin-v-saddles--assembled.png": "6ba2e6ec1cc1c0b62f6f00ea259960499d0a59cabaf6c29e930e162b4b5c97b0",
+      "build/industrial-fabrication-003/previews/layout-assist-fixtures--depth-collar-setting-station--assembled.png": "86ebf174334bdfbe79a4d31be6e2eccefd7b20d431326d33f8672e60b64a3fcb",
+      "build/industrial-fabrication-003/previews/layout-assist-fixtures--interface-and-contact-coupons.png": "d0ac43f9ef5cc019fb35f6ef9002a9e8d9ec2fa8e4eec606dfbd04f2b76951bd"
+    },
+    "scope": "Actually inspected all16 unique-part first critical sheets, five additional critical/support sheets, two supplemental actual-geometry/deposition sheets, four actual-STL product assembly renders and the six-part coupon kit render. Selected relevant layers, not every generated layer.",
+    "observations": [
+      "All retained baseline first-layer footprints are connected. Broad bearing beds and intended openings remain present.",
+      "Centre final head has no inboard plate or buried rule roof. Cap rails retain actual deposited Z6.24 and6.48 above a6mm floor.",
+      "V shoulders, root and top lips remain represented in selected actual layers without auto support.",
+      "Station fork root is a retained flat with corner relief and positive gusset overlap.",
+      "Side-clamp bore roofs and station underside nut ledges have real automatic support; open removal routes and same-orientation coupons are retained."
+    ]
+  },
+  "critical_functional_results": {
+    "centre_horizontal_cap_compression_area_mm2": 599.9999999999336,
+    "centre_actual_cap_gap_mm": 0.2999999999999998,
+    "centre_bearing_scope": "Horizontal600mm\u00b2 compression patch is separately required; total planar615mm\u00b2 includes15mm\u00b2 side-datum contact.",
+    "v_saddle_static_scenario": {
+      "stock_mass_g": 200,
+      "side_force_N": 0.5,
+      "bed_margin_mm": 39,
+      "full_solid_density_g_cm3": 1.24,
+      "full_solid_ratio": 7.367674689072831,
+      "actual_slicer_kit_estimated_mass_g": 128.98,
+      "slicer_mass_adjusted_restoring_N_mm": 125.8644582,
+      "overturning_N_mm": 21.68528137423857,
+      "slicer_mass_adjusted_ratio": 5.804142267184184,
+      "scope": "Two explicit theoretical static mass assumptions. Neither models physical friction, dynamic loading or rated strength."
+    },
+    "contact_scope": "Exact face/line contacts with nonpenetration, directional stops and released negatives are separately bound in every family-validation.json. Tangent V contacts are lines, never positive-area bearing."
+  },
+  "development_history": {
+    "path": "projects/layout-assist-fixtures/development-history",
+    "rejected_interfaces": 5,
+    "buried_rule_roof_rejected_support_path_mm": 904.5013078013496,
+    "preservation_scope": "Portable original adverse identities and available candidate source/export snapshots. Initial tapered centre lands retain identities/measurements only; original overwritten meshes are explicitly unavailable. Old G-code identities are retained, not old raw G-code. Historical candidates must not be manufactured."
+  },
+  "physical_limitations": [
+    "All designs remain unprinted, experimental and physically unqualified.",
+    "Measure actual external tools, workpieces, rule, beam and hardware before changing parameters or printing.",
+    "No calibrated metrology, rated clamp, powered-machine workholding, torque or impact claim.",
+    "Print same-orientation support/contact coupons, clean without moving bearing faces, and physically verify seating and release.",
+    "Printed angle, point alignment, pencil grip, friction, creep, wear and repeated accuracy require physical measurement.",
+    "Datum texture and first-layer flare may alter fit and alignment.",
+    "V-saddle mass scenarios are theoretical static examples; full CAD-volume mass differs from20percent-infill slicing.",
+    "Slicer mass/time and deposited paths belong to the named generic evaluation profile. Regenerate and inspect machine-ready G-code.",
+    "Finite section/probe/travel samples do not prove global wall thickness or continuous-motion clearance."
+  ]
+}

@@ -22,3 +22,15 @@ Each family owns its own README, source CAD, printable meshes and relevant visua
 | [Bench service systems](bench-service-systems/) | Pour-sort pan; spool payout cradle; cable loom stand; abrasive sheet folio |
 
 All are editable, experimental and unprinted. Their own fitting instructions and physical acceptance checks apply. Coupons and repeat component quantities are separate from the twelve-product count.
+
+## Industrial Fabrication Renaissance III
+
+| Family | Products |
+| --- | --- |
+| [Tool handling systems](tool-handling-systems/) | Graduated spanner gallery; T-handle suspension dock; turntable collet carousel; indexed file guard |
+| [Layout assist fixtures](layout-assist-fixtures/) | Centre-finding square; beam-compass heads; twin V-saddles; depth-collar setting station |
+| [Finishing bench systems](finishing-bench-systems/) | Wedge-lock sanding shoe; gated parts hopper; indexed panel easel; ribbed bench scoop |
+
+These twelve products add distinct tool-handling, layout and finishing functions.
+All are unprinted and remain Experimental / Draft / HOLD. Measured workpiece
+envelopes, hardware and the listed fit coupons determine the real configuration.

@@ -1,0 +1,48 @@
+{
+  "floor_mm": 6,
+  "fit_clearance_mm": 0.35,
+  "upright_thickness_mm": 8,
+  "bridge_mm": 6.4,
+  "root_width_mm": 26,
+  "root_depth_mm": 14,
+  "shoulder_width_mm": 42,
+  "upper_shoulder_mm": 28,
+  "tongue_width_mm": 16,
+  "upper_seat_y_mm": 126,
+  "upright_length_mm": 140,
+  "base_width_mm": 224,
+  "base_depth_mm": 100,
+  "base_window_width_mm": 100,
+  "base_window_depth_mm": 52,
+  "receiver_wall_mm": 6,
+  "upright_x_mm": 86,
+  "bridge_width_mm": 210,
+  "bridge_depth_mm": 36,
+  "driver_pitch_mm": 50,
+  "stem_total_clearance_mm": 0.8,
+  "minimum_handle_gap_mm": 8,
+  "minimum_tip_gap_mm": 10,
+  "drivers": [
+    {
+      "stem_diameter_mm": 6,
+      "handle_length_mm": 38,
+      "handle_diameter_mm": 14,
+      "stem_length_mm": 100,
+      "assumed_mass_g": 100
+    },
+    {
+      "stem_diameter_mm": 8,
+      "handle_length_mm": 40,
+      "handle_diameter_mm": 14,
+      "stem_length_mm": 110,
+      "assumed_mass_g": 100
+    },
+    {
+      "stem_diameter_mm": 10,
+      "handle_length_mm": 42,
+      "handle_diameter_mm": 14,
+      "stem_length_mm": 115,
+      "assumed_mass_g": 100
+    }
+  ]
+}

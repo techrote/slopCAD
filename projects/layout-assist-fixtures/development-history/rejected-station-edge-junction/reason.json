@@ -1,0 +1,7 @@
+{
+  "status": "REJECTED",
+  "gate": "Common STL watertightness",
+  "part": "collar-stop",
+  "cause": "Fork and diagonal gussets joined along one vertical edge above the shared foot, creating nonmanifold triangulation. Exact source solid count alone did not catch it.",
+  "fix": "Overlap each gusset 2 mm across the fork width, creating a positive-area vertical union; retain same measuring planes."
+}

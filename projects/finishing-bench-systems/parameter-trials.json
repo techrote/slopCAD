@@ -1,0 +1,152 @@
+{
+  "family": "finishing-bench-systems",
+  "cases": [
+    {
+      "id": "wide-thick-scoop",
+      "variant": "ribbed-bench-scoop",
+      "overrides": {
+        "width": 120,
+        "wall": 5.4,
+        "floor": 6.6,
+        "grip_height": 16
+      },
+      "expect": "pass",
+      "purpose": "Wider basin with thicker floor, walls and grip rails; retains the original robust nose and clear finger aperture."
+    },
+    {
+      "id": "large-thick-abrasive-shoe",
+      "variant": "wedge-lock-sanding-shoe",
+      "overrides": {
+        "width": 82,
+        "length": 140,
+        "floor": 9,
+        "wedge_width": 62,
+        "wedge_z": 11,
+        "fence_height": 25,
+        "paper_thickness": 0.6,
+        "side_clearance": 0.45,
+        "grip_height": 36,
+        "end_depth": 28,
+        "pull_extension": 10
+      },
+      "expect": "pass",
+      "purpose": "Larger sole and grip using a thicker measured abrasive assumption and greater lateral fit allowance; exact ramp contacts and finger approach must remain valid."
+    },
+    {
+      "id": "deeper-steeper-hopper",
+      "variant": "gated-parts-hopper",
+      "overrides": {
+        "height": 150,
+        "floor_rise": 70,
+        "wall": 8,
+        "assessment_contents_g": 250,
+        "base_depth": 184,
+        "base_y": -33,
+        "vault_end_y": 56,
+        "vault_floor_ligament": 7.2
+      },
+      "expect": "pass",
+      "purpose": "Taller reservoir with a steeper floor and thicker sidewalls; preserves the actual outlet, gate stop and receiving tray interfaces."
+    },
+    {
+      "id": "longer-calibrated-easel",
+      "variant": "indexed-panel-easel",
+      "overrides": {
+        "cradle_length": 156,
+        "window_height": 70,
+        "window_y": 95,
+        "fit_clearance": 0.45,
+        "slot_clearance": 0.4,
+        "panel_width": 128,
+        "panel_height": 150,
+        "panel_thickness": 4,
+        "panel_mass_g": 180
+      },
+      "expect": "pass",
+      "purpose": "Longer structural cradle and different measured panel, with greater socket allowance; all three actual angle settings must retain root/back/toe contact and footprint stability."
+    },
+    {
+      "id": "reject-thin-scoop-nose",
+      "variant": "ribbed-bench-scoop",
+      "overrides": {
+        "nose": 1.2
+      },
+      "expect": "reject",
+      "error_contains": "Scoop nose and leading land are too thin",
+      "purpose": "Rejects a fragile scraping edge before export; this family does not waive the nozzle-related feature rules."
+    },
+    {
+      "id": "reject-short-wedge-grip",
+      "variant": "wedge-lock-sanding-shoe",
+      "overrides": {
+        "pull_extension": 2
+      },
+      "expect": "reject",
+      "error_contains": "Wedge grip extension must be at least8 mm",
+      "purpose": "Rejects the early limited-purchase wedge candidate."
+    },
+    {
+      "id": "reject-obstructed-wedge-grip",
+      "variant": "wedge-lock-sanding-shoe",
+      "overrides": {
+        "finger_approach": 20
+      },
+      "expect": "reject",
+      "error_contains": "Configured finger approach to wedge head is obstructed",
+      "purpose": "Actual exported STEP interference test must reject a finger envelope that runs into the palm grip; nominal wedge fit alone cannot pass."
+    },
+    {
+      "id": "reject-thin-hopper-foot-bands",
+      "variant": "gated-parts-hopper",
+      "overrides": {
+        "base_width": 117
+      },
+      "expect": "reject",
+      "error_contains": "Actual hopper upper-body-to-foot border below1.3 mm",
+      "purpose": "Actual horizontal STL face bands must reject a0.5 mm exterior ledge despite valid watertight CAD and an unchanged nominal wall."
+    },
+    {
+      "id": "reject-thin-hopper-stop",
+      "variant": "gated-parts-hopper",
+      "overrides": {
+        "gate_seat": 48
+      },
+      "expect": "reject",
+      "error_contains": "Hopper gable roof/stop ligament is too thin",
+      "purpose": "Prevents a3.2 mm stop roof under the manual gate."
+    },
+    {
+      "id": "reject-panel-outside-toe",
+      "variant": "indexed-panel-easel",
+      "overrides": {
+        "panel_thickness": 20
+      },
+      "expect": "reject",
+      "error_contains": "Configured panel exceeds cradle or toe envelope",
+      "purpose": "Rejects a panel that exceeds the actual lower toe capture depth."
+    },
+    {
+      "id": "thicker-broad-vault",
+      "variant": "gated-parts-hopper",
+      "overrides": {
+        "wall": 8,
+        "vault_floor_ligament": 8,
+        "base_depth": 184,
+        "base_y": -33,
+        "vault_end_y": 56
+      },
+      "expect": "pass",
+      "purpose": "Thicker broad-vault shell with extended rear base; actual interfaces, walls and roof remain qualified."
+    },
+    {
+      "id": "reject-overhanging-easel-rail",
+      "variant": "indexed-panel-easel",
+      "overrides": {
+        "base_width": 164
+      },
+      "expect": "reject",
+      "error_contains": "Actual easel rail footprint overhangs the bed footprint",
+      "purpose": "Rejects the original one-millimetre rail-corner overhang using complete projected exported rail geometry and bed footprint."
+    }
+  ]
+}

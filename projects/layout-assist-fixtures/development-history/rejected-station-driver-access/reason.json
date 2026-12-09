@@ -1,0 +1,7 @@
+{
+  "status": "REJECTED",
+  "gate": "Configured clamp-driver access",
+  "driver_tool_intersection_mm3": 458.2921469126949,
+  "cause": "Centreline clamp screw lies beneath the stored tool and cannot be reached from above with tool in position.",
+  "fix": "Move screw and underside nut track to Y18, relocate screw to X30 on the sled and shorten gusset run to26, preserving measured tool envelope and all datums."
+}

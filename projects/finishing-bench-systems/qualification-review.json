@@ -1,0 +1,4183 @@
+{
+  "family": "finishing-bench-systems",
+  "collection": "industrial-fabrication-003",
+  "review_date": "2026-12-09",
+  "record_kind": "FIXED_LOCAL_INSPECTION_NARRATIVE",
+  "review_basis": "Dated local inspection of exact bound source/export/G-code and selected actual model/toolpath images. Regeneration is not a new visual review and does not automatically qualify changed hosted-CI artifacts.",
+  "status": "DIGITAL_CHECKS_PASS_PHYSICAL_TESTS_PENDING",
+  "disposition": "UNPRINTED / Experimental / Draft / HOLD",
+  "product_count": 4,
+  "variant_count": 8,
+  "export_entries": 19,
+  "distinct_stl_hashes": 18,
+  "physical_product_pieces": 11,
+  "coupon_pieces": 9,
+  "reused_coupon_geometry": [
+    [
+      [
+        "sanding-clamp-coupon",
+        "clamp-wedge"
+      ],
+      [
+        "wedge-lock-sanding-shoe",
+        "tapered-clamp-wedge"
+      ]
+    ]
+  ],
+  "count_convention": "Four products use 10 part exports and 11 physical pieces because the sanding wedge quantity is two. Four coupon sets add nine entries/pieces. The coupon wedge intentionally reuses the production wedge geometry: 19 entries, 18 distinct STL hashes.",
+  "models": [
+    {
+      "variant": "easel-seat-coupon",
+      "part": "angle-seat-section",
+      "quantity": 1,
+      "design_class": "coupon",
+      "stl_sha256": "34f571d62360d214ef13f531280892b806799a02aeeccd94581bc419dac1da1f",
+      "step_sha256": "87be5c07240c6b506ded7738cb84fd43b73b1771b9cce4241683f3ebe56d687e",
+      "dimensions_mm": [
+        64.0,
+        33.000000000000014,
+        10.0
+      ],
+      "volume_mm3": 20219.52,
+      "print_orientation": "As exported; broad Z=0 face on bed; +Z up",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "critical_z_mm": [
+        3.6,
+        10
+      ],
+      "support_policy": null,
+      "common_status": "PASS",
+      "first_layer_estimated_bead_footprint": {
+        "components": 1,
+        "area_mm2": 2100.026324827713,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      "section_view": {
+        "file": "projects/finishing-bench-systems/easel-seat-coupon/angle-seat-section-sections.svg",
+        "sha256": "0f4c84777a91d63905353b498fa2ef797bcc76b7f32066e244a177a059f88419",
+        "z_mm": [
+          0.12,
+          3.599,
+          5.0,
+          9.88,
+          9.999
+        ]
+      },
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--easel-seat-coupon--angle-seat-section.gcode",
+          "gcode_sha256": "7635b916208e306c5339f8930f198a928c124f71e8588619612054d8e8e38075",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--easel-seat-coupon--angle-seat-section.json",
+          "slice_receipt_sha256": "ee1f30c95d39547870c45c4ff4f7ef4191e1a69e350062b2ece4753665d5b2db",
+          "filament_g": 14.97,
+          "estimated_time": "36m 53s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 10.08,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        },
+        {
+          "supports_enabled": true,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--easel-seat-coupon--angle-seat-section--support-probe.gcode",
+          "gcode_sha256": "597a53194a6cc773057a1bd2bf12f36856cdfb16258da4e9c209cc99b4c9286d",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--easel-seat-coupon--angle-seat-section--support-probe.json",
+          "slice_receipt_sha256": "ff24c9553f089a116b13deb594d8f748b83da4ad5a741a1a2aba3691e86f5ba0",
+          "filament_g": 14.97,
+          "estimated_time": "36m 53s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 10.08,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        }
+      ]
+    },
+    {
+      "variant": "easel-seat-coupon",
+      "part": "cradle-root-section",
+      "quantity": 1,
+      "design_class": "coupon",
+      "stl_sha256": "b958a2b69f8eb6304fc7330c87a3a614cd887a563a76a1f6e7d55198aa8a2376",
+      "step_sha256": "77273f8371bab21812f8f67b0e7406a71e8bf13d556b03b97f31ae51fe60a578",
+      "dimensions_mm": [
+        12.0,
+        32.0,
+        6.0
+      ],
+      "volume_mm3": 2304.0,
+      "print_orientation": "As exported; broad Z=0 face on bed; +Z up",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            -90,
+            -90,
+            45
+          ],
+          "translate_mm": [
+            15.276924624938149,
+            15.781949878107573,
+            10
+          ]
+        }
+      ],
+      "critical_z_mm": [
+        6
+      ],
+      "support_policy": null,
+      "common_status": "PASS",
+      "first_layer_estimated_bead_footprint": {
+        "components": 1,
+        "area_mm2": 378.5080645501801,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      "section_view": {
+        "file": "projects/finishing-bench-systems/easel-seat-coupon/cradle-root-section-sections.svg",
+        "sha256": "a52006f2a2a4eab2a1038c28a6256ba5f4d527ca0f5350057af4b8e4b6bc2009",
+        "z_mm": [
+          0.12,
+          3.0,
+          5.88,
+          5.999
+        ]
+      },
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--easel-seat-coupon--cradle-root-section.gcode",
+          "gcode_sha256": "98dc8c1034684e188ff8cdd68f3c083e422eea115606e2f9dd405d05f3afb335",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--easel-seat-coupon--cradle-root-section.json",
+          "slice_receipt_sha256": "ba2b472551046549edc2cf5fde063e5b42e66fada22b459e4537789b7b5a1e93",
+          "filament_g": 2.34,
+          "estimated_time": "6m 27s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 6.0,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        },
+        {
+          "supports_enabled": true,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--easel-seat-coupon--cradle-root-section--support-probe.gcode",
+          "gcode_sha256": "1a700efae94663414a9bcd65495a561e22c0bf8061234cfe933990eb96e3e7de",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--easel-seat-coupon--cradle-root-section--support-probe.json",
+          "slice_receipt_sha256": "0bd330684eb7dff9b64a08279d21ee473550c0cae299391526e58f143533323b",
+          "filament_g": 2.34,
+          "estimated_time": "6m 27s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 6.0,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        }
+      ]
+    },
+    {
+      "variant": "gated-parts-hopper",
+      "part": "hopper-body",
+      "quantity": 1,
+      "design_class": "product",
+      "stl_sha256": "ff4de69548dfdc6334bb733396d1ed8586a1e74925b6788c656f1642612ea322",
+      "step_sha256": "27178f9fe4418150781251f8d4dd88befdaaacafc64ff71eb93a56cb4ea4c063",
+      "dimensions_mm": [
+        120.0000002,
+        180.0000002,
+        144.0
+      ],
+      "volume_mm3": 635359.242168304,
+      "print_orientation": "As exported; broad Z=0 face on bed; +Z up",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "critical_z_mm": [
+        4.8,
+        28,
+        44.8,
+        50,
+        54,
+        112.6,
+        119,
+        140
+      ],
+      "support_policy": null,
+      "common_status": "PASS",
+      "first_layer_estimated_bead_footprint": {
+        "components": 1,
+        "area_mm2": 21490.560507051243,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      "section_view": {
+        "file": "projects/finishing-bench-systems/gated-parts-hopper/hopper-body-sections.svg",
+        "sha256": "954aca905af961a8f404393e64ffe74a4351bea1adfa5f2c8ae4afab4b40eb45",
+        "z_mm": [
+          0.12,
+          4.7989999999999995,
+          27.999,
+          44.799,
+          49.999,
+          53.999,
+          72.0,
+          112.59899999999999,
+          118.999,
+          139.999,
+          143.88
+        ]
+      },
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--gated-parts-hopper--hopper-body.gcode",
+          "gcode_sha256": "cf2577867823b61b0d8f635840f1050627f8a4e40f8ace1e29ed8a273fb56afe",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--gated-parts-hopper--hopper-body.json",
+          "slice_receipt_sha256": "3e3325c8b708c2d7addfdc2944b7560309a6f9ba3d6d1c314a0d4fbbd5fb88fa",
+          "filament_g": 496.29,
+          "estimated_time": "20h 57m 27s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 144.0,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        },
+        {
+          "supports_enabled": true,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--gated-parts-hopper--hopper-body--support-probe.gcode",
+          "gcode_sha256": "1e39e856900ece4a19f06188976d4d019f31d529e135cd681b2f7f89d8d8fe00",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--gated-parts-hopper--hopper-body--support-probe.json",
+          "slice_receipt_sha256": "d0defbec37928227e4f287709d68f256c72e5a4549d09cef8b4a9d659637ea13",
+          "filament_g": 496.29,
+          "estimated_time": "20h 57m 27s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 144.0,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        }
+      ]
+    },
+    {
+      "variant": "gated-parts-hopper",
+      "part": "slide-gate",
+      "quantity": 1,
+      "design_class": "product",
+      "stl_sha256": "7aa4f2deb2f9e20e5c3ccb94e623fb02b76a0b08188c16ae00042280e8c2f689",
+      "step_sha256": "47285989f15931b804b15fa16b76c19362e4d93d5b73823e30eddbae2159f7f2",
+      "dimensions_mm": [
+        42.0,
+        108.0,
+        4.800000000000001
+      ],
+      "volume_mm3": 20565.6,
+      "print_orientation": "As exported; broad Z=0 face on bed; +Z up",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            90,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            -78.35,
+            50
+          ]
+        }
+      ],
+      "critical_z_mm": [
+        4.8
+      ],
+      "support_policy": null,
+      "common_status": "PASS",
+      "first_layer_estimated_bead_footprint": {
+        "components": 1,
+        "area_mm2": 4263.823205482318,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      "section_view": {
+        "file": "projects/finishing-bench-systems/gated-parts-hopper/slide-gate-sections.svg",
+        "sha256": "ed08b3101d8373f9adf6c04afdb12a058c93f075f68a152f82eb9b55765a5f99",
+        "z_mm": [
+          0.12,
+          2.4000000953674316,
+          4.680000190734863,
+          4.7989999999999995
+        ]
+      },
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--gated-parts-hopper--slide-gate.gcode",
+          "gcode_sha256": "188d55a72dfd5ea362cd7153adca9b593bb7db0fd21b8e838c438ae09021e726",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--gated-parts-hopper--slide-gate.json",
+          "slice_receipt_sha256": "2a9d220cd83db5fca11c9a84743f52ab14d459bdd40caa1577948cd77108053f",
+          "filament_g": 18.17,
+          "estimated_time": "44m 33s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 4.8,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        },
+        {
+          "supports_enabled": true,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--gated-parts-hopper--slide-gate--support-probe.gcode",
+          "gcode_sha256": "1bb120a2e07664678b9634ae8888c412e74442850ae2848baea88918774f9c1c",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--gated-parts-hopper--slide-gate--support-probe.json",
+          "slice_receipt_sha256": "79bbfe154920ad654d36c78035d9b36efdbe92d6449df8108f834bf150547bf2",
+          "filament_g": 18.17,
+          "estimated_time": "44m 33s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 4.8,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        }
+      ]
+    },
+    {
+      "variant": "gated-parts-hopper",
+      "part": "catch-tray",
+      "quantity": 1,
+      "design_class": "product",
+      "stl_sha256": "5b6b03aa83bfd994fce537951505baa657e19dddc76f50c04bb0e595f72e5b77",
+      "step_sha256": "b522a72fe8af382f69100e670e6b6672a5faab15da3d1bed3480246ce4d38ed5",
+      "dimensions_mm": [
+        72.0,
+        75.0,
+        18.0
+      ],
+      "volume_mm3": 24600.412439616022,
+      "print_orientation": "As exported; broad Z=0 face on bed; +Z up",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            4.8
+          ]
+        }
+      ],
+      "critical_z_mm": [
+        3.6,
+        18
+      ],
+      "support_policy": null,
+      "common_status": "PASS",
+      "first_layer_estimated_bead_footprint": {
+        "components": 1,
+        "area_mm2": 3242.9959944104935,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      "section_view": {
+        "file": "projects/finishing-bench-systems/gated-parts-hopper/catch-tray-sections.svg",
+        "sha256": "b40fcb90333351c22b72830831a2c653363c853e00dbd6b336b8ed1babebcb45",
+        "z_mm": [
+          0.12,
+          3.599,
+          9.0,
+          17.88,
+          17.999
+        ]
+      },
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--gated-parts-hopper--catch-tray.gcode",
+          "gcode_sha256": "21320610732cd2806728e4aa9a061fa22acc1415317098593370ef5073b068e9",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--gated-parts-hopper--catch-tray.json",
+          "slice_receipt_sha256": "a2d9f22be6c0b257ed33385014b48c960e0e0e384361701e27e1ae2ec26426a3",
+          "filament_g": 27.9,
+          "estimated_time": "1h 13m 44s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 18.0,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        },
+        {
+          "supports_enabled": true,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--gated-parts-hopper--catch-tray--support-probe.gcode",
+          "gcode_sha256": "1deb3f5f7b5083808c1fc1fae63908e4425d8588e231d290466465ce1e1cd9cb",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--gated-parts-hopper--catch-tray--support-probe.json",
+          "slice_receipt_sha256": "ac49ea5df4bd4f39f215519a7edaff51c4eb3ba7fb9fcd6509f1f7281b171651",
+          "filament_g": 27.9,
+          "estimated_time": "1h 13m 44s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 18.0,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        }
+      ]
+    },
+    {
+      "variant": "hopper-gate-coupon",
+      "part": "gate-track-section",
+      "quantity": 1,
+      "design_class": "coupon",
+      "stl_sha256": "08cfda981c41945bb2e82a0222209d07146e7d7cd0dbd5d04a1af0cbdd4a1e96",
+      "step_sha256": "e2a996db18447c9d587cb398efb5f6296d16aa9976cbb18476fdda0912d594f4",
+      "dimensions_mm": [
+        54.7,
+        16.5,
+        34.8
+      ],
+      "volume_mm3": 14454.659999999993,
+      "print_orientation": "As exported; broad Z=0 face on bed; +Z up",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "critical_z_mm": [
+        4.8,
+        34.8
+      ],
+      "support_policy": null,
+      "common_status": "PASS",
+      "first_layer_estimated_bead_footprint": {
+        "components": 1,
+        "area_mm2": 887.940402684706,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      "section_view": {
+        "file": "projects/finishing-bench-systems/hopper-gate-coupon/gate-track-section-sections.svg",
+        "sha256": "c646b809b4f7b4d440fb10ccb68c901a3a69eb0ad2b83ce8b130d62132ee5918",
+        "z_mm": [
+          0.12,
+          4.7989999999999995,
+          17.399999618530273,
+          34.67999923706055,
+          34.79899923706055
+        ]
+      },
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--hopper-gate-coupon--gate-track-section.gcode",
+          "gcode_sha256": "43842f7e12dd736797842bac464531c8f6afa9dac6a8056ce59968f853ce46e7",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--hopper-gate-coupon--gate-track-section.json",
+          "slice_receipt_sha256": "d47d25c5ec7c7fb54d33f0f4970d521a87d2a4e4147cb29d6b5b409b3d0f0d2f",
+          "filament_g": 16.66,
+          "estimated_time": "54m 5s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 34.8,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        },
+        {
+          "supports_enabled": true,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--hopper-gate-coupon--gate-track-section--support-probe.gcode",
+          "gcode_sha256": "73117487cf4a72a5bf3b4b6461f4dc36145d797630ea4353b01171cb60288bed",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--hopper-gate-coupon--gate-track-section--support-probe.json",
+          "slice_receipt_sha256": "40e45e5328ea1ce5de088b18056f7ae4a560e91badb1d0efafc5d74beada82d9",
+          "filament_g": 16.66,
+          "estimated_time": "54m 5s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 34.8,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        }
+      ]
+    },
+    {
+      "variant": "hopper-gate-coupon",
+      "part": "gate-section",
+      "quantity": 1,
+      "design_class": "coupon",
+      "stl_sha256": "d76b74b05d621e2d529aad83343d3b2a8594ad78937424b4f346168bc4f1a50f",
+      "step_sha256": "dd7a9e55dcfc46ad7789e8d98850814ef4723fb04a7917d8ab50e3f403fdabb2",
+      "dimensions_mm": [
+        42.0,
+        40.0,
+        4.8
+      ],
+      "volume_mm3": 8064.0,
+      "print_orientation": "As exported; broad Z=0 face on bed; +Z up",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            90,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            9.650000000000006,
+            4.8
+          ]
+        }
+      ],
+      "critical_z_mm": [
+        4.8
+      ],
+      "support_policy": null,
+      "common_status": "PASS",
+      "first_layer_estimated_bead_footprint": {
+        "components": 1,
+        "area_mm2": 1669.7870269580094,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      "section_view": {
+        "file": "projects/finishing-bench-systems/hopper-gate-coupon/gate-section-sections.svg",
+        "sha256": "984b325c62d1d54f9f9fd2a070781bb1d2df53ae7216fea2c0a7389782925d31",
+        "z_mm": [
+          0.12,
+          2.4000000953674316,
+          4.680000190734863,
+          4.7989999999999995
+        ]
+      },
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--hopper-gate-coupon--gate-section.gcode",
+          "gcode_sha256": "521b56b589776ffe05e759d5ec930db0f565762c8cefb63be2f5f1d0e4f9b719",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--hopper-gate-coupon--gate-section.json",
+          "slice_receipt_sha256": "8f1719a9c27db1dce4d344d1b6575a58521825694c306b98e032caebc87bab68",
+          "filament_g": 7.36,
+          "estimated_time": "18m 13s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 4.8,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        },
+        {
+          "supports_enabled": true,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--hopper-gate-coupon--gate-section--support-probe.gcode",
+          "gcode_sha256": "0e752e01c6357e854ad0c0078d7318048fd94807ca22caadf78b8f4121b8cead",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--hopper-gate-coupon--gate-section--support-probe.json",
+          "slice_receipt_sha256": "630f6f725f0797209b3eea3fd348436f5c8de0b8962bd6bd98d70467e6093c98",
+          "filament_g": 7.36,
+          "estimated_time": "18m 13s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 4.8,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        }
+      ]
+    },
+    {
+      "variant": "hopper-gate-coupon",
+      "part": "underbody-section",
+      "quantity": 1,
+      "design_class": "coupon",
+      "stl_sha256": "ecbbff0be6ca4ae6ce19c3117834680b37da56c615877718f11c9f6f1e1d25a3",
+      "step_sha256": "ec01e9ef8e7dbbe19b87def359790428fcee84f3a09f2e4484cc5cc1c23360eb",
+      "dimensions_mm": [
+        88.0000002,
+        52.0000002,
+        64.00000019999999
+      ],
+      "volume_mm3": 96955.83335189578,
+      "print_orientation": "As exported; broad Z=0 face on bed; +Z up",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "critical_z_mm": [
+        4.8,
+        28,
+        44.8,
+        50,
+        54,
+        64
+      ],
+      "support_policy": null,
+      "common_status": "PASS",
+      "first_layer_estimated_bead_footprint": {
+        "components": 1,
+        "area_mm2": 4558.784514526914,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      "section_view": {
+        "file": "projects/finishing-bench-systems/hopper-gate-coupon/underbody-section-sections.svg",
+        "sha256": "ae9f0279e1a8c847b5b73f811f38b7ccb86a1d333e14f71aa61cdec98a53a1d9",
+        "z_mm": [
+          0.12,
+          4.7989999999999995,
+          27.999,
+          32.0,
+          44.799,
+          49.999,
+          53.999,
+          63.88,
+          63.999
+        ]
+      },
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--hopper-gate-coupon--underbody-section.gcode",
+          "gcode_sha256": "e459243e25693a9eb9de2ff5961861078ea5ea336e53b11c4f1cb56290cb7dda",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--hopper-gate-coupon--underbody-section.json",
+          "slice_receipt_sha256": "6d8c95a321f2b68b7c0ac121867f49503a2d3d42d0a8858f55dd6449ed4a4fc9",
+          "filament_g": 81.15,
+          "estimated_time": "3h 33m 29s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 64.08,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        },
+        {
+          "supports_enabled": true,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--hopper-gate-coupon--underbody-section--support-probe.gcode",
+          "gcode_sha256": "b98dc4e196f4215fdc18331b05d2c0227495fb260d0540cb3848d6be6da9a02b",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--hopper-gate-coupon--underbody-section--support-probe.json",
+          "slice_receipt_sha256": "b205f554c77f01eb661e447217bb4541594dd5c50ad3e7426afd1fef704ff257",
+          "filament_g": 81.15,
+          "estimated_time": "3h 33m 29s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 64.08,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        }
+      ]
+    },
+    {
+      "variant": "hopper-gate-coupon",
+      "part": "vault-section",
+      "quantity": 1,
+      "design_class": "coupon",
+      "stl_sha256": "493f8566c3290fc1bad1e3e39bdb25cba0c8b39a76a6a7d5c6da5cff8ce6cca7",
+      "step_sha256": "c4e47dd28e06985942d8d95719312288d4f77793dce470570f229753c1d5bc27",
+      "dimensions_mm": [
+        99.65901659344263,
+        30.000000200000013,
+        104.8000002
+      ],
+      "volume_mm3": 108790.37139237618,
+      "print_orientation": "As exported; broad Z=0 face on bed; +Z up",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "critical_z_mm": [
+        4.8,
+        60,
+        75,
+        90
+      ],
+      "support_policy": null,
+      "common_status": "PASS",
+      "first_layer_estimated_bead_footprint": {
+        "components": 1,
+        "area_mm2": 2973.8631586243605,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      "section_view": {
+        "file": "projects/finishing-bench-systems/hopper-gate-coupon/vault-section-sections.svg",
+        "sha256": "3bde1d9df0f3e55d48d25a93328f3ea04b1004692cc1912977cb1c8a303a3f1c",
+        "z_mm": [
+          0.12,
+          4.7989999999999995,
+          52.400001525878906,
+          59.999,
+          74.999,
+          89.999,
+          104.68000305175781
+        ]
+      },
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--hopper-gate-coupon--vault-section.gcode",
+          "gcode_sha256": "8053a4b7864a7699128eb29217b0e9c17c3cb6101f3233c39f7a0ae117e53b08",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--hopper-gate-coupon--vault-section.json",
+          "slice_receipt_sha256": "1926e39002d53c796c49d3fe5bad182db8d316f5cd3b1189250daab0e087e7a5",
+          "filament_g": 92.49,
+          "estimated_time": "4h 9m 47s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 104.88,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        },
+        {
+          "supports_enabled": true,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--hopper-gate-coupon--vault-section--support-probe.gcode",
+          "gcode_sha256": "83e11f04e354a4f970a8fc191f689e9eceb40a01f8b2f9b4527d33b546a8f2bb",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--hopper-gate-coupon--vault-section--support-probe.json",
+          "slice_receipt_sha256": "98f799699785511304d4ee5df5bc0a4a7cc9d3d6b92a6b42bb1dd913822ce42d",
+          "filament_g": 92.49,
+          "estimated_time": "4h 9m 47s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 104.88,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        }
+      ]
+    },
+    {
+      "variant": "indexed-panel-easel",
+      "part": "easel-foot",
+      "quantity": 1,
+      "design_class": "product",
+      "stl_sha256": "922775f7517c9c8d86620b09a55a54f92c63b3a222c55f89f1e6fa0414db6e9e",
+      "step_sha256": "69fbd75980c5f63fd778f565ef9fdd2672fb1f331900e97e7688179bf590311a",
+      "dimensions_mm": [
+        172.0,
+        196.0,
+        18.0
+      ],
+      "volume_mm3": 260210.88000000012,
+      "print_orientation": "As exported; broad Z=0 face on bed; +Z up",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "critical_z_mm": [
+        6,
+        18
+      ],
+      "support_policy": null,
+      "common_status": "PASS",
+      "first_layer_estimated_bead_footprint": {
+        "components": 1,
+        "area_mm2": 33507.506144790954,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      "section_view": {
+        "file": "projects/finishing-bench-systems/indexed-panel-easel/easel-foot-sections.svg",
+        "sha256": "c73a34b527c470a1e06e839c2671e994a306723859b344ce7b29e8e9b68f760a",
+        "z_mm": [
+          0.12,
+          5.999,
+          9.0,
+          17.88,
+          17.999
+        ]
+      },
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--indexed-panel-easel--easel-foot.gcode",
+          "gcode_sha256": "b34510885ae32b26cfd8aa1d5dcb5b358761e02bc0b4ea0e59d063c862f0cf67",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--indexed-panel-easel--easel-foot.json",
+          "slice_receipt_sha256": "930536ee5b6e50e49f00301aa2942c853a1c00d1b37248e228d80fc697f495e5",
+          "filament_g": 189.09,
+          "estimated_time": "7h 32m 55s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 18.0,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        },
+        {
+          "supports_enabled": true,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--indexed-panel-easel--easel-foot--support-probe.gcode",
+          "gcode_sha256": "abdc1b4fbe4f112e3ca0ce5e2fea3822c218409976967d03469b21c6e4cc2c9f",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--indexed-panel-easel--easel-foot--support-probe.json",
+          "slice_receipt_sha256": "9ba16c2074352ff113c145693310e230683115afb4e608360aa560f5811e4106",
+          "filament_g": 189.09,
+          "estimated_time": "7h 32m 55s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 18.0,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        }
+      ]
+    },
+    {
+      "variant": "indexed-panel-easel",
+      "part": "left-receiver",
+      "quantity": 1,
+      "design_class": "product",
+      "stl_sha256": "c56a42922ac4db9293ac4c28a6fca5053f3f7b2650d398eb57b683c71a8533b9",
+      "step_sha256": "7a7a0aa3da1af2a0a78889840f1e070673b171c00ebce02e69ad46fc0f905293",
+      "dimensions_mm": [
+        180.0,
+        62.00000000000003,
+        10.0
+      ],
+      "volume_mm3": 96081.53662617464,
+      "print_orientation": "As exported; broad Z=0 face on bed; +Z up",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            90,
+            0,
+            90
+          ],
+          "translate_mm": [
+            -78.0,
+            0,
+            18
+          ]
+        }
+      ],
+      "critical_z_mm": [
+        3.6,
+        10
+      ],
+      "support_policy": null,
+      "common_status": "PASS",
+      "first_layer_estimated_bead_footprint": {
+        "components": 1,
+        "area_mm2": 9831.646338702016,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      "section_view": {
+        "file": "projects/finishing-bench-systems/indexed-panel-easel/left-receiver-sections.svg",
+        "sha256": "50d9c85c4e4b137180695a2ee5ff2f7f1e393857c491746330c38d41add0dc6b",
+        "z_mm": [
+          0.12,
+          3.599,
+          5.0,
+          9.88,
+          9.999
+        ]
+      },
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--indexed-panel-easel--left-receiver.gcode",
+          "gcode_sha256": "75d9f1dc10a23e3a865b642df753067e8be4f12d174123a676520807b32e7096",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--indexed-panel-easel--left-receiver.json",
+          "slice_receipt_sha256": "f04c0aeb5a364e1fd510ca65b57c453edb80156aa1e0367aeed8a0aca6d6970f",
+          "filament_g": 61.13,
+          "estimated_time": "2h 23m 35s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 10.08,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        },
+        {
+          "supports_enabled": true,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--indexed-panel-easel--left-receiver--support-probe.gcode",
+          "gcode_sha256": "332c5d86a4f7c9a88d8c744813507203fb9368c588b0f01ddc79efdbcd1a67da",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--indexed-panel-easel--left-receiver--support-probe.json",
+          "slice_receipt_sha256": "ebe2264e7c6472019b9856b28796d2dcb7675fdf96dfe34c61dffe4a7a0fc7b0",
+          "filament_g": 61.13,
+          "estimated_time": "2h 23m 35s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 10.08,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        }
+      ]
+    },
+    {
+      "variant": "indexed-panel-easel",
+      "part": "right-receiver",
+      "quantity": 1,
+      "design_class": "product",
+      "stl_sha256": "a8e90e584a5d46565e3747ae29bdbbb68a015b2ae59e9f20c9be775e3adfa4e5",
+      "step_sha256": "4c688edb8b964015f289edc1eaa1cab2ddf3fc519216efb9846ce96d4ca3005b",
+      "dimensions_mm": [
+        180.0,
+        62.00000000000003,
+        10.0
+      ],
+      "volume_mm3": 96081.53662617462,
+      "print_orientation": "As exported; broad Z=0 face on bed; +Z up",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            90,
+            0,
+            -90
+          ],
+          "translate_mm": [
+            78.0,
+            0,
+            18
+          ]
+        }
+      ],
+      "critical_z_mm": [
+        3.6,
+        10
+      ],
+      "support_policy": null,
+      "common_status": "PASS",
+      "first_layer_estimated_bead_footprint": {
+        "components": 1,
+        "area_mm2": 9831.657041636705,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      "section_view": {
+        "file": "projects/finishing-bench-systems/indexed-panel-easel/right-receiver-sections.svg",
+        "sha256": "7458f6c70b680bcfbf7d93094d6b93c067130ee14d16243e3cdcad8ddab9b625",
+        "z_mm": [
+          0.12,
+          3.599,
+          5.0,
+          9.88,
+          9.999
+        ]
+      },
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--indexed-panel-easel--right-receiver.gcode",
+          "gcode_sha256": "14037863089ddc39e5dda90cd39211bce66fa4267575a38775fafe2b72631b52",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--indexed-panel-easel--right-receiver.json",
+          "slice_receipt_sha256": "f08b00267d18226650977c17a138c415da7fb048e643ebc27cbcef564a558491",
+          "filament_g": 61.1,
+          "estimated_time": "2h 23m 35s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 10.08,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        },
+        {
+          "supports_enabled": true,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--indexed-panel-easel--right-receiver--support-probe.gcode",
+          "gcode_sha256": "290c8daa75ed2676243e28d8859f07ee434d55be753ef9dd737b7ff696fad49f",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--indexed-panel-easel--right-receiver--support-probe.json",
+          "slice_receipt_sha256": "e85b65efa3b33b84a49cd2ea04c61e2929e26b5bc490cd99f3e0a7150ee87df6",
+          "filament_g": 61.1,
+          "estimated_time": "2h 23m 35s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 10.08,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        }
+      ]
+    },
+    {
+      "variant": "indexed-panel-easel",
+      "part": "panel-cradle",
+      "quantity": 1,
+      "design_class": "product",
+      "stl_sha256": "932456ecf48fec12400475c96ca64dc0a4c0273dd116b030d101ffbdec692af3",
+      "step_sha256": "dd8c7aedc6317f9f07af729d24e1bcd665efd2e13ab1dbe62e1d6d94cd955ec5",
+      "dimensions_mm": [
+        148.0,
+        140.0,
+        22.0
+      ],
+      "volume_mm3": 99528.00000000001,
+      "print_orientation": "As exported; broad Z=0 face on bed; +Z up",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            45,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            -16.72307537506185,
+            50.781949878107575
+          ]
+        }
+      ],
+      "critical_z_mm": [
+        6,
+        22
+      ],
+      "support_policy": null,
+      "common_status": "PASS",
+      "first_layer_estimated_bead_footprint": {
+        "components": 1,
+        "area_mm2": 14153.453863560584,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      "section_view": {
+        "file": "projects/finishing-bench-systems/indexed-panel-easel/panel-cradle-sections.svg",
+        "sha256": "4f850e1274937bcd1750c20439d0494583fa0e5cae5376cffb9bab2ec68fe628",
+        "z_mm": [
+          0.12,
+          5.999,
+          11.0,
+          21.88,
+          21.999
+        ]
+      },
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--indexed-panel-easel--panel-cradle.gcode",
+          "gcode_sha256": "4803424d395c5145f4ac20d9b73eb07f42b1cf1cea3844a8f9be63e7d8754b04",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--indexed-panel-easel--panel-cradle.json",
+          "slice_receipt_sha256": "47ae91f9ea90d32622c222407beddcdba18b7e50baad608ae5a558ec5e9bebf7",
+          "filament_g": 84.4,
+          "estimated_time": "3h 26m 58s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 22.08,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        },
+        {
+          "supports_enabled": true,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--indexed-panel-easel--panel-cradle--support-probe.gcode",
+          "gcode_sha256": "7d8b775d611aaada7fd1de923889236dfdf97151a52bee8afefd956a3aed3c53",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--indexed-panel-easel--panel-cradle--support-probe.json",
+          "slice_receipt_sha256": "406ad2b44434a31e544c131fb67f686fdebbc457028ad719a7bc4c1a65997b1b",
+          "filament_g": 84.4,
+          "estimated_time": "3h 26m 58s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 22.08,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        }
+      ]
+    },
+    {
+      "variant": "ribbed-bench-scoop",
+      "part": "ribbed-scoop",
+      "quantity": 1,
+      "design_class": "product",
+      "stl_sha256": "ac7a29dc90066b27c5b771baaee76e3e11deaea3367afcefaa56c350e72e7699",
+      "step_sha256": "ee20aefd9f0b01f8ccde5aca6e2433dcfe99674c8afd1a9965c523807504db57",
+      "dimensions_mm": [
+        118.0,
+        190.0,
+        32.0
+      ],
+      "volume_mm3": 115165.24038425421,
+      "print_orientation": "As exported; broad Z=0 face on bed; +Z up",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "critical_z_mm": [
+        2.4,
+        5.4,
+        14,
+        32
+      ],
+      "support_policy": null,
+      "common_status": "PASS",
+      "first_layer_estimated_bead_footprint": {
+        "components": 1,
+        "area_mm2": 13074.099495832406,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      "section_view": {
+        "file": "projects/finishing-bench-systems/ribbed-bench-scoop/ribbed-scoop-sections.svg",
+        "sha256": "fb46670b517c3d1f063745cc4a975facaae4e01627d872042e508767020ae902",
+        "z_mm": [
+          0.12,
+          2.399,
+          5.399,
+          13.999,
+          16.0,
+          31.88,
+          31.999
+        ]
+      },
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--ribbed-bench-scoop--ribbed-scoop.gcode",
+          "gcode_sha256": "5de21c611e121db4bbda0d30f4694102fbc77617d8140935cf250fa616ab560e",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--ribbed-bench-scoop--ribbed-scoop.json",
+          "slice_receipt_sha256": "f5e731e88d61d6f8eed13e937089b115a4a88c8a28cf3885290e33feea1becc8",
+          "filament_g": 105.68,
+          "estimated_time": "4h 36m 51s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 31.92,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        },
+        {
+          "supports_enabled": true,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--ribbed-bench-scoop--ribbed-scoop--support-probe.gcode",
+          "gcode_sha256": "371daabd4ad0522e100350f50b0c4bbac17adc4c7fba7959485051267315ea44",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--ribbed-bench-scoop--ribbed-scoop--support-probe.json",
+          "slice_receipt_sha256": "3990c79e4aec7b5ebeed1ef9cd1038ada70362b3bf99f8860a384ad285cd18b2",
+          "filament_g": 105.68,
+          "estimated_time": "4h 36m 51s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 31.92,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        }
+      ]
+    },
+    {
+      "variant": "sanding-clamp-coupon",
+      "part": "clamp-section",
+      "quantity": 1,
+      "design_class": "coupon",
+      "stl_sha256": "512d85b693044c8eb046b00813bf6604e3456aac38449da418bdcf4646a82304",
+      "step_sha256": "abf2c92b5ecc563e8586f7b141993a64cc9714136a5543c5882c3d248ae49e7c",
+      "dimensions_mm": [
+        70.0000002,
+        30.0000001,
+        24.250000200000002
+      ],
+      "volume_mm3": 40660.55166669307,
+      "print_orientation": "As exported; broad Z=0 face on bed; +Z up",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "critical_z_mm": [
+        8,
+        24
+      ],
+      "support_policy": null,
+      "common_status": "PASS",
+      "first_layer_estimated_bead_footprint": {
+        "components": 1,
+        "area_mm2": 2087.6802238309624,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      "section_view": {
+        "file": "projects/finishing-bench-systems/sanding-clamp-coupon/clamp-section-sections.svg",
+        "sha256": "53763e5a457a2b56d0a60bc491efd8ec2472e730bb8ed5e1c88052974438f89d",
+        "z_mm": [
+          0.12,
+          7.999,
+          12.125,
+          23.999,
+          24.13
+        ]
+      },
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--sanding-clamp-coupon--clamp-section.gcode",
+          "gcode_sha256": "2ffffbe872a5a916e31d9c51d7d6425e7da4de2edb4a5d152d425307e3085469",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--sanding-clamp-coupon--clamp-section.json",
+          "slice_receipt_sha256": "f6f955a7bb76cf83eadadf7c3a74bf5a7a5b1633659c07d691af320da90d52b2",
+          "filament_g": 31.89,
+          "estimated_time": "1h 21m 34s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 24.0,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        },
+        {
+          "supports_enabled": true,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--sanding-clamp-coupon--clamp-section--support-probe.gcode",
+          "gcode_sha256": "3e2c73bf3f401e65a51be1076be17961655a1f42f5339c9d3acc51f1b9f6c583",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--sanding-clamp-coupon--clamp-section--support-probe.json",
+          "slice_receipt_sha256": "9a889466f702e0cf126c4a10769a4ca7f389863adcb9acdd601f6e7d9047c53d",
+          "filament_g": 31.89,
+          "estimated_time": "1h 21m 34s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 24.0,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        }
+      ]
+    },
+    {
+      "variant": "sanding-clamp-coupon",
+      "part": "clamp-wedge",
+      "quantity": 1,
+      "design_class": "coupon",
+      "stl_sha256": "7ad57ab6ddbdeeb9b675cb156a22ee688a17f47c0adf509b1343176724fa27c5",
+      "step_sha256": "00f400e052431d4868070746d3800595146854b3aa1ecc0a2c920a50d768cfeb",
+      "dimensions_mm": [
+        52.0,
+        10.8,
+        24.0
+      ],
+      "volume_mm3": 11481.6,
+      "print_orientation": "As exported; broad Z=0 face on bed; +Z up",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            6.399999999999999,
+            10
+          ]
+        }
+      ],
+      "critical_z_mm": [
+        16,
+        24
+      ],
+      "support_policy": null,
+      "common_status": "PASS",
+      "first_layer_estimated_bead_footprint": {
+        "components": 1,
+        "area_mm2": 306.5884428752201,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      "section_view": {
+        "file": "projects/finishing-bench-systems/sanding-clamp-coupon/clamp-wedge-sections.svg",
+        "sha256": "7c3ded11b6882d4d970a52850dada0a5ed94dc65ed05c25e1bb6a7117436ac92",
+        "z_mm": [
+          0.12,
+          12.0,
+          15.999,
+          23.88,
+          23.999
+        ]
+      },
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--sanding-clamp-coupon--clamp-wedge.gcode",
+          "gcode_sha256": "088ebf0f9df69f0b40cd0046577c7f9a1d13e16e4a4029d18e5903d3d8b6c3c3",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--sanding-clamp-coupon--clamp-wedge.json",
+          "slice_receipt_sha256": "614c7bf0498a95ba6203d772aff0da035885ad2c2be1cc704eae8b51a4f135a3",
+          "filament_g": 10.44,
+          "estimated_time": "27m 49s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 24.0,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        },
+        {
+          "supports_enabled": true,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--sanding-clamp-coupon--clamp-wedge--support-probe.gcode",
+          "gcode_sha256": "95412f87d82ec78da6de4249eab80fcece88afd3f59929a2c69ca1c02384bc9c",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--sanding-clamp-coupon--clamp-wedge--support-probe.json",
+          "slice_receipt_sha256": "9ee2dea73e81ebba50dabf30cb0522a95cbb987251c8f9c0f37d3be2ecd9d92c",
+          "filament_g": 10.44,
+          "estimated_time": "27m 49s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 24.0,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        }
+      ]
+    },
+    {
+      "variant": "scoop-lip-coupon",
+      "part": "lip-section",
+      "quantity": 1,
+      "design_class": "coupon",
+      "stl_sha256": "22875f2f65bf3791ceffdf5071db3188f8d90510065174ea54ed15ea0f085d66",
+      "step_sha256": "209e31de523b5daa52a60fbe344a74b99ec8b1f2280bda12e8c5e0b4904a2e56",
+      "dimensions_mm": [
+        40.0,
+        20.0,
+        5.400000000000002
+      ],
+      "volume_mm3": 3311.999999999999,
+      "print_orientation": "As exported; broad Z=0 face on bed; +Z up",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "critical_z_mm": [
+        2.4,
+        5.4
+      ],
+      "support_policy": null,
+      "common_status": "PASS",
+      "first_layer_estimated_bead_footprint": {
+        "components": 1,
+        "area_mm2": 792.5177558334022,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      "section_view": {
+        "file": "projects/finishing-bench-systems/scoop-lip-coupon/lip-section-sections.svg",
+        "sha256": "d003a970bce1c94f673d42d0d6307b1e9af57212bf792575391b252b84cd703b",
+        "z_mm": [
+          0.12,
+          2.399,
+          2.700000047683716,
+          5.2800000953674315,
+          5.399
+        ]
+      },
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--scoop-lip-coupon--lip-section.gcode",
+          "gcode_sha256": "c830920005a366af9aef691926fc758bd5d4a5378e9952b6dadac809d9f4604d",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--scoop-lip-coupon--lip-section.json",
+          "slice_receipt_sha256": "97699513a0f42b15e7d336861d02b12ea421051cd6abf8ee97310845dde193a8",
+          "filament_g": 3.43,
+          "estimated_time": "9m 41s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 5.52,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        },
+        {
+          "supports_enabled": true,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--scoop-lip-coupon--lip-section--support-probe.gcode",
+          "gcode_sha256": "4b90e8b9a05a75f00b276a0890ea331a25295ad8f06cca7b5e896bbc93a30394",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--scoop-lip-coupon--lip-section--support-probe.json",
+          "slice_receipt_sha256": "8d5327c10bb3240937a914a120c0ca0cbe8aa8f6d8060a49d5c273e83c628a9a",
+          "filament_g": 3.43,
+          "estimated_time": "9m 41s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 5.52,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        }
+      ]
+    },
+    {
+      "variant": "wedge-lock-sanding-shoe",
+      "part": "sanding-shoe",
+      "quantity": 1,
+      "design_class": "product",
+      "stl_sha256": "cbcf454db7436f38ea2ea841c8c8ed0af701385ecb0289acb7fec0bbc3e471e2",
+      "step_sha256": "eb3c510c4ba0f0e0517c477773be77215e3fed53fae045d6e0b42ec952e13749",
+      "dimensions_mm": [
+        70.0000002,
+        120.0,
+        34.0000001
+      ],
+      "volume_mm3": 187204.08249999981,
+      "print_orientation": "As exported; broad Z=0 face on bed; +Z up",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "critical_z_mm": [
+        8,
+        24,
+        34
+      ],
+      "support_policy": null,
+      "common_status": "PASS",
+      "first_layer_estimated_bead_footprint": {
+        "components": 1,
+        "area_mm2": 8376.625640606722,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      "section_view": {
+        "file": "projects/finishing-bench-systems/wedge-lock-sanding-shoe/sanding-shoe-sections.svg",
+        "sha256": "d1bb029ac3c0c3b38ffd7b635da8e003e8f5dfe0e84ae38ebad010bc4a5350ef",
+        "z_mm": [
+          0.12,
+          7.999,
+          17.0,
+          23.999,
+          33.88,
+          33.999
+        ]
+      },
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--wedge-lock-sanding-shoe--sanding-shoe.gcode",
+          "gcode_sha256": "d4294d4ff64977efb6bccc4ff54013f86577482ca9d8ae5d086f0f0d9f7e8c82",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--wedge-lock-sanding-shoe--sanding-shoe.json",
+          "slice_receipt_sha256": "bed1287e875facaf38e8f41021f1634daa87d5ddd6b4fc2c027c46abd65d9f36",
+          "filament_g": 109.32,
+          "estimated_time": "4h 24m 9s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 34.08,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        },
+        {
+          "supports_enabled": true,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--wedge-lock-sanding-shoe--sanding-shoe--support-probe.gcode",
+          "gcode_sha256": "6453823bb78fff0fdfa711d2422ca0ef9e064f80a740c4061f25bf747005bcaa",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--wedge-lock-sanding-shoe--sanding-shoe--support-probe.json",
+          "slice_receipt_sha256": "769a04eccdddca8f0fa6bbc9b495acc8c16728f641c384dba7e41d6be01d2c83",
+          "filament_g": 109.32,
+          "estimated_time": "4h 24m 9s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 34.08,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        }
+      ]
+    },
+    {
+      "variant": "wedge-lock-sanding-shoe",
+      "part": "tapered-clamp-wedge",
+      "quantity": 2,
+      "design_class": "product",
+      "stl_sha256": "7ad57ab6ddbdeeb9b675cb156a22ee688a17f47c0adf509b1343176724fa27c5",
+      "step_sha256": "2c9ea5dc7e94c096ef7cb2523960eaf594ad3ac90a03088929729d8bee2e0cca",
+      "dimensions_mm": [
+        52.0,
+        10.8,
+        24.0
+      ],
+      "volume_mm3": 11481.6,
+      "print_orientation": "As exported; broad Z=0 face on bed; +Z up",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            -53.6,
+            10
+          ]
+        },
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            180
+          ],
+          "translate_mm": [
+            0,
+            53.6,
+            10
+          ]
+        }
+      ],
+      "critical_z_mm": [
+        16,
+        24
+      ],
+      "support_policy": null,
+      "common_status": "PASS",
+      "first_layer_estimated_bead_footprint": {
+        "components": 1,
+        "area_mm2": 306.5884428752201,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      "section_view": {
+        "file": "projects/finishing-bench-systems/wedge-lock-sanding-shoe/tapered-clamp-wedge-sections.svg",
+        "sha256": "44d639859beb33e00fbd3d92dd0a59c95ae965d695fa73f8d301f33529d5bd22",
+        "z_mm": [
+          0.12,
+          12.0,
+          15.999,
+          23.88,
+          23.999
+        ]
+      },
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--wedge-lock-sanding-shoe--tapered-clamp-wedge.gcode",
+          "gcode_sha256": "0835aa1dbb4c0d5e54cee6104c5dccde602dbb0e0beea655be487b75c4280e0c",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--wedge-lock-sanding-shoe--tapered-clamp-wedge.json",
+          "slice_receipt_sha256": "d8f9517bde5f80a1abb0cc08350438a0e83918367f3f108d35a816780fa381a2",
+          "filament_g": 10.44,
+          "estimated_time": "27m 49s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 24.0,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        },
+        {
+          "supports_enabled": true,
+          "gcode": "build/industrial-fabrication-003/slicing/finishing-bench-systems--wedge-lock-sanding-shoe--tapered-clamp-wedge--support-probe.gcode",
+          "gcode_sha256": "a284b74f5120d0471002d0962704e31509706c0a72d3f9771c3a65e281c9983d",
+          "slice_receipt": "build/industrial-fabrication-003/slicing/finishing-bench-systems--wedge-lock-sanding-shoe--tapered-clamp-wedge--support-probe.json",
+          "slice_receipt_sha256": "79bfb21e49a32e12d5fa74fabddae7ae1b27596ebba6d98eda86acb252006db1",
+          "filament_g": 10.44,
+          "estimated_time": "27m 49s",
+          "support_path_mm": 0,
+          "first_deposition_z_mm": 0.24,
+          "last_deposition_z_mm": 24.0,
+          "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "variant": "easel-seat-coupon",
+      "parameters_sha256": "a114d61a40de5093fefdf963c60b31180c0e0b9ed8583a7209a9633c6938fe9d",
+      "exports_sha256": "5e412e91a306a2e53f43f991cea7c4a96137211b196f467637fb066fb1510c39",
+      "common_validation_sha256": "ca591927f864a9e5dc1ed2421327165abc043f6cb8e3ddc4774430d3b56e11ca",
+      "family_validation_sha256": "64d89170deae975125041e16da8258c10f7450a39659323d12e43e52569957eb",
+      "common_status": "PASS",
+      "family_status": "PASS"
+    },
+    {
+      "variant": "gated-parts-hopper",
+      "parameters_sha256": "56812b299aa3b3ed2b5a385d78f685ab7f1a7fd5a2481c5edd1050ef03fe1415",
+      "exports_sha256": "55390b92c9c0d4c21b4d5a19ff4eb3ad2d2911fcb3306e5f88524c5b9462e797",
+      "common_validation_sha256": "2fb37b03770cde90df49470ef62dead51e4bbe44cf537b44e72d69907debb286",
+      "family_validation_sha256": "2acdfc610f0ccf327e69dc39254d76e9733ded3d839779ed3636eef72bccf7c5",
+      "common_status": "PASS",
+      "family_status": "PASS"
+    },
+    {
+      "variant": "hopper-gate-coupon",
+      "parameters_sha256": "56812b299aa3b3ed2b5a385d78f685ab7f1a7fd5a2481c5edd1050ef03fe1415",
+      "exports_sha256": "f54dda9880e6e7d0bec58ea9ebc5052fbb4db4d08bc71f1785267b2cddd5071a",
+      "common_validation_sha256": "ec5f17348c15fa83cdaf911fd3b2332da3cd665769516b8715ec5c3cabe73b7f",
+      "family_validation_sha256": "421002df04d24fa28629b9c5a76840814219e95b7cc08116ed6f02b614d2dd1d",
+      "common_status": "PASS",
+      "family_status": "PASS"
+    },
+    {
+      "variant": "indexed-panel-easel",
+      "parameters_sha256": "a114d61a40de5093fefdf963c60b31180c0e0b9ed8583a7209a9633c6938fe9d",
+      "exports_sha256": "db7451f139993265c73d13eee5749da3732e12f7634db75cc07b5d0b163a2064",
+      "common_validation_sha256": "6b15f7d6d99387fd5543c42dadf569d228ae983ceb8c37fbf3b046798bc77b9f",
+      "family_validation_sha256": "2f033d0ad7b88495c8a5803c718608953b4dcc2450a791a9e91cdd73f6e8fd3b",
+      "common_status": "PASS",
+      "family_status": "PASS"
+    },
+    {
+      "variant": "ribbed-bench-scoop",
+      "parameters_sha256": "db573ea99651744079565cb593675c85d846c8bd6eb5aeb15d3fc46ab0e641ce",
+      "exports_sha256": "d010759575f52b525a206f469a925f87e46a242b1f8bbff7eac071dc29caca41",
+      "common_validation_sha256": "f8b336acd8695d5732128cad48fb57f7cd39e55fcd0bff52a639e90b690ef032",
+      "family_validation_sha256": "e2f3ac2d25fdac33e725fdbaa6482d0a7f08e58ea8accb529df8c2191d4b472e",
+      "common_status": "PASS",
+      "family_status": "PASS"
+    },
+    {
+      "variant": "sanding-clamp-coupon",
+      "parameters_sha256": "1725c2db67013b6500ae52fc983976a663060fdd50c7a8db8b0d97018a652a85",
+      "exports_sha256": "92e0de8bdd059073c7358d6299738df4c37a78a5d3ddc597c99419a815e26df4",
+      "common_validation_sha256": "6da35320a1be42ba5abad71744c3efb40564d33ef118f906941a94a7c2260a8f",
+      "family_validation_sha256": "54bd612242a76609d882d683c8802f22207e5f6c1a199262afaf2c1882846161",
+      "common_status": "PASS",
+      "family_status": "PASS"
+    },
+    {
+      "variant": "scoop-lip-coupon",
+      "parameters_sha256": "db573ea99651744079565cb593675c85d846c8bd6eb5aeb15d3fc46ab0e641ce",
+      "exports_sha256": "471e7204ba173653e21c1225f6a8715064befe71b2e3f56caa67e73162c3232a",
+      "common_validation_sha256": "ae3a353e8ffe4bfb9ab30672e7a12f121927925e197a38ae9065d8982bfa745e",
+      "family_validation_sha256": "f59c7b6056aa929547bf93159e5d169b531f70977e0ffa56083063712874dcf5",
+      "common_status": "PASS",
+      "family_status": "PASS"
+    },
+    {
+      "variant": "wedge-lock-sanding-shoe",
+      "parameters_sha256": "1725c2db67013b6500ae52fc983976a663060fdd50c7a8db8b0d97018a652a85",
+      "exports_sha256": "04d37fc0320eedd6844dab9efec09cfc62b9165ae133224f4ebd3ab8b3065df6",
+      "common_validation_sha256": "785d467c610fb9186f6a21d8c745b27421102536c400f9ba48265a44f041af4f",
+      "family_validation_sha256": "cd936e1f5c731b9ac3b8c1eedea6a5623434ff055d8947afeb5f98a1255423ac",
+      "common_status": "PASS",
+      "family_status": "PASS"
+    }
+  ],
+  "sources_sha256": {
+    "projects/finishing-bench-systems/easel-seat-coupon/params.json": "a114d61a40de5093fefdf963c60b31180c0e0b9ed8583a7209a9633c6938fe9d",
+    "projects/finishing-bench-systems/model.py": "30a32ffa676d79515d2b66ca7277aea3b95faaced0f57d25a322ba20059ffec3",
+    "projects/finishing-bench-systems/verify.py": "47364244cb5246f0f0cbcb324917ad212813ff75eaf1268aaab73d0eeb86057e",
+    "requirements-fabrication.txt": "077e310843d78b42740577e6892c8bf5bfcdbe20b823735e674a1a600d1051c8",
+    "requirements-fabrication3.txt": "1e94dc3a3f6001bad4afdeb0ff56b44ea84cf2888a89ba5d3f4606085d8db45a",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fab3lib.py": "67a953ab3035e6a56e45f0fa3ecb1e37ecda486466df4422336ae088ee2b24cc",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication3.py": "9de3ee8f9d783791c4be50077c72ee6620dd012464582f33fbb0c511e9701df9",
+    "projects/finishing-bench-systems/gated-parts-hopper/params.json": "56812b299aa3b3ed2b5a385d78f685ab7f1a7fd5a2481c5edd1050ef03fe1415",
+    "projects/finishing-bench-systems/hopper-gate-coupon/params.json": "56812b299aa3b3ed2b5a385d78f685ab7f1a7fd5a2481c5edd1050ef03fe1415",
+    "projects/finishing-bench-systems/indexed-panel-easel/params.json": "a114d61a40de5093fefdf963c60b31180c0e0b9ed8583a7209a9633c6938fe9d",
+    "projects/finishing-bench-systems/ribbed-bench-scoop/params.json": "db573ea99651744079565cb593675c85d846c8bd6eb5aeb15d3fc46ab0e641ce",
+    "projects/finishing-bench-systems/sanding-clamp-coupon/params.json": "1725c2db67013b6500ae52fc983976a663060fdd50c7a8db8b0d97018a652a85",
+    "projects/finishing-bench-systems/scoop-lip-coupon/params.json": "db573ea99651744079565cb593675c85d846c8bd6eb5aeb15d3fc46ab0e641ce",
+    "projects/finishing-bench-systems/wedge-lock-sanding-shoe/params.json": "1725c2db67013b6500ae52fc983976a663060fdd50c7a8db8b0d97018a652a85",
+    "projects/finishing-bench-systems/scripts/review.py": "0758de5424dd88b3dc8c073672dff466aa876f2b222b988cff2f03de70ce74a9",
+    "projects/finishing-bench-systems/parameter-trials.json": "b4cbb0f8e6504f2e8dc7b212e8bcc2fa64a0a2176ac19a3ff0eb22a2bed5fd69"
+  },
+  "documentation_sha256": {
+    "projects/finishing-bench-systems/DESIGN-HISTORY.md": "20c25f86ca296c5c59231b9aba71c111ef10fdba0802abe35caa49ac31a3f83e",
+    "projects/finishing-bench-systems/README.md": "0e0bc8011c40c403cb0390478615be0bbce90606fc25d7fecc00cfddd61633ce",
+    "projects/finishing-bench-systems/development/README.md": "e0bffeab5705b1f0978dee78215ebc462ab67f9729e038e9f79d3031c0170561",
+    "projects/finishing-bench-systems/easel-seat-coupon/README.md": "ff8341a2571c47246857c0cced220c30621aca4f22632213a44cabc36680c185",
+    "projects/finishing-bench-systems/gated-parts-hopper/README.md": "a89b7d2d15d71b67e7821ecd644df9575935397b07a5b961c6caf0716411c7dd",
+    "projects/finishing-bench-systems/hopper-gate-coupon/README.md": "beb50cf6723b84db74728d58a6ba11500873cc7675bef9ab03535bea07f4b383",
+    "projects/finishing-bench-systems/indexed-panel-easel/README.md": "2dbddf5b0f42cba6b230a1bda01a2bda886c8f9ad66b86d8223c798301331a11",
+    "projects/finishing-bench-systems/qualification-review.md": "39774e945f20d55ad36bb13bd02ef5d4d886727c6eef6b5a77493e7cc100cfa0",
+    "projects/finishing-bench-systems/ribbed-bench-scoop/README.md": "08906260945a6a0ee61237a982c4bb74bd0b4b1096847082864644dbedbb5c89",
+    "projects/finishing-bench-systems/sanding-clamp-coupon/README.md": "bd823643ca6b6a1a9f22b2f624caa9a4cf88752cfea449966b602943e2170a45",
+    "projects/finishing-bench-systems/scoop-lip-coupon/README.md": "f5fb579a3fc72b9e0dee43484d463614b88ee6cfc257ae4bc13aa67a8834eb68",
+    "projects/finishing-bench-systems/wedge-lock-sanding-shoe/README.md": "aaf30c574e0d9006b6550eb478beab8ff9598ebc2609bb1001a70c541340eb7d"
+  },
+  "parameter_trials": {
+    "file": "build/industrial-fabrication-003/parameter-trials/finishing-bench-systems.json",
+    "sha256": "0d2386ee9a633ebc0a404f34c1e9e14f6f39d779ebf83a3d2ad00820b94a0336",
+    "status": "PASS",
+    "safe_passes": 5,
+    "expected_rejections": 7,
+    "cases": [
+      {
+        "common_validation_sha256": "0c93446b73167bda39d7465b2209d96f2e72899efd15359d32bb4282decca670",
+        "expect": "pass",
+        "family_validation_sha256": "ad67c8ccd261ff067c1ebc10862674734b2aff50312a8ed5d995672f4a22a463",
+        "id": "wide-thick-scoop",
+        "overrides": {
+          "floor": 6.6,
+          "grip_height": 16,
+          "wall": 5.4,
+          "width": 120
+        },
+        "params_sha256": "979861c3722ad480246bf6f071fa47148b6425a8c2c5b75c359d1ec9bc2e5c12",
+        "parts": 1,
+        "purpose": "Wider basin with thicker floor, walls and grip rails; retains the original robust nose and clear finger aperture.",
+        "status": "PASS",
+        "variant": "ribbed-bench-scoop"
+      },
+      {
+        "common_validation_sha256": "236f2a7fbbaa05dbcd3b6fa69a1e5e9e014a0551dadf7b24af6e7fbb1e1a9df2",
+        "expect": "pass",
+        "family_validation_sha256": "eef6d29e750e732115b8b95a713c80c43a706dc31eaef9c76973f74dc32fb625",
+        "id": "large-thick-abrasive-shoe",
+        "overrides": {
+          "end_depth": 28,
+          "fence_height": 25,
+          "floor": 9,
+          "grip_height": 36,
+          "length": 140,
+          "paper_thickness": 0.6,
+          "pull_extension": 10,
+          "side_clearance": 0.45,
+          "wedge_width": 62,
+          "wedge_z": 11,
+          "width": 82
+        },
+        "params_sha256": "5d70b9b05f8c011652e3236e05d255bccba69de4759a0792f71caa8b4c92d87c",
+        "parts": 2,
+        "purpose": "Larger sole and grip using a thicker measured abrasive assumption and greater lateral fit allowance; exact ramp contacts and finger approach must remain valid.",
+        "status": "PASS",
+        "variant": "wedge-lock-sanding-shoe"
+      },
+      {
+        "common_validation_sha256": "920a33a8371c54988d83cad60cbc89ba4eba0fc229c325f282521281089cbbe4",
+        "expect": "pass",
+        "family_validation_sha256": "5565f8e407e23d899062322abb3a01322bf34507361d546835989e6ce337dd5f",
+        "id": "deeper-steeper-hopper",
+        "overrides": {
+          "assessment_contents_g": 250,
+          "base_depth": 184,
+          "base_y": -33,
+          "floor_rise": 70,
+          "height": 150,
+          "vault_end_y": 56,
+          "vault_floor_ligament": 7.2,
+          "wall": 8
+        },
+        "params_sha256": "c050d65f4c4926219489790dd23e4179efa705ad115807dad984270bb18a8c3c",
+        "parts": 3,
+        "purpose": "Taller reservoir with a steeper floor and thicker sidewalls; preserves the actual outlet, gate stop and receiving tray interfaces.",
+        "status": "PASS",
+        "variant": "gated-parts-hopper"
+      },
+      {
+        "common_validation_sha256": "767f37965dd26fb011d8cc8dd056ad23d7646e959819a89d4888133169946907",
+        "expect": "pass",
+        "family_validation_sha256": "a94e5ce60f81cea76ae0653af6c376d3e73ad22738693181e476c3084124d196",
+        "id": "longer-calibrated-easel",
+        "overrides": {
+          "cradle_length": 156,
+          "fit_clearance": 0.45,
+          "panel_height": 150,
+          "panel_mass_g": 180,
+          "panel_thickness": 4,
+          "panel_width": 128,
+          "slot_clearance": 0.4,
+          "window_height": 70,
+          "window_y": 95
+        },
+        "params_sha256": "6d76eaaed4a6960210ca72fa9f378fb113bfe11a0cab4466044a24bd79241eec",
+        "parts": 4,
+        "purpose": "Longer structural cradle and different measured panel, with greater socket allowance; all three actual angle settings must retain root/back/toe contact and footprint stability.",
+        "status": "PASS",
+        "variant": "indexed-panel-easel"
+      },
+      {
+        "expect": "reject",
+        "id": "reject-thin-scoop-nose",
+        "observed_rejection": "Scoop nose and leading land are too thin",
+        "overrides": {
+          "nose": 1.2
+        },
+        "params_sha256": "309cd575ab766ed444e52963e1c63b5fd2b853a1c2a2ad78cbd7ecdd59f46966",
+        "purpose": "Rejects a fragile scraping edge before export; this family does not waive the nozzle-related feature rules.",
+        "status": "PASS_EXPECTED_REJECTION",
+        "variant": "ribbed-bench-scoop"
+      },
+      {
+        "expect": "reject",
+        "id": "reject-short-wedge-grip",
+        "observed_rejection": "Wedge grip extension must be at least8 mm",
+        "overrides": {
+          "pull_extension": 2
+        },
+        "params_sha256": "96d0b914b58c8e125849208d6d3a8d6f229ad4c65c3e022465251f0cf500bd84",
+        "purpose": "Rejects the early limited-purchase wedge candidate.",
+        "status": "PASS_EXPECTED_REJECTION",
+        "variant": "wedge-lock-sanding-shoe"
+      },
+      {
+        "expect": "reject",
+        "id": "reject-obstructed-wedge-grip",
+        "observed_rejection": "Configured finger approach to wedge head is obstructed",
+        "overrides": {
+          "finger_approach": 20
+        },
+        "params_sha256": "59ac4e288ee6045d099443237c114f4cfd073fd8fd13f1b9d09b1c90da1ff54a",
+        "purpose": "Actual exported STEP interference test must reject a finger envelope that runs into the palm grip; nominal wedge fit alone cannot pass.",
+        "status": "PASS_EXPECTED_REJECTION",
+        "variant": "wedge-lock-sanding-shoe"
+      },
+      {
+        "expect": "reject",
+        "id": "reject-thin-hopper-foot-bands",
+        "observed_rejection": "Actual hopper upper-body-to-foot border below1.3 mm",
+        "overrides": {
+          "base_width": 117
+        },
+        "params_sha256": "f3bc8c0be74a84caef2ad2787b2e70f6d88a1f1d89e16f6d3706b3db41f4c5fd",
+        "purpose": "Actual horizontal STL face bands must reject a0.5 mm exterior ledge despite valid watertight CAD and an unchanged nominal wall.",
+        "status": "PASS_EXPECTED_REJECTION",
+        "variant": "gated-parts-hopper"
+      },
+      {
+        "expect": "reject",
+        "id": "reject-thin-hopper-stop",
+        "observed_rejection": "Hopper gable roof/stop ligament is too thin",
+        "overrides": {
+          "gate_seat": 48
+        },
+        "params_sha256": "b2d9de358c2242c2cbb2d1b9d387f573e9cec6d3a2f06d6e6e3bae470805ac8f",
+        "purpose": "Prevents a3.2 mm stop roof under the manual gate.",
+        "status": "PASS_EXPECTED_REJECTION",
+        "variant": "gated-parts-hopper"
+      },
+      {
+        "expect": "reject",
+        "id": "reject-panel-outside-toe",
+        "observed_rejection": "Configured panel exceeds cradle or toe envelope",
+        "overrides": {
+          "panel_thickness": 20
+        },
+        "params_sha256": "897b116a962e9ca9d9f76b5d665c87f266c9326b6c07bb570f1c06bc0f0e626b",
+        "purpose": "Rejects a panel that exceeds the actual lower toe capture depth.",
+        "status": "PASS_EXPECTED_REJECTION",
+        "variant": "indexed-panel-easel"
+      },
+      {
+        "common_validation_sha256": "7ebf2cd231e01242d02979fae219a6ebf566ec51ccf7cdb52b6cfc2eb6075ae4",
+        "expect": "pass",
+        "family_validation_sha256": "53583f0e54a90017d641aa3eb1a20a8a07e8db657a8105750bc45559dcabf3b4",
+        "id": "thicker-broad-vault",
+        "overrides": {
+          "base_depth": 184,
+          "base_y": -33,
+          "vault_end_y": 56,
+          "vault_floor_ligament": 8,
+          "wall": 8
+        },
+        "params_sha256": "ee732273838db804f476b348ac023868d66afd1270d29968421589e123ad84f8",
+        "parts": 3,
+        "purpose": "Thicker broad-vault shell with extended rear base; actual interfaces, walls and roof remain qualified.",
+        "status": "PASS",
+        "variant": "gated-parts-hopper"
+      },
+      {
+        "expect": "reject",
+        "id": "reject-overhanging-easel-rail",
+        "observed_rejection": "Actual easel rail footprint overhangs the bed footprint",
+        "overrides": {
+          "base_width": 164
+        },
+        "params_sha256": "03234596a4cc8f5916634d34fffb05ae0e14171ed62dca2caa924f98fad6c69d",
+        "purpose": "Rejects the original one-millimetre rail-corner overhang using complete projected exported rail geometry and bed footprint.",
+        "status": "PASS_EXPECTED_REJECTION",
+        "variant": "indexed-panel-easel"
+      }
+    ]
+  },
+  "actual_slicing": {
+    "status": "SLICED",
+    "slicer_version": "PrusaSlicer-2.7.2+linux-x64-GTK3-202402291307 based on Slic3r (with GUI support)",
+    "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+    "jobs": 38,
+    "support_probes": 19,
+    "probes_with_generated_support": 0,
+    "first_layer_estimated_bead_footprint_components": {
+      "easel-seat-coupon/angle-seat-section": 1,
+      "easel-seat-coupon/cradle-root-section": 1,
+      "gated-parts-hopper/hopper-body": 1,
+      "gated-parts-hopper/slide-gate": 1,
+      "gated-parts-hopper/catch-tray": 1,
+      "hopper-gate-coupon/gate-track-section": 1,
+      "hopper-gate-coupon/gate-section": 1,
+      "hopper-gate-coupon/underbody-section": 1,
+      "hopper-gate-coupon/vault-section": 1,
+      "indexed-panel-easel/easel-foot": 1,
+      "indexed-panel-easel/left-receiver": 1,
+      "indexed-panel-easel/right-receiver": 1,
+      "indexed-panel-easel/panel-cradle": 1,
+      "ribbed-bench-scoop/ribbed-scoop": 1,
+      "sanding-clamp-coupon/clamp-section": 1,
+      "sanding-clamp-coupon/clamp-wedge": 1,
+      "scoop-lip-coupon/lip-section": 1,
+      "wedge-lock-sanding-shoe/sanding-shoe": 1,
+      "wedge-lock-sanding-shoe/tapered-clamp-wedge": 1
+    },
+    "summary": {
+      "file": "build/industrial-fabrication-003/slicing/slicing-summary-finishing-bench-systems.json",
+      "sha256": "86abce9ede6f215187eb9daefbc5684640c269e693ce5d0758df3aab2d360f06"
+    },
+    "feature_review_receipt": {
+      "file": "build/industrial-fabrication-003/review/finishing-bench-systems/feature-review-receipt.json",
+      "sha256": "67a71d518b10ba827c24af52db3dc3c61c32bc05a612e066f00f3926888bf1bb"
+    },
+    "critical_findings": {
+      "file": "build/industrial-fabrication-003/review/finishing-bench-systems/critical-layer-findings.json",
+      "sha256": "4bd313b66e69d31e5b3b729848cccdfa8c4c28afb3793906aaf3f3ade29629a6"
+    },
+    "supplemental_review": {
+      "file": "build/industrial-fabrication-003/review/finishing-bench-systems/finishing-review.json",
+      "sha256": "7f69d6fc175e1ea206122c61450e8cc2e4a5337d065c44c18335f78b387d7ea6"
+    },
+    "scope": "Actual generic-profile comparative toolpaths. No machine-ready G-code, physical adhesion, calibrated material use or strength claim."
+  },
+  "visual_inspection": {
+    "scope": "Exactly the bound four product previews, two supplemental geometry figures and twelve named critical-layer sheets were inspected for this final dated record. This is not an exhaustive visual review of all G-code layers or all generated sheets.",
+    "critical_layer_sheets": [
+      {
+        "file": "build/industrial-fabrication-003/review/finishing-bench-systems/finishing-bench-systems--gated-parts-hopper--hopper-body--critical-1.png",
+        "sha256": "9c7844b4c40c02e0c01f2a12872060bad89908b5a0dd41062dd89d4ef2fe9e72"
+      },
+      {
+        "file": "build/industrial-fabrication-003/review/finishing-bench-systems/finishing-bench-systems--gated-parts-hopper--hopper-body--critical-2.png",
+        "sha256": "e75d2b33f9ff2ec092a1d15eded167a952e274f4eb305079ac8bdfe85c6bb451"
+      },
+      {
+        "file": "build/industrial-fabrication-003/review/finishing-bench-systems/finishing-bench-systems--gated-parts-hopper--hopper-body--critical-3.png",
+        "sha256": "b67625c5471da54708bc468b2f8244e1fa6a78ec71bc98fe1c75c10c0374fdb5"
+      },
+      {
+        "file": "build/industrial-fabrication-003/review/finishing-bench-systems/finishing-bench-systems--gated-parts-hopper--slide-gate--critical-1.png",
+        "sha256": "e7351317a3380300a88f429efc5b6006f509e094a509fbbc9e87be6932e2c627"
+      },
+      {
+        "file": "build/industrial-fabrication-003/review/finishing-bench-systems/finishing-bench-systems--indexed-panel-easel--easel-foot--critical-1.png",
+        "sha256": "f8720881e8d3cad7a626bb0a925dda1d274be315c4ec28ff6df17a0c9d4ff3bd"
+      },
+      {
+        "file": "build/industrial-fabrication-003/review/finishing-bench-systems/finishing-bench-systems--indexed-panel-easel--left-receiver--critical-1.png",
+        "sha256": "e6518887f358067661b939efccd954fffdf4eff8800aca451460b76c38ad147d"
+      },
+      {
+        "file": "build/industrial-fabrication-003/review/finishing-bench-systems/finishing-bench-systems--wedge-lock-sanding-shoe--tapered-clamp-wedge--critical-1.png",
+        "sha256": "3fa1925f07a4269d20e2295d413d2245dc91caee5dbb444d4faca92f665d2626"
+      },
+      {
+        "file": "build/industrial-fabrication-003/review/finishing-bench-systems/finishing-bench-systems--wedge-lock-sanding-shoe--sanding-shoe--critical-1.png",
+        "sha256": "54913f4be58d4c667585e39a8c6e27b6a205353c0b0f46faf44ef7b8cf839b6b"
+      },
+      {
+        "file": "build/industrial-fabrication-003/review/finishing-bench-systems/finishing-bench-systems--ribbed-bench-scoop--ribbed-scoop--critical-1.png",
+        "sha256": "e3adde42e7e24ff52a353a7465349a56d2d9ca03b595679e673ff5168224d8ac"
+      },
+      {
+        "file": "build/industrial-fabrication-003/review/finishing-bench-systems/finishing-bench-systems--hopper-gate-coupon--underbody-section--critical-1.png",
+        "sha256": "1c1c1f939de0393b2468f35dca75f3655b354bc5319dfe6a3f5fb8527adff593"
+      },
+      {
+        "file": "build/industrial-fabrication-003/review/finishing-bench-systems/finishing-bench-systems--hopper-gate-coupon--vault-section--critical-1.png",
+        "sha256": "c70adcaa01310c9162b35b09e244619580408bc43e2ae30c191dc5e5d42bff54"
+      },
+      {
+        "file": "build/industrial-fabrication-003/review/finishing-bench-systems/finishing-bench-systems--hopper-gate-coupon--vault-section--critical-2.png",
+        "sha256": "7a753e5b9eaa34ada89c73f1880f219557b9ccf5ced5251918f2c5029c8cb99f"
+      }
+    ],
+    "supplemental_geometry_figures": [
+      {
+        "file": "build/industrial-fabrication-003/review/finishing-bench-systems/easel-settings.png",
+        "sha256": "5787d99cfe26cac098c33700d1610b2cfc2ae7b1a260da1f38861d71b21f239c"
+      },
+      {
+        "file": "build/industrial-fabrication-003/review/finishing-bench-systems/hopper-development-sections.png",
+        "sha256": "562c9a4b16a589e329ec18bf185134d416a18e7a2ab0156c1e655b6f2e54577b"
+      }
+    ],
+    "product_previews": [
+      {
+        "file": "build/industrial-fabrication-003/previews/finishing-bench-systems--ribbed-bench-scoop.png",
+        "sha256": "34e5063c869085defb6d84a8e22779ad579cc4e379a59bc4a47a93e7a8ac7e99"
+      },
+      {
+        "file": "build/industrial-fabrication-003/previews/finishing-bench-systems--wedge-lock-sanding-shoe--assembled.png",
+        "sha256": "6bd97ce542e20cc408d23e2634bb62f6c0dcb5c63c68b70730afef77f01dee16"
+      },
+      {
+        "file": "build/industrial-fabrication-003/previews/finishing-bench-systems--gated-parts-hopper--assembled.png",
+        "sha256": "5ed5b76b60db08f838da581fd81ab11e1bc7030826143afe2cc17f2d82f8b768"
+      },
+      {
+        "file": "build/industrial-fabrication-003/previews/finishing-bench-systems--indexed-panel-easel--assembled.png",
+        "sha256": "62860ae595f98194529d4dd27ba1f268dd6a1ce0281ad19463eae3b142bde568"
+      }
+    ],
+    "observations": [
+      "Hopper sheets show a complete first-layer footprint, front roots before upper projections, a narrow front-gable closure, the gate-seat opening and progressive ramp. The actual support-enabled receipt independently records zero support.",
+      "Hopper underbody and broad-vault coupons preserve production orientation. Selected sheets show supported side regions before the vaulted roof closes.",
+      "Wedge sheet shows a blunt multi-perimeter nose and supported full-width head; shoe sheet shows sole continuity and separated end-clamp/palm features above it.",
+      "Scoop sheet retains the blunt nose-height transition and through-grip aperture. Exact rib-cap lands are numerically measured separately, not claimed individually visually inspected in G-code.",
+      "Easel foot rail starts remain over the wider base. Receiver sheet shows the solid blind back before angled pockets open. All three final assembly poses are shown in the exact-export figure.",
+      "Four current product previews show actual geometry: smooth scoop basin, exposed wedge heads, tapered gated reservoir and a seated easel. They are not manufactured photographs.",
+      "Amber bridge-role path totals include skins over infill and are not unsupported span measurements."
+    ]
+  },
+  "critical_functional_results": {
+    "easel-seat-coupon": {
+      "actual_blind_back": {
+        "bottom_z_mm": 0.0,
+        "thickness_mm": 3.6,
+        "top_z_mm": 3.6,
+        "xy_mm": [
+          21.393398282201787,
+          26.636038969321074
+        ]
+      },
+      "configured_hand_press_contact": {
+        "contact_kind": "planar",
+        "gap_mm": 1.9472792812579195e-13,
+        "planar_contact_area_mm2": 182.09999999999812,
+        "planar_contact_patches": [
+          {
+            "area_mm2": 35.999999999997556,
+            "fixed_face_centre_mm": [
+              12.908116907962752,
+              18.15075759508225,
+              6.800000000000001
+            ],
+            "normal_from_fixed": [
+              0.7071067811865476,
+              0.7071067811865476,
+              0.0
+            ]
+          },
+          {
+            "area_mm2": 146.10000000000056,
+            "fixed_face_centre_mm": [
+              23.88594968588425,
+              24.39097493905425,
+              6.8
+            ],
+            "normal_from_fixed": [
+              -0.7071067811865476,
+              0.7071067811865476,
+              0.0
+            ]
+          }
+        ],
+        "press_direction": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "press_intersection_mm3": 6.4419572427375495,
+        "press_mm": 0.05,
+        "release_direction": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "release_mm": 0.2,
+        "released_gap_mm": 0.14142135623690202,
+        "released_negative_rejected": true,
+        "scope": "Exact configured geometric contact and finite directional probes. Tangent contact is not positive-area bearing. No friction, calibration, strength or physical-fit claim.",
+        "seated_intersection_mm3": 0.0,
+        "status": "PASS"
+      },
+      "scope": "Actual45-degree seat crop and cradle root. Push/withdraw in the coupon plane by hand; full-product gravity at all settings is tested separately.",
+      "withdrawal": {
+        "axis": [
+          0.7071067811865476,
+          0.7071067811865475,
+          0.0
+        ],
+        "samples": [
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 0.0
+          },
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 0.2
+          },
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 5.0
+          },
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 15.0
+          },
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 35.0
+          }
+        ],
+        "scope": "Named finite sample positions, not a continuous swept-volume proof",
+        "status": "PASS"
+      }
+    },
+    "gated-parts-hopper": {
+      "actual_gate_slot_width_mm": 42.70000076293945,
+      "actual_gate_y_clearances_mm": [
+        0.3499998092651424,
+        0.3499999999999943
+      ],
+      "actual_top_foot_band_widths_mm": [
+        2.0,
+        96.0,
+        2.0
+      ],
+      "actual_underfloor_rib_sections": [
+        {
+          "actual_solid_widths_mm": [
+            7.410185096921875,
+            7.410185096921875
+          ],
+          "y_mm": -30,
+          "z_mm": 20
+        },
+        {
+          "actual_solid_widths_mm": [
+            7.410184581580012,
+            7.410184581580019
+          ],
+          "y_mm": 0,
+          "z_mm": 20
+        },
+        {
+          "actual_solid_widths_mm": [
+            10.0,
+            10.0
+          ],
+          "y_mm": 35,
+          "z_mm": 20
+        },
+        {
+          "actual_solid_widths_mm": [
+            8.010001525878906,
+            8.010001525878906
+          ],
+          "y_mm": 53.39,
+          "z_mm": 20
+        }
+      ],
+      "actual_vault_roof_sections": [
+        {
+          "actual_apex_z_mm": 106.35999984637407,
+          "actual_eave_z_mm": [
+            58.35999984637407,
+            58.35999984637407
+          ],
+          "actual_span_mm": 96.0
+        }
+      ],
+      "catch_tray_bearing": {
+        "contact_area_mm2": 3259.6999999996888,
+        "contact_patches": [
+          {
+            "area_mm2": 3259.6999999996888,
+            "z_mm": 4.8
+          }
+        ],
+        "downward_intersection_mm3": 162.9849999999891,
+        "downward_probe_mm": 0.05,
+        "expected_contact_fraction": 1.0,
+        "gap_mm": 0.0,
+        "lifted_horizontal_contact_area_mm2": 0.0,
+        "lifted_negative_rejected": true,
+        "negative_lift_mm": 0.2,
+        "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+        "seated_intersection_mm3": 0.0,
+        "status": "PASS"
+      },
+      "catch_tray_forward_withdrawal": {
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "samples": [
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 0.0
+          },
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 0.2
+          },
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 5.0
+          },
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 20.0
+          },
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 50.0
+          },
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 90.0
+          }
+        ],
+        "scope": "Named finite sample positions, not a continuous swept-volume proof",
+        "status": "PASS"
+      },
+      "catch_tray_rims": {
+        "required_mm": 3.6,
+        "samples": [
+          {
+            "closed_voids": 1,
+            "material_area_mm2": 893.4367177180184,
+            "minimum_closed_void_wall_mm": 3.59999633061839,
+            "minimum_intervoid_solid_web_mm": null,
+            "solid_regions": 1,
+            "z_mm": 3.61
+          },
+          {
+            "closed_voids": 1,
+            "material_area_mm2": 893.4367177180193,
+            "minimum_closed_void_wall_mm": 3.59999633061839,
+            "minimum_intervoid_solid_web_mm": null,
+            "solid_regions": 1,
+            "z_mm": 17.99
+          }
+        ],
+        "scope": "Final-mesh in-plane closed-void distances; open mouths and all-surface normal thickness need separate checks"
+      },
+      "complete_upper_body_to_foot_border_mm": [
+        1.5999984741210938,
+        1.5999984741210938
+      ],
+      "floor_and_outlet_ligament_samples": [
+        {
+          "floor_to_tunnel_roof_mm": 9.205201000000002,
+          "vertical_hits_mm": [
+            0.0,
+            4.8,
+            44.799999,
+            54.0052
+          ],
+          "y_mm": -77.99
+        },
+        {
+          "floor_to_tunnel_roof_mm": 15.960000999999998,
+          "vertical_hits_mm": [
+            0.0,
+            4.8,
+            44.799999,
+            60.76
+          ],
+          "y_mm": -65
+        },
+        {
+          "floor_to_tunnel_roof_mm": 6.400000000000006,
+          "vertical_hits_mm": [
+            0.0,
+            4.8,
+            67.36,
+            73.76
+          ],
+          "y_mm": -40
+        },
+        {
+          "floor_to_tunnel_roof_mm": 6.400002000000001,
+          "vertical_hits_mm": [
+            0.0,
+            4.8,
+            88.159998,
+            94.56
+          ],
+          "y_mm": 0
+        },
+        {
+          "floor_to_tunnel_roof_mm": 6.400000000000006,
+          "vertical_hits_mm": [
+            0.0,
+            4.8,
+            106.36,
+            112.76
+          ],
+          "y_mm": 35
+        }
+      ],
+      "gate_open20_item_path_samples": [
+        {
+          "centre_mm": [
+            0,
+            -86,
+            54.84
+          ],
+          "intersection_mm3": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "centre_mm": [
+            0,
+            -80,
+            57.96
+          ],
+          "intersection_mm3": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "centre_mm": [
+            0,
+            -77,
+            59.52
+          ],
+          "intersection_mm3": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "centre_mm": [
+            0,
+            -65,
+            65.75999999999999
+          ],
+          "intersection_mm3": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "centre_mm": [
+            0,
+            -50,
+            73.56
+          ],
+          "intersection_mm3": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "centre_mm": [
+            0,
+            -37,
+            80.32
+          ],
+          "intersection_mm3": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "centre_mm": [
+            0,
+            0,
+            99.56
+          ],
+          "intersection_mm3": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "centre_mm": [
+            0,
+            35,
+            117.76
+          ],
+          "intersection_mm3": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "gate_retention": "Gravity against bottom stop; open position hand held. No detent, latch or flow claim.",
+      "gate_stop_contact": {
+        "contact_area_mm2": 201.59999999999997,
+        "contact_patches": [
+          {
+            "area_mm2": 201.59999999999997,
+            "z_mm": 50.0
+          }
+        ],
+        "downward_intersection_mm3": 10.079999999999417,
+        "downward_probe_mm": 0.05,
+        "expected_contact_fraction": 0.9999999999999999,
+        "gap_mm": 0.0,
+        "lifted_horizontal_contact_area_mm2": 0.0,
+        "lifted_negative_rejected": true,
+        "negative_lift_mm": 0.2,
+        "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+        "seated_intersection_mm3": 0.0,
+        "status": "PASS"
+      },
+      "gate_withdrawal_samples": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "samples": [
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 0.0
+          },
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 0.2
+          },
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 3.0
+          },
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 12.0
+          },
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 20.0
+          },
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 40.0
+          },
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 100.0
+          }
+        ],
+        "scope": "Named finite sample positions, not a continuous swept-volume proof",
+        "status": "PASS"
+      },
+      "handhold_minimum_rim_mm": 3.0,
+      "illustrative_floor_stress_demand": {
+        "assumed_spread_width_mm": 20,
+        "bending_stress_MPa": 0.4381391249999993,
+        "load_N": 1.9619999999999997,
+        "normal_thickness_mm": 5.678187527901414,
+        "scope": "Conservative simply-supported flat20mm strip carrying the complete configured loose-parts load at midspan. No material allowable or safety factor; not a strength or print certification. Actual gabled floor thickens away from its centre.",
+        "span_mm": 96.0
+      },
+      "measured_floor_angle_deg": 27.474431626277134,
+      "minimum_vault_floor_normal_ligament_mm": 5.678187527901414,
+      "outlet_side_solid_widths_mm": [
+        11.350000381469727,
+        11.350000381469727
+      ],
+      "projected_outlet_width_mm": 32.0,
+      "scope": "Actual outlet/roof/floor/guide sections. The27.5-degree floor may require agitation; neither bridging nor gravity flow is qualified."
+    },
+    "hopper-gate-coupon": {
+      "actual_gate_slot_width_mm": 42.70000076293945,
+      "actual_gate_y_clearances_mm": [
+        0.3499998092651424,
+        0.34999999999999254
+      ],
+      "actual_transition_outrigger_column": {
+        "bottom_z_mm": 0.0,
+        "thickness_mm": 28.0,
+        "top_z_mm": 28.0,
+        "xy_mm": [
+          24.0,
+          46.0
+        ]
+      },
+      "gate_retention": "Gravity against bottom stop; open position hand held. No detent, latch or flow claim.",
+      "gate_stop_contact": {
+        "contact_area_mm2": 201.59999999999997,
+        "contact_patches": [
+          {
+            "area_mm2": 201.59999999999997,
+            "z_mm": 4.8
+          }
+        ],
+        "downward_intersection_mm3": 10.079999999999826,
+        "downward_probe_mm": 0.05,
+        "expected_contact_fraction": 0.9999999999999999,
+        "gap_mm": 0.0,
+        "lifted_horizontal_contact_area_mm2": 0.0,
+        "lifted_negative_rejected": true,
+        "negative_lift_mm": 0.2,
+        "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+        "seated_intersection_mm3": 0.0,
+        "status": "PASS"
+      },
+      "gate_withdrawal_samples": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "samples": [
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 0.0
+          },
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 0.2
+          },
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 3.0
+          },
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 12.0
+          },
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 20.0
+          },
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 40.0
+          },
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 100.0
+          }
+        ],
+        "scope": "Named finite sample positions, not a continuous swept-volume proof",
+        "status": "PASS"
+      },
+      "handhold_minimum_rim_mm": null,
+      "underbody_orientation_coupon": [
+        {
+          "actual_vertical_hits_mm": [
+            0.0,
+            4.8,
+            44.799999,
+            50.0
+          ],
+          "xy_mm": [
+            0,
+            5
+          ]
+        },
+        {
+          "actual_vertical_hits_mm": [
+            0.0,
+            4.8,
+            44.799999,
+            59.2
+          ],
+          "xy_mm": [
+            0,
+            20
+          ]
+        },
+        {
+          "actual_vertical_hits_mm": [
+            0.0,
+            4.8,
+            44.799999,
+            64.0
+          ],
+          "xy_mm": [
+            0,
+            35
+          ]
+        }
+      ],
+      "vault_orientation_coupon": [
+        {
+          "actual_vertical_hits_mm": [
+            0.0,
+            4.8,
+            78.800002,
+            85.200004
+          ],
+          "vertical_floor_ligament_mm": 6.400002000000001,
+          "y_mm": 2
+        },
+        {
+          "actual_vertical_hits_mm": [
+            0.0,
+            4.8,
+            85.560001,
+            91.960003
+          ],
+          "vertical_floor_ligament_mm": 6.400002000000001,
+          "y_mm": 15
+        },
+        {
+          "actual_vertical_hits_mm": [
+            0.0,
+            4.8,
+            92.320001,
+            98.720002
+          ],
+          "vertical_floor_ligament_mm": 6.400000999999989,
+          "y_mm": 28
+        }
+      ]
+    },
+    "indexed-panel-easel": {
+      "actual_frame_rims": {
+        "required_mm": 12,
+        "samples": [
+          {
+            "closed_voids": 2,
+            "material_area_mm2": 14219.999999999996,
+            "minimum_closed_void_wall_mm": 14.0,
+            "minimum_intervoid_solid_web_mm": 20.0,
+            "solid_regions": 1,
+            "z_mm": 0.002
+          },
+          {
+            "closed_voids": 2,
+            "material_area_mm2": 14219.999999999996,
+            "minimum_closed_void_wall_mm": 13.999999999999998,
+            "minimum_intervoid_solid_web_mm": 20.0,
+            "solid_regions": 1,
+            "z_mm": 5.998
+          }
+        ],
+        "scope": "Final-mesh in-plane closed-void distances; open mouths and all-surface normal thickness need separate checks"
+      },
+      "actual_rail_to_base_border_mm": [
+        2.1213203435596424,
+        2.1213203435596424
+      ],
+      "actual_receiver_walls": [
+        {
+          "angle_deg": 20,
+          "backwall": {
+            "bottom_z_mm": 0.0,
+            "thickness_mm": 3.6,
+            "top_z_mm": 3.6,
+            "xy_mm": [
+              -62.30237187940791,
+              48.7148361424497
+            ]
+          },
+          "part": "left-receiver"
+        },
+        {
+          "angle_deg": 45,
+          "backwall": {
+            "bottom_z_mm": 0.0,
+            "thickness_mm": 3.6,
+            "top_z_mm": 3.6,
+            "xy_mm": [
+              -10.606601717798213,
+              43.63603896932108
+            ]
+          },
+          "part": "left-receiver"
+        },
+        {
+          "angle_deg": 70,
+          "backwall": {
+            "bottom_z_mm": 0.0,
+            "thickness_mm": 3.6,
+            "top_z_mm": 3.6,
+            "xy_mm": [
+              43.07668041773425,
+              39.74974898054611
+            ]
+          },
+          "part": "left-receiver"
+        },
+        {
+          "actual_interslot_web_mm": 30.21407421748113,
+          "actual_top_mouth_land_widths_mm": [
+            21.428350565298544,
+            39.99990818476954,
+            42.74876711452636,
+            39.628264714375
+          ],
+          "part": "left-receiver"
+        },
+        {
+          "angle_deg": 20,
+          "backwall": {
+            "bottom_z_mm": 0.0,
+            "thickness_mm": 3.6,
+            "top_z_mm": 3.6,
+            "xy_mm": [
+              62.30237187940791,
+              48.7148361424497
+            ]
+          },
+          "part": "right-receiver"
+        },
+        {
+          "angle_deg": 45,
+          "backwall": {
+            "bottom_z_mm": 0.0,
+            "thickness_mm": 3.6,
+            "top_z_mm": 3.6,
+            "xy_mm": [
+              10.606601717798213,
+              43.63603896932108
+            ]
+          },
+          "part": "right-receiver"
+        },
+        {
+          "angle_deg": 70,
+          "backwall": {
+            "bottom_z_mm": 0.0,
+            "thickness_mm": 3.6,
+            "top_z_mm": 3.6,
+            "xy_mm": [
+              -43.07668041773425,
+              39.74974898054611
+            ]
+          },
+          "part": "right-receiver"
+        },
+        {
+          "actual_interslot_web_mm": 30.21407421748113,
+          "actual_top_mouth_land_widths_mm": [
+            39.628264714375,
+            42.74876711452636,
+            39.99990818476954,
+            21.428350565298544
+          ],
+          "part": "right-receiver"
+        }
+      ],
+      "actual_toe_cap_width_mm": 6.0,
+      "receiver_base_seats": [
+        {
+          "actual_root_clearances_mm": [
+            0.34999847412109375,
+            0.34999847412109375
+          ],
+          "bearing": {
+            "contact_area_mm2": 1786.0,
+            "contact_patches": [
+              {
+                "area_mm2": 266.49999999999994,
+                "z_mm": 18.0
+              },
+              {
+                "area_mm2": 266.50000000000006,
+                "z_mm": 18.0
+              },
+              {
+                "area_mm2": 533.0,
+                "z_mm": 18.0
+              },
+              {
+                "area_mm2": 359.99999999999994,
+                "z_mm": 6.0
+              },
+              {
+                "area_mm2": 359.99999999999994,
+                "z_mm": 6.0
+              }
+            ],
+            "downward_intersection_mm3": 89.29999999999927,
+            "downward_probe_mm": 0.05,
+            "expected_contact_fraction": null,
+            "gap_mm": 0.0,
+            "lifted_horizontal_contact_area_mm2": 0.0,
+            "lifted_negative_rejected": true,
+            "negative_lift_mm": 0.2,
+            "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+            "seated_intersection_mm3": 0.0,
+            "status": "PASS"
+          },
+          "part": "left-receiver",
+          "withdrawal": {
+            "axis": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "samples": [
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 0.0
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 0.2
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 2.0
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 12.0
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 20.0
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 60.0
+              }
+            ],
+            "scope": "Named finite sample positions, not a continuous swept-volume proof",
+            "status": "PASS"
+          }
+        },
+        {
+          "actual_root_clearances_mm": [
+            0.34999847412109375,
+            0.34999847412109375
+          ],
+          "bearing": {
+            "contact_area_mm2": 1786.0,
+            "contact_patches": [
+              {
+                "area_mm2": 266.49999999999994,
+                "z_mm": 18.0
+              },
+              {
+                "area_mm2": 266.5,
+                "z_mm": 18.0
+              },
+              {
+                "area_mm2": 533.0,
+                "z_mm": 18.0
+              },
+              {
+                "area_mm2": 359.99999999999994,
+                "z_mm": 6.0
+              },
+              {
+                "area_mm2": 360.0,
+                "z_mm": 6.0
+              }
+            ],
+            "downward_intersection_mm3": 89.30000000000018,
+            "downward_probe_mm": 0.05,
+            "expected_contact_fraction": null,
+            "gap_mm": 0.0,
+            "lifted_horizontal_contact_area_mm2": 0.0,
+            "lifted_negative_rejected": true,
+            "negative_lift_mm": 0.2,
+            "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+            "seated_intersection_mm3": 0.0,
+            "status": "PASS"
+          },
+          "part": "right-receiver",
+          "withdrawal": {
+            "axis": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "samples": [
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 0.0
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 0.2
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 2.0
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 12.0
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 20.0
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 60.0
+              }
+            ],
+            "scope": "Named finite sample positions, not a continuous swept-volume proof",
+            "status": "PASS"
+          }
+        }
+      ],
+      "retained_angle_settings": [
+        {
+          "along_slot_withdrawal": {
+            "axis": [
+              0.0,
+              0.9396926207859084,
+              0.3420201433256687
+            ],
+            "samples": [
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 0.0
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 0.2
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 4.0
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 12.0
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 26.0
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 50.0
+              }
+            ],
+            "scope": "Named finite sample positions, not a continuous swept-volume proof",
+            "status": "PASS"
+          },
+          "angle_deg": 20,
+          "assumed_load_com_mm": [
+            2.0898514802647515e-13,
+            2.6394936862427363,
+            44.453878674282976
+          ],
+          "assumed_load_support_hull_margin_mm": 85.99999999999979,
+          "assumed_panel_mass_g": 150,
+          "assumed_print_mass_g": 689.8774415654356,
+          "cheek_contacts": [
+            {
+              "contact_kind": "planar",
+              "gap_mm": 1.4836567898030567e-13,
+              "planar_contact_area_mm2": 185.7697025808418,
+              "planar_contact_patches": [
+                {
+                  "area_mm2": 36.000000000015376,
+                  "fixed_face_centre_mm": [
+                    -71.2,
+                    -73.57868332883776,
+                    62.610594422540494
+                  ],
+                  "normal_from_fixed": [
+                    6.635497456607197e-17,
+                    0.9396926207858127,
+                    0.34202014332593184
+                  ]
+                },
+                {
+                  "area_mm2": 149.76970258082642,
+                  "fixed_face_centre_mm": [
+                    -71.20000000000002,
+                    -60.704792154315925,
+                    63.731312071457054
+                  ],
+                  "normal_from_fixed": [
+                    -1.4229870216728108e-16,
+                    -0.34202014332593184,
+                    0.9396926207858127
+                  ]
+                }
+              ],
+              "press_direction": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "press_intersection_mm3": 7.670706101999439,
+              "press_mm": 0.05,
+              "rear_support_contact_area_mm2": 149.76970258082642,
+              "release_direction": [
+                -0.0,
+                -0.0,
+                1.0
+              ],
+              "release_mm": 0.2,
+              "released_gap_mm": 0.06840402866027842,
+              "released_negative_rejected": true,
+              "root_stop_contact_area_mm2": 36.000000000015376,
+              "scope": "Exact configured geometric contact and finite directional probes. Tangent contact is not positive-area bearing. No friction, calibration, strength or physical-fit claim.",
+              "seated_intersection_mm3": 0.0,
+              "status": "PASS"
+            },
+            {
+              "contact_kind": "planar",
+              "gap_mm": 3.1776437161565096e-14,
+              "planar_contact_area_mm2": 185.76970258085385,
+              "planar_contact_patches": [
+                {
+                  "area_mm2": 35.9999999999989,
+                  "fixed_face_centre_mm": [
+                    71.20000000000002,
+                    -73.57868332883822,
+                    62.61059442254179
+                  ],
+                  "normal_from_fixed": [
+                    -6.635497456607197e-17,
+                    0.9396926207858127,
+                    0.34202014332593184
+                  ]
+                },
+                {
+                  "area_mm2": 149.76970258085495,
+                  "fixed_face_centre_mm": [
+                    71.2,
+                    -60.704792154321716,
+                    63.73131207145786
+                  ],
+                  "normal_from_fixed": [
+                    1.4229870216728108e-16,
+                    -0.34202014332593184,
+                    0.9396926207858127
+                  ]
+                }
+              ],
+              "press_direction": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "press_intersection_mm3": 7.670706102008651,
+              "press_mm": 0.05,
+              "rear_support_contact_area_mm2": 149.76970258085495,
+              "release_direction": [
+                -0.0,
+                -0.0,
+                1.0
+              ],
+              "release_mm": 0.2,
+              "released_gap_mm": 0.06840402866365244,
+              "released_negative_rejected": true,
+              "root_stop_contact_area_mm2": 35.9999999999989,
+              "scope": "Exact configured geometric contact and finite directional probes. Tangent contact is not positive-area bearing. No friction, calibration, strength or physical-fit claim.",
+              "seated_intersection_mm3": 0.0,
+              "status": "PASS"
+            }
+          ],
+          "configured_panel_contact": {
+            "contact_kind": "planar",
+            "gap_mm": 0.0,
+            "planar_contact_area_mm2": 8899.999999999998,
+            "planar_contact_patches": [
+              {
+                "area_mm2": 8480.0,
+                "fixed_face_centre_mm": [
+                  3.1173768698300884e-15,
+                  6.1441331260999785,
+                  94.44739770106835
+                ],
+                "normal_from_fixed": [
+                  0.0,
+                  -0.3420201433256687,
+                  0.9396926207859084
+                ]
+              },
+              {
+                "area_mm2": 419.9999999999985,
+                "fixed_face_centre_mm": [
+                  -8.881784197001249e-16,
+                  -46.2113413693222,
+                  83.90498556365867
+                ],
+                "normal_from_fixed": [
+                  -0.0,
+                  0.9396926207859084,
+                  0.3420201433256687
+                ]
+              }
+            ],
+            "press_direction": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "press_intersection_mm3": 405.6120942231003,
+            "press_mm": 0.05,
+            "release_direction": [
+              -0.0,
+              -0.0,
+              1.0
+            ],
+            "release_mm": 0.2,
+            "released_gap_mm": 0.06840402866512638,
+            "released_negative_rejected": true,
+            "scope": "Exact configured geometric contact and finite directional probes. Tangent contact is not positive-area bearing. No friction, calibration, strength or physical-fit claim.",
+            "seated_intersection_mm3": 0.0,
+            "status": "PASS"
+          },
+          "declared_cradle_pose": {
+            "rotate_xyz_deg": [
+              20,
+              0,
+              0
+            ],
+            "translate_mm": [
+              0,
+              -72.43291584869782,
+              59.46262414290888
+            ]
+          },
+          "empty_support_hull_margin_mm": 85.99999999999974,
+          "empty_uniform_solid_com_mm": [
+            2.5475649090916174e-13,
+            -3.5676317723341278,
+            31.25485679093816
+          ],
+          "panel_back_contact_area_mm2": 8480.0,
+          "panel_toe_contact_area_mm2": 419.9999999999985
+        },
+        {
+          "along_slot_withdrawal": {
+            "axis": [
+              0.0,
+              0.7071067811865476,
+              0.7071067811865475
+            ],
+            "samples": [
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 0.0
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 0.2
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 4.0
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 12.0
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 26.0
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 50.0
+              }
+            ],
+            "scope": "Named finite sample positions, not a continuous swept-volume proof",
+            "status": "PASS"
+          },
+          "angle_deg": 45,
+          "assumed_load_com_mm": [
+            2.0920461761108195e-13,
+            13.432537157908428,
+            51.62261217557349
+          ],
+          "assumed_load_support_hull_margin_mm": 84.56746284209156,
+          "assumed_panel_mass_g": 150,
+          "assumed_print_mass_g": 689.8774415654354,
+          "cheek_contacts": [
+            {
+              "contact_kind": "planar",
+              "gap_mm": 2.9759714557765847e-13,
+              "planar_contact_area_mm2": 182.09999999999795,
+              "planar_contact_patches": [
+                {
+                  "area_mm2": 36.000000000006004,
+                  "fixed_face_centre_mm": [
+                    -71.2,
+                    -19.09188309203525,
+                    53.15075759508225
+                  ],
+                  "normal_from_fixed": [
+                    0.0,
+                    0.7071067811865476,
+                    0.7071067811865476
+                  ]
+                },
+                {
+                  "area_mm2": 146.09999999999195,
+                  "fixed_face_centre_mm": [
+                    -71.2,
+                    -8.114050314114248,
+                    59.390974939053756
+                  ],
+                  "normal_from_fixed": [
+                    -1.5700924586837752e-16,
+                    -0.7071067811865476,
+                    0.7071067811865476
+                  ]
+                }
+              ],
+              "press_direction": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "press_intersection_mm3": 6.441957242879042,
+              "press_mm": 0.05,
+              "rear_support_contact_area_mm2": 146.09999999999195,
+              "release_direction": [
+                -0.0,
+                -0.0,
+                1.0
+              ],
+              "release_mm": 0.2,
+              "released_gap_mm": 0.14142135623428437,
+              "released_negative_rejected": true,
+              "root_stop_contact_area_mm2": 36.000000000006004,
+              "scope": "Exact configured geometric contact and finite directional probes. Tangent contact is not positive-area bearing. No friction, calibration, strength or physical-fit claim.",
+              "seated_intersection_mm3": 0.0,
+              "status": "PASS"
+            },
+            {
+              "contact_kind": "planar",
+              "gap_mm": 1.9898368414232615e-13,
+              "planar_contact_area_mm2": 182.09999999999795,
+              "planar_contact_patches": [
+                {
+                  "area_mm2": 35.99999999999755,
+                  "fixed_face_centre_mm": [
+                    71.2,
+                    -19.09188309203725,
+                    53.15075759508225
+                  ],
+                  "normal_from_fixed": [
+                    0.0,
+                    0.7071067811865476,
+                    0.7071067811865476
+                  ]
+                },
+                {
+                  "area_mm2": 146.1000000000004,
+                  "fixed_face_centre_mm": [
+                    71.2,
+                    -8.114050314115751,
+                    59.39097493905425
+                  ],
+                  "normal_from_fixed": [
+                    1.5700924586837752e-16,
+                    -0.7071067811865476,
+                    0.7071067811865476
+                  ]
+                }
+              ],
+              "press_direction": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "press_intersection_mm3": 6.441957242719937,
+              "press_mm": 0.05,
+              "rear_support_contact_area_mm2": 146.1000000000004,
+              "release_direction": [
+                -0.0,
+                -0.0,
+                1.0
+              ],
+              "release_mm": 0.2,
+              "released_gap_mm": 0.14142135623690202,
+              "released_negative_rejected": true,
+              "root_stop_contact_area_mm2": 35.99999999999755,
+              "scope": "Exact configured geometric contact and finite directional probes. Tangent contact is not positive-area bearing. No friction, calibration, strength or physical-fit claim.",
+              "seated_intersection_mm3": 0.0,
+              "status": "PASS"
+            }
+          ],
+          "configured_panel_contact": {
+            "contact_kind": "planar",
+            "gap_mm": 0.0,
+            "planar_contact_area_mm2": 8899.999999999995,
+            "planar_contact_patches": [
+              {
+                "area_mm2": 8479.999999999996,
+                "fixed_face_centre_mm": [
+                  3.1173768698300884e-15,
+                  39.70671180461627,
+                  115.69701843202424
+                ],
+                "normal_from_fixed": [
+                  0.0,
+                  -0.7071067811865475,
+                  0.7071067811865476
+                ]
+              },
+              {
+                "area_mm2": 419.9999999999982,
+                "fixed_face_centre_mm": [
+                  -8.881784197001249e-16,
+                  -3.2880465325174475,
+                  84.01596859387531
+                ],
+                "normal_from_fixed": [
+                  -0.0,
+                  0.7071067811865476,
+                  0.7071067811865475
+                ]
+              }
+            ],
+            "press_direction": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "press_intersection_mm3": 314.6625176279865,
+            "press_mm": 0.05,
+            "release_direction": [
+              -0.0,
+              -0.0,
+              1.0
+            ],
+            "release_mm": 0.2,
+            "released_gap_mm": 0.14142135623730148,
+            "released_negative_rejected": true,
+            "scope": "Exact configured geometric contact and finite directional probes. Tangent contact is not positive-area bearing. No friction, calibration, strength or physical-fit claim.",
+            "seated_intersection_mm3": 0.0,
+            "status": "PASS"
+          },
+          "declared_cradle_pose": {
+            "rotate_xyz_deg": [
+              45,
+              0,
+              0
+            ],
+            "translate_mm": [
+              0,
+              -16.72307537506185,
+              50.781949878107575
+            ]
+          },
+          "empty_support_hull_margin_mm": 85.99999999999974,
+          "empty_uniform_solid_com_mm": [
+            2.5502015939488853e-13,
+            3.7690483544421136,
+            33.27898334693518
+          ],
+          "panel_back_contact_area_mm2": 8479.999999999996,
+          "panel_toe_contact_area_mm2": 419.9999999999982
+        },
+        {
+          "along_slot_withdrawal": {
+            "axis": [
+              0.0,
+              0.3420201433256689,
+              0.9396926207859084
+            ],
+            "samples": [
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 0.0
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 0.2
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 4.0
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 12.0
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 26.0
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 50.0
+              }
+            ],
+            "scope": "Named finite sample positions, not a continuous swept-volume proof",
+            "status": "PASS"
+          },
+          "angle_deg": 70,
+          "assumed_load_com_mm": [
+            2.0932270243273927e-13,
+            21.71530404197016,
+            55.77700462453202
+          ],
+          "assumed_load_support_hull_margin_mm": 76.28469595802984,
+          "assumed_panel_mass_g": 150,
+          "assumed_print_mass_g": 689.8774415654354,
+          "cheek_contacts": [
+            {
+              "contact_kind": "planar",
+              "gap_mm": 2.2129727742591053e-13,
+              "planar_contact_area_mm2": 180.7643374919615,
+              "planar_contact_patches": [
+                {
+                  "area_mm2": 36.00000000000038,
+                  "fixed_face_centre_mm": [
+                    -71.19999999999999,
+                    38.97243869782566,
+                    46.47343753111406
+                  ],
+                  "normal_from_fixed": [
+                    -6.635497456607197e-17,
+                    0.34202014332593184,
+                    0.9396926207858127
+                  ]
+                },
+                {
+                  "area_mm2": 144.76433749196113,
+                  "fixed_face_centre_mm": [
+                    -71.2,
+                    46.24643559891601,
+                    56.6638350254859
+                  ],
+                  "normal_from_fixed": [
+                    -1.4229870216728108e-16,
+                    -0.9396926207858127,
+                    0.34202014332593184
+                  ]
+                }
+              ],
+              "press_direction": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "press_intersection_mm3": 4.167382013042555,
+              "press_mm": 0.05,
+              "rear_support_contact_area_mm2": 144.76433749196113,
+              "release_direction": [
+                -0.0,
+                -0.0,
+                1.0
+              ],
+              "release_mm": 0.2,
+              "released_gap_mm": 0.0684040286652393,
+              "released_negative_rejected": true,
+              "root_stop_contact_area_mm2": 36.00000000000038,
+              "scope": "Exact configured geometric contact and finite directional probes. Tangent contact is not positive-area bearing. No friction, calibration, strength or physical-fit claim.",
+              "seated_intersection_mm3": 0.0,
+              "status": "PASS"
+            },
+            {
+              "contact_kind": "planar",
+              "gap_mm": 1.5643885659450893e-12,
+              "planar_contact_area_mm2": 180.76433749191523,
+              "planar_contact_patches": [
+                {
+                  "area_mm2": 35.99999999994975,
+                  "fixed_face_centre_mm": [
+                    71.2,
+                    38.97243869782001,
+                    46.473437531115025
+                  ],
+                  "normal_from_fixed": [
+                    6.635497456607197e-17,
+                    0.34202014332593184,
+                    0.9396926207858127
+                  ]
+                },
+                {
+                  "area_mm2": 144.76433749196548,
+                  "fixed_face_centre_mm": [
+                    71.19999999999999,
+                    46.24643559890713,
+                    56.66383502548623
+                  ],
+                  "normal_from_fixed": [
+                    1.4229870216728108e-16,
+                    -0.9396926207858127,
+                    0.34202014332593184
+                  ]
+                }
+              ],
+              "press_direction": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "press_intersection_mm3": 4.167382013701044,
+              "press_mm": 0.05,
+              "rear_support_contact_area_mm2": 144.76433749196548,
+              "release_direction": [
+                -0.0,
+                -0.0,
+                1.0
+              ],
+              "release_mm": 0.2,
+              "released_gap_mm": 0.06840402865678541,
+              "released_negative_rejected": true,
+              "root_stop_contact_area_mm2": 35.99999999994975,
+              "scope": "Exact configured geometric contact and finite directional probes. Tangent contact is not positive-area bearing. No friction, calibration, strength or physical-fit claim.",
+              "seated_intersection_mm3": 0.0,
+              "status": "PASS"
+            }
+          ],
+          "configured_panel_contact": {
+            "contact_kind": "planar",
+            "gap_mm": 0.0,
+            "planar_contact_area_mm2": 8900.0,
+            "planar_contact_patches": [
+              {
+                "area_mm2": 8480.0,
+                "fixed_face_centre_mm": [
+                  3.1173768698300884e-15,
+                  65.82887108618763,
+                  128.00896074568004
+                ],
+                "normal_from_fixed": [
+                  0.0,
+                  -0.9396926207859084,
+                  0.34202014332566893
+                ]
+              },
+              {
+                "area_mm2": 420.00000000000074,
+                "fixed_face_centre_mm": [
+                  -3.5527136788004997e-15,
+                  40.25137701620338,
+                  81.12580854346857
+                ],
+                "normal_from_fixed": [
+                  -0.0,
+                  0.34202014332566893,
+                  0.9396926207859084
+                ]
+              }
+            ],
+            "press_direction": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "press_intersection_mm3": 164.75008580660915,
+            "press_mm": 0.05,
+            "release_direction": [
+              -0.0,
+              -0.0,
+              1.0
+            ],
+            "release_mm": 0.2,
+            "released_gap_mm": 0.06840402866512274,
+            "released_negative_rejected": true,
+            "scope": "Exact configured geometric contact and finite directional probes. Tangent contact is not positive-area bearing. No friction, calibration, strength or physical-fit claim.",
+            "seated_intersection_mm3": 0.0,
+            "status": "PASS"
+          },
+          "declared_cradle_pose": {
+            "rotate_xyz_deg": [
+              70,
+              0,
+              0
+            ],
+            "translate_mm": [
+              0,
+              42.12040897745902,
+              45.32767005097422
+            ]
+          },
+          "empty_support_hull_margin_mm": 85.99999999999974,
+          "empty_uniform_solid_com_mm": [
+            2.5507289309203386e-13,
+            10.407711560604243,
+            34.403407650452294
+          ],
+          "panel_back_contact_area_mm2": 8480.0,
+          "panel_toe_contact_area_mm2": 420.00000000000074
+        }
+      ],
+      "stability_scope": "Horizontal rigid desktop; actual support hull from STL bed. Empty COM assumes uniform solid density, loaded COM adds configured panel mass; infill, adhesion, sliding, hand forces and printed strength remain unqualified."
+    },
+    "ribbed-bench-scoop": {
+      "actual_handle_closed_rim_min_mm": 6.0,
+      "actual_horizontal_leading_land_mm": 3.1999969482421875,
+      "actual_rib_cap_lands": [
+        {
+          "actual_exposed_cap_widths_mm": [
+            1.4000015258789062,
+            1.4000015258789062
+          ],
+          "y_mm": -45,
+          "z_mm": 16.813333333333333
+        },
+        {
+          "actual_exposed_cap_widths_mm": [
+            1.4000015258789062,
+            1.4000015258789062
+          ],
+          "y_mm": -10,
+          "z_mm": 23.502222222222223
+        },
+        {
+          "actual_exposed_cap_widths_mm": [
+            1.4000015258789062,
+            1.4000015258789062
+          ],
+          "y_mm": 12,
+          "z_mm": 27.706666666666667
+        }
+      ],
+      "cheek_chords": [
+        {
+          "central_opening_mm": 98.4000015258789,
+          "widths_mm": [
+            4.799999237060547,
+            4.799999237060547
+          ],
+          "y_mm": -55
+        },
+        {
+          "central_opening_mm": 98.4000015258789,
+          "widths_mm": [
+            4.799999237060547,
+            4.799999237060547
+          ],
+          "y_mm": -25
+        },
+        {
+          "central_opening_mm": 98.4000015258789,
+          "widths_mm": [
+            4.799999237060547,
+            4.799999237060547
+          ],
+          "y_mm": 8
+        }
+      ],
+      "floor_columns": [
+        {
+          "bottom_z_mm": 0.0,
+          "thickness_mm": 2.4,
+          "top_z_mm": 2.4,
+          "xy_mm": [
+            0.0,
+            -78.4
+          ]
+        },
+        {
+          "bottom_z_mm": 0.0,
+          "thickness_mm": 3.900001,
+          "top_z_mm": 3.900001,
+          "xy_mm": [
+            0.0,
+            -71.6
+          ]
+        },
+        {
+          "bottom_z_mm": 0.0,
+          "thickness_mm": 5.4,
+          "top_z_mm": 5.4,
+          "xy_mm": [
+            0.0,
+            -64.39999999999999
+          ]
+        }
+      ],
+      "grip_depth": {
+        "bottom_z_mm": 0.0,
+        "thickness_mm": 14.0,
+        "top_z_mm": 14.0,
+        "xy_mm": [
+          13.0,
+          73.0
+        ]
+      },
+      "item_path_samples": [
+        {
+          "centre_mm": [
+            0,
+            -78,
+            6.4
+          ],
+          "intersection_mm3": 0.0
+        },
+        {
+          "centre_mm": [
+            0,
+            -66,
+            9.4
+          ],
+          "intersection_mm3": 0.0
+        },
+        {
+          "centre_mm": [
+            0,
+            -40,
+            9.4
+          ],
+          "intersection_mm3": 0.0
+        },
+        {
+          "centre_mm": [
+            0,
+            0,
+            9.4
+          ],
+          "intersection_mm3": 0.0
+        }
+      ],
+      "loading": {
+        "assumed_contents_g": 150,
+        "scope": "Unloaded bed footprint checked separately. This finite geometric path is not a flow, grip or carrying rating."
+      },
+      "nose_thickness_mm": 2.4,
+      "rear_wall_chord_mm": 4.799999237060547,
+      "source_profile": "Independent final STL triangles and ray hits"
+    },
+    "sanding-clamp-coupon": {
+      "actual_wedge_bed_nose_width_mm": 6.0,
+      "actual_wedge_cap_width_mm": 10.800000190734863,
+      "clamps": [
+        {
+          "abrasive_segment_contact_areas_mm2": [
+            699.9999999999998,
+            699.9999999999998
+          ],
+          "abrasive_segment_overlap_mm3": [
+            0.0,
+            0.0
+          ],
+          "actual_channel_width_mm": 52.70000076293945,
+          "finger_approach_probes": [
+            {
+              "centre_y_mm": 0.3999999999999986,
+              "depth_mm": 12,
+              "intersection_mm3": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "centre_y_mm": 23.200000190734862,
+              "depth_mm": 12,
+              "intersection_mm3": [
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "inclined_ramp_contact": {
+            "contact_kind": "planar",
+            "gap_mm": 5.973764185307615e-13,
+            "planar_contact_area_mm2": 760.0543138486881,
+            "planar_contact_patches": [
+              {
+                "area_mm2": 760.0543138486881,
+                "fixed_face_centre_mm": [
+                  2.3020239666309876e-15,
+                  14.199999999997702,
+                  16.00000000000069
+                ],
+                "normal_from_fixed": [
+                  0.0,
+                  -0.957826285221234,
+                  0.2873478855660702
+                ]
+              }
+            ],
+            "press_direction": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "press_intersection_mm3": 10.958999998714248,
+            "press_mm": 0.05,
+            "release_direction": [
+              -0.0,
+              -0.0,
+              1.0
+            ],
+            "release_mm": 0.2,
+            "released_gap_mm": 0.057469577112615355,
+            "released_negative_rejected": true,
+            "scope": "Exact configured geometric contact and finite directional probes. Tangent contact is not positive-area bearing. No friction, calibration, strength or physical-fit claim.",
+            "seated_intersection_mm3": 0.0,
+            "status": "PASS"
+          },
+          "index": 0,
+          "side_cheek_widths_mm": [
+            8.649999618530273,
+            8.649999618530273
+          ],
+          "side_clearance_mm": 0.35000038146972656,
+          "withdrawal_samples": {
+            "axis": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "samples": [
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 0.0
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 0.2
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 2.0
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 8.0
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 20.0
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 35.0
+              }
+            ],
+            "scope": "Named finite sample positions, not a continuous swept-volume proof",
+            "status": "PASS"
+          }
+        }
+      ],
+      "retention": "Geometric downward wedge stop; compression/friction and abrasive wrap require physical trials. No positive pull-out retention.",
+      "scope": "Rigid ideal abrasive segment, not abrasive compression or friction proof."
+    },
+    "scoop-lip-coupon": {
+      "actual_horizontal_leading_land_mm": 3.200000047683716,
+      "floor_columns": [
+        {
+          "bottom_z_mm": 0.0,
+          "thickness_mm": 2.4,
+          "top_z_mm": 2.4,
+          "xy_mm": [
+            0.0,
+            1.6
+          ]
+        },
+        {
+          "bottom_z_mm": 0.0,
+          "thickness_mm": 3.9,
+          "top_z_mm": 3.9,
+          "xy_mm": [
+            0.0,
+            8.4
+          ]
+        },
+        {
+          "bottom_z_mm": 0.0,
+          "thickness_mm": 5.4,
+          "top_z_mm": 5.4,
+          "xy_mm": [
+            0.0,
+            15.600000000000001
+          ]
+        }
+      ],
+      "nose_thickness_mm": 2.4,
+      "source_profile": "Independent final STL triangles and ray hits"
+    },
+    "wedge-lock-sanding-shoe": {
+      "actual_wedge_bed_nose_width_mm": 6.0,
+      "actual_wedge_cap_width_mm": 10.800000190734863,
+      "clamps": [
+        {
+          "abrasive_segment_contact_areas_mm2": [
+            699.9999999999998,
+            699.9999999999998
+          ],
+          "abrasive_segment_overlap_mm3": [
+            0.0,
+            0.0
+          ],
+          "actual_channel_width_mm": 52.70000076293945,
+          "finger_approach_probes": [
+            {
+              "centre_y_mm": -59.6,
+              "depth_mm": 12,
+              "intersection_mm3": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "centre_y_mm": -36.79999980926514,
+              "depth_mm": 12,
+              "intersection_mm3": [
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "inclined_ramp_contact": {
+            "contact_kind": "planar",
+            "gap_mm": 6.007790097655058e-13,
+            "planar_contact_area_mm2": 760.0543138486881,
+            "planar_contact_patches": [
+              {
+                "area_mm2": 760.0543138486881,
+                "fixed_face_centre_mm": [
+                  1.5576434098203947e-15,
+                  -45.800000000002306,
+                  16.000000000000693
+                ],
+                "normal_from_fixed": [
+                  0.0,
+                  -0.957826285221234,
+                  0.2873478855660702
+                ]
+              }
+            ],
+            "press_direction": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "press_intersection_mm3": 10.958999998715063,
+            "press_mm": 0.05,
+            "release_direction": [
+              -0.0,
+              -0.0,
+              1.0
+            ],
+            "release_mm": 0.2,
+            "released_gap_mm": 0.05746957711261314,
+            "released_negative_rejected": true,
+            "scope": "Exact configured geometric contact and finite directional probes. Tangent contact is not positive-area bearing. No friction, calibration, strength or physical-fit claim.",
+            "seated_intersection_mm3": 0.0,
+            "status": "PASS"
+          },
+          "index": 0,
+          "side_cheek_widths_mm": [
+            8.649999618530273,
+            8.649999618530273
+          ],
+          "side_clearance_mm": 0.35000038146972656,
+          "withdrawal_samples": {
+            "axis": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "samples": [
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 0.0
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 0.2
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 2.0
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 8.0
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 20.0
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 35.0
+              }
+            ],
+            "scope": "Named finite sample positions, not a continuous swept-volume proof",
+            "status": "PASS"
+          }
+        },
+        {
+          "abrasive_segment_contact_areas_mm2": [
+            699.9999999999998,
+            699.9999999999998
+          ],
+          "abrasive_segment_overlap_mm3": [
+            0.0,
+            0.0
+          ],
+          "actual_channel_width_mm": 52.70000076293945,
+          "finger_approach_probes": [
+            {
+              "centre_y_mm": 59.6,
+              "depth_mm": 12,
+              "intersection_mm3": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "centre_y_mm": 36.79999980926514,
+              "depth_mm": 12,
+              "intersection_mm3": [
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "inclined_ramp_contact": {
+            "contact_kind": "planar",
+            "gap_mm": 5.934627159212227e-13,
+            "planar_contact_area_mm2": 760.0543138486881,
+            "planar_contact_patches": [
+              {
+                "area_mm2": 760.0543138486881,
+                "fixed_face_centre_mm": [
+                  -1.437978628895321e-16,
+                  45.800000000002306,
+                  16.000000000000693
+                ],
+                "normal_from_fixed": [
+                  0.0,
+                  0.957826285221234,
+                  0.2873478855660702
+                ]
+              }
+            ],
+            "press_direction": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "press_intersection_mm3": 10.958999998716196,
+            "press_mm": 0.05,
+            "release_direction": [
+              -0.0,
+              -0.0,
+              1.0
+            ],
+            "release_mm": 0.2,
+            "released_gap_mm": 0.05746957711260583,
+            "released_negative_rejected": true,
+            "scope": "Exact configured geometric contact and finite directional probes. Tangent contact is not positive-area bearing. No friction, calibration, strength or physical-fit claim.",
+            "seated_intersection_mm3": 0.0,
+            "status": "PASS"
+          },
+          "index": 1,
+          "side_cheek_widths_mm": [
+            8.649999618530273,
+            8.649999618530273
+          ],
+          "side_clearance_mm": 0.35000038146972656,
+          "withdrawal_samples": {
+            "axis": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "samples": [
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 0.0
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 0.2
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 2.0
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 8.0
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 20.0
+              },
+              {
+                "intersection_mm3": 0.0,
+                "travel_mm": 35.0
+              }
+            ],
+            "scope": "Named finite sample positions, not a continuous swept-volume proof",
+            "status": "PASS"
+          }
+        }
+      ],
+      "retention": "Geometric downward wedge stop; compression/friction and abrasive wrap require physical trials. No positive pull-out retention.",
+      "scope": "Rigid ideal abrasive segment, not abrasive compression or friction proof."
+    }
+  },
+  "development_history": {
+    "readme": {
+      "file": "projects/finishing-bench-systems/development/README.md",
+      "sha256": "e0bffeab5705b1f0978dee78215ebc462ab67f9729e038e9f79d3031c0170561"
+    },
+    "history": {
+      "file": "projects/finishing-bench-systems/DESIGN-HISTORY.md",
+      "sha256": "20c25f86ca296c5c59231b9aba71c111ef10fdba0802abe35caa49ac31a3f83e"
+    },
+    "material_comparison": {
+      "initial_to_retained_reduction_percent": 25.055495990697814,
+      "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+      "rows": [
+        {
+          "filament_g": 662.21,
+          "label": "Initial constant gable",
+          "recorded_gcode_sha256": "55335267a717b8ccba4d25644e6ff1076320345a67dc4aa19b24add2d976f259",
+          "slicer_version": "PrusaSlicer-2.7.2+linux-x64-GTK3-202402291307 based on Slic3r (with GUI support)",
+          "support_path_mm": 10825.541781031236,
+          "time": "1d 1h 38m 12s",
+          "tracked_inputs_sha256": {
+            "projects/finishing-bench-systems/development/before-front-outriggers.py": "b6b00289a10c577480c7742b393fd1f2863ebc6049c74471c4e5e0425a927ca5",
+            "projects/finishing-bench-systems/development/hopper-before-outriggers-params.json": "38d898771d9f95bfcdee501854c49fb61874e7570122659ef140feb54cb6a80c",
+            "projects/finishing-bench-systems/development/hopper-before-outriggers-slice.json": "ed33602c48d2ff8f5e63ad6bbfd655fd77a739e53cb42b78dc60b912ac3197d0",
+            "projects/finishing-bench-systems/development/hopper-before-outriggers.stl": "6ca541fc29c335fe68fe59432ac615c74ab521a34503473d4f0fc72ceb5f6db4"
+          }
+        },
+        {
+          "filament_g": 658.19,
+          "label": "Three narrow vaults",
+          "recorded_gcode_sha256": "b63e9bb8f352a741d78839815752bc4615f2f05407ad253f0a4c6691d0ca69cd",
+          "slicer_version": "PrusaSlicer-2.7.2+linux-x64-GTK3-202402291307 based on Slic3r (with GUI support)",
+          "support_path_mm": 2705.119289404841,
+          "time": "1d 3h 23m 56s",
+          "tracked_inputs_sha256": {
+            "projects/finishing-bench-systems/development/three-vaults-body.stl": "fa94772729f99ee4a9069494d996991ba0d4988406bbeefbb7a53b42bdd658d5",
+            "projects/finishing-bench-systems/development/three-vaults-params.json": "a24b5ebf9c62e4f72c8736d41c58657947dd02e4df85b62080a0dd5f83b35564",
+            "projects/finishing-bench-systems/development/three-vaults-source.py": "6d847a575244b16bbaa826cd80c914b95ca0860d805948a546921a348e73834e",
+            "projects/finishing-bench-systems/development/three-vaults-support-probe.json": "a393e97b978114bc2b749b1e904d5e1e8a7878be18c874594686977fa36b5ff8"
+          }
+        },
+        {
+          "filament_g": 598.08,
+          "label": "Broad rectangular gable",
+          "recorded_gcode_sha256": "50314a5c8cd1ee8b84748372dbfacc4127cc54c1f32540c690a4fee8f31fea2c",
+          "slicer_version": "PrusaSlicer-2.7.2+linux-x64-GTK3-202402291307 based on Slic3r (with GUI support)",
+          "support_path_mm": 0,
+          "time": "1d 0h 21m 55s",
+          "tracked_inputs_sha256": {
+            "projects/finishing-bench-systems/development/broad-rectangular-body.stl": "da435352a6dee904d04e514152aebe8c94dc4ff5b03ddca504c3f8327c0e83ba",
+            "projects/finishing-bench-systems/development/broad-rectangular-params.json": "7348b9fc932191438c8f9ac308e123aa674db7b331c118025bb3eaef26e401eb",
+            "projects/finishing-bench-systems/development/broad-rectangular-source.py": "c65084f3cf8c78c95980139a5eb416de179c0d0b934bf7950f8c48b82fd8f7dd",
+            "projects/finishing-bench-systems/development/broad-rectangular-support-probe.json": "41e7b8a43af9febedfc040cdb900577a9c1cc273126eef4d770619daa8f7af18"
+          }
+        },
+        {
+          "filament_g": 495.01,
+          "label": "Tapered shell before final roots",
+          "recorded_gcode_sha256": "d2116c91055bc62b2f9e2c313502a11d438d3ea35135cb049ccd3df48ac93c7f",
+          "slicer_version": "PrusaSlicer-2.7.2+linux-x64-GTK3-202402291307 based on Slic3r (with GUI support)",
+          "support_path_mm": 1299.1689126920796,
+          "time": "20h 55m 12s",
+          "tracked_inputs_sha256": {
+            "projects/finishing-bench-systems/development/tapered-before-transition-body.stl": "4b656967bd4feafce0b3e38981d9e1d61cf3e4cdf4dd197a5d128e510a825685",
+            "projects/finishing-bench-systems/development/tapered-before-transition-params.json": "b5170090c7389f716655c52fda887fa179215452f3e0ef32c4889dcb2e599f6f",
+            "projects/finishing-bench-systems/development/tapered-before-transition-source.py": "80961630357ce838d502233f49f693329326446ddc3bab8131abe9d1c586b2c1",
+            "projects/finishing-bench-systems/development/tapered-before-transition-support-probe.json": "4d5b01c4a238d288af7f101d1a252d5bde48d3bd2b21091bac362f9eb9db7c12"
+          }
+        },
+        {
+          "current_inputs_sha256": {
+            "build/industrial-fabrication-003/slicing/finishing-bench-systems--gated-parts-hopper--hopper-body--support-probe.json": "d0defbec37928227e4f287709d68f256c72e5a4549d09cef8b4a9d659637ea13",
+            "projects/finishing-bench-systems/gated-parts-hopper/hopper-body.stl": "ff4de69548dfdc6334bb733396d1ed8586a1e74925b6788c656f1642612ea322",
+            "projects/finishing-bench-systems/gated-parts-hopper/params.json": "56812b299aa3b3ed2b5a385d78f685ab7f1a7fd5a2481c5edd1050ef03fe1415",
+            "projects/finishing-bench-systems/model.py": "30a32ffa676d79515d2b66ca7277aea3b95faaced0f57d25a322ba20059ffec3"
+          },
+          "filament_g": 496.29,
+          "label": "Retained tapered hopper",
+          "recorded_gcode_sha256": "1e39e856900ece4a19f06188976d4d019f31d529e135cd681b2f7f89d8d8fe00",
+          "slicer_version": "PrusaSlicer-2.7.2+linux-x64-GTK3-202402291307 based on Slic3r (with GUI support)",
+          "support_path_mm": 0,
+          "time": "20h 57m 27s"
+        }
+      ],
+      "scope": "Actual generic-profile slicer estimates, including generated support. Earlier G-code identities are retained receipts; the models/source/parameters permit rerunning. Not weighed printed parts.",
+      "support_probe_enabled_for_every_row": true
+    },
+    "material_comparison_identity": {
+      "file": "build/industrial-fabrication-003/review/finishing-bench-systems/hopper-material-comparison.json",
+      "sha256": "1af4edc11346ace9d709c67cdb177ec2f4b98b1926971463161246ec21e5ec1d"
+    },
+    "scope": "Five same-profile support-enabled hopper comparisons; tracked snapshots and actual receipts preserve adverse evidence. Earlier raw G-code hashes are recorded without promising historic exploratory build directories in CI."
+  },
+  "physical_limitations": [
+    "Finite section/ray measurements are not a global minimum-normal-wall proof; named clearance positions are not continuous swept-volume proofs.",
+    "The sanding clamp depends on abrasive compression and friction, not positive pull-out locking. Actual abrasive thickness and withdrawal after loading require coupon tests.",
+    "Hopper gate closure is gravity against a positive bottom stop. Open position is hand held. A clear sphere envelope and a 27.47 degree ramp do not establish real-part gravity flow or jam resistance.",
+    "Scoop 150 g, hopper 200 g, shoe 15 N and easel panel 150 g scenarios are provisional physical-test targets, not rated loads.",
+    "Easel COM margins use homogeneous solids at 1.25 g/cm3 and a configured panel on a rigid level surface, not actual infill-dependent print mass or lateral handling loads.",
+    "No printed fit, friction, flow, wear, layer adhesion, strength, calibration, creep or durability qualification. All current models remain Experimental / Draft / HOLD."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "base_floor": 6,
+  "base_width": 78,
+  "base_length": 160,
+  "stations_y": [
+    -52,
+    0,
+    52
+  ],
+  "active_stations": [
+    0,
+    2
+  ],
+  "socket_wall": 6,
+  "socket_clearance": 0.3,
+  "saddle_foot_width": 34,
+  "saddle_body_width": 58,
+  "saddle_depth": 26,
+  "saddle_foot_height": 6,
+  "saddle_shoulder_z": 18,
+  "saddle_height": 40,
+  "v_root_z": 22,
+  "v_root_width": 3.2,
+  "stock_diameters": [
+    16,
+    24,
+    40
+  ],
+  "stock_diameter": 24,
+  "stock_length": 180,
+  "assumed_stock_mass_g": 200,
+  "assumed_side_force_N": 0.5
+}

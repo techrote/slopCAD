@@ -1,0 +1,406 @@
+{
+  "title": "SLOPCAD / Industrial Fabrication Renaissance III",
+  "disposition": "Experimental / Draft / HOLD - unprinted",
+  "products": [
+    {
+      "family": "tool-handling-systems",
+      "variant": "graduated-spanner-gallery",
+      "title": "Graduated spanner gallery",
+      "purpose": "Horizontal graduated spanner supports with measured head clearances and accessible finger windows.",
+      "key_parameters": [
+        {
+          "key": "lane_pitch_mm",
+          "label": "Lane pitch",
+          "unit": "mm"
+        },
+        {
+          "key": "waist_clearance_mm",
+          "label": "Waist allowance",
+          "unit": "mm per side"
+        },
+        {
+          "key": "floor_mm",
+          "label": "Frame thickness",
+          "unit": "mm"
+        },
+        {
+          "key": "finger_window_width_mm",
+          "label": "Finger-window width",
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "family": "tool-handling-systems",
+      "variant": "t-handle-suspension-dock",
+      "title": "T-handle suspension dock",
+      "purpose": "A removable gantry carries measured cross-handles while the tool stems hang clear.",
+      "key_parameters": [
+        {
+          "key": "driver_pitch_mm",
+          "label": "Driver pitch",
+          "unit": "mm"
+        },
+        {
+          "key": "stem_total_clearance_mm",
+          "label": "Stem allowance",
+          "unit": "mm total"
+        },
+        {
+          "key": "fit_clearance_mm",
+          "label": "Socket allowance",
+          "unit": "mm per side"
+        },
+        {
+          "key": "upright_thickness_mm",
+          "label": "Upright thickness",
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "family": "tool-handling-systems",
+      "variant": "turntable-collet-carousel",
+      "title": "Turntable collet carousel",
+      "purpose": "A manually rotating carrier uses a measured thrust seat and separate small-tool locating pockets.",
+      "key_parameters": [
+        {
+          "key": "seat_radius_mm",
+          "label": "Pocket radius",
+          "unit": "mm"
+        },
+        {
+          "key": "spindle_radial_clearance_mm",
+          "label": "Spindle allowance",
+          "unit": "mm radial"
+        },
+        {
+          "key": "bearing_outer_diameter_mm",
+          "label": "Thrust-ring outer diameter",
+          "unit": "mm"
+        },
+        {
+          "key": "stem_total_clearance_mm",
+          "label": "Tool bore allowance",
+          "unit": "mm diametral"
+        }
+      ]
+    },
+    {
+      "family": "tool-handling-systems",
+      "variant": "indexed-file-guard",
+      "title": "Indexed file guard",
+      "purpose": "An adjustable protected blade sheath uses discrete length settings and an offset removable locking key.",
+      "fit_note": "The default 180 mm blade uses the 210 mm mouth setting. The 170 and 190 mm settings admit blades up to 154 and 174 mm respectively; the 210 mm setting admits up to 194 mm. Measure the complete blade and handle before changing settings.",
+      "key_parameters": [
+        {
+          "key": "blade_width_mm",
+          "label": "Assumed blade width",
+          "unit": "mm"
+        },
+        {
+          "key": "blade_length_mm",
+          "label": "Assumed blade length",
+          "unit": "mm"
+        },
+        {
+          "key": "extension_heights_mm",
+          "label": "Indexed mouth heights",
+          "unit": "mm"
+        },
+        {
+          "key": "fit_clearance_mm",
+          "label": "Sliding allowance",
+          "unit": "mm per side"
+        }
+      ]
+    },
+    {
+      "family": "layout-assist-fixtures",
+      "variant": "centre-finding-square",
+      "title": "Centre-finding square",
+      "purpose": "A contact head locates round stock and guides a measured steel rule along the configured centre line.",
+      "key_parameters": [
+        {
+          "key": "rule_width",
+          "label": "Rule width",
+          "unit": "mm"
+        },
+        {
+          "key": "rule_thickness",
+          "label": "Rule thickness",
+          "unit": "mm"
+        },
+        {
+          "key": "stock_diameters",
+          "label": "Checked stock diameters",
+          "unit": "mm"
+        },
+        {
+          "key": "rule_side_allowance",
+          "label": "Rule side allowance",
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "family": "layout-assist-fixtures",
+      "variant": "beam-compass-heads",
+      "title": "Beam-compass heads",
+      "purpose": "Separate pivot and pencil heads clamp to a measured beam for manual layout.",
+      "key_parameters": [
+        {
+          "key": "beam_width",
+          "label": "Beam width",
+          "unit": "mm"
+        },
+        {
+          "key": "beam_height",
+          "label": "Beam height",
+          "unit": "mm"
+        },
+        {
+          "key": "radius",
+          "label": "Configured radius",
+          "unit": "mm"
+        },
+        {
+          "key": "pencil_diameter",
+          "label": "Pencil diameter",
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "family": "layout-assist-fixtures",
+      "variant": "twin-v-saddles",
+      "title": "Twin V-saddles",
+      "purpose": "Paired passive V cradles locate cylindrical work on an adjustable keyed spacing base.",
+      "key_parameters": [
+        {
+          "key": "stock_diameters",
+          "label": "Checked stock diameters",
+          "unit": "mm"
+        },
+        {
+          "key": "stations_y",
+          "label": "Station centres",
+          "unit": "mm"
+        },
+        {
+          "key": "socket_clearance",
+          "label": "Foot allowance",
+          "unit": "mm per side"
+        },
+        {
+          "key": "saddle_depth",
+          "label": "Saddle depth",
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "family": "layout-assist-fixtures",
+      "variant": "depth-collar-setting-station",
+      "title": "Depth-collar setting station",
+      "purpose": "A horizontal support, removable tip datum and adjustable collar stop assist repeatable manual collar setting.",
+      "key_parameters": [
+        {
+          "key": "depth",
+          "label": "Configured collar depth",
+          "unit": "mm"
+        },
+        {
+          "key": "tool_diameter",
+          "label": "Tool diameter",
+          "unit": "mm"
+        },
+        {
+          "key": "collar_diameter",
+          "label": "Collar diameter",
+          "unit": "mm"
+        },
+        {
+          "key": "slide_clearance",
+          "label": "Slide allowance",
+          "unit": "mm per side"
+        }
+      ]
+    },
+    {
+      "family": "finishing-bench-systems",
+      "variant": "wedge-lock-sanding-shoe",
+      "title": "Wedge-lock sanding shoe",
+      "purpose": "A hand sanding body retains a replaceable abrasive strip with accessible removable wedges.",
+      "key_parameters": [
+        {
+          "key": "paper_thickness",
+          "label": "Abrasive thickness",
+          "unit": "mm"
+        },
+        {
+          "key": "side_clearance",
+          "label": "Wedge side allowance",
+          "unit": "mm per side"
+        },
+        {
+          "key": "wedge_width",
+          "label": "Clamp width",
+          "unit": "mm"
+        },
+        {
+          "key": "floor",
+          "label": "Sole thickness",
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "family": "finishing-bench-systems",
+      "variant": "gated-parts-hopper",
+      "title": "Gated parts hopper",
+      "purpose": "A sloping parts chamber and manual pull gate provide controlled batch discharge into an open receiving area.",
+      "key_parameters": [
+        {
+          "key": "throat_width",
+          "label": "Outlet width",
+          "unit": "mm"
+        },
+        {
+          "key": "gate_clearance",
+          "label": "Gate allowance",
+          "unit": "mm per side"
+        },
+        {
+          "key": "floor_rise",
+          "label": "Ramp rise",
+          "unit": "mm"
+        },
+        {
+          "key": "gate_thickness",
+          "label": "Gate thickness",
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "family": "finishing-bench-systems",
+      "variant": "indexed-panel-easel",
+      "title": "Indexed panel easel",
+      "purpose": "Discrete keyed stations support a removable panel rest at selected angles for light manual finishing.",
+      "key_parameters": [
+        {
+          "key": "angles",
+          "label": "Retained angles",
+          "unit": "degrees"
+        },
+        {
+          "key": "panel_width",
+          "label": "Panel width",
+          "unit": "mm"
+        },
+        {
+          "key": "panel_height",
+          "label": "Panel height",
+          "unit": "mm"
+        },
+        {
+          "key": "slot_clearance",
+          "label": "Angle-seat allowance",
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "family": "finishing-bench-systems",
+      "variant": "ribbed-bench-scoop",
+      "title": "Ribbed bench scoop",
+      "purpose": "A substantial scoop lip, raised sides and integrated grip support controlled loose-parts handling.",
+      "key_parameters": [
+        {
+          "key": "nose_land",
+          "label": "Leading land",
+          "unit": "mm"
+        },
+        {
+          "key": "nose",
+          "label": "Nose thickness",
+          "unit": "mm"
+        },
+        {
+          "key": "wall",
+          "label": "Sidewall",
+          "unit": "mm"
+        },
+        {
+          "key": "finger_width",
+          "label": "Grip opening width",
+          "unit": "mm"
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "family": "tool-handling-systems",
+      "variant": "turntable-collet-carousel",
+      "part": "carousel-base",
+      "caption": "Actual fixed base, enlarged around the underside nut pocket: inspect backing-roof deposition, the axial bore and enabled support paths. Axes use the centred slicer evaluation coordinates.",
+      "support_probe": true,
+      "critical_page": 1,
+      "detail_z_mm": [
+        0.24,
+        2.64,
+        3.4,
+        3.6,
+        3.84,
+        5.04
+      ]
+    },
+    {
+      "family": "tool-handling-systems",
+      "variant": "indexed-file-guard",
+      "part": "guard-body",
+      "caption": "Actual outer guard: inspect the horizontal key-window roof and both body bearing lands in the enabled support evaluation. Extract support through the real openings before assembly.",
+      "support_probe": true,
+      "critical_page": 2,
+      "detail_z_mm": [
+        100.8,
+        101.28,
+        107.2,
+        107.56,
+        107.76,
+        108.0
+      ]
+    },
+    {
+      "family": "layout-assist-fixtures",
+      "variant": "centre-finding-square",
+      "part": "centre-head",
+      "caption": "Actual centre head: inspect the continuous fence roots and underside rule datum. The separate cap places the rule upper working face on the stock end plane; the revised head and cap generate zero automatic support in the evaluation profile.",
+      "critical_page": 1
+    },
+    {
+      "family": "layout-assist-fixtures",
+      "variant": "beam-compass-heads",
+      "part": "pencil-head",
+      "caption": "Actual pencil head: inspect the transverse hardware passage, captured-nut backing wall and beam-support floor. The separate cap appears in the assembly view; measure the metal hardware using the variant checklist.",
+      "support_probe": true,
+      "critical_page": 1
+    },
+    {
+      "family": "finishing-bench-systems",
+      "variant": "wedge-lock-sanding-shoe",
+      "part": "tapered-clamp-wedge",
+      "caption": "Actual removable wedge: inspect the blunt supported nose, taper and extended extraction grip. Print two production wedges; verify friction and removal on the matching clamp coupon.",
+      "critical_page": 1
+    },
+    {
+      "family": "finishing-bench-systems",
+      "variant": "indexed-panel-easel",
+      "part": "left-receiver",
+      "caption": "Actual flat-printed receiver cheek: inspect its blind angle-seat pockets and remaining backing material. The full assembly is checked separately at all declared stations.",
+      "critical_page": 1
+    }
+  ]
+}

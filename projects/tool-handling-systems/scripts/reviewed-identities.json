@@ -1,0 +1,713 @@
+{
+  "schema": 1,
+  "family": "tool-handling-systems",
+  "local_inspection_date": "2026-12-09",
+  "identity_schema": "slopcad-deposited-path-v1",
+  "identity_scope": "Ordered extruding XY moves: start XYZ, end XYZ, positive E delta and annotated extrusion width rounded to 0.000001, plus exact role strings. Comments, filenames, timestamps, feedrates, non-extruding travel/retractions and machine startup are not part of this visual-path identity. The slicer profile is bound separately. This is not a full machine-command or physical-process equivalence claim.",
+  "record_policy": "Fixed local inspection identity record. CI may compare against this file but must not automatically rewrite it or claim a new visual review. A changed geometry, pose, profile or deposited-path identity requires separate inspection and a deliberate reviewed update.",
+  "local_narrative": "projects/tool-handling-systems/qualification-review.json",
+  "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+  "cad_sources_sha256": {
+    "projects/tool-handling-systems/graduated-spanner-gallery/params.json": "ff153ec4279e75989d49a25b8612378dcf396e9b4b8449fc0b6152e208c89439",
+    "projects/tool-handling-systems/model.py": "2c3c84a9c40501eda9841473c07c09971d449e26eafea00276b754f50cefe538",
+    "projects/tool-handling-systems/seed_presets.py": "61ed95d252261a51abacf6413665e08c2600aa6aa0bfae1619298ef96981f471",
+    "projects/tool-handling-systems/verification.py": "dbbe0350c203f74083bb4312314a698fa2ce350c1c14a6bdcb8d97444155c52c",
+    "requirements-fabrication.txt": "077e310843d78b42740577e6892c8bf5bfcdbe20b823735e674a1a600d1051c8",
+    "requirements-fabrication3.txt": "1e94dc3a3f6001bad4afdeb0ff56b44ea84cf2888a89ba5d3f4606085d8db45a",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fab3lib.py": "67a953ab3035e6a56e45f0fa3ecb1e37ecda486466df4422336ae088ee2b24cc",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication3.py": "9de3ee8f9d783791c4be50077c72ee6620dd012464582f33fbb0c511e9701df9",
+    "projects/tool-handling-systems/indexed-file-guard/params.json": "b9e49f29226aff6cbd95ec112962c51f10fcb15582f9c0fec3e704a7e60cd0e3",
+    "projects/tool-handling-systems/mechanism-fit-coupons/params.json": "e7beb460bd3e3bab1dae0d474953bb87c8cde9cba0b52a03099103b483c0de18",
+    "projects/tool-handling-systems/t-handle-suspension-dock/params.json": "6f470daba177504d36f56256af4c861d562ee250a501730f1911bb65ad7eef22",
+    "projects/tool-handling-systems/turntable-collet-carousel/params.json": "98ce7706786cfbe6591d3d6beb71206760ebd4f9627e145b0f4f207456205566"
+  },
+  "part_identities": {
+    "graduated-spanner-gallery/spanner-gallery": {
+      "stl_sha256": "fc8146860fffd8b85e432b324d0fc55a424e6ac734a3239663980284ad493647",
+      "quantity": 1,
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "print_orientation": "As exported: planar base face on Z=0"
+    },
+    "indexed-file-guard/guard-body": {
+      "stl_sha256": "5b1439b01a360ebc088f7cc1968db99c3ae706cd9a191fed2edf0c1b2d5319c0",
+      "quantity": 1,
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "print_orientation": "As exported: planar base face on Z=0"
+    },
+    "indexed-file-guard/guard-extension": {
+      "stl_sha256": "2ff837ba0ad53dacbb1c789bda8958f54321997041772e6fc60d5c0cdd502525",
+      "quantity": 1,
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            180,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            210
+          ]
+        }
+      ],
+      "print_orientation": "Print collar/cropped face down as exported; invert X180 for assembly."
+    },
+    "indexed-file-guard/guard-key": {
+      "stl_sha256": "fb508919d895e2071745ac0400f0952c241650f6594f10688c66f1e3633cde4c",
+      "quantity": 1,
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            21.2,
+            0,
+            101
+          ]
+        }
+      ],
+      "print_orientation": "As exported: planar base face on Z=0"
+    },
+    "mechanism-fit-coupons/coupon-carousel-base": {
+      "stl_sha256": "7441b2e31738aee36a2309edc95f080c09eb93de652e2b7ddb53d5cb2f71a5ca",
+      "quantity": 1,
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "print_orientation": "As exported: planar base face on Z=0"
+    },
+    "mechanism-fit-coupons/coupon-carousel-rotor": {
+      "stl_sha256": "9b104a53581737e0f7f75512cc30b5283e5c89f311743da43d27fe4bb5903968",
+      "quantity": 1,
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            8
+          ]
+        }
+      ],
+      "print_orientation": "As exported: planar base face on Z=0"
+    },
+    "mechanism-fit-coupons/coupon-retaining-cap": {
+      "stl_sha256": "0edf68b01817715af425f7d202f736b7ccdd5b473ba34ed743f3e9043baeee20",
+      "quantity": 1,
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            22
+          ]
+        }
+      ],
+      "print_orientation": "As exported: planar base face on Z=0"
+    },
+    "mechanism-fit-coupons/coupon-root-receiver": {
+      "stl_sha256": "5cee3d8c6ba87ce6033dc530ed18b04db81890c96db6888d1dabcfbbc8193d25",
+      "quantity": 1,
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            100,
+            0,
+            0
+          ]
+        }
+      ],
+      "print_orientation": "As exported: planar base face on Z=0"
+    },
+    "mechanism-fit-coupons/coupon-upright-root": {
+      "stl_sha256": "d382ed0647db6bb3aa12a2f9d94611570d260e26fe4b42145a1cd5bd077dceec",
+      "quantity": 1,
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            90,
+            0,
+            0
+          ],
+          "translate_mm": [
+            100,
+            4.0,
+            6
+          ]
+        }
+      ],
+      "print_orientation": "As exported: planar base face on Z=0"
+    },
+    "mechanism-fit-coupons/coupon-guard-body": {
+      "stl_sha256": "4e8398e33b93671989b7d9e3b1238ef8ebca570f4ed44082cf39a2a0ccb08b95",
+      "quantity": 1,
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            80,
+            0
+          ]
+        }
+      ],
+      "print_orientation": "As exported: planar base face on Z=0"
+    },
+    "mechanism-fit-coupons/coupon-guard-extension": {
+      "stl_sha256": "cdb1e592d50c9b4ddf6cde1856195ddfa2fe19c31ccaa4017ab018e1660f79a1",
+      "quantity": 1,
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            180,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            80,
+            26
+          ]
+        }
+      ],
+      "print_orientation": "Print collar/cropped face down as exported; invert X180 for assembly."
+    },
+    "mechanism-fit-coupons/coupon-guard-key": {
+      "stl_sha256": "fb508919d895e2071745ac0400f0952c241650f6594f10688c66f1e3633cde4c",
+      "quantity": 1,
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            21.2,
+            80,
+            10
+          ]
+        }
+      ],
+      "print_orientation": "As exported: planar base face on Z=0"
+    },
+    "t-handle-suspension-dock/suspension-base": {
+      "stl_sha256": "7d1b253abdda055afb0ccd28c04682c851d5237988e1661beb692995fe1dd926",
+      "quantity": 1,
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "print_orientation": "As exported: planar base face on Z=0"
+    },
+    "t-handle-suspension-dock/suspension-upright": {
+      "stl_sha256": "6ee9d5cef1aa17cd724cea5d3db034cfe2fdb4734fdbdf4c551d9e2acaa1f75e",
+      "quantity": 2,
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            90,
+            0,
+            0
+          ],
+          "translate_mm": [
+            -86,
+            4.0,
+            6
+          ]
+        },
+        {
+          "rotate_xyz_deg": [
+            90,
+            0,
+            0
+          ],
+          "translate_mm": [
+            86,
+            4.0,
+            6
+          ]
+        }
+      ],
+      "print_orientation": "Print flat as exported; rotate X90 for assembly."
+    },
+    "t-handle-suspension-dock/suspension-bridge": {
+      "stl_sha256": "351ff61dfdd2e32012aac9ed62f02b403abc1b46aac36146779eb5ea995b618a",
+      "quantity": 1,
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            132
+          ]
+        }
+      ],
+      "print_orientation": "As exported: planar base face on Z=0"
+    },
+    "turntable-collet-carousel/carousel-base": {
+      "stl_sha256": "fcccf0f971c866a4c9ea6794c14240b1a623b5b8c97c968a15ff9c66104df8ab",
+      "quantity": 1,
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "print_orientation": "As exported: planar base face on Z=0"
+    },
+    "turntable-collet-carousel/carousel-rotor": {
+      "stl_sha256": "46ac30cb4fa678e4d8a32fc7e64546adb0feccdc4871d4cb337a3c4b6a68d8be",
+      "quantity": 1,
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            8
+          ]
+        }
+      ],
+      "print_orientation": "As exported: planar base face on Z=0"
+    },
+    "turntable-collet-carousel/retaining-cap": {
+      "stl_sha256": "0edf68b01817715af425f7d202f736b7ccdd5b473ba34ed743f3e9043baeee20",
+      "quantity": 1,
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            22
+          ]
+        }
+      ],
+      "print_orientation": "As exported: planar base face on Z=0"
+    }
+  },
+  "slices": {
+    "tool-handling-systems--graduated-spanner-gallery--spanner-gallery": {
+      "source_stl_sha256": "fc8146860fffd8b85e432b324d0fc55a424e6ac734a3239663980284ad493647",
+      "local_gcode_sha256": "2271f5a132352f6d30427bee182e3aa57ed8b5a3e0199772943b38fed2cb8b32",
+      "deposited_path_sha256": "c4827fde480d3b0b0176880200a781a1a5f37808da901190d3c2c8468fc742a1",
+      "extruding_xy_moves": 166597,
+      "local_inspection_scope": [
+        "Complete actual first-layer image was locally inspected; this does not assert inspection of every later layer.",
+        "Named magnified actual transition/interface layers were locally inspected.",
+        "Selected standard critical-layer sheet was locally inspected."
+      ]
+    },
+    "tool-handling-systems--graduated-spanner-gallery--spanner-gallery--support-probe": {
+      "source_stl_sha256": "fc8146860fffd8b85e432b324d0fc55a424e6ac734a3239663980284ad493647",
+      "local_gcode_sha256": "9b9cf32d7eef285a33111e42417cdf8fac162c5fec3faf1dca33ff69eb590da4",
+      "deposited_path_sha256": "c4827fde480d3b0b0176880200a781a1a5f37808da901190d3c2c8468fc742a1",
+      "extruding_xy_moves": 166597,
+      "local_inspection_scope": [
+        "Numeric actual slicer receipt only; no separate visual inspection asserted for this mode."
+      ]
+    },
+    "tool-handling-systems--indexed-file-guard--guard-body": {
+      "source_stl_sha256": "5b1439b01a360ebc088f7cc1968db99c3ae706cd9a191fed2edf0c1b2d5319c0",
+      "local_gcode_sha256": "15399cac89cd65424a7371ecc99b67eb59e0becef8a0c6fcfdebd9705b359f73",
+      "deposited_path_sha256": "6c57758f2b002144a85c3e0884e8ee077776dc161858589780a32d0fc5cfec30",
+      "extruding_xy_moves": 84592,
+      "local_inspection_scope": [
+        "Complete actual first-layer image was locally inspected; this does not assert inspection of every later layer."
+      ]
+    },
+    "tool-handling-systems--indexed-file-guard--guard-body--support-probe": {
+      "source_stl_sha256": "5b1439b01a360ebc088f7cc1968db99c3ae706cd9a191fed2edf0c1b2d5319c0",
+      "local_gcode_sha256": "3860f3027802dde66087bf12970db76086f5c696275895b0f5a7b7b35a33131d",
+      "deposited_path_sha256": "444b767e832eee818410e66f90b551d6fadb8f3f632fed18168ba03d886e3ad3",
+      "extruding_xy_moves": 87176,
+      "local_inspection_scope": [
+        "Named magnified actual transition/interface layers were locally inspected.",
+        "Selected standard critical-layer sheet was locally inspected."
+      ]
+    },
+    "tool-handling-systems--indexed-file-guard--guard-extension": {
+      "source_stl_sha256": "2ff837ba0ad53dacbb1c789bda8958f54321997041772e6fc60d5c0cdd502525",
+      "local_gcode_sha256": "cf2ff719cb6b162a6a2463bed741c87a7d1e5e8d2ef26e0d71e7acbfe97eff31",
+      "deposited_path_sha256": "ef41ec036932ca232fcf6ed7c8ef90b1523592c6cd4ce4d35d8f5c926feb0e09",
+      "extruding_xy_moves": 92568,
+      "local_inspection_scope": [
+        "Complete actual first-layer image was locally inspected; this does not assert inspection of every later layer."
+      ]
+    },
+    "tool-handling-systems--indexed-file-guard--guard-extension--support-probe": {
+      "source_stl_sha256": "2ff837ba0ad53dacbb1c789bda8958f54321997041772e6fc60d5c0cdd502525",
+      "local_gcode_sha256": "e7751d31781c71bb05e67702acc2be7aa88400320ccaf43309a1c16a5be824fa",
+      "deposited_path_sha256": "5ec69ee8f903f77ad07fd8af96bd3924b37ca7cf291a30a6afd1c768f18915b6",
+      "extruding_xy_moves": 96047,
+      "local_inspection_scope": [
+        "Named magnified actual transition/interface layers were locally inspected."
+      ]
+    },
+    "tool-handling-systems--indexed-file-guard--guard-key": {
+      "source_stl_sha256": "fb508919d895e2071745ac0400f0952c241650f6594f10688c66f1e3633cde4c",
+      "local_gcode_sha256": "28d46d3b1ec33b65e8eb41a0db53fbc4d51030ed1b6ad5aea66933f7dc78fd8b",
+      "deposited_path_sha256": "b6c8d7cf0158759a0359a49da3107080ead5b10deab1e77ccef79b15e75cc7f1",
+      "extruding_xy_moves": 3147,
+      "local_inspection_scope": [
+        "Complete actual first-layer image was locally inspected; this does not assert inspection of every later layer."
+      ]
+    },
+    "tool-handling-systems--indexed-file-guard--guard-key--support-probe": {
+      "source_stl_sha256": "fb508919d895e2071745ac0400f0952c241650f6594f10688c66f1e3633cde4c",
+      "local_gcode_sha256": "8fa2d19513713b3335643f204ed752ed25d91704c574d6c49faa9c557009df18",
+      "deposited_path_sha256": "b6c8d7cf0158759a0359a49da3107080ead5b10deab1e77ccef79b15e75cc7f1",
+      "extruding_xy_moves": 3147,
+      "local_inspection_scope": [
+        "Numeric actual slicer receipt only; no separate visual inspection asserted for this mode."
+      ]
+    },
+    "tool-handling-systems--mechanism-fit-coupons--coupon-carousel-base": {
+      "source_stl_sha256": "7441b2e31738aee36a2309edc95f080c09eb93de652e2b7ddb53d5cb2f71a5ca",
+      "local_gcode_sha256": "470bead3dcaec69b4df4e7442978fc4eda561ed937cedb36b71d77769978a0af",
+      "deposited_path_sha256": "46375c6a8aecc88700c921d18df7b640fbb41bf463f9f358df51ec10c9b2844c",
+      "extruding_xy_moves": 130559,
+      "local_inspection_scope": [
+        "Complete actual first-layer image was locally inspected; this does not assert inspection of every later layer."
+      ]
+    },
+    "tool-handling-systems--mechanism-fit-coupons--coupon-carousel-base--support-probe": {
+      "source_stl_sha256": "7441b2e31738aee36a2309edc95f080c09eb93de652e2b7ddb53d5cb2f71a5ca",
+      "local_gcode_sha256": "56a0e918e373fafac0943e91547617d8b9c30aedf205ca44d95a6daaa80436d0",
+      "deposited_path_sha256": "97178902014d42d8c1f3d6298cc2de62b7346f88b539d4a6c599c05ee771a034",
+      "extruding_xy_moves": 130686,
+      "local_inspection_scope": [
+        "Numeric actual slicer receipt only; no separate visual inspection asserted for this mode."
+      ]
+    },
+    "tool-handling-systems--mechanism-fit-coupons--coupon-carousel-rotor": {
+      "source_stl_sha256": "9b104a53581737e0f7f75512cc30b5283e5c89f311743da43d27fe4bb5903968",
+      "local_gcode_sha256": "38919d64a24244232e58abf41085cb68c5e32f133c01c4b0763aae89185a3358",
+      "deposited_path_sha256": "9e290c2a890ba8907afb04d5b9f22d05b7791392552d39243aa8ca263c0bf26a",
+      "extruding_xy_moves": 79371,
+      "local_inspection_scope": [
+        "Complete actual first-layer image was locally inspected; this does not assert inspection of every later layer."
+      ]
+    },
+    "tool-handling-systems--mechanism-fit-coupons--coupon-carousel-rotor--support-probe": {
+      "source_stl_sha256": "9b104a53581737e0f7f75512cc30b5283e5c89f311743da43d27fe4bb5903968",
+      "local_gcode_sha256": "18a093b39a283e321e65286b841e2cdf942292a2b91cc92999196517c1b4392d",
+      "deposited_path_sha256": "9e290c2a890ba8907afb04d5b9f22d05b7791392552d39243aa8ca263c0bf26a",
+      "extruding_xy_moves": 79371,
+      "local_inspection_scope": [
+        "Numeric actual slicer receipt only; no separate visual inspection asserted for this mode."
+      ]
+    },
+    "tool-handling-systems--mechanism-fit-coupons--coupon-retaining-cap": {
+      "source_stl_sha256": "0edf68b01817715af425f7d202f736b7ccdd5b473ba34ed743f3e9043baeee20",
+      "local_gcode_sha256": "5ce0c9e8bb81cdbc54a7e1b8a5656698b5f4f05100b303240fff27c7f22592e4",
+      "deposited_path_sha256": "7a31e5ebe05f7034ef4a555ac0ccd7561c0d8b14257cca959e71385f3dedaf6f",
+      "extruding_xy_moves": 13496,
+      "local_inspection_scope": [
+        "Complete actual first-layer image was locally inspected; this does not assert inspection of every later layer."
+      ]
+    },
+    "tool-handling-systems--mechanism-fit-coupons--coupon-retaining-cap--support-probe": {
+      "source_stl_sha256": "0edf68b01817715af425f7d202f736b7ccdd5b473ba34ed743f3e9043baeee20",
+      "local_gcode_sha256": "49613b5f410286639de2d4de6a1346889467f88e1cdb10f0dbd6f586c57d11bf",
+      "deposited_path_sha256": "7a31e5ebe05f7034ef4a555ac0ccd7561c0d8b14257cca959e71385f3dedaf6f",
+      "extruding_xy_moves": 13496,
+      "local_inspection_scope": [
+        "Numeric actual slicer receipt only; no separate visual inspection asserted for this mode."
+      ]
+    },
+    "tool-handling-systems--mechanism-fit-coupons--coupon-root-receiver": {
+      "source_stl_sha256": "5cee3d8c6ba87ce6033dc530ed18b04db81890c96db6888d1dabcfbbc8193d25",
+      "local_gcode_sha256": "445747c12aa0f9b09cdaf3179857084ad71e194764f85f4a6777f2abd5b0e6a6",
+      "deposited_path_sha256": "88b8e8988f4c402fb142d6fb3cf672519110e02ffe554256be2f21ff8112af1c",
+      "extruding_xy_moves": 17249,
+      "local_inspection_scope": [
+        "Complete actual first-layer image was locally inspected; this does not assert inspection of every later layer."
+      ]
+    },
+    "tool-handling-systems--mechanism-fit-coupons--coupon-root-receiver--support-probe": {
+      "source_stl_sha256": "5cee3d8c6ba87ce6033dc530ed18b04db81890c96db6888d1dabcfbbc8193d25",
+      "local_gcode_sha256": "51a8ec0ca22b6ff1c1a09c6c2636286b3d4ccd119d1ad774bc9669aab2583600",
+      "deposited_path_sha256": "88b8e8988f4c402fb142d6fb3cf672519110e02ffe554256be2f21ff8112af1c",
+      "extruding_xy_moves": 17249,
+      "local_inspection_scope": [
+        "Numeric actual slicer receipt only; no separate visual inspection asserted for this mode."
+      ]
+    },
+    "tool-handling-systems--mechanism-fit-coupons--coupon-upright-root": {
+      "source_stl_sha256": "d382ed0647db6bb3aa12a2f9d94611570d260e26fe4b42145a1cd5bd077dceec",
+      "local_gcode_sha256": "3f391c38e688669e6dd351b0610b0acfe4be64cb1d951b3c7f1ac5d09388f908",
+      "deposited_path_sha256": "779ea177fa42b9935840a4a634d6ae9570c92ee46fe270ad5e61eaef85419f76",
+      "extruding_xy_moves": 8361,
+      "local_inspection_scope": [
+        "Complete actual first-layer image was locally inspected; this does not assert inspection of every later layer."
+      ]
+    },
+    "tool-handling-systems--mechanism-fit-coupons--coupon-upright-root--support-probe": {
+      "source_stl_sha256": "d382ed0647db6bb3aa12a2f9d94611570d260e26fe4b42145a1cd5bd077dceec",
+      "local_gcode_sha256": "e740ef017d9ea75ea5f61cdbedb33e50c2c2919138ba07620732f812c3ca3b1d",
+      "deposited_path_sha256": "779ea177fa42b9935840a4a634d6ae9570c92ee46fe270ad5e61eaef85419f76",
+      "extruding_xy_moves": 8361,
+      "local_inspection_scope": [
+        "Numeric actual slicer receipt only; no separate visual inspection asserted for this mode."
+      ]
+    },
+    "tool-handling-systems--mechanism-fit-coupons--coupon-guard-body": {
+      "source_stl_sha256": "4e8398e33b93671989b7d9e3b1238ef8ebca570f4ed44082cf39a2a0ccb08b95",
+      "local_gcode_sha256": "3edbc24a5cef38b891b0db3a2bfbc068f43bafb279d32bfb58cf740caaa41aac",
+      "deposited_path_sha256": "6d8fe0979bcb513e045d5e33e152a18e0eeaad09300082c02cce731fba6b47e3",
+      "extruding_xy_moves": 11181,
+      "local_inspection_scope": [
+        "Complete actual first-layer image was locally inspected; this does not assert inspection of every later layer."
+      ]
+    },
+    "tool-handling-systems--mechanism-fit-coupons--coupon-guard-body--support-probe": {
+      "source_stl_sha256": "4e8398e33b93671989b7d9e3b1238ef8ebca570f4ed44082cf39a2a0ccb08b95",
+      "local_gcode_sha256": "4309de573f73d946547d0c0d5d6021e875807193cfa012064015ad1754cefd35",
+      "deposited_path_sha256": "3bd23d1ffaa61f5f877261e14b33cbcb7946d67ccb8a3e84872f8e805c0056b2",
+      "extruding_xy_moves": 12251,
+      "local_inspection_scope": [
+        "Numeric actual slicer receipt only; no separate visual inspection asserted for this mode."
+      ]
+    },
+    "tool-handling-systems--mechanism-fit-coupons--coupon-guard-extension": {
+      "source_stl_sha256": "cdb1e592d50c9b4ddf6cde1856195ddfa2fe19c31ccaa4017ab018e1660f79a1",
+      "local_gcode_sha256": "8978089c7d9a290cefee0a0375981240c0c549adf53b054a9eda18838286488e",
+      "deposited_path_sha256": "343d081d5ebfcadb6023cede54fce4898e2fcb3b703364006f71af74a2b816a0",
+      "extruding_xy_moves": 17115,
+      "local_inspection_scope": [
+        "Complete actual first-layer image was locally inspected; this does not assert inspection of every later layer."
+      ]
+    },
+    "tool-handling-systems--mechanism-fit-coupons--coupon-guard-extension--support-probe": {
+      "source_stl_sha256": "cdb1e592d50c9b4ddf6cde1856195ddfa2fe19c31ccaa4017ab018e1660f79a1",
+      "local_gcode_sha256": "1994749dd31819d6c85f740156960eac94b7167fbb12e49dd8e2ac7075f68b74",
+      "deposited_path_sha256": "df10bb8f7551b696420626eb36bcbcff77c021dd678bbda8f541115d2235393c",
+      "extruding_xy_moves": 17967,
+      "local_inspection_scope": [
+        "Selected standard critical-layer sheet was locally inspected."
+      ]
+    },
+    "tool-handling-systems--mechanism-fit-coupons--coupon-guard-key": {
+      "source_stl_sha256": "fb508919d895e2071745ac0400f0952c241650f6594f10688c66f1e3633cde4c",
+      "local_gcode_sha256": "68cbe741fec5c20531dddf06f794227367af10d2a3bd3e8bd9287b1f4180223a",
+      "deposited_path_sha256": "b6c8d7cf0158759a0359a49da3107080ead5b10deab1e77ccef79b15e75cc7f1",
+      "extruding_xy_moves": 3147,
+      "local_inspection_scope": [
+        "Complete actual first-layer image was locally inspected; this does not assert inspection of every later layer."
+      ]
+    },
+    "tool-handling-systems--mechanism-fit-coupons--coupon-guard-key--support-probe": {
+      "source_stl_sha256": "fb508919d895e2071745ac0400f0952c241650f6594f10688c66f1e3633cde4c",
+      "local_gcode_sha256": "467a0e5d99707d2fa4d40cf7437710647c2258c2bfdb48c6096f42d8e44ba80f",
+      "deposited_path_sha256": "b6c8d7cf0158759a0359a49da3107080ead5b10deab1e77ccef79b15e75cc7f1",
+      "extruding_xy_moves": 3147,
+      "local_inspection_scope": [
+        "Numeric actual slicer receipt only; no separate visual inspection asserted for this mode."
+      ]
+    },
+    "tool-handling-systems--t-handle-suspension-dock--suspension-base": {
+      "source_stl_sha256": "7d1b253abdda055afb0ccd28c04682c851d5237988e1661beb692995fe1dd926",
+      "local_gcode_sha256": "432e92a539fe6d6dc5e1f3ef7ef6bad0a6f3f6277c58823a4d857d3d48e12cf3",
+      "deposited_path_sha256": "5167351bc32e3d9a7925fa75b39f85e5b519499e31dcd2f98a09f26ad254c7b8",
+      "extruding_xy_moves": 140053,
+      "local_inspection_scope": [
+        "Complete actual first-layer image was locally inspected; this does not assert inspection of every later layer.",
+        "Named magnified actual transition/interface layers were locally inspected."
+      ]
+    },
+    "tool-handling-systems--t-handle-suspension-dock--suspension-base--support-probe": {
+      "source_stl_sha256": "7d1b253abdda055afb0ccd28c04682c851d5237988e1661beb692995fe1dd926",
+      "local_gcode_sha256": "de99e9935957374a974e434f06d2431bfd075769e623aea85bb85b438f03a943",
+      "deposited_path_sha256": "5167351bc32e3d9a7925fa75b39f85e5b519499e31dcd2f98a09f26ad254c7b8",
+      "extruding_xy_moves": 140053,
+      "local_inspection_scope": [
+        "Numeric actual slicer receipt only; no separate visual inspection asserted for this mode."
+      ]
+    },
+    "tool-handling-systems--t-handle-suspension-dock--suspension-upright": {
+      "source_stl_sha256": "6ee9d5cef1aa17cd724cea5d3db034cfe2fdb4734fdbdf4c551d9e2acaa1f75e",
+      "local_gcode_sha256": "a019d484d8656da3f7676606c313e2efac32a4b9927524ff0e85e08e935d62f5",
+      "deposited_path_sha256": "87d102a9b119c58829166a0f6e1045f668ae1ba8b5f7006c37079b01ab8072af",
+      "extruding_xy_moves": 43067,
+      "local_inspection_scope": [
+        "Complete actual first-layer image was locally inspected; this does not assert inspection of every later layer."
+      ]
+    },
+    "tool-handling-systems--t-handle-suspension-dock--suspension-upright--support-probe": {
+      "source_stl_sha256": "6ee9d5cef1aa17cd724cea5d3db034cfe2fdb4734fdbdf4c551d9e2acaa1f75e",
+      "local_gcode_sha256": "26b1907dcf90f2decd64b7b912325ea1d62312900f46b971c29e3fc1bd022946",
+      "deposited_path_sha256": "87d102a9b119c58829166a0f6e1045f668ae1ba8b5f7006c37079b01ab8072af",
+      "extruding_xy_moves": 43067,
+      "local_inspection_scope": [
+        "Numeric actual slicer receipt only; no separate visual inspection asserted for this mode."
+      ]
+    },
+    "tool-handling-systems--t-handle-suspension-dock--suspension-bridge": {
+      "source_stl_sha256": "351ff61dfdd2e32012aac9ed62f02b403abc1b46aac36146779eb5ea995b618a",
+      "local_gcode_sha256": "6f126945e5d5a09020d0f54cf4327c3b90e5d7f3b9e6b2baca613d981893e82e",
+      "deposited_path_sha256": "9f159754d39c4f165ba1ac2737fbdc6bf216d663f2700c4ca829e3bdb7bb7951",
+      "extruding_xy_moves": 61962,
+      "local_inspection_scope": [
+        "Complete actual first-layer image was locally inspected; this does not assert inspection of every later layer."
+      ]
+    },
+    "tool-handling-systems--t-handle-suspension-dock--suspension-bridge--support-probe": {
+      "source_stl_sha256": "351ff61dfdd2e32012aac9ed62f02b403abc1b46aac36146779eb5ea995b618a",
+      "local_gcode_sha256": "380e1acfb3d3205fd3bc135fa3831d104c260d8ef87c60b228797f910b34b782",
+      "deposited_path_sha256": "9f159754d39c4f165ba1ac2737fbdc6bf216d663f2700c4ca829e3bdb7bb7951",
+      "extruding_xy_moves": 61962,
+      "local_inspection_scope": [
+        "Numeric actual slicer receipt only; no separate visual inspection asserted for this mode."
+      ]
+    },
+    "tool-handling-systems--turntable-collet-carousel--carousel-base": {
+      "source_stl_sha256": "fcccf0f971c866a4c9ea6794c14240b1a623b5b8c97c968a15ff9c66104df8ab",
+      "local_gcode_sha256": "64fbceb3392f2a79bbe9264fc83a9c7a6884ee30218a40d4b19b69750c3bb708",
+      "deposited_path_sha256": "7422074af46c9e4c5a267c8e6a0319200aca4fc69d083db20701a760f5c90d1c",
+      "extruding_xy_moves": 208139,
+      "local_inspection_scope": [
+        "Complete actual first-layer image was locally inspected; this does not assert inspection of every later layer."
+      ]
+    },
+    "tool-handling-systems--turntable-collet-carousel--carousel-base--support-probe": {
+      "source_stl_sha256": "fcccf0f971c866a4c9ea6794c14240b1a623b5b8c97c968a15ff9c66104df8ab",
+      "local_gcode_sha256": "b9a9ec604fb2caba701c3437656fd46a6e063f31453ae16036932541800ce3fc",
+      "deposited_path_sha256": "8279ad1c2d63566e3d2f2083ef6608fdbfbf4b173e8e17f719347d6bbe94f049",
+      "extruding_xy_moves": 208266,
+      "local_inspection_scope": [
+        "Named magnified actual transition/interface layers were locally inspected."
+      ]
+    },
+    "tool-handling-systems--turntable-collet-carousel--carousel-rotor": {
+      "source_stl_sha256": "46ac30cb4fa678e4d8a32fc7e64546adb0feccdc4871d4cb337a3c4b6a68d8be",
+      "local_gcode_sha256": "b4d7c81d70e84025b1d97ef3c29fc7cbb34ebf949218861a48989ff68ad17b9b",
+      "deposited_path_sha256": "1332d7944c50ec7255df74c2b2949aac1c8da67b1a2f4325b57ca7d6c31fe49f",
+      "extruding_xy_moves": 334092,
+      "local_inspection_scope": [
+        "Complete actual first-layer image was locally inspected; this does not assert inspection of every later layer.",
+        "Selected standard critical-layer sheet was locally inspected."
+      ]
+    },
+    "tool-handling-systems--turntable-collet-carousel--carousel-rotor--support-probe": {
+      "source_stl_sha256": "46ac30cb4fa678e4d8a32fc7e64546adb0feccdc4871d4cb337a3c4b6a68d8be",
+      "local_gcode_sha256": "a82f6da5f20ff182471697a4b27bdb5ccfae2819f3735fb2e9597aea957618b0",
+      "deposited_path_sha256": "1332d7944c50ec7255df74c2b2949aac1c8da67b1a2f4325b57ca7d6c31fe49f",
+      "extruding_xy_moves": 334092,
+      "local_inspection_scope": [
+        "Numeric actual slicer receipt only; no separate visual inspection asserted for this mode."
+      ]
+    },
+    "tool-handling-systems--turntable-collet-carousel--retaining-cap": {
+      "source_stl_sha256": "0edf68b01817715af425f7d202f736b7ccdd5b473ba34ed743f3e9043baeee20",
+      "local_gcode_sha256": "39b89821201e94068e7c5e1f5a79dc26e4e53eeec8d812c3925de59e764b6392",
+      "deposited_path_sha256": "7a31e5ebe05f7034ef4a555ac0ccd7561c0d8b14257cca959e71385f3dedaf6f",
+      "extruding_xy_moves": 13496,
+      "local_inspection_scope": [
+        "Complete actual first-layer image was locally inspected; this does not assert inspection of every later layer."
+      ]
+    },
+    "tool-handling-systems--turntable-collet-carousel--retaining-cap--support-probe": {
+      "source_stl_sha256": "0edf68b01817715af425f7d202f736b7ccdd5b473ba34ed743f3e9043baeee20",
+      "local_gcode_sha256": "19a34981b8609f716f145ff2de3ea53ec15a25415dde58c70ec92f4a7ddda569",
+      "deposited_path_sha256": "7a31e5ebe05f7034ef4a555ac0ccd7561c0d8b14257cca959e71385f3dedaf6f",
+      "extruding_xy_moves": 13496,
+      "local_inspection_scope": [
+        "Numeric actual slicer receipt only; no separate visual inspection asserted for this mode."
+      ]
+    }
+  }
+}

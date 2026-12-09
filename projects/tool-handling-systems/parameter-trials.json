@@ -1,0 +1,51 @@
+{
+  "family": "tool-handling-systems",
+  "cases": [
+    {
+      "id": "carousel-wide-thrust-loose-spindle",
+      "variant": "turntable-collet-carousel",
+      "overrides": {"bearing_outer_diameter_mm":84,"spindle_radial_clearance_mm":0.45,"hub_height_mm":11},
+      "expect": "pass",
+      "purpose": "Enlarge the actual thrust contact while changing radial running fit and axial capture float; remeasure exported bearing and loaded rotation."
+    },
+    {
+      "id": "guard-middle-setting-short-file",
+      "variant": "indexed-file-guard",
+      "overrides": {"selected_extension_index":1,"blade_length_mm":160,"fit_clearance_mm":0.45},
+      "expect": "pass",
+      "purpose": "Retain a shorter measured blade at the middle190mm setting with changed sliding allowance; requalify the key contacts and blade floor clearance."
+    },
+    {
+      "id": "reject-spanner-crowding",
+      "variant": "graduated-spanner-gallery",
+      "overrides": {"lane_pitch_mm":30},
+      "expect": "reject",
+      "error_contains": "Spanner head envelopes lose finger clearance",
+      "purpose": "Reject dense spacing that fits some small heads but sacrifices finger access at larger measured head envelopes."
+    },
+    {
+      "id": "reject-carousel-pinched-hub",
+      "variant": "turntable-collet-carousel",
+      "overrides": {"hub_height_mm":16},
+      "expect": "reject",
+      "error_contains": "Carousel retaining cap pinches the rotating hub",
+      "purpose": "Reject a hub height that consumes the cap float and prevents rotation."
+    },
+    {
+      "id": "reject-crossbar-upright-collision",
+      "variant": "t-handle-suspension-dock",
+      "overrides": {"upright_x_mm":74,"base_width_mm":200,"bridge_width_mm":186},
+      "expect": "reject",
+      "error_contains": "Configured contact penetrates its support",
+      "purpose": "Recreate the compact early spacing proposal as real exports; the full assumed crossbar ends collide with upper upright tongues even though stem throats and frame parts fit."
+    },
+    {
+      "id": "reject-long-file-short-setting",
+      "variant": "indexed-file-guard",
+      "overrides": {"selected_extension_index":0},
+      "expect": "reject",
+      "error_contains": "Configured blade exceeds protected depth",
+      "purpose": "The default180mm blade cannot be safely admitted to the170mm mouth setting; a length setting is not permission to insert every blade."
+    }
+  ]
+}
