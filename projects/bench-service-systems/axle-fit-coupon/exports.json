@@ -1,0 +1,246 @@
+{
+  "coordinates": "right handed; X width, +Y rear, +Z print-up; bed Z=0",
+  "disposition": "Experimental / Draft / HOLD; unprinted",
+  "export_settings": {
+    "absolute_linear_deflection_mm": 0.01,
+    "angular_deflection_rad": 0.08,
+    "binary_stl": true,
+    "relative_deflection": false
+  },
+  "family": "bench-service-systems",
+  "parameters": {
+    "crop_depth": 48,
+    "crop_width": 35,
+    "spool": {
+      "assessment_modulus_mpa": 1200,
+      "assessment_printed_mass_g": 100,
+      "assessment_pull_force_n": 0.75,
+      "assessment_spool_mass_g": 250,
+      "axis_height": 50,
+      "axle_af": 10,
+      "axle_end_margin": 7,
+      "base_depth": 98,
+      "base_thickness": 6,
+      "base_width": 114,
+      "buttress_width": 7,
+      "cradle_clearance": 0.35,
+      "keeper_axial_clearance": 0.35,
+      "keeper_height": 20,
+      "keeper_offset": 6.5,
+      "keeper_side_clearance": 0.3,
+      "keeper_thickness": 3.2,
+      "keeper_width": 22,
+      "notch_width": 6,
+      "spool_diameter": 72,
+      "spool_hub_diameter": 16,
+      "spool_side_clearance": 3,
+      "spool_width": 46,
+      "tower_depth": 38,
+      "tower_thickness": 7
+    }
+  },
+  "parts": [
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -17.5,
+            -24.0,
+            0.0
+          ],
+          [
+            17.5,
+            24.0,
+            61.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 48,
+        "extents_mm": [
+          35.0,
+          48.0,
+          61.0
+        ],
+        "faces": 18,
+        "solids": 1,
+        "volume_mm3": 26727.979310344832
+      },
+      "features": [],
+      "metadata": {
+        "assembly_poses": [
+          {
+            "rotate_xyz_deg": [
+              0,
+              0,
+              0
+            ],
+            "translate_mm": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "critical_z_mm": [
+          6,
+          45.0,
+          61.0
+        ],
+        "design_class": "coupon",
+        "layer_start_mm": 0.24,
+        "nozzle_start_mm": 0.6,
+        "physical_status": "Unprinted; fit, flow, loads and stability provisional",
+        "print_orientation": "As exported: flat face or foot on Z=0; +Z upward",
+        "purpose": "Literal single-cradle crop for interface and print trials",
+        "quantity": 1,
+        "supports": "Not intended; inspect actual slicer output for the retained orientation"
+      },
+      "name": "axle-seat-section",
+      "step": "axle-seat-section.step",
+      "step_sha256": "1bcbc57655a8fab45f7e10b0a4e04f6dbb30faa28f5c4899ed5f57f976da190a",
+      "stl": "axle-seat-section.stl",
+      "stl_sha256": "880a08d55fa85e0c71465a59044f8a400c148f4ef5f1caa945858fecc906813b"
+    },
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -17.0,
+            -5.0,
+            0.0
+          ],
+          [
+            17.500000000000004,
+            5.000000000000001,
+            10.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 48,
+        "extents_mm": [
+          34.5,
+          10.0,
+          10.0
+        ],
+        "faces": 18,
+        "solids": 1,
+        "volume_mm3": 2762.2562646441534
+      },
+      "features": [],
+      "metadata": {
+        "assembly_poses": [
+          {
+            "rotate_xyz_deg": [
+              0,
+              0,
+              0
+            ],
+            "translate_mm": [
+              0,
+              0,
+              45.0
+            ]
+          }
+        ],
+        "critical_z_mm": [
+          10
+        ],
+        "design_class": "coupon",
+        "layer_start_mm": 0.24,
+        "nozzle_start_mm": 0.6,
+        "physical_status": "Unprinted; fit, flow, loads and stability provisional",
+        "print_orientation": "As exported: flat face or foot on Z=0; +Z upward",
+        "purpose": "Literal axle crop retaining its actual flat bearing and one keeper notch",
+        "quantity": 1,
+        "supports": "Not intended; inspect actual slicer output for the retained orientation"
+      },
+      "name": "axle-test-bar",
+      "step": "axle-test-bar.step",
+      "step_sha256": "7071908e17127e237e0c411c10193a918f84e5dbea4547152808b8a72837da52",
+      "stl": "axle-test-bar.stl",
+      "stl_sha256": "38d1f023f719504702de9b16c5887e4f40b8ffc3f7790a6e1d71f853fa9eee68"
+    },
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -11.0,
+            0.0,
+            0.0
+          ],
+          [
+            11.0,
+            20.0,
+            3.2
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 30,
+        "extents_mm": [
+          22.0,
+          20.0,
+          3.2
+        ],
+        "faces": 12,
+        "solids": 1,
+        "volume_mm3": 1168.0
+      },
+      "features": [],
+      "metadata": {
+        "assembly_poses": [
+          {
+            "rotate_xyz_deg": [
+              90,
+              0,
+              90
+            ],
+            "translate_mm": [
+              -11.6,
+              0,
+              45.0
+            ]
+          }
+        ],
+        "critical_z_mm": [
+          3.2
+        ],
+        "design_class": "coupon",
+        "layer_start_mm": 0.24,
+        "nozzle_start_mm": 0.6,
+        "physical_status": "Unprinted; fit, flow, loads and stability provisional",
+        "print_orientation": "As exported: flat face or foot on Z=0; +Z upward",
+        "purpose": "Unmodified actual retaining plate for the cropped axle",
+        "quantity": 1,
+        "supports": "Not intended; inspect actual slicer output for the retained orientation"
+      },
+      "name": "axle-test-keeper",
+      "step": "axle-test-keeper.step",
+      "step_sha256": "8aa00fd3e1fac9c80273ea25b78f93c9853a0f1dae9ac619f1af3febfc964f7b",
+      "stl": "axle-test-keeper.stl",
+      "stl_sha256": "051972bdae36108d3110c77500e173d6ed57fa2961d9f76ea9c63804d7032672"
+    }
+  ],
+  "schema": 1,
+  "sources_sha256": {
+    "projects/bench-service-systems/axle-fit-coupon/params.json": "96f2ef3739eb1c4d8ee2fc84cf705c2d53719bfae02a2d156dd7aac9ec8166cb",
+    "projects/bench-service-systems/model.py": "2679a7374adfa469d64632d3c2ea1ee43644a6405cb4ff573b945568f3706588",
+    "projects/bench-service-systems/validate.py": "1053d1c5908171f0b906dab5ef375de21d00b48f52e51091dcf51da01c8af4c9",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication2.py": "78012f09fcdbdd40e094d722a16f78d82cc2f48c9a0f301d51a68ecfdb3edcb7"
+  },
+  "status": "EXPORTED_PENDING_INDEPENDENT_VALIDATION",
+  "units": "mm",
+  "variant": "axle-fit-coupon",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

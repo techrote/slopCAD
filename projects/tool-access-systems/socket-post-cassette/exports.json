@@ -1,0 +1,583 @@
+{
+  "coordinates": "right handed; X width, +Y rear, +Z print-up; bed Z=0",
+  "disposition": "Experimental / Draft / HOLD; unprinted",
+  "export_settings": {
+    "absolute_linear_deflection_mm": 0.01,
+    "angular_deflection_rad": 0.08,
+    "binary_stl": true,
+    "relative_deflection": false
+  },
+  "family": "tool-access-systems",
+  "parameters": {
+    "bearing_edge_recess_mm": 1,
+    "bearing_height_mm": 2,
+    "column_pitch_mm": 29,
+    "columns": 4,
+    "corner_clip_mm": 3,
+    "edge_margin_mm": 5,
+    "finger_window_mm": 26,
+    "key_corner_clip_mm": 11,
+    "minimum_socket_gap_mm": 3,
+    "nest_clearance_per_side_mm": 0.35,
+    "nest_floor_mm": 3.6,
+    "nest_rail_height_mm": 4.4,
+    "nest_wall_mm": 3.6,
+    "plate_mm": 4,
+    "post_chamfer_mm": 0.8,
+    "post_total_clearance_mm": 0.3,
+    "row_pitch_mm": 34,
+    "sockets": [
+      {
+        "assumed_mass_g": 90,
+        "drive_depth_mm": 11,
+        "drive_hole_af_mm": 6.35,
+        "outer_diameter_mm": 14.5,
+        "post_height_mm": 8,
+        "socket_height_mm": 22
+      },
+      {
+        "assumed_mass_g": 90,
+        "drive_depth_mm": 11,
+        "drive_hole_af_mm": 6.35,
+        "outer_diameter_mm": 16,
+        "post_height_mm": 8,
+        "socket_height_mm": 24
+      },
+      {
+        "assumed_mass_g": 90,
+        "drive_depth_mm": 11,
+        "drive_hole_af_mm": 6.35,
+        "outer_diameter_mm": 17.5,
+        "post_height_mm": 8,
+        "socket_height_mm": 26
+      },
+      {
+        "assumed_mass_g": 90,
+        "drive_depth_mm": 11,
+        "drive_hole_af_mm": 6.35,
+        "outer_diameter_mm": 19,
+        "post_height_mm": 8,
+        "socket_height_mm": 28
+      },
+      {
+        "assumed_mass_g": 150,
+        "drive_depth_mm": 14,
+        "drive_hole_af_mm": 9.525,
+        "outer_diameter_mm": 20,
+        "post_height_mm": 10,
+        "socket_height_mm": 28
+      },
+      {
+        "assumed_mass_g": 150,
+        "drive_depth_mm": 14,
+        "drive_hole_af_mm": 9.525,
+        "outer_diameter_mm": 22,
+        "post_height_mm": 10,
+        "socket_height_mm": 32
+      },
+      {
+        "assumed_mass_g": 150,
+        "drive_depth_mm": 14,
+        "drive_hole_af_mm": 9.525,
+        "outer_diameter_mm": 24,
+        "post_height_mm": 10,
+        "socket_height_mm": 36
+      },
+      {
+        "assumed_mass_g": 150,
+        "drive_depth_mm": 14,
+        "drive_hole_af_mm": 9.525,
+        "outer_diameter_mm": 26,
+        "post_height_mm": 10,
+        "socket_height_mm": 40
+      }
+    ]
+  },
+  "parts": [
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -61.5,
+            -35.0,
+            0.0
+          ],
+          [
+            61.5,
+            35.0,
+            16.0000001
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 208,
+        "extents_mm": [
+          123.0,
+          70.0,
+          16.0000001
+        ],
+        "faces": 98,
+        "solids": 1,
+        "volume_mm3": 43295.330062482804
+      },
+      "features": [
+        {
+          "assumed_mass_g": 90,
+          "bearing_diameter_mm": 13.5,
+          "centre_xy_mm": [
+            -43.5,
+            -17.0
+          ],
+          "chamfer_mm": 0.8,
+          "drive_depth_mm": 11,
+          "drive_hole_af_mm": 6.35,
+          "index": 0,
+          "kind": "socket_post",
+          "outer_diameter_mm": 14.5,
+          "post_af_mm": 6.05,
+          "post_height_mm": 8,
+          "shaft_floor_z_mm": 6,
+          "socket_height_mm": 22
+        },
+        {
+          "assumed_mass_g": 90,
+          "bearing_diameter_mm": 15,
+          "centre_xy_mm": [
+            -14.5,
+            -17.0
+          ],
+          "chamfer_mm": 0.8,
+          "drive_depth_mm": 11,
+          "drive_hole_af_mm": 6.35,
+          "index": 1,
+          "kind": "socket_post",
+          "outer_diameter_mm": 16,
+          "post_af_mm": 6.05,
+          "post_height_mm": 8,
+          "shaft_floor_z_mm": 6,
+          "socket_height_mm": 24
+        },
+        {
+          "assumed_mass_g": 90,
+          "bearing_diameter_mm": 16.5,
+          "centre_xy_mm": [
+            14.5,
+            -17.0
+          ],
+          "chamfer_mm": 0.8,
+          "drive_depth_mm": 11,
+          "drive_hole_af_mm": 6.35,
+          "index": 2,
+          "kind": "socket_post",
+          "outer_diameter_mm": 17.5,
+          "post_af_mm": 6.05,
+          "post_height_mm": 8,
+          "shaft_floor_z_mm": 6,
+          "socket_height_mm": 26
+        },
+        {
+          "assumed_mass_g": 90,
+          "bearing_diameter_mm": 18,
+          "centre_xy_mm": [
+            43.5,
+            -17.0
+          ],
+          "chamfer_mm": 0.8,
+          "drive_depth_mm": 11,
+          "drive_hole_af_mm": 6.35,
+          "index": 3,
+          "kind": "socket_post",
+          "outer_diameter_mm": 19,
+          "post_af_mm": 6.05,
+          "post_height_mm": 8,
+          "shaft_floor_z_mm": 6,
+          "socket_height_mm": 28
+        },
+        {
+          "assumed_mass_g": 150,
+          "bearing_diameter_mm": 19,
+          "centre_xy_mm": [
+            -43.5,
+            17.0
+          ],
+          "chamfer_mm": 0.8,
+          "drive_depth_mm": 14,
+          "drive_hole_af_mm": 9.525,
+          "index": 4,
+          "kind": "socket_post",
+          "outer_diameter_mm": 20,
+          "post_af_mm": 9.225,
+          "post_height_mm": 10,
+          "shaft_floor_z_mm": 6,
+          "socket_height_mm": 28
+        },
+        {
+          "assumed_mass_g": 150,
+          "bearing_diameter_mm": 21,
+          "centre_xy_mm": [
+            -14.5,
+            17.0
+          ],
+          "chamfer_mm": 0.8,
+          "drive_depth_mm": 14,
+          "drive_hole_af_mm": 9.525,
+          "index": 5,
+          "kind": "socket_post",
+          "outer_diameter_mm": 22,
+          "post_af_mm": 9.225,
+          "post_height_mm": 10,
+          "shaft_floor_z_mm": 6,
+          "socket_height_mm": 32
+        },
+        {
+          "assumed_mass_g": 150,
+          "bearing_diameter_mm": 23,
+          "centre_xy_mm": [
+            14.5,
+            17.0
+          ],
+          "chamfer_mm": 0.8,
+          "drive_depth_mm": 14,
+          "drive_hole_af_mm": 9.525,
+          "index": 6,
+          "kind": "socket_post",
+          "outer_diameter_mm": 24,
+          "post_af_mm": 9.225,
+          "post_height_mm": 10,
+          "shaft_floor_z_mm": 6,
+          "socket_height_mm": 36
+        },
+        {
+          "assumed_mass_g": 150,
+          "bearing_diameter_mm": 25,
+          "centre_xy_mm": [
+            43.5,
+            17.0
+          ],
+          "chamfer_mm": 0.8,
+          "drive_depth_mm": 14,
+          "drive_hole_af_mm": 9.525,
+          "index": 7,
+          "kind": "socket_post",
+          "outer_diameter_mm": 26,
+          "post_af_mm": 9.225,
+          "post_height_mm": 10,
+          "shaft_floor_z_mm": 6,
+          "socket_height_mm": 40
+        }
+      ],
+      "metadata": {
+        "assembly_poses": [
+          {
+            "rotate_xyz_deg": [
+              0,
+              0,
+              0
+            ],
+            "translate_mm": [
+              0,
+              0,
+              3.6
+            ]
+          }
+        ],
+        "assumed_tool_envelopes": [
+          {
+            "assumed_mass_g": 90,
+            "bearing_diameter_mm": 13.5,
+            "centre_xy_mm": [
+              -43.5,
+              -17.0
+            ],
+            "chamfer_mm": 0.8,
+            "drive_depth_mm": 11,
+            "drive_hole_af_mm": 6.35,
+            "index": 0,
+            "kind": "socket_post",
+            "outer_diameter_mm": 14.5,
+            "post_af_mm": 6.05,
+            "post_height_mm": 8,
+            "shaft_floor_z_mm": 6,
+            "socket_height_mm": 22
+          },
+          {
+            "assumed_mass_g": 90,
+            "bearing_diameter_mm": 15,
+            "centre_xy_mm": [
+              -14.5,
+              -17.0
+            ],
+            "chamfer_mm": 0.8,
+            "drive_depth_mm": 11,
+            "drive_hole_af_mm": 6.35,
+            "index": 1,
+            "kind": "socket_post",
+            "outer_diameter_mm": 16,
+            "post_af_mm": 6.05,
+            "post_height_mm": 8,
+            "shaft_floor_z_mm": 6,
+            "socket_height_mm": 24
+          },
+          {
+            "assumed_mass_g": 90,
+            "bearing_diameter_mm": 16.5,
+            "centre_xy_mm": [
+              14.5,
+              -17.0
+            ],
+            "chamfer_mm": 0.8,
+            "drive_depth_mm": 11,
+            "drive_hole_af_mm": 6.35,
+            "index": 2,
+            "kind": "socket_post",
+            "outer_diameter_mm": 17.5,
+            "post_af_mm": 6.05,
+            "post_height_mm": 8,
+            "shaft_floor_z_mm": 6,
+            "socket_height_mm": 26
+          },
+          {
+            "assumed_mass_g": 90,
+            "bearing_diameter_mm": 18,
+            "centre_xy_mm": [
+              43.5,
+              -17.0
+            ],
+            "chamfer_mm": 0.8,
+            "drive_depth_mm": 11,
+            "drive_hole_af_mm": 6.35,
+            "index": 3,
+            "kind": "socket_post",
+            "outer_diameter_mm": 19,
+            "post_af_mm": 6.05,
+            "post_height_mm": 8,
+            "shaft_floor_z_mm": 6,
+            "socket_height_mm": 28
+          },
+          {
+            "assumed_mass_g": 150,
+            "bearing_diameter_mm": 19,
+            "centre_xy_mm": [
+              -43.5,
+              17.0
+            ],
+            "chamfer_mm": 0.8,
+            "drive_depth_mm": 14,
+            "drive_hole_af_mm": 9.525,
+            "index": 4,
+            "kind": "socket_post",
+            "outer_diameter_mm": 20,
+            "post_af_mm": 9.225,
+            "post_height_mm": 10,
+            "shaft_floor_z_mm": 6,
+            "socket_height_mm": 28
+          },
+          {
+            "assumed_mass_g": 150,
+            "bearing_diameter_mm": 21,
+            "centre_xy_mm": [
+              -14.5,
+              17.0
+            ],
+            "chamfer_mm": 0.8,
+            "drive_depth_mm": 14,
+            "drive_hole_af_mm": 9.525,
+            "index": 5,
+            "kind": "socket_post",
+            "outer_diameter_mm": 22,
+            "post_af_mm": 9.225,
+            "post_height_mm": 10,
+            "shaft_floor_z_mm": 6,
+            "socket_height_mm": 32
+          },
+          {
+            "assumed_mass_g": 150,
+            "bearing_diameter_mm": 23,
+            "centre_xy_mm": [
+              14.5,
+              17.0
+            ],
+            "chamfer_mm": 0.8,
+            "drive_depth_mm": 14,
+            "drive_hole_af_mm": 9.525,
+            "index": 6,
+            "kind": "socket_post",
+            "outer_diameter_mm": 24,
+            "post_af_mm": 9.225,
+            "post_height_mm": 10,
+            "shaft_floor_z_mm": 6,
+            "socket_height_mm": 36
+          },
+          {
+            "assumed_mass_g": 150,
+            "bearing_diameter_mm": 25,
+            "centre_xy_mm": [
+              43.5,
+              17.0
+            ],
+            "chamfer_mm": 0.8,
+            "drive_depth_mm": 14,
+            "drive_hole_af_mm": 9.525,
+            "index": 7,
+            "kind": "socket_post",
+            "outer_diameter_mm": 26,
+            "post_af_mm": 9.225,
+            "post_height_mm": 10,
+            "shaft_floor_z_mm": 6,
+            "socket_height_mm": 40
+          }
+        ],
+        "capacity": 8,
+        "critical_z_mm": [
+          0,
+          4,
+          6,
+          14,
+          14,
+          14,
+          14,
+          16,
+          16,
+          16,
+          16
+        ],
+        "design_load_assumption": "Stationary storage; no carrying, drive torque, impact or strength rating",
+        "fixture_kind": "socket_cassette",
+        "handling": "Lift by exposed plate edges only when empty. Posts locate sockets; they are not drive adapters.",
+        "material_starting_point": "PLA or PETG; dry stationary workshop storage",
+        "minimum_exposed_feature_mm": 1.3,
+        "physical_status": "UNPRINTED / Experimental / Draft / HOLD",
+        "print_orientation": "As exported, flat support face at Z=0",
+        "quantity": 1,
+        "support_outline_xy_mm": [
+          [
+            -58.5,
+            -35.0
+          ],
+          [
+            58.5,
+            -35.0
+          ],
+          [
+            61.5,
+            -32.0
+          ],
+          [
+            61.5,
+            24.0
+          ],
+          [
+            50.5,
+            35.0
+          ],
+          [
+            -58.5,
+            35.0
+          ],
+          [
+            -61.5,
+            32.0
+          ],
+          [
+            -61.5,
+            -32.0
+          ]
+        ],
+        "title": "Key-corner socket post cassette",
+        "units": "mm"
+      },
+      "name": "socket-cassette",
+      "step": "socket-cassette.step",
+      "step_sha256": "0c8a3a89c28c98f4baf489188892959c83da2c04288aede4b99c5a83dec3172b",
+      "stl": "socket-cassette.stl",
+      "stl_sha256": "6ab29078b93dc5221098d0439606d6d1ae3641e2b0b8e292036cfa51ec68d978"
+    },
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -65.45000000000002,
+            -38.95,
+            0.0
+          ],
+          [
+            65.45000000000002,
+            38.95,
+            8.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 72,
+        "extents_mm": [
+          130.90000000000003,
+          77.9,
+          8.0
+        ],
+        "faces": 26,
+        "solids": 1,
+        "volume_mm3": 41568.73619966102
+      },
+      "features": [],
+      "metadata": {
+        "assembly_poses": [
+          {
+            "rotate_xyz_deg": [
+              0,
+              0,
+              0
+            ],
+            "translate_mm": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "cassette_seating_z_mm": 3.6,
+        "clearance_per_side_mm": 0.35,
+        "critical_z_mm": [
+          0,
+          3.6,
+          8.0
+        ],
+        "design_load_assumption": "Stationary storage; no carrying, drive torque, impact or strength rating",
+        "fixture_kind": "socket_nest",
+        "handling": "Enlarged corner selects orientation. Empty cassette lifts vertically through side windows.",
+        "material_starting_point": "PLA or PETG; dry stationary workshop storage",
+        "minimum_exposed_feature_mm": 1.3,
+        "nominal_wall_mm": 3.6,
+        "physical_status": "UNPRINTED / Experimental / Draft / HOLD",
+        "print_orientation": "As exported, flat support face at Z=0",
+        "quantity": 1,
+        "title": "Key-corner cassette landing nest",
+        "units": "mm"
+      },
+      "name": "socket-nest",
+      "step": "socket-nest.step",
+      "step_sha256": "43a2087af1819f48dacc60aa371767f82d87f689fa4794ffb5f00c6bf38f6cc9",
+      "stl": "socket-nest.stl",
+      "stl_sha256": "9d9a563aec890e4e24bc37738624151277250b706cca277485b119c4be0c35ac"
+    }
+  ],
+  "schema": 1,
+  "sources_sha256": {
+    "projects/tool-access-systems/model.py": "df494349da1178c9717834ffdefbced4971e6bfca74513af5739095f433d48f1",
+    "projects/tool-access-systems/socket-post-cassette/params.json": "817d06efc3d4d62ebbc5c2aab74bf6659aaaf34d8ded09b6e4049cf14cf0eaba",
+    "projects/tool-access-systems/validate.py": "d3dcdfb615a9b255729d1e4f2a4ef440a43c7f5e0a1d9032f17f2479c5b7087d",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication2.py": "78012f09fcdbdd40e094d722a16f78d82cc2f48c9a0f301d51a68ecfdb3edcb7"
+  },
+  "status": "EXPORTED_PENDING_INDEPENDENT_VALIDATION",
+  "units": "mm",
+  "variant": "socket-post-cassette",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

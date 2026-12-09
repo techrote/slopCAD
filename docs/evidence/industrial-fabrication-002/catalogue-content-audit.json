@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "source_commit": "3c45193d621f7000ba4607fa3b48c9c0010bae57",
+  "model_publication_commit": "06fe05a1e90855a09e2b11ac0c57a18b32c5915a",
+  "pdf_pages": 32,
+  "product_pages": 12,
+  "coupon_pages": 5,
+  "assembly_pages": 8,
+  "evidence_pages": 6,
+  "pdf_source_links": 17,
+  "html_cards": 17,
+  "embedded_html_images_verified": 25,
+  "preview_stl_bindings_verified": 41,
+  "safe_parameter_cases": 6,
+  "intended_rejections": 7,
+  "files": {
+    "SLOPCAD-industrial-fabrication-002-catalogue.pdf": {
+      "sha256": "d382a0547ebc368d911bbc6c720e87655d4f130f0d33d4a022dde8e5323eb702",
+      "bytes": 1675022
+    },
+    "SLOPCAD-industrial-fabrication-002-catalogue.html": {
+      "sha256": "1bef4fe8fb871f081390b70e372b41bd2ad9cb43affbccf05a20e5af6b7577b6",
+      "bytes": 1317476
+    },
+    "catalogue-cover.png": {
+      "sha256": "12384be10b542a3b59ccd840a65c85909ea50e76170fe2cfdf19607a856fbc7f",
+      "bytes": 264356
+    },
+    "parts-inventory.csv": {
+      "sha256": "1fcc27c005bd15d87582996968a7509701d04e98bbaeddc7f367ba17b7039328",
+      "bytes": 11800
+    },
+    "delivery-manifest.json": {
+      "sha256": "b28863331ec61f8be76fb4724147b2324f8789aafe1966cadf95a0a30394e70f",
+      "bytes": 72530
+    },
+    "catalogue-receipt.json": {
+      "sha256": "aee504cd84721248b28d745c07bdd406e960c6b1e302b77e2557a0eb2719791e",
+      "bytes": 124288
+    },
+    "preview-index.json": {
+      "sha256": "ee9f464ad1c97cc2fa228599d97b06c7a9449b3dd617b32ef7c879898c51dbd9",
+      "bytes": 23725
+    }
+  },
+  "scope": "File identities, source-bound figures and quantities, actual posed binary-STL envelopes, embedded HTML image identities, PDF content/link inventory. Visual inspection is recorded separately."
+}

@@ -1,0 +1,342 @@
+{
+  "title": "SLOPCAD / Industrial Fabrication Renaissance II",
+  "disposition": "Experimental / Draft / HOLD - unprinted",
+  "products": [
+    {
+      "family": "tool-access-systems",
+      "variant": "socket-post-cassette",
+      "title": "Socket-post cassette",
+      "purpose": "A removable socket organiser with measured drive posts, graduated socket envelopes and accessible keyed seating.",
+      "key_parameters": [
+        {
+          "key": "column_pitch_mm",
+          "label": "Column pitch",
+          "unit": "mm"
+        },
+        {
+          "key": "row_pitch_mm",
+          "label": "Row pitch",
+          "unit": "mm"
+        },
+        {
+          "key": "post_total_clearance_mm",
+          "label": "Post total allowance",
+          "unit": "mm"
+        },
+        {
+          "key": "nest_clearance_per_side_mm",
+          "label": "Nest allowance per side",
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "family": "tool-access-systems",
+      "variant": "open-throat-plier-rack",
+      "title": "Open-throat plier rack",
+      "purpose": "Open-loading body and handle supports protect tool tips while giving fingers room to retrieve pliers and cutters.",
+      "key_parameters": [
+        {
+          "key": "lane_pitch_mm",
+          "label": "Lane pitch",
+          "unit": "mm"
+        },
+        {
+          "key": "body_y_mm",
+          "label": "Body support Y",
+          "unit": "mm"
+        },
+        {
+          "key": "handle_y_mm",
+          "label": "Handle support Y",
+          "unit": "mm"
+        },
+        {
+          "key": "minimum_tip_floor_gap_mm",
+          "label": "Required tip-to-floor gap",
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "family": "tool-access-systems",
+      "variant": "side-entry-l-key-dock",
+      "title": "Side-entry L-key dock",
+      "purpose": "A stepped bent-key dock accommodates real long legs, short arms and bend envelopes with accessible side-entry throats.",
+      "key_parameters": [
+        {
+          "key": "pitch_mm",
+          "label": "Lane pitch",
+          "unit": "mm"
+        },
+        {
+          "key": "slot_total_clearance_mm",
+          "label": "Slot total allowance",
+          "unit": "mm"
+        },
+        {
+          "key": "comb_top_mm",
+          "label": "Comb top height",
+          "unit": "mm"
+        },
+        {
+          "key": "comb_underside_front_mm",
+          "label": "Front underside height",
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "family": "tool-access-systems",
+      "variant": "rotary-cutter-vault",
+      "title": "Rotary-cutter vault",
+      "purpose": "A protective cutter case separates shanks from fragile heads and provides a removable cover with measured travel clearance.",
+      "key_parameters": [
+        {
+          "key": "pitch_mm",
+          "label": "Cutter pitch",
+          "unit": "mm"
+        },
+        {
+          "key": "track_clearance_mm",
+          "label": "Track allowance",
+          "unit": "mm"
+        },
+        {
+          "key": "head_floor_clearance_mm",
+          "label": "Head-to-floor allowance",
+          "unit": "mm"
+        },
+        {
+          "key": "head_roof_clearance_mm",
+          "label": "Head-to-roof allowance",
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "family": "measurement-assembly-fixtures",
+      "variant": "square-fork-nest",
+      "title": "Square fork nest",
+      "purpose": "An open horizontal square nest supports the stock and blade at separately configured heights.",
+      "key_parameters": [
+        {
+          "key": "stock_width",
+          "label": "Assumed stock width",
+          "unit": "mm"
+        },
+        {
+          "key": "blade_length",
+          "label": "Assumed blade length",
+          "unit": "mm"
+        },
+        {
+          "key": "blade_face_offset",
+          "label": "Blade face offset",
+          "unit": "mm"
+        },
+        {
+          "key": "seat_clearance",
+          "label": "Seat allowance",
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "family": "measurement-assembly-fixtures",
+      "variant": "micrometer-frame-cradle",
+      "title": "Micrometer frame cradle",
+      "purpose": "Frame-only supports leave the spindle, anvil and thimble within explicit noncontact clearance regions.",
+      "key_parameters": [
+        {
+          "key": "frame_contact_span",
+          "label": "Frame contact span",
+          "unit": "mm"
+        },
+        {
+          "key": "rest_rise",
+          "label": "Rest height",
+          "unit": "mm"
+        },
+        {
+          "key": "sensitive_drop",
+          "label": "Sensitive envelope drop",
+          "unit": "mm"
+        },
+        {
+          "key": "seat_clearance",
+          "label": "Seat allowance",
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "family": "measurement-assembly-fixtures",
+      "variant": "pcb-slide-cradle",
+      "title": "PCB slide cradle",
+      "purpose": "Independent sliding board-edge supports provide adjustable cold inspection and light assembly access.",
+      "key_parameters": [
+        {
+          "key": "board_length",
+          "label": "Assumed board length",
+          "unit": "mm"
+        },
+        {
+          "key": "board_width",
+          "label": "Assumed board width",
+          "unit": "mm"
+        },
+        {
+          "key": "component_edge_keepout",
+          "label": "Bare board edge",
+          "unit": "mm"
+        },
+        {
+          "key": "bolt_diameter",
+          "label": "Assumed fastener shank",
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "family": "measurement-assembly-fixtures",
+      "variant": "corner-clamp-fixture",
+      "title": "Corner clamp fixture",
+      "purpose": "Ribbed perpendicular fences, corner relief and external-clamp windows assist light manual corner assembly.",
+      "key_parameters": [
+        {
+          "key": "arm_length",
+          "label": "Fence length",
+          "unit": "mm"
+        },
+        {
+          "key": "fence_thickness",
+          "label": "Fence thickness",
+          "unit": "mm"
+        },
+        {
+          "key": "window_width",
+          "label": "Clamp window width",
+          "unit": "mm"
+        },
+        {
+          "key": "corner_relief_radius",
+          "label": "Corner relief radius",
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "family": "bench-service-systems",
+      "variant": "pour-sort-pan",
+      "title": "Pour-sort pan",
+      "purpose": "A sorting basin converges into a controlled open pour throat for returning small fasteners to storage.",
+      "key_parameters": [
+        {
+          "key": "width",
+          "label": "Nominal body width",
+          "unit": "mm"
+        },
+        {
+          "key": "throat_width",
+          "label": "Pour throat width",
+          "unit": "mm"
+        },
+        {
+          "key": "floor",
+          "label": "Floor thickness",
+          "unit": "mm"
+        },
+        {
+          "key": "height",
+          "label": "Body height",
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "family": "bench-service-systems",
+      "variant": "spool-payout-cradle",
+      "title": "Spool payout cradle",
+      "purpose": "A manual wire or solder spool station uses a removable flat-bottom axle, open cradles and drop-on retainers.",
+      "key_parameters": [
+        {
+          "key": "spool_width",
+          "label": "Assumed spool width",
+          "unit": "mm"
+        },
+        {
+          "key": "spool_diameter",
+          "label": "Assumed spool diameter",
+          "unit": "mm"
+        },
+        {
+          "key": "spool_hub_diameter",
+          "label": "Assumed hub diameter",
+          "unit": "mm"
+        },
+        {
+          "key": "axle_af",
+          "label": "Axle across flats",
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "family": "bench-service-systems",
+      "variant": "cable-loom-stand",
+      "title": "Cable loom stand",
+      "purpose": "A broad base and removable keyed comb organise test leads in open-loading cable channels.",
+      "key_parameters": [
+        {
+          "key": "cable_diameters",
+          "label": "Assumed cable diameters",
+          "unit": "mm"
+        },
+        {
+          "key": "cable_radial_clearance",
+          "label": "Cable radial allowance",
+          "unit": "mm"
+        },
+        {
+          "key": "clearance",
+          "label": "Key allowance per side",
+          "unit": "mm"
+        },
+        {
+          "key": "comb_thickness",
+          "label": "Comb thickness",
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "family": "bench-service-systems",
+      "variant": "abrasive-sheet-folio",
+      "title": "Abrasive sheet folio",
+      "purpose": "Removable upright leaves separate measured cut abrasive sheets while keeping their edges accessible.",
+      "key_parameters": [
+        {
+          "key": "sheet_width",
+          "label": "Assumed sheet width",
+          "unit": "mm"
+        },
+        {
+          "key": "sheet_height",
+          "label": "Assumed sheet height",
+          "unit": "mm"
+        },
+        {
+          "key": "stack_thickness",
+          "label": "Stack thickness per bay",
+          "unit": "mm"
+        },
+        {
+          "key": "grade_bays",
+          "label": "Grade bays",
+          "unit": "count"
+        }
+      ]
+    }
+  ]
+}

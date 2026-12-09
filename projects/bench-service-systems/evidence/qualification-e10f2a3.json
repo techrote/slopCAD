@@ -1,0 +1,1036 @@
+{
+  "schema": 1,
+  "status": "GEOMETRY_AND_ACTUAL_SLICES_REVIEWED_UNPRINTED",
+  "family": "bench-service-systems",
+  "source_commit": "e10f2a32e4953a968f560775cde201b2d768b36a",
+  "run_id": 48191220865,
+  "job_id": 147919233828,
+  "artifact": {
+    "id": 16230844922,
+    "bytes": 43573789,
+    "sha256": "a4717660e80906427f46a6d6011e4a52e16e0d8cfb4150c8f0d340977a2cd8b0"
+  },
+  "review_method": "AI-assisted visual review of all 26 hosted critical-layer sheets for 15 exported part entries, plus actual STL part/assembly views. Independently streamed and reparsed all 30 authenticated base/support-probe G-codes using a separate stdlib parser. No local CAD or slicer regeneration.",
+  "counts": {
+    "products": 4,
+    "coupon_variants": 3,
+    "exported_part_entries": 15,
+    "actual_gcodes_authenticated_and_reparsed": 30,
+    "critical_plot_pages_reviewed": 26,
+    "safe_parameter_cases_passed": 2,
+    "intended_rejections_observed": 3
+  },
+  "construction_sources_sha256": {
+    "projects/bench-service-systems/cable-loom-stand/params.json": "9a76d01e2344f76107602c044f709d168383d8220dc21078d62703daf1341b8c",
+    "projects/bench-service-systems/model.py": "2679a7374adfa469d64632d3c2ea1ee43644a6405cb4ff573b945568f3706588",
+    "projects/bench-service-systems/validate.py": "1053d1c5908171f0b906dab5ef375de21d00b48f52e51091dcf51da01c8af4c9",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication2.py": "78012f09fcdbdd40e094d722a16f78d82cc2f48c9a0f301d51a68ecfdb3edcb7",
+    "projects/bench-service-systems/pour-section/params.json": "4d6e3058d265b92d70b1b39dc0bfc68d2b3124d854cfa2a6489a1c260b688fe9",
+    "projects/bench-service-systems/spool-payout-cradle/params.json": "4d19b12c6df66c40625d32bb2383d712283d4ad286ae22096344a0170d13f6a5",
+    "projects/bench-service-systems/axle-fit-coupon/params.json": "96f2ef3739eb1c4d8ee2fc84cf705c2d53719bfae02a2d156dd7aac9ec8166cb",
+    "projects/bench-service-systems/pour-sort-pan/params.json": "7b96b5802cf4e4c7b833d2e09be449b73ead8f612538518dbde30c223b8507d4",
+    "projects/bench-service-systems/interface-coupons/params.json": "36d0052055e87a78bc0d909e13b9682a045ef0b441376097a5d8c1d8db9ebfed",
+    "projects/bench-service-systems/abrasive-sheet-folio/params.json": "feab5fc4ce9a529dcb4816c70b076283cd70fddfca83567df007b20c09221c9c"
+  },
+  "production_receipts": {
+    "abrasive-sheet-folio": {
+      "exports_sha256": "37bab4089a0db7c50d9b4a06ede63a477f2849d0d94a055b337dea093cb51348",
+      "validation_sha256": "2d201ed6daaf3aff632565ca04bfa48d44c5d143272bf4f1b18a5d88830ec298",
+      "family_validation_sha256": "05ee4b921a6db0c86edd624b6e298adbd32618844ab10b8bfe2a764b44c811d8"
+    },
+    "axle-fit-coupon": {
+      "exports_sha256": "ee2424e2a9f8c3329797d318ba571ce5055edcf851a0fce6ade5068081e754d3",
+      "validation_sha256": "74b0759709a107c0a065ef7cabf119ac3e6d6c5ce0bdba613c49ad3027c780db",
+      "family_validation_sha256": "2bd3947a1c901461cde3a0d06da9ff933d9ebd593315d11dd33e1067827f70c9"
+    },
+    "cable-loom-stand": {
+      "exports_sha256": "2b8edb83b05d05ec80c1b57c2591c79709fb5014f00ca7a2b1cc3f9737dbbd1d",
+      "validation_sha256": "a6471bf5d94eb9faa6aaa6db547cc393d3dc82443079df39b6e28733c25161ac",
+      "family_validation_sha256": "dd81035f08799b4179fa8519ab6ddeabe4d4e15fcb74ab7805c15778bb38990f"
+    },
+    "interface-coupons": {
+      "exports_sha256": "1ff1cca3ff965f1125a10b489db302c8ed7fcf188167009f0a6a0aa4d9c8434a",
+      "validation_sha256": "19ab36c21b93aa8063da08f9269cf5729f74513c71b8d68d926505f11dddda72",
+      "family_validation_sha256": "198fd8174d8c51c50bec24869b801038d4880ce4705870644290c1b389a2281b"
+    },
+    "pour-section": {
+      "exports_sha256": "ac95d1a2457f4fb5bae6376074e7435b3d7608a5fc6dcf7e389d1ebabbe1c50b",
+      "validation_sha256": "ce0ca0d8cff3f80d8043953a179759959e9106aa02682ee222be3c53577df0da",
+      "family_validation_sha256": "e147832e4807491b97350d83ecf190edfb9d3bf88d206fa42ead7e17d2694e39"
+    },
+    "pour-sort-pan": {
+      "exports_sha256": "d2be660a985490e39c3aaea72d3bedc201df2859370f7a507bc52779e486f96b",
+      "validation_sha256": "cebbfbce5debab3a8d9e7be7678da1ee57f4534aaf6e22fb68a032ec92c88892",
+      "family_validation_sha256": "0cf8e8ab50a81b9f14fcbf558290daafed8e872d96d2f6a5bf4d92e04eeb405d"
+    },
+    "spool-payout-cradle": {
+      "exports_sha256": "97eb6f3e03650b98cd8eae33a2b1c0067e80edf0d331ff67b5054bd75b63bb59",
+      "validation_sha256": "4b9b9fd87e5014d1ec83376bfc2d0b00a32311c8c4dd2c88904207ce92ed0c36",
+      "family_validation_sha256": "74837140bf98af19dcfe24072eb99b212398668e1fbad294d3eaf00deec81e6d"
+    }
+  },
+  "part_entries": [
+    {
+      "variant": "abrasive-sheet-folio",
+      "part": "abrasive-folio-base",
+      "quantity": 1,
+      "stl_sha256": "29020a21422571d6c844b0610f098251c70f66bc8175390e969d6aef41f45499",
+      "extents_mm": [
+        144.1999969482422,
+        80.0,
+        16.0
+      ],
+      "positive_volume_mm3": 154710.31004059562,
+      "watertight": true,
+      "connected_components": 1,
+      "bed_contact_components": 1,
+      "slicer_filament_g_each": 120.03,
+      "slicer_estimated_time_each": "4h 54m 43s"
+    },
+    {
+      "variant": "abrasive-sheet-folio",
+      "part": "abrasive-folio-divider",
+      "quantity": 5,
+      "stl_sha256": "a50ac4f4119f1832d27db7e86116198bdc4e17def623aaba9f4f9ace2ef23d02",
+      "extents_mm": [
+        145.0,
+        108.0,
+        5.599999904632568
+      ],
+      "positive_volume_mm3": 45982.589941379985,
+      "watertight": true,
+      "connected_components": 1,
+      "bed_contact_components": 1,
+      "slicer_filament_g_each": 49.71,
+      "slicer_estimated_time_each": "1h 59m 6s"
+    },
+    {
+      "variant": "axle-fit-coupon",
+      "part": "axle-seat-section",
+      "quantity": 1,
+      "stl_sha256": "880a08d55fa85e0c71465a59044f8a400c148f4ef5f1caa945858fecc906813b",
+      "extents_mm": [
+        35.0,
+        48.0,
+        61.0
+      ],
+      "positive_volume_mm3": 26727.979244232178,
+      "watertight": true,
+      "connected_components": 1,
+      "bed_contact_components": 1,
+      "slicer_filament_g_each": 26.35,
+      "slicer_estimated_time_each": "1h 20m 30s"
+    },
+    {
+      "variant": "axle-fit-coupon",
+      "part": "axle-test-bar",
+      "quantity": 1,
+      "stl_sha256": "38d1f023f719504702de9b16c5887e4f40b8ffc3f7790a6e1d71f853fa9eee68",
+      "extents_mm": [
+        34.5,
+        10.0,
+        10.0
+      ],
+      "positive_volume_mm3": 2762.2562733423547,
+      "watertight": true,
+      "connected_components": 1,
+      "bed_contact_components": 1,
+      "slicer_filament_g_each": 2.97,
+      "slicer_estimated_time_each": "8m 32s"
+    },
+    {
+      "variant": "axle-fit-coupon",
+      "part": "axle-test-keeper",
+      "quantity": 1,
+      "stl_sha256": "051972bdae36108d3110c77500e173d6ed57fa2961d9f76ea9c63804d7032672",
+      "extents_mm": [
+        22.0,
+        20.0,
+        3.200000047683716
+      ],
+      "positive_volume_mm3": 1168.0000204563141,
+      "watertight": true,
+      "connected_components": 1,
+      "bed_contact_components": 1,
+      "slicer_filament_g_each": 1.39,
+      "slicer_estimated_time_each": "4m 7s"
+    },
+    {
+      "variant": "cable-loom-stand",
+      "part": "cable-loom-foot",
+      "quantity": 1,
+      "stl_sha256": "92962a7f09ca375de56126dcce4652753d3f0ddb42b8c3685fef491244a5b460",
+      "extents_mm": [
+        178.0,
+        96.0,
+        20.0
+      ],
+      "positive_volume_mm3": 145323.58114305363,
+      "watertight": true,
+      "connected_components": 1,
+      "bed_contact_components": 1,
+      "slicer_filament_g_each": 116.99,
+      "slicer_estimated_time_each": "4h 47m 4s"
+    },
+    {
+      "variant": "cable-loom-stand",
+      "part": "cable-loom-comb",
+      "quantity": 1,
+      "stl_sha256": "8c4a85f252b3a6df4936228ebb44a6e03cfaf127d670f2fc0cd5d5cb28f53fa4",
+      "extents_mm": [
+        158.0,
+        100.0,
+        8.0
+      ],
+      "positive_volume_mm3": 70687.08057351036,
+      "watertight": true,
+      "connected_components": 1,
+      "bed_contact_components": 1,
+      "slicer_filament_g_each": 61.83,
+      "slicer_estimated_time_each": "2h 40m 35s"
+    },
+    {
+      "variant": "interface-coupons",
+      "part": "interface-fit-block",
+      "quantity": 1,
+      "stl_sha256": "82bc6f895aca669792332cdddbfb0714aaba924c6d282fbcc8ee6a02c759dbcb",
+      "extents_mm": [
+        108.0,
+        66.0,
+        16.0
+      ],
+      "positive_volume_mm3": 105439.97583381501,
+      "watertight": true,
+      "connected_components": 1,
+      "bed_contact_components": 1,
+      "slicer_filament_g_each": 66.43,
+      "slicer_estimated_time_each": "2h 41m 23s"
+    },
+    {
+      "variant": "interface-coupons",
+      "part": "folio-fit-blade",
+      "quantity": 3,
+      "stl_sha256": "fd810281e966b72a2593c991faa22d19723ccb0d834f408ff0eabae4d7ca3880",
+      "extents_mm": [
+        18.0,
+        24.0,
+        3.200000047683716
+      ],
+      "positive_volume_mm3": 1339.0800136756895,
+      "watertight": true,
+      "connected_components": 1,
+      "bed_contact_components": 1,
+      "slicer_filament_g_each": 1.56,
+      "slicer_estimated_time_each": "4m 13s"
+    },
+    {
+      "variant": "interface-coupons",
+      "part": "comb-fit-blade",
+      "quantity": 3,
+      "stl_sha256": "c62c8455a7fa6463b70024ece8202c7cb99cf3b54db8a1af93891d6361f26588",
+      "extents_mm": [
+        18.0,
+        24.0,
+        8.0
+      ],
+      "positive_volume_mm3": 3231.359980430602,
+      "watertight": true,
+      "connected_components": 1,
+      "bed_contact_components": 1,
+      "slicer_filament_g_each": 2.9,
+      "slicer_estimated_time_each": "7m 54s"
+    },
+    {
+      "variant": "pour-section",
+      "part": "pour-throat-section",
+      "quantity": 1,
+      "stl_sha256": "e94c85781034cd1d6d9148d9a2e4a44856bde48b6c78b7c568b363dcfed8e5c6",
+      "extents_mm": [
+        62.0,
+        49.0,
+        27.15913963317871
+      ],
+      "positive_volume_mm3": 17490.25446930772,
+      "watertight": true,
+      "connected_components": 1,
+      "bed_contact_components": 1,
+      "slicer_filament_g_each": 17.2,
+      "slicer_estimated_time_each": "47m 49s"
+    },
+    {
+      "variant": "pour-sort-pan",
+      "part": "pour-sort-pan",
+      "quantity": 1,
+      "stl_sha256": "fdef235f6adad6f8fcd061a3160432691e50fb1bbc80018fda9339ee6b59d598",
+      "extents_mm": [
+        188.39999389648438,
+        168.4000015258789,
+        28.0
+      ],
+      "positive_volume_mm3": 202628.73519303123,
+      "watertight": true,
+      "connected_components": 1,
+      "bed_contact_components": 1,
+      "slicer_filament_g_each": 160.65,
+      "slicer_estimated_time_each": "6h 43m 14s"
+    },
+    {
+      "variant": "spool-payout-cradle",
+      "part": "spool-cradle-base",
+      "quantity": 1,
+      "stl_sha256": "6cfcda5bcf595b71025a3cec911b66bc32d5f44aa4730c0242f71dca6b06582b",
+      "extents_mm": [
+        114.0,
+        98.0,
+        61.0
+      ],
+      "positive_volume_mm3": 109294.85500335693,
+      "watertight": true,
+      "connected_components": 1,
+      "bed_contact_components": 1,
+      "slicer_filament_g_each": 95.13,
+      "slicer_estimated_time_each": "4h 19m 36s"
+    },
+    {
+      "variant": "spool-payout-cradle",
+      "part": "spool-axle",
+      "quantity": 1,
+      "stl_sha256": "06e1f07b127bc82a897565bd9b0a8efb12cd1f005557d50c6efdfda5584a842a",
+      "extents_mm": [
+        93.0,
+        10.0,
+        10.0
+      ],
+      "positive_volume_mm3": 7512.737551845959,
+      "watertight": true,
+      "connected_components": 1,
+      "bed_contact_components": 1,
+      "slicer_filament_g_each": 7.89,
+      "slicer_estimated_time_each": "21m 21s"
+    },
+    {
+      "variant": "spool-payout-cradle",
+      "part": "spool-keeper",
+      "quantity": 2,
+      "stl_sha256": "051972bdae36108d3110c77500e173d6ed57fa2961d9f76ea9c63804d7032672",
+      "extents_mm": [
+        22.0,
+        20.0,
+        3.200000047683716
+      ],
+      "positive_volume_mm3": 1168.0000204563141,
+      "watertight": true,
+      "connected_components": 1,
+      "bed_contact_components": 1,
+      "slicer_filament_g_each": 1.39,
+      "slicer_estimated_time_each": "4m 7s"
+    }
+  ],
+  "product_material_estimates": [
+    {
+      "variant": "abrasive-sheet-folio",
+      "exported_part_entries": 2,
+      "printed_part_quantity": 6,
+      "estimated_total_filament_g": 368.58
+    },
+    {
+      "variant": "cable-loom-stand",
+      "exported_part_entries": 2,
+      "printed_part_quantity": 2,
+      "estimated_total_filament_g": 178.82
+    },
+    {
+      "variant": "pour-sort-pan",
+      "exported_part_entries": 1,
+      "printed_part_quantity": 1,
+      "estimated_total_filament_g": 160.65
+    },
+    {
+      "variant": "spool-payout-cradle",
+      "exported_part_entries": 3,
+      "printed_part_quantity": 4,
+      "estimated_total_filament_g": 105.8
+    }
+  ],
+  "measured_results": {
+    "cable_comb": {
+      "minimum_intervoid_structural_web_mm": 7.999998590163492,
+      "required_structural_web_mm": 5,
+      "minimum_closed_window_exterior_wall_mm": 7.315832475273996,
+      "minimum_top_tooth_mm": 12.5,
+      "actual_socket_clearance_mm_per_side": 0.3499984741210937,
+      "root_floor_contact_area_mm2": 1254.6400000000003,
+      "total_horizontal_contact_area_mm2": 1256.3245757722664,
+      "seat_gap_mm": 0.0,
+      "lifted_negative_rejected": true
+    },
+    "folio": {
+      "exposed_foot_ledges": {
+        "faces": [
+          {
+            "bands": [
+              {
+                "area_mm2": 95.99990844726562,
+                "bounds_xy_mm": [
+                  -72.0999984741211,
+                  -30.0,
+                  -70.5,
+                  30.0
+                ],
+                "minimum_planar_width_mm": 1.5999984741210938
+              },
+              {
+                "area_mm2": 95.99990844726562,
+                "bounds_xy_mm": [
+                  70.5,
+                  -30.0,
+                  72.0999984741211,
+                  30.0
+                ],
+                "minimum_planar_width_mm": 1.5999984741210938
+              }
+            ],
+            "face": "ledge_top",
+            "normal_sign": 1,
+            "z_mm": 6
+          },
+          {
+            "bands": [
+              {
+                "area_mm2": 95.99990844726562,
+                "bounds_xy_mm": [
+                  -72.0999984741211,
+                  -30.0,
+                  -70.5,
+                  30.0
+                ],
+                "minimum_planar_width_mm": 1.5999984741210938
+              },
+              {
+                "area_mm2": 95.99990844726562,
+                "bounds_xy_mm": [
+                  70.5,
+                  -30.0,
+                  72.0999984741211,
+                  30.0
+                ],
+                "minimum_planar_width_mm": 1.5999984741210938
+              }
+            ],
+            "face": "bed_face",
+            "normal_sign": -1,
+            "z_mm": 0
+          }
+        ],
+        "method": "Final STL horizontal triangles minus the measured main-body convex outline immediately above the step; each complete exterior band is measured independently on top and bed",
+        "required_minimum_width_mm": 1.3,
+        "scope": "Both exterior folio foot ledges; socket rims, panel thickness and structural floors have separate checks"
+      },
+      "root_floor_contact_area_each_mm2": [
+        404.5949999999997,
+        404.5949999999997,
+        404.5949999999997,
+        404.5949999999997,
+        404.5949999999997
+      ],
+      "all_five_leaf_seat_gaps_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "all_five_lifted_negatives_rejected": true,
+      "sheet_stack_floor_contact_area_each_mm2": [
+        920.0,
+        920.0,
+        920.0,
+        920.0
+      ],
+      "central_panel_mm": 3.2,
+      "socket_floor_mm": 6.0
+    },
+    "spool": {
+      "axle_contact_area_mm2": 57.98989873221997,
+      "axle_gap_mm": 4.440892098500626e-16,
+      "keeper_contact_area_each_mm2": [
+        13.254833995935982,
+        13.254833995935952
+      ],
+      "all_lifted_negatives_rejected": true,
+      "conservative_reel_floor_clearance_mm": 5.0,
+      "illustrative_loading": {
+        "assessed_pull_moment_nmm": 37.5,
+        "assumed_modulus_mpa": 1200,
+        "assumed_printed_stand_mass_g": 100,
+        "centred_static_restoring_moment_nmm": 168.1840475,
+        "measured_axle_second_moment_mm4": 547.3785409639054,
+        "point_load_n": 2.4516625,
+        "scope": "Illustrative simply-supported homogeneous beam and centred static load; no material allowable, creep, impact, friction or printed load rating",
+        "simple_beam_deflection_mm": 0.015970057069800005,
+        "simple_beam_stress_mpa": 0.33032005430209727,
+        "support_span_mm": 59.0
+      }
+    },
+    "pour_pan": {
+      "actual_straight_throat_mm": [
+        24.0,
+        24.0
+      ],
+      "minimum_sampled_side_cheek_mm": 3.5999984741210938,
+      "sampled_floor_thicknesses_mm": [
+        4.866503,
+        5.354187,
+        6.662069,
+        7.548768,
+        8.13399
+      ],
+      "actual_rear_top_rim_mm": 3.5999984741210938
+    }
+  },
+  "actual_slicer": {
+    "version": "PrusaSlicer-2.7.2+UNKNOWN based on Slic3r (with GUI support)",
+    "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+    "automatic_support_commands_confirmed": 15,
+    "base_support_deposition_mm": 0.0,
+    "automatic_support_probe_deposition_mm": 0.0,
+    "all_first_layer_estimated_bead_footprints_one_component": true,
+    "gcode_records": [
+      {
+        "variant": "abrasive-sheet-folio",
+        "part": "abrasive-folio-base",
+        "supports_enabled": false,
+        "gcode_sha256": "d0de97151f1c507384ec13a9d69110cdbf73408add7b36685b87bc8b2daf176e",
+        "source_stl_sha256": "29020a21422571d6c844b0610f098251c70f66bc8175390e969d6aef41f45499",
+        "extruding_xy_moves": 211541,
+        "support_path_mm": 0.0,
+        "bridge_role_path_mm": 20885.320330732975,
+        "deposited_z_levels": 67,
+        "first_z_mm": 0.24,
+        "last_z_mm": 16.08
+      },
+      {
+        "variant": "abrasive-sheet-folio",
+        "part": "abrasive-folio-base",
+        "supports_enabled": true,
+        "gcode_sha256": "619ae4b40d7fe354ea621131855711c8126dde25ed7922543b9486f4d98cfefe",
+        "source_stl_sha256": "29020a21422571d6c844b0610f098251c70f66bc8175390e969d6aef41f45499",
+        "extruding_xy_moves": 211541,
+        "support_path_mm": 0.0,
+        "bridge_role_path_mm": 20885.320330732975,
+        "deposited_z_levels": 67,
+        "first_z_mm": 0.24,
+        "last_z_mm": 16.08
+      },
+      {
+        "variant": "abrasive-sheet-folio",
+        "part": "abrasive-folio-divider",
+        "supports_enabled": false,
+        "gcode_sha256": "53e2613104940a366a22d6aea4bd52fec3d5bfc4c8965f0d48233e1aac3ac5b5",
+        "source_stl_sha256": "a50ac4f4119f1832d27db7e86116198bdc4e17def623aaba9f4f9ace2ef23d02",
+        "extruding_xy_moves": 23731,
+        "support_path_mm": 0.0,
+        "bridge_role_path_mm": 19613.36341631645,
+        "deposited_z_levels": 23,
+        "first_z_mm": 0.24,
+        "last_z_mm": 5.52
+      },
+      {
+        "variant": "abrasive-sheet-folio",
+        "part": "abrasive-folio-divider",
+        "supports_enabled": true,
+        "gcode_sha256": "91e40b0cb58b647ec946f46f01351eae565f5fd73e19873e773f129b4a79774a",
+        "source_stl_sha256": "a50ac4f4119f1832d27db7e86116198bdc4e17def623aaba9f4f9ace2ef23d02",
+        "extruding_xy_moves": 23731,
+        "support_path_mm": 0.0,
+        "bridge_role_path_mm": 19613.36341631645,
+        "deposited_z_levels": 23,
+        "first_z_mm": 0.24,
+        "last_z_mm": 5.52
+      },
+      {
+        "variant": "axle-fit-coupon",
+        "part": "axle-seat-section",
+        "supports_enabled": false,
+        "gcode_sha256": "551a49e55ccce78d696df8dcd5cefcb19f2b3f934b0b0d35be08527141afe4ef",
+        "source_stl_sha256": "880a08d55fa85e0c71465a59044f8a400c148f4ef5f1caa945858fecc906813b",
+        "extruding_xy_moves": 27873,
+        "support_path_mm": 0.0,
+        "bridge_role_path_mm": 1949.390903795121,
+        "deposited_z_levels": 254,
+        "first_z_mm": 0.24,
+        "last_z_mm": 60.96
+      },
+      {
+        "variant": "axle-fit-coupon",
+        "part": "axle-seat-section",
+        "supports_enabled": true,
+        "gcode_sha256": "70b87ae41fe810d57a7c97a1a4431d443dd2eab9b0e2b62b82a6d0e307f7d736",
+        "source_stl_sha256": "880a08d55fa85e0c71465a59044f8a400c148f4ef5f1caa945858fecc906813b",
+        "extruding_xy_moves": 27873,
+        "support_path_mm": 0.0,
+        "bridge_role_path_mm": 1949.390903795121,
+        "deposited_z_levels": 254,
+        "first_z_mm": 0.24,
+        "last_z_mm": 60.96
+      },
+      {
+        "variant": "axle-fit-coupon",
+        "part": "axle-test-bar",
+        "supports_enabled": false,
+        "gcode_sha256": "9fe4672cb2086be7bd73f9dcb3ba00aa5e19f1a374ed653099591c297abe3b84",
+        "source_stl_sha256": "38d1f023f719504702de9b16c5887e4f40b8ffc3f7790a6e1d71f853fa9eee68",
+        "extruding_xy_moves": 5792,
+        "support_path_mm": 0.0,
+        "bridge_role_path_mm": 0.0,
+        "deposited_z_levels": 42,
+        "first_z_mm": 0.24,
+        "last_z_mm": 10.08
+      },
+      {
+        "variant": "axle-fit-coupon",
+        "part": "axle-test-bar",
+        "supports_enabled": true,
+        "gcode_sha256": "8ae2d40a87cb03fcff45149ed964dc3cbc0babc47783ab8e6bdd015cdf3ebd62",
+        "source_stl_sha256": "38d1f023f719504702de9b16c5887e4f40b8ffc3f7790a6e1d71f853fa9eee68",
+        "extruding_xy_moves": 5792,
+        "support_path_mm": 0.0,
+        "bridge_role_path_mm": 0.0,
+        "deposited_z_levels": 42,
+        "first_z_mm": 0.24,
+        "last_z_mm": 10.08
+      },
+      {
+        "variant": "axle-fit-coupon",
+        "part": "axle-test-keeper",
+        "supports_enabled": false,
+        "gcode_sha256": "e65878ec867a65215c4bd31a9d977df26a79e9a504c3d16233063a5a90c0c263",
+        "source_stl_sha256": "051972bdae36108d3110c77500e173d6ed57fa2961d9f76ea9c63804d7032672",
+        "extruding_xy_moves": 2373,
+        "support_path_mm": 0.0,
+        "bridge_role_path_mm": 175.5021401397517,
+        "deposited_z_levels": 13,
+        "first_z_mm": 0.24,
+        "last_z_mm": 3.12
+      },
+      {
+        "variant": "axle-fit-coupon",
+        "part": "axle-test-keeper",
+        "supports_enabled": true,
+        "gcode_sha256": "c626fbcfad6c6f56f681bd1d6c19966d6f289f860f5cf4623aea421915e7fe80",
+        "source_stl_sha256": "051972bdae36108d3110c77500e173d6ed57fa2961d9f76ea9c63804d7032672",
+        "extruding_xy_moves": 2373,
+        "support_path_mm": 0.0,
+        "bridge_role_path_mm": 175.5021401397517,
+        "deposited_z_levels": 13,
+        "first_z_mm": 0.24,
+        "last_z_mm": 3.12
+      },
+      {
+        "variant": "cable-loom-stand",
+        "part": "cable-loom-foot",
+        "supports_enabled": false,
+        "gcode_sha256": "63d75e7cde2c493dec92bd1a185009f65a333dacde4a70d75070b7b9ff090f5d",
+        "source_stl_sha256": "92962a7f09ca375de56126dcce4652753d3f0ddb42b8c3685fef491244a5b460",
+        "extruding_xy_moves": 177860,
+        "support_path_mm": 0.0,
+        "bridge_role_path_mm": 23772.598944909645,
+        "deposited_z_levels": 83,
+        "first_z_mm": 0.24,
+        "last_z_mm": 19.92
+      },
+      {
+        "variant": "cable-loom-stand",
+        "part": "cable-loom-foot",
+        "supports_enabled": true,
+        "gcode_sha256": "3c0c40e35706b4898c3525b49afe2af546549fd496df85168ff96c12ea204335",
+        "source_stl_sha256": "92962a7f09ca375de56126dcce4652753d3f0ddb42b8c3685fef491244a5b460",
+        "extruding_xy_moves": 177860,
+        "support_path_mm": 0.0,
+        "bridge_role_path_mm": 23772.598944909645,
+        "deposited_z_levels": 83,
+        "first_z_mm": 0.24,
+        "last_z_mm": 19.92
+      },
+      {
+        "variant": "cable-loom-stand",
+        "part": "cable-loom-comb",
+        "supports_enabled": false,
+        "gcode_sha256": "661d2e811d4aae1651519d1ce0c9894557b8872142ee7ec33a6f7fefe2634733",
+        "source_stl_sha256": "8c4a85f252b3a6df4936228ebb44a6e03cfaf127d670f2fc0cd5d5cb28f53fa4",
+        "extruding_xy_moves": 105514,
+        "support_path_mm": 0.0,
+        "bridge_role_path_mm": 8279.720383441092,
+        "deposited_z_levels": 33,
+        "first_z_mm": 0.24,
+        "last_z_mm": 7.92
+      },
+      {
+        "variant": "cable-loom-stand",
+        "part": "cable-loom-comb",
+        "supports_enabled": true,
+        "gcode_sha256": "dbb476b7192aadf95a01ad2a8d9ef0db2631a43607eac959efbb65ac8763548a",
+        "source_stl_sha256": "8c4a85f252b3a6df4936228ebb44a6e03cfaf127d670f2fc0cd5d5cb28f53fa4",
+        "extruding_xy_moves": 105514,
+        "support_path_mm": 0.0,
+        "bridge_role_path_mm": 8279.720383441092,
+        "deposited_z_levels": 33,
+        "first_z_mm": 0.24,
+        "last_z_mm": 7.92
+      },
+      {
+        "variant": "interface-coupons",
+        "part": "interface-fit-block",
+        "supports_enabled": false,
+        "gcode_sha256": "23040358681aca2ba9da9a12137d3f789105972c50c8d230e111d173497fba86",
+        "source_stl_sha256": "82bc6f895aca669792332cdddbfb0714aaba924c6d282fbcc8ee6a02c759dbcb",
+        "extruding_xy_moves": 177401,
+        "support_path_mm": 0.0,
+        "bridge_role_path_mm": 11754.071428827157,
+        "deposited_z_levels": 67,
+        "first_z_mm": 0.24,
+        "last_z_mm": 16.08
+      },
+      {
+        "variant": "interface-coupons",
+        "part": "interface-fit-block",
+        "supports_enabled": true,
+        "gcode_sha256": "4186e5bb0b6ff8f1c6541188dd2f49630ce488617f23eec52f89dbecf94ead86",
+        "source_stl_sha256": "82bc6f895aca669792332cdddbfb0714aaba924c6d282fbcc8ee6a02c759dbcb",
+        "extruding_xy_moves": 177401,
+        "support_path_mm": 0.0,
+        "bridge_role_path_mm": 11754.071428827157,
+        "deposited_z_levels": 67,
+        "first_z_mm": 0.24,
+        "last_z_mm": 16.08
+      },
+      {
+        "variant": "interface-coupons",
+        "part": "folio-fit-blade",
+        "supports_enabled": false,
+        "gcode_sha256": "e2939a2b16ee8912a3227e36f23c66f7ad44361b548c0ee08623d04b5e180a2f",
+        "source_stl_sha256": "fd810281e966b72a2593c991faa22d19723ccb0d834f408ff0eabae4d7ca3880",
+        "extruding_xy_moves": 1483,
+        "support_path_mm": 0.0,
+        "bridge_role_path_mm": 394.1755715940295,
+        "deposited_z_levels": 13,
+        "first_z_mm": 0.24,
+        "last_z_mm": 3.12
+      },
+      {
+        "variant": "interface-coupons",
+        "part": "folio-fit-blade",
+        "supports_enabled": true,
+        "gcode_sha256": "9c5768c40fbf1f5c080c90e6a97016d83956276cb44defddfcdeccea822f4919",
+        "source_stl_sha256": "fd810281e966b72a2593c991faa22d19723ccb0d834f408ff0eabae4d7ca3880",
+        "extruding_xy_moves": 1483,
+        "support_path_mm": 0.0,
+        "bridge_role_path_mm": 394.1755715940295,
+        "deposited_z_levels": 13,
+        "first_z_mm": 0.24,
+        "last_z_mm": 3.12
+      },
+      {
+        "variant": "interface-coupons",
+        "part": "comb-fit-blade",
+        "supports_enabled": false,
+        "gcode_sha256": "8373c3903bfa951026ed7820946bcfe458224e848a5f5abc9e9d8bdcbd2f40d4",
+        "source_stl_sha256": "c62c8455a7fa6463b70024ece8202c7cb99cf3b54db8a1af93891d6361f26588",
+        "extruding_xy_moves": 3975,
+        "support_path_mm": 0.0,
+        "bridge_role_path_mm": 351.4680000000002,
+        "deposited_z_levels": 33,
+        "first_z_mm": 0.24,
+        "last_z_mm": 7.92
+      },
+      {
+        "variant": "interface-coupons",
+        "part": "comb-fit-blade",
+        "supports_enabled": true,
+        "gcode_sha256": "99b1f5b74c5857249ba0e128dba1fd1d1ebea052393764d4c0a69bf10fc5d670",
+        "source_stl_sha256": "c62c8455a7fa6463b70024ece8202c7cb99cf3b54db8a1af93891d6361f26588",
+        "extruding_xy_moves": 3975,
+        "support_path_mm": 0.0,
+        "bridge_role_path_mm": 351.4680000000002,
+        "deposited_z_levels": 33,
+        "first_z_mm": 0.24,
+        "last_z_mm": 7.92
+      },
+      {
+        "variant": "pour-section",
+        "part": "pour-throat-section",
+        "supports_enabled": false,
+        "gcode_sha256": "e265b19c496a7a6aa858ea52886a59f6d2ce42baeba6004d2a120a8269fd4034",
+        "source_stl_sha256": "e94c85781034cd1d6d9148d9a2e4a44856bde48b6c78b7c568b363dcfed8e5c6",
+        "extruding_xy_moves": 21182,
+        "support_path_mm": 0.0,
+        "bridge_role_path_mm": 2759.4420875954893,
+        "deposited_z_levels": 113,
+        "first_z_mm": 0.24,
+        "last_z_mm": 27.12
+      },
+      {
+        "variant": "pour-section",
+        "part": "pour-throat-section",
+        "supports_enabled": true,
+        "gcode_sha256": "c47447029f1321921df8ce9448084c8c00dc655f5d00bfa2a514aec6e93bc825",
+        "source_stl_sha256": "e94c85781034cd1d6d9148d9a2e4a44856bde48b6c78b7c568b363dcfed8e5c6",
+        "extruding_xy_moves": 21182,
+        "support_path_mm": 0.0,
+        "bridge_role_path_mm": 2759.4420875954893,
+        "deposited_z_levels": 113,
+        "first_z_mm": 0.24,
+        "last_z_mm": 27.12
+      },
+      {
+        "variant": "pour-sort-pan",
+        "part": "pour-sort-pan",
+        "supports_enabled": false,
+        "gcode_sha256": "4bf625a0b8c870249207a0395a31073a1d7806deb343c32e53e3e75b2e9cb163",
+        "source_stl_sha256": "fdef235f6adad6f8fcd061a3160432691e50fb1bbc80018fda9339ee6b59d598",
+        "extruding_xy_moves": 256925,
+        "support_path_mm": 0.0,
+        "bridge_role_path_mm": 36084.57940735146,
+        "deposited_z_levels": 117,
+        "first_z_mm": 0.24,
+        "last_z_mm": 28.08
+      },
+      {
+        "variant": "pour-sort-pan",
+        "part": "pour-sort-pan",
+        "supports_enabled": true,
+        "gcode_sha256": "3bc7083b8e2e7fb198ad219b08028b5983ee33678ad8a61de23bb16f650c64ab",
+        "source_stl_sha256": "fdef235f6adad6f8fcd061a3160432691e50fb1bbc80018fda9339ee6b59d598",
+        "extruding_xy_moves": 256925,
+        "support_path_mm": 0.0,
+        "bridge_role_path_mm": 36084.57940735146,
+        "deposited_z_levels": 117,
+        "first_z_mm": 0.24,
+        "last_z_mm": 28.08
+      },
+      {
+        "variant": "spool-payout-cradle",
+        "part": "spool-cradle-base",
+        "supports_enabled": false,
+        "gcode_sha256": "6584ae41333f628080eca146c26634d593232ef7b91c3da24d42c22212f07385",
+        "source_stl_sha256": "6cfcda5bcf595b71025a3cec911b66bc32d5f44aa4730c0242f71dca6b06582b",
+        "extruding_xy_moves": 107547,
+        "support_path_mm": 0.0,
+        "bridge_role_path_mm": 15284.740373611994,
+        "deposited_z_levels": 254,
+        "first_z_mm": 0.24,
+        "last_z_mm": 60.96
+      },
+      {
+        "variant": "spool-payout-cradle",
+        "part": "spool-cradle-base",
+        "supports_enabled": true,
+        "gcode_sha256": "ee2d61c444424f7b21ad147e8a03e9834ccabd5c8a8ff3ac918748e3d85e3e4f",
+        "source_stl_sha256": "6cfcda5bcf595b71025a3cec911b66bc32d5f44aa4730c0242f71dca6b06582b",
+        "extruding_xy_moves": 107547,
+        "support_path_mm": 0.0,
+        "bridge_role_path_mm": 15284.740373611994,
+        "deposited_z_levels": 254,
+        "first_z_mm": 0.24,
+        "last_z_mm": 60.96
+      },
+      {
+        "variant": "spool-payout-cradle",
+        "part": "spool-axle",
+        "supports_enabled": false,
+        "gcode_sha256": "d09195a43a92cbe043fc99bd19d21a1e49781ec8577cc38e2317efb92fe96ee8",
+        "source_stl_sha256": "06e1f07b127bc82a897565bd9b0a8efb12cd1f005557d50c6efdfda5584a842a",
+        "extruding_xy_moves": 11894,
+        "support_path_mm": 0.0,
+        "bridge_role_path_mm": 0.0,
+        "deposited_z_levels": 42,
+        "first_z_mm": 0.24,
+        "last_z_mm": 10.08
+      },
+      {
+        "variant": "spool-payout-cradle",
+        "part": "spool-axle",
+        "supports_enabled": true,
+        "gcode_sha256": "b2958dff7833c54060e9c63c4317a95c74b867deeb4917a481ea693cd79fe92e",
+        "source_stl_sha256": "06e1f07b127bc82a897565bd9b0a8efb12cd1f005557d50c6efdfda5584a842a",
+        "extruding_xy_moves": 11894,
+        "support_path_mm": 0.0,
+        "bridge_role_path_mm": 0.0,
+        "deposited_z_levels": 42,
+        "first_z_mm": 0.24,
+        "last_z_mm": 10.08
+      },
+      {
+        "variant": "spool-payout-cradle",
+        "part": "spool-keeper",
+        "supports_enabled": false,
+        "gcode_sha256": "3f094e6fe2f418eefe0a796638f9269d835d3dd53e34c6a28572f70fae38e019",
+        "source_stl_sha256": "051972bdae36108d3110c77500e173d6ed57fa2961d9f76ea9c63804d7032672",
+        "extruding_xy_moves": 2373,
+        "support_path_mm": 0.0,
+        "bridge_role_path_mm": 175.5021401397517,
+        "deposited_z_levels": 13,
+        "first_z_mm": 0.24,
+        "last_z_mm": 3.12
+      },
+      {
+        "variant": "spool-payout-cradle",
+        "part": "spool-keeper",
+        "supports_enabled": true,
+        "gcode_sha256": "9e54312b981c3be008aecb548bb7f87a9a34a0fb957ebdc7a4c3fcdcb9df7151",
+        "source_stl_sha256": "051972bdae36108d3110c77500e173d6ed57fa2961d9f76ea9c63804d7032672",
+        "extruding_xy_moves": 2373,
+        "support_path_mm": 0.0,
+        "bridge_role_path_mm": 175.5021401397517,
+        "deposited_z_levels": 13,
+        "first_z_mm": 0.24,
+        "last_z_mm": 3.12
+      }
+    ]
+  },
+  "visual_findings": [
+    "The pan floor closes progressively over gyroid infill before the actual open throat and sloping wall ends remain. The visible amber bridge roles are internal skin transitions, not evidence of a full-basin unsupported span.",
+    "The corrected cable diagonals join the root and upper rail continuously in the actual first, interior and last plate layers. The rejected tiny triangular root windows are absent.",
+    "Both folio ledges survive in the actual first and final ledge-layer paths. At the right-side midsection, the 1.6 mm exterior band contains perimeter centre-lines X270.553,271.162,271.770 at deposited Z0.24 and6.00; above the ledge at Z6.24 the outboard paths cease.",
+    "The folio separator panel and writable tab are flat on the bed; only the two outboard ribs continue above the central panel. The receiver slots remain open after their floor layers and at their led-in mouths.",
+    "The octagonal axle starts on a continuous flat strip and expands through its sloped sides without support. Open U-cradles and flat keepers avoid hidden horizontal roofs. The full stand uses two keeper copies.",
+    "All seven coupon part entries have continuous first-layer paths in the inspected sheets. Coupon bridge roles occur over their internal infill; the pour crop has deliberate cut inspection faces.",
+    "The 0.24 mm evaluation layers quantise heights: the nominal 10 mm axle ends at deposited Z10.08, the 8 mm comb at Z7.92 and the 3.2 mm keeper at Z3.12. The actual printer/material coupons remain necessary for fit."
+  ],
+  "reviewed_critical_plot_sha256": {
+    "bench-service-systems--abrasive-sheet-folio--abrasive-folio-base--critical-1.png": "4d3649e9fa78d3cd60c4d3cd6e3583edd66d578adebf492aa907e7b2819d70be",
+    "bench-service-systems--abrasive-sheet-folio--abrasive-folio-base--critical-2.png": "22da8970df591086be806a77da04c06668826a023b380de7cd11082a2f9447ac",
+    "bench-service-systems--abrasive-sheet-folio--abrasive-folio-divider--critical-1.png": "011964e058c6473c945b935e0ec4bc2cb87b3d33a985bc7a1f37b08dd95b7170",
+    "bench-service-systems--abrasive-sheet-folio--abrasive-folio-divider--critical-2.png": "3da4470ae0c963be6f986ab712f61e107135698aa4186fb032b626838c9d314d",
+    "bench-service-systems--axle-fit-coupon--axle-seat-section--critical-1.png": "17ab2cfd4de6a2564468180ab39cbfd13b8d3d6f849ade21f057113362397100",
+    "bench-service-systems--axle-fit-coupon--axle-seat-section--critical-2.png": "f7553cd33a7cd65d60fda4df74c5e0623fcba97cc6267f399b73e6b3294b8a48",
+    "bench-service-systems--axle-fit-coupon--axle-test-bar--critical-1.png": "269460838d9e34ec0f0935df78401f0d77942a59436d82be9f870646920a1753",
+    "bench-service-systems--axle-fit-coupon--axle-test-keeper--critical-1.png": "42d859c3e303ac77dd62f603c7ca8f5ed111359b934236cbb8d844b62ed7ca9b",
+    "bench-service-systems--cable-loom-stand--cable-loom-foot--critical-1.png": "ab38019a112ddeb3c16d130a36e27806c1be8db16e562d9289747f87b4304e5b",
+    "bench-service-systems--cable-loom-stand--cable-loom-foot--critical-2.png": "2454c0a9cdb5e0e923aa0752e089c31e4c26a3343d864d4acf3682c25c5440ba",
+    "bench-service-systems--cable-loom-stand--cable-loom-comb--critical-1.png": "57a82706928db4b5369842fb592e9c6a93ed6d868b3dd66cda8e7ba42b321f1c",
+    "bench-service-systems--cable-loom-stand--cable-loom-comb--critical-2.png": "7070f43aefa09755dac5c792b218ec716f9e270a905acfdc73e70b30dd89ea12",
+    "bench-service-systems--interface-coupons--interface-fit-block--critical-1.png": "ae4bb074bcbf9e529d8de58f4e2124f062b7225e04988b26f5879cd4dc680173",
+    "bench-service-systems--interface-coupons--interface-fit-block--critical-2.png": "f64547f559bb30164aab55ef1f7b341ced8a86ae92d6a0f2e72d69668fd86506",
+    "bench-service-systems--interface-coupons--folio-fit-blade--critical-1.png": "0edd25b0b145dc0a4b7110f3c2b8726fe04c203bd192ded827063b458e073c17",
+    "bench-service-systems--interface-coupons--comb-fit-blade--critical-1.png": "435e2c75853270175c35b7b57068bfc8be64c79dd9484ce0492def4563d96790",
+    "bench-service-systems--interface-coupons--comb-fit-blade--critical-2.png": "70c2fc8751c0ec907e26ae0e957cb6d78d30262f11e08e9123109d640a018876",
+    "bench-service-systems--pour-section--pour-throat-section--critical-1.png": "4cfba88799612926c301813a2b1a645fd023ad8b4de9a1f96993e38fabd544b5",
+    "bench-service-systems--pour-section--pour-throat-section--critical-2.png": "42e96b45630bd4ae51a88efef913f6930443de4f2d22ff34c1cc72e125009454",
+    "bench-service-systems--pour-sort-pan--pour-sort-pan--critical-1.png": "a21ec94ec6179e4fcc18ba1ba77e161c8cc24c852b10b7bbd73115702f4a01c3",
+    "bench-service-systems--pour-sort-pan--pour-sort-pan--critical-2.png": "2ac96a5c53a457f88cc64ac7a0c523c09555897aec6a5219bbc602203167a369",
+    "bench-service-systems--spool-payout-cradle--spool-cradle-base--critical-1.png": "c2d2eb2d57f7e4c456bbe2495e76c4bd7fee807e82f02e971c0f89fd5abb7752",
+    "bench-service-systems--spool-payout-cradle--spool-cradle-base--critical-2.png": "2bb5d192aad2e9ac8a03c2cefdf071e725217dc434131b6a4aff4b8b9c422c83",
+    "bench-service-systems--spool-payout-cradle--spool-axle--critical-1.png": "4dd142889d43902bbf4906e33cc518ec63f9b98107366de040b7c34225e96223",
+    "bench-service-systems--spool-payout-cradle--spool-axle--critical-2.png": "586511508f5b0bb1fd5038761e9ec63641412f2507f64daf9cec56d0aa00b3db",
+    "bench-service-systems--spool-payout-cradle--spool-keeper--critical-1.png": "57e22341b25b274ed284cce5e68401d546891bf845d993d8740ef9ee583a7ce6"
+  },
+  "focused_plots": [
+    {
+      "image": "folio-exterior-ledge-paths.png",
+      "image_sha256": "f43605aa2a57d1c4c3baaee3e224bad2701da7d211bcda4d6e707281c9137d1d",
+      "gcode_sha256": "d0de97151f1c507384ec13a9d69110cdbf73408add7b36685b87bc8b2daf176e",
+      "source_stl_sha256": "29020a21422571d6c844b0610f098251c70f66bc8175390e969d6aef41f45499",
+      "layers": [
+        {
+          "deposited_z_mm": 0.24,
+          "label": "First layer",
+          "crop_xy_mm": [
+            263.0,
+            194.0,
+            275.0,
+            206.0
+          ],
+          "deposition_segments_in_full_layer": 610,
+          "perimeter_centre_crossings_in_exterior_band_at_y200_mm": [
+            270.553,
+            271.162,
+            271.77
+          ]
+        },
+        {
+          "deposited_z_mm": 6.0,
+          "label": "Last foot-ledge layer",
+          "crop_xy_mm": [
+            263.0,
+            194.0,
+            275.0,
+            206.0
+          ],
+          "deposition_segments_in_full_layer": 3838,
+          "perimeter_centre_crossings_in_exterior_band_at_y200_mm": [
+            270.553,
+            271.162,
+            271.77
+          ]
+        },
+        {
+          "deposited_z_mm": 6.24,
+          "label": "Body above foot",
+          "crop_xy_mm": [
+            263.0,
+            194.0,
+            275.0,
+            206.0
+          ],
+          "deposition_segments_in_full_layer": 2505,
+          "perimeter_centre_crossings_in_exterior_band_at_y200_mm": []
+        }
+      ],
+      "support_probe_scope": "Separate authenticated automatic-support G-code was independently reparsed with zero support deposition."
+    },
+    {
+      "image": "comb-buried-diagonal-paths.png",
+      "image_sha256": "f53c4b1b2774475284983d24cfa0c04af8e1ebd156bfc6e1654731c690bad4c8",
+      "gcode_sha256": "661d2e811d4aae1651519d1ce0c9894557b8872142ee7ec33a6f7fefe2634733",
+      "source_stl_sha256": "8c4a85f252b3a6df4936228ebb44a6e03cfaf127d670f2fc0cd5d5cb28f53fa4",
+      "layers": [
+        {
+          "deposited_z_mm": 0.24,
+          "label": "First layer",
+          "crop_xy_mm": [
+            120.0,
+            152.0,
+            152.0,
+            184.0
+          ],
+          "deposition_segments_in_full_layer": 2741
+        },
+        {
+          "deposited_z_mm": 1.92,
+          "label": "Inside plate",
+          "crop_xy_mm": [
+            120.0,
+            152.0,
+            152.0,
+            184.0
+          ],
+          "deposition_segments_in_full_layer": 3500
+        },
+        {
+          "deposited_z_mm": 7.92,
+          "label": "Last layer",
+          "crop_xy_mm": [
+            120.0,
+            152.0,
+            152.0,
+            184.0
+          ],
+          "deposition_segments_in_full_layer": 2781
+        }
+      ],
+      "support_probe_scope": "Separate authenticated automatic-support G-code was independently reparsed with zero support deposition."
+    }
+  ],
+  "parameter_trials_receipt_sha256": "42edaf3b137b9ddad0bd5f29e09c45a4f07fce7790447ed09bcf2ed778b9d6a8",
+  "limitations": [
+    "No physical print, material strength, layer adhesion, creep, loaded tipping or real instrument/reel/cable fit is certified.",
+    "First-layer bead sweeps and centre-line continuity are numerical/toolpath evidence, not proof of physical fusion or adhesion. Broad pan/base and folio leaf footprints need actual bed-flatness and warp evaluation.",
+    "All CAD wall and travel checks have stated sampling scope; no universal all-surface minimum or arbitrary parameter-space certification is claimed.",
+    "Material and time figures are generic-profile slicer estimates using declared part quantities, not measured consumption or machine-specific schedules.",
+    "The source is this qualified family candidate. The final integrated collection must pass its own complete source/hash/geometry/slicer delivery gates."
+  ],
+  "cad_changes_requested_after_review": []
+}

@@ -1,0 +1,109 @@
+{
+  "exports_sha256": "b40a5b90e3f94bdfeca689245fce019055a57469e96e84b2d49ed8e5290e08fb",
+  "family": "measurement-assembly-fixtures",
+  "parts": [
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 11418.98088331816,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -24.0,
+            -24.0,
+            0.0
+          ],
+          [
+            120.0,
+            120.0,
+            38.0
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 1.4210854715202004e-14,
+          "volume_relative_error": 4.4409094371588334e-06
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          28.568534692110262,
+          28.568532789261788,
+          10.69654712610339
+        ],
+        "empty_uniform_solid_stability_margin_mm": 52.56853278926179,
+        "euler_characteristic": -8,
+        "extents_mm": [
+          144.0,
+          144.0,
+          38.0
+        ],
+        "mesh_sha256": "50491b287f56de659a31391184bc1fcb403d93e60a36a19a4c156afe67f5ce01",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 45.00000000000001,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 45733.64921022678,
+        "triangles": 932,
+        "vertices_after_welding": 458,
+        "volume_mm3": 116154.08661682084,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "corner-fixture",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -24.0,
+            -24.0,
+            0.0
+          ],
+          [
+            120.0,
+            120.0,
+            38.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 182,
+        "extents_mm": [
+          144.0,
+          144.0,
+          38.0
+        ],
+        "faces": 62,
+        "solids": 1,
+        "volume_mm3": 116153.5707893299
+      }
+    }
+  ],
+  "schema": 1,
+  "scope": "Solid/mesh/export checks; family measurements, slicing and physical fit are separate",
+  "sources_sha256": {
+    "projects/measurement-assembly-fixtures/corner-clamp-fixture/params.json": "368433e20dc60c191073621e4741c193bd9847c7767a55088783ca38d69de8b6",
+    "projects/measurement-assembly-fixtures/model.py": "41b65418a6dc2b605af41ad513f22c975f92b32a214af3199a7036c3dabb07f8",
+    "projects/measurement-assembly-fixtures/verification.py": "28275934c35071e98ffe25219d3437cefef607e08cff8da068b45797e42b7eae",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication2.py": "78012f09fcdbdd40e094d722a16f78d82cc2f48c9a0f301d51a68ecfdb3edcb7"
+  },
+  "status": "PASS",
+  "variant": "corner-clamp-fixture",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

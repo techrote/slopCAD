@@ -1,0 +1,974 @@
+{
+  "schema": "slopcad.specialist-visual-review.v1",
+  "family": "measurement-assembly-fixtures",
+  "status": "PASS_DIGITAL_WITH_DECLARED_LOCAL_SUPPORT",
+  "disposition": "Experimental / Draft / HOLD for physical fitting and loading",
+  "reviewer": "Specialist B, AI-assisted geometry and actual-toolpath review; no physical test",
+  "source_commit": "f436317ca7b28104718a801aed0018b08ba024ed",
+  "workflow_run": 48196324376,
+  "workflow_job": 147936958946,
+  "artifact": {
+    "id": 16232493971,
+    "sha256": "936e4d8c1e6d6c48e2bb59c86a2e7123ff69e5dbe4a2ce482f2890fd9db3a85d",
+    "size_bytes": 28271266
+  },
+  "production_scope": {
+    "products": 4,
+    "coupon_set": 1,
+    "unique_parts": 15,
+    "actual_slices": 30
+  },
+  "authentication": {
+    "stl_and_step_sha256_verified": true,
+    "all_30_gcode_sha256_verified": true,
+    "source_hashes_verified": {
+      "projects/measurement-assembly-fixtures/corner-clamp-fixture/params.json": "368433e20dc60c191073621e4741c193bd9847c7767a55088783ca38d69de8b6",
+      "projects/measurement-assembly-fixtures/model.py": "41b65418a6dc2b605af41ad513f22c975f92b32a214af3199a7036c3dabb07f8",
+      "projects/measurement-assembly-fixtures/verification.py": "28275934c35071e98ffe25219d3437cefef607e08cff8da068b45797e42b7eae",
+      "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+      "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+      "tools/fabrication2.py": "78012f09fcdbdd40e094d722a16f78d82cc2f48c9a0f301d51a68ecfdb3edcb7",
+      "projects/measurement-assembly-fixtures/fit-and-window-coupons/params.json": "ec9938d449a4c4a2aef435b5d0dd41874f41fa571d55123451f7be349c50fae2",
+      "projects/measurement-assembly-fixtures/micrometer-frame-cradle/params.json": "5cd61bc40dee88af946d480ed9e5a3fea47fce20d8cbdcef6f169b1e0121c734",
+      "projects/measurement-assembly-fixtures/pcb-slide-cradle/params.json": "4d50e6b04702e3a751320cb228de516ee099b0a29241678dc050f2eb7115cba6",
+      "projects/measurement-assembly-fixtures/square-fork-nest/params.json": "df986c7fd82d768c87903e73582206f2d6abbce4832c7014645cf8326fea40c6"
+    },
+    "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+    "slicer_version": "PrusaSlicer-2.7.2+UNKNOWN based on Slic3r (with GUI support)",
+    "feature_review_receipt_sha256": "2adf855097c9d6c09363d67e844e8a424b00d97ecaa83d1ea4169073fe9c442d",
+    "slicing_summary_sha256": "fa684f684207d486c7cd483aeede3b666a946e1cc4d268769627335598dc359a",
+    "parameter_trials_sha256": "20dd6117e2bfe2d19566f0cffbd312be8febb22a5a3b0be828402fef33b42eb8"
+  },
+  "variants": {
+    "corner-clamp-fixture": {
+      "common_status": "PASS",
+      "family_status": "PASS",
+      "exports_sha256": "6863081511c89ec5d53e2be67c4f65205da0eec57ef38f5d9a8b132a01bbc6b9",
+      "validation_sha256": "07e1cdc3cc58d5e17d462ca9976e4001354076533a189de24b1fb4c195295055",
+      "family_validation_sha256": "652e57e30bbdd7ad5970e7580b46fd4f959ddea4fa458eb29c1c036235f82630"
+    },
+    "fit-and-window-coupons": {
+      "common_status": "PASS",
+      "family_status": "PASS",
+      "exports_sha256": "067265c03df9837f30ab7f9c306997398948de0ce58836e93e220913fd563f51",
+      "validation_sha256": "f8d1e0e7c997b1d54700073c68d8d3628132e20576400e1b2c8def2e78b64d84",
+      "family_validation_sha256": "70cd70a617839ce408f5ab455bbe1de792a3e13c19f897a9e03df1ef2a67cb4e"
+    },
+    "micrometer-frame-cradle": {
+      "common_status": "PASS",
+      "family_status": "PASS",
+      "exports_sha256": "eec03d3de20c38a865b6ffd561f1991adb9fa0f555126858da780bf746955e1c",
+      "validation_sha256": "4b7bf0c7e92f3d51783a09844465c17a14cc6ffc3c1f15e02603400e6fab57e2",
+      "family_validation_sha256": "d5548f33eb4251dc0b7192e800027871ed201f5becc216a8b6f09df637e59798"
+    },
+    "pcb-slide-cradle": {
+      "common_status": "PASS",
+      "family_status": "PASS",
+      "exports_sha256": "8722192fc1895a3e9ef5f70347a7baf19a9d895306c14c17dff72534a52fc7ba",
+      "validation_sha256": "0c592682776980dbd36d7c77ae00776a8c7a812fe9d50ff4cbda8e091646c718",
+      "family_validation_sha256": "ccb0ad1f47c0dad400503e4848cff0729f094535c51eafdf378e2824c8e5598a"
+    },
+    "square-fork-nest": {
+      "common_status": "PASS",
+      "family_status": "PASS",
+      "exports_sha256": "adc095dd019d6b19b761a4a1c7e80e88747555bb3a28580bcfb87e9daccbd726",
+      "validation_sha256": "4e393a8f583baf0c728674283e1049b33800a2be105241389d38b178e8cf358d",
+      "family_validation_sha256": "452b55e42fdbba4c59ca7a6a3578867483868ce2c3a64a06798caab445a07b3f"
+    }
+  },
+  "parts": [
+    {
+      "variant": "corner-clamp-fixture",
+      "part": "corner-fixture",
+      "stl_sha256": "50491b287f56de659a31391184bc1fcb403d93e60a36a19a4c156afe67f5ce01",
+      "step_sha256": "eaade2bcf304f08f47f5316e8b48eb5d67f99e898d8013e4c40f2ed4f8683482",
+      "extents_mm": [
+        144.0,
+        144.0,
+        38.0
+      ],
+      "volume_mm3": 116153.57078933217,
+      "assembly_quantity": 1,
+      "print_orientation": "Use the exported orientation, flat first face at Z=0",
+      "support_policy": null,
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode_sha256": "c515981a021c28d870c04ad05b632fc29b32cdd2f79e167449a5635525ce9f6b",
+          "support_path_mm": 0,
+          "estimated_mass_g": 112.93,
+          "estimated_time": "4h 58m 14s"
+        },
+        {
+          "supports_enabled": true,
+          "gcode_sha256": "88692ca7bb4a84dc40f216eeadfc06a8961190e7321be7fa295f4df5b1eda583",
+          "support_path_mm": 0,
+          "estimated_mass_g": 112.93,
+          "estimated_time": "4h 58m 14s"
+        }
+      ]
+    },
+    {
+      "variant": "fit-and-window-coupons",
+      "part": "seat-gauge",
+      "stl_sha256": "f29b10a80d9f6c5694551fab7fe90083e283bd8433cb570070a046de360a37e1",
+      "step_sha256": "ae8cbf011515491e882206741c9fa0858480ad6bd98f316d65bb6559f85b523e",
+      "extents_mm": [
+        114.0,
+        38.0,
+        12.0
+      ],
+      "volume_mm3": 33755.66999999997,
+      "assembly_quantity": 1,
+      "print_orientation": "Use the exported orientation, flat first face at Z=0",
+      "support_policy": null,
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode_sha256": "4fa8d9d94c37283e0248da589d612d93695c38c94445e7088539aebcc43465dc",
+          "support_path_mm": 0,
+          "estimated_mass_g": 34.17,
+          "estimated_time": "1h 30m 32s"
+        },
+        {
+          "supports_enabled": true,
+          "gcode_sha256": "a20d11973b2bf86f69775fab0754c8e261615586671122edff847996b6289b40",
+          "support_path_mm": 0,
+          "estimated_mass_g": 34.17,
+          "estimated_time": "1h 30m 32s"
+        }
+      ]
+    },
+    {
+      "variant": "fit-and-window-coupons",
+      "part": "rest-gauge",
+      "stl_sha256": "92f89f421de400615d47900e55a1b0a5b30c787cae822553113a54ad80d59293",
+      "step_sha256": "699dab29172069080149f3667af70d5858bc809de4cf0a73294c38aa207d8068",
+      "extents_mm": [
+        14.0000002,
+        20.0000002,
+        7.8
+      ],
+      "volume_mm3": 1391.6640000000004,
+      "assembly_quantity": 1,
+      "print_orientation": "Use the exported orientation, flat first face at Z=0",
+      "support_policy": null,
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode_sha256": "65ef24042d87a9291d67551cbc6604367927c9c3b6ed31a5ae094ff92161d5b6",
+          "support_path_mm": 0,
+          "estimated_mass_g": 1.68,
+          "estimated_time": "6m 15s"
+        },
+        {
+          "supports_enabled": true,
+          "gcode_sha256": "9e646ca196020ea1125b2d5afc76becde6c6917cb1115747e1a0168586ad896d",
+          "support_path_mm": 0,
+          "estimated_mass_g": 1.68,
+          "estimated_time": "6m 15s"
+        }
+      ]
+    },
+    {
+      "variant": "fit-and-window-coupons",
+      "part": "hardware-gauge",
+      "stl_sha256": "79691f0e6239aa449eaaeab699772ca9bdedf227a9378a3f717388cff6d7cc4f",
+      "step_sha256": "37a87f3ca67cd8a8692cfd1dbd61e203e1ccf884656a4f3a5a598dfc0dc2954b",
+      "extents_mm": [
+        80.0,
+        28.0,
+        8.0
+      ],
+      "volume_mm3": 17085.72900911396,
+      "assembly_quantity": 1,
+      "print_orientation": "Use the exported orientation, flat first face at Z=0",
+      "support_policy": null,
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode_sha256": "701de2838432ef4dfc06d2b0a532758ae95b6388e87ee1e935afe4d5c74ea3d7",
+          "support_path_mm": 0,
+          "estimated_mass_g": 14.13,
+          "estimated_time": "43m 51s"
+        },
+        {
+          "supports_enabled": true,
+          "gcode_sha256": "e16c13c2058fc094a8d052c16e60a35776b81690b2eb6b2f6985eaf60aa29ec7",
+          "support_path_mm": 0,
+          "estimated_mass_g": 14.13,
+          "estimated_time": "43m 51s"
+        }
+      ]
+    },
+    {
+      "variant": "fit-and-window-coupons",
+      "part": "window-section",
+      "stl_sha256": "9dc0c0df2afb867a42c274bf2016d39ea6b6591cd52bea7401937ae83d6dc8b8",
+      "step_sha256": "11dba7745c6f5419c6f1c9f51b2b3f3c14998ed6e8b3959a4a335e9a438da893",
+      "extents_mm": [
+        42.0,
+        48.0,
+        38.0
+      ],
+      "volume_mm3": 21179.51673507244,
+      "assembly_quantity": 1,
+      "print_orientation": "Use the exported orientation, flat first face at Z=0",
+      "support_policy": null,
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode_sha256": "3d6e6170f1cbb2d0df3bf129a11c165e7f0f78eac5ff2f865d27484d254195a9",
+          "support_path_mm": 0,
+          "estimated_mass_g": 21.25,
+          "estimated_time": "1h 0m 49s"
+        },
+        {
+          "supports_enabled": true,
+          "gcode_sha256": "b08324106770345483c389f0c5de0d5c0de4d4ab491807e125400e439562d42d",
+          "support_path_mm": 0,
+          "estimated_mass_g": 21.25,
+          "estimated_time": "1h 0m 49s"
+        }
+      ]
+    },
+    {
+      "variant": "fit-and-window-coupons",
+      "part": "side-clamp-section",
+      "stl_sha256": "02e6a63c039c3313733fda09ee6a8b1044071dc4bb4ae5bc85ffc376a318211a",
+      "step_sha256": "c4c6568e01de1a89e376755cc40052c4861681e805224161b0d9352407c9bb29",
+      "extents_mm": [
+        24.0,
+        24.70000000000001,
+        18.000000000000004
+      ],
+      "volume_mm3": 6813.260000704711,
+      "assembly_quantity": 1,
+      "print_orientation": "Use the exported orientation, flat first face at Z=0",
+      "support_policy": "Local removable support recommended at the horizontal side nut/screw roofs. Allow support from the model as well as the bed; build-plate-only support can miss the internal rail-channel starts. Print crown-down as exported. Remove all support before inserting nuts or fitting rails, then check full nut backing contact, bolt passage and free sliding. Test the actual-interface coupon first.",
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode_sha256": "99301561031d9db5d9a09ba1786a16a19917ec091377103e3a0e2efb267b6ab7",
+          "support_path_mm": 0,
+          "estimated_mass_g": 7.34,
+          "estimated_time": "23m 25s"
+        },
+        {
+          "supports_enabled": true,
+          "gcode_sha256": "52300fea797b4a41f9bfd0970c6c56986499fae41f6279f005c748b50127e92e",
+          "support_path_mm": 446.9217961209207,
+          "estimated_mass_g": 7.44,
+          "estimated_time": "23m 48s"
+        }
+      ]
+    },
+    {
+      "variant": "fit-and-window-coupons",
+      "part": "mating-rail",
+      "stl_sha256": "782b5aba344575a957ca5e8206b5095a1f24707cf78be74d875ea9019b7ff444",
+      "step_sha256": "cfa17495df5f54c40ae6a7bfb76b2964d497d0e6690fcd9ef3931436eab939b3",
+      "extents_mm": [
+        48.0,
+        12.0,
+        16.0
+      ],
+      "volume_mm3": 9144.0,
+      "assembly_quantity": 1,
+      "print_orientation": "Use the exported orientation, flat first face at Z=0",
+      "support_policy": "Print base-down as exported; no supports are intended for the upright rail.",
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode_sha256": "d050edcf192f927fd0ea89d041c12bb41f452ed42b02a1e420ad3bcf7349c7e6",
+          "support_path_mm": 0,
+          "estimated_mass_g": 7.58,
+          "estimated_time": "20m 6s"
+        },
+        {
+          "supports_enabled": true,
+          "gcode_sha256": "1d11d1ec57fd2287a856f073a36905a2d7528fd994dcfe9013e60a59773ca293",
+          "support_path_mm": 0,
+          "estimated_mass_g": 7.58,
+          "estimated_time": "20m 6s"
+        }
+      ]
+    },
+    {
+      "variant": "micrometer-frame-cradle",
+      "part": "frame-cradle",
+      "stl_sha256": "523abc9e78066b7b6560aff3f32e26cda91568a2ac517366f7f6381042deb72d",
+      "step_sha256": "fc15870b8233a22f7c93f5a08a91001c75a77d9cbe9b42ecf668cfd3e3a0f91d",
+      "extents_mm": [
+        166.0,
+        73.0,
+        26.000000000000004
+      ],
+      "volume_mm3": 68643.46999999997,
+      "assembly_quantity": 1,
+      "print_orientation": "Use the exported orientation, flat first face at Z=0",
+      "support_policy": null,
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode_sha256": "684d27d00070b9ed546ae4c056adaa6951362c8950b8ef21a626b6fb138c6b7e",
+          "support_path_mm": 0,
+          "estimated_mass_g": 70.94,
+          "estimated_time": "3h 6m 24s"
+        },
+        {
+          "supports_enabled": true,
+          "gcode_sha256": "6ef6dbcdbd7d7c3c9ab031c09faec992a89a6b27ea87d59c471b9c70402ebf64",
+          "support_path_mm": 0,
+          "estimated_mass_g": 70.94,
+          "estimated_time": "3h 6m 24s"
+        }
+      ]
+    },
+    {
+      "variant": "micrometer-frame-cradle",
+      "part": "frame-rest",
+      "stl_sha256": "8b4f9e1fad780a9a7f47055e5ceaacd879b55f0707e126bd497b9d2bbd2aeb9a",
+      "step_sha256": "e50c894f34ebfac23b8c2cdc825db870389d3412085910fbe4b10079325d99bb",
+      "extents_mm": [
+        12.0000002,
+        12.0000002,
+        9.0
+      ],
+      "volume_mm3": 1012.8533333333334,
+      "assembly_quantity": 3,
+      "print_orientation": "Use the exported orientation, flat first face at Z=0",
+      "support_policy": null,
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode_sha256": "e34b2cf96015ce2279561b8206854f503d956f5614680d2f0c79e290a6c31426",
+          "support_path_mm": 0,
+          "estimated_mass_g": 1.26,
+          "estimated_time": "6m 25s"
+        },
+        {
+          "supports_enabled": true,
+          "gcode_sha256": "ae6300f0435b4a3b87742e9f1a8c48799356deb9c9aee491c44cc2a7861df7fc",
+          "support_path_mm": 0,
+          "estimated_mass_g": 1.26,
+          "estimated_time": "6m 25s"
+        }
+      ]
+    },
+    {
+      "variant": "pcb-slide-cradle",
+      "part": "rail-base",
+      "stl_sha256": "051bc7179c4dfd74b29e582ed4a40b457d5e47a79caaedda8219368ad5b7b0b1",
+      "step_sha256": "71faa74b777c02d9661d2dbc312a554142060e97b46350682484012bb052887b",
+      "extents_mm": [
+        200.0,
+        110.0,
+        16.0
+      ],
+      "volume_mm3": 86584.8,
+      "assembly_quantity": 1,
+      "print_orientation": "Use the exported orientation, flat first face at Z=0",
+      "support_policy": null,
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode_sha256": "3e178542593ffeb79087310e3eb53794ba1e418c3616266ec3375b9a5861ae0e",
+          "support_path_mm": 0,
+          "estimated_mass_g": 72.44,
+          "estimated_time": "3h 2m 7s"
+        },
+        {
+          "supports_enabled": true,
+          "gcode_sha256": "32b27411afd2ebbe3d149f85e284043d56d4e4f465b69cce6b9ec5614d2e683d",
+          "support_path_mm": 0,
+          "estimated_mass_g": 72.44,
+          "estimated_time": "3h 2m 7s"
+        }
+      ]
+    },
+    {
+      "variant": "pcb-slide-cradle",
+      "part": "sliding-carriage",
+      "stl_sha256": "419044cbe13bfb0a63ac3f0a2346976129d48c00405e4bc2c8e1ea4621901d2d",
+      "step_sha256": "c7ab848a079459bb08025b99cf6ddafd7e07596c9ff873a1074d5219849d3c4c",
+      "extents_mm": [
+        32.0,
+        122.7,
+        18.000000000000014
+      ],
+      "volume_mm3": 32192.856300088915,
+      "assembly_quantity": 2,
+      "print_orientation": "Use the exported orientation, flat first face at Z=0",
+      "support_policy": "Local removable support recommended at the horizontal side nut/screw roofs. Allow support from the model as well as the bed; build-plate-only support can miss the internal rail-channel starts. Print crown-down as exported. Remove all support before inserting nuts or fitting rails, then check full nut backing contact, bolt passage and free sliding. Test the actual-interface coupon first.",
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode_sha256": "0fc0c45e301d5df3f4ad2c2b2e2de8441e001c244dd37646f2cdd56c50a3c776",
+          "support_path_mm": 0,
+          "estimated_mass_g": 30.06,
+          "estimated_time": "1h 30m 13s"
+        },
+        {
+          "supports_enabled": true,
+          "gcode_sha256": "7962295ffa77499f94ff47cdd311f481b25866bd54ebc6ed2a0bf7101723dcc9",
+          "support_path_mm": 2672.0611283183744,
+          "estimated_mass_g": 30.73,
+          "estimated_time": "1h 32m 47s"
+        }
+      ]
+    },
+    {
+      "variant": "pcb-slide-cradle",
+      "part": "board-edge-rest",
+      "stl_sha256": "a9212b545fb88c8908a020b4310c791199cfd66e6ca58524cca343f0ac3a30c2",
+      "step_sha256": "f89e9cc1eefe332b227091f7b1b466287dc51f05c343ee721628f31acf893780",
+      "extents_mm": [
+        16.5,
+        14.0,
+        11.0
+      ],
+      "volume_mm3": 2104.353458487836,
+      "assembly_quantity": 4,
+      "print_orientation": "Use the exported orientation, flat first face at Z=0",
+      "support_policy": null,
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode_sha256": "aed94870059fff4712068af1a8d5309a926eb7422e8a118a1fddb6c6eff1f4be",
+          "support_path_mm": 0,
+          "estimated_mass_g": 2.65,
+          "estimated_time": "11m 19s"
+        },
+        {
+          "supports_enabled": true,
+          "gcode_sha256": "4da56e588dd5143af6c45bf9a6defc66b3d2e4d6516d026e32016cdeefa14d63",
+          "support_path_mm": 0,
+          "estimated_mass_g": 2.65,
+          "estimated_time": "11m 19s"
+        }
+      ]
+    },
+    {
+      "variant": "square-fork-nest",
+      "part": "square-nest",
+      "stl_sha256": "1b0376c3e9ddd0d0fc9e52de12afbebf25f9af6c0cc1b88b6eaeb44aa210e776",
+      "step_sha256": "0dfec7d149c99dfbb443c5cf5acc461eb262a0b35aee01888a9fa6a261e074f6",
+      "extents_mm": [
+        206.0,
+        112.0,
+        22.000000000000014
+      ],
+      "volume_mm3": 88246.06327647208,
+      "assembly_quantity": 1,
+      "print_orientation": "Use the exported orientation, flat first face at Z=0",
+      "support_policy": null,
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode_sha256": "822e78aa06d7a590058025b2165b5795d31a7fe6e54e6c5adee92c819a1757ea",
+          "support_path_mm": 0,
+          "estimated_mass_g": 91.51,
+          "estimated_time": "3h 53m 1s"
+        },
+        {
+          "supports_enabled": true,
+          "gcode_sha256": "7aa4435d771af7d1a0eb8c286e55d4135c66db84382d4bb03a787e50e3a87270",
+          "support_path_mm": 0,
+          "estimated_mass_g": 91.51,
+          "estimated_time": "3h 53m 1s"
+        }
+      ]
+    },
+    {
+      "variant": "square-fork-nest",
+      "part": "stock-rest",
+      "stl_sha256": "92f89f421de400615d47900e55a1b0a5b30c787cae822553113a54ad80d59293",
+      "step_sha256": "b638cf269fbaa02e1b97ab81fedd1f894856be951e38c7e55ba41d6e1970e353",
+      "extents_mm": [
+        14.0000002,
+        20.0000002,
+        7.8
+      ],
+      "volume_mm3": 1391.6640000000004,
+      "assembly_quantity": 2,
+      "print_orientation": "Use the exported orientation, flat first face at Z=0",
+      "support_policy": null,
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode_sha256": "ed7b56223399064cd515e3b1a5abf6b6300d509a8d38bcb0ea8908c3ff88a4b1",
+          "support_path_mm": 0,
+          "estimated_mass_g": 1.68,
+          "estimated_time": "6m 15s"
+        },
+        {
+          "supports_enabled": true,
+          "gcode_sha256": "db9bbcb60601fe34bf242b3128ea24ca1444b40b4e5165d5476ad3e89d7267f5",
+          "support_path_mm": 0,
+          "estimated_mass_g": 1.68,
+          "estimated_time": "6m 15s"
+        }
+      ]
+    },
+    {
+      "variant": "square-fork-nest",
+      "part": "blade-rest",
+      "stl_sha256": "b997c0447e0dc85fa35b1ac8584d4891d208ce8910c149ff915b1f6bec318dab",
+      "step_sha256": "fb965d2076caffd66a77324fc5b1285b9b597ebd917e63984ce282257df271ae",
+      "extents_mm": [
+        14.0000002,
+        20.0000002,
+        10.8
+      ],
+      "volume_mm3": 2219.9039999999995,
+      "assembly_quantity": 1,
+      "print_orientation": "Use the exported orientation, flat first face at Z=0",
+      "support_policy": null,
+      "slices": [
+        {
+          "supports_enabled": false,
+          "gcode_sha256": "4c61107cbd2690322d7b3af473f3023e5c6bf0b34c56631b389f62a50a509eaa",
+          "support_path_mm": 0,
+          "estimated_mass_g": 2.3,
+          "estimated_time": "8m 0s"
+        },
+        {
+          "supports_enabled": true,
+          "gcode_sha256": "bc131bd233f8c476308d0ed6a5ce46e37441a56affc89c34854fb1fc46cd2b1d",
+          "support_path_mm": 0,
+          "estimated_mass_g": 2.3,
+          "estimated_time": "8m 0s"
+        }
+      ]
+    }
+  ],
+  "qualification_scope": "Exact CAD BRep validity and self-interference; independently inspected STL topology, degeneracy, components, volume and STEP agreement; finite transverse mesh sections, all exposed horizontal faces and named wall/opening probes; posed STEP contact, gravity stops and lifted negative controls; named insertion/withdrawal samples. This is not global thickness or continuous-motion certification.",
+  "critical_functional_results": {
+    "square_instrument_contact_mm2": 828.2399999999998,
+    "micrometer_frame_contact_mm2": 420.24,
+    "micrometer_sensitive_clearance_mm": {
+      "anvil": 3.0,
+      "sleeve-thimble": 1.0,
+      "spindle": 1.4142135623730951
+    },
+    "pcb_board_contact_mm2": 171.04000000000008,
+    "pcb_component_gap_mm": 2.3999999999999986,
+    "pcb_component_edge_keepout_mm": 5.5,
+    "pcb_each_carriage_contact_mm2": [
+      768.0,
+      768.0
+    ],
+    "pcb_each_edge_rest_contact_mm2": [
+      214.51469155662534,
+      214.51469155662534,
+      214.51469155662534,
+      214.5146915566254
+    ],
+    "corner_reference_angle_deg": 90.0,
+    "corner_stock_contact_mm2": [
+      1754.452573634896,
+      1530.0
+    ],
+    "new_actual_interface_coupon": {
+      "named_mesh_probes": [
+        {
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "expected_mm": 12.7,
+          "label": "Coupon actual rail channel",
+          "opening_mm": 12.699999809265137,
+          "point_mm": [
+            8,
+            0,
+            6.0
+          ]
+        },
+        {
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "expected_mm": 7.3,
+          "label": "Coupon horizontal nut AF",
+          "opening_mm": 7.299999237060547,
+          "point_mm": [
+            0,
+            6.85,
+            6.0
+          ]
+        },
+        {
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "expected_mm": 4.4,
+          "label": "Coupon horizontal bolt diameter",
+          "opening_mm": 4.399130344390869,
+          "point_mm": [
+            0,
+            11.35,
+            6.0
+          ]
+        },
+        {
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "label": "Coupon nut backing wall",
+          "material_mm": 2.5,
+          "minimum_mm": 2,
+          "point_mm": [
+            2.8,
+            10.45,
+            6.0
+          ]
+        },
+        {
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "label": "Coupon crown plate",
+          "material_mm": 6.0,
+          "minimum_mm": 5,
+          "point_mm": [
+            0,
+            0,
+            15.0
+          ]
+        },
+        {
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "label": "Coupon mating rail width",
+          "material_mm": 12.0,
+          "minimum_mm": 10,
+          "point_mm": [
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "label": "Coupon mating rail height",
+          "material_mm": 16.0,
+          "minimum_mm": 12,
+          "point_mm": [
+            0,
+            0,
+            3
+          ]
+        }
+      ],
+      "nut_backing": {
+        "contact_area_mm2": 27.229936342062906,
+        "contact_patches": [
+          {
+            "area_mm2": 27.229936342062906,
+            "z_mm": -9.849999999999998
+          }
+        ],
+        "downward_intersection_mm3": 1.3614968171031707,
+        "downward_probe_mm": 0.05,
+        "expected_contact_fraction": 1.0000000000000007,
+        "gap_mm": 0.0,
+        "lifted_horizontal_contact_area_mm2": 0.0,
+        "lifted_negative_rejected": true,
+        "negative_lift_mm": 0.2,
+        "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+        "seated_intersection_mm3": 0.0,
+        "status": "PASS"
+      },
+      "screw_inward_probe_intersection_mm3": 0.6283185307179225,
+      "screw_released_gap_mm": 0.5999999999999943,
+      "seating": {
+        "contact_area_mm2": 287.9999999999999,
+        "contact_patches": [
+          {
+            "area_mm2": 287.9999999999999,
+            "z_mm": 15.999999999999996
+          }
+        ],
+        "downward_intersection_mm3": 14.400000000001096,
+        "downward_probe_mm": 0.05,
+        "expected_contact_fraction": 0.9999999999999996,
+        "gap_mm": 0.0,
+        "lifted_horizontal_contact_area_mm2": 0.0,
+        "lifted_negative_rejected": true,
+        "negative_lift_mm": 0.2,
+        "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+        "seated_intersection_mm3": 0.0,
+        "status": "PASS"
+      },
+      "support_removal_scope": "Geometric access and actual slicer support are reviewed separately. Removal force and resulting fit need this coupon to be printed.",
+      "travel": [
+        {
+          "bearing": {
+            "contact_area_mm2": 287.9999999999999,
+            "contact_patches": [
+              {
+                "area_mm2": 287.9999999999999,
+                "z_mm": 15.999999999999996
+              }
+            ],
+            "downward_intersection_mm3": 14.400000000001096,
+            "downward_probe_mm": 0.05,
+            "expected_contact_fraction": 0.9999999999999996,
+            "gap_mm": 0.0,
+            "lifted_horizontal_contact_area_mm2": 0.0,
+            "lifted_negative_rejected": true,
+            "negative_lift_mm": 0.2,
+            "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+            "seated_intersection_mm3": 0.0,
+            "status": "PASS"
+          },
+          "offset_x_mm": -8
+        },
+        {
+          "bearing": {
+            "contact_area_mm2": 287.9999999999999,
+            "contact_patches": [
+              {
+                "area_mm2": 287.9999999999999,
+                "z_mm": 15.999999999999996
+              }
+            ],
+            "downward_intersection_mm3": 14.400000000001096,
+            "downward_probe_mm": 0.05,
+            "expected_contact_fraction": 0.9999999999999996,
+            "gap_mm": 0.0,
+            "lifted_horizontal_contact_area_mm2": 0.0,
+            "lifted_negative_rejected": true,
+            "negative_lift_mm": 0.2,
+            "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+            "seated_intersection_mm3": 0.0,
+            "status": "PASS"
+          },
+          "offset_x_mm": 0
+        },
+        {
+          "bearing": {
+            "contact_area_mm2": 287.9999999999999,
+            "contact_patches": [
+              {
+                "area_mm2": 287.9999999999999,
+                "z_mm": 15.999999999999996
+              }
+            ],
+            "downward_intersection_mm3": 14.400000000001096,
+            "downward_probe_mm": 0.05,
+            "expected_contact_fraction": 0.9999999999999996,
+            "gap_mm": 0.0,
+            "lifted_horizontal_contact_area_mm2": 0.0,
+            "lifted_negative_rejected": true,
+            "negative_lift_mm": 0.2,
+            "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+            "seated_intersection_mm3": 0.0,
+            "status": "PASS"
+          },
+          "offset_x_mm": 8
+        }
+      ],
+      "withdrawal": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "samples": [
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 0.0
+          },
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 0.2
+          },
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 1.0
+          },
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 6.0
+          },
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 18.0
+          }
+        ],
+        "scope": "Named finite sample positions, not a continuous swept-volume proof",
+        "status": "PASS"
+      }
+    }
+  },
+  "visual_review": {
+    "prior_reviewed_source": "50ab0ff95c2d315b53ab99ca2c5ed0a83ee0dd16",
+    "prior_run": 48193759084,
+    "unchanged_meshes_authenticated": 13,
+    "identical_prior_review_pngs_authenticated": 33,
+    "retained_observations": [
+      "Square: continuous first-layer footprint; socket floors and crown ramps retain actual deposited paths. No automatic supports.",
+      "Micrometer: actual layers Z5.28, 5.52 and 5.76 show flush square guard toes backed by the base. The earlier small floor islands are removed. Sill transition at actual Z7.68 remains backed. No automatic supports.",
+      "PCB: rail base, edge posts and bearing geometry remain unchanged. Carriage nut/bore roof supports are accessible through outer openings and the open rail channel.",
+      "Corner: first layer, glue-groove floor, rib starts, port posts and gabled closure at actual Z30.24 were reviewed. No automatic supports."
+    ],
+    "new_coupon_images": [
+      {
+        "path": "build/industrial-fabrication-002/review/measurement-assembly-fixtures/measurement-assembly-fixtures--fit-and-window-coupons--side-clamp-section--support-probe--critical-1.png",
+        "sha256": "d5702662fd118acd73c888116961423dc9a27dc88ea558733873e910852b6406"
+      },
+      {
+        "path": "build/industrial-fabrication-002/review/measurement-assembly-fixtures/measurement-assembly-fixtures--fit-and-window-coupons--side-clamp-section--support-probe--critical-2.png",
+        "sha256": "2edccfb0f074eb00490298676089861558b3792f73d03f6e00954ddf973a0e90"
+      },
+      {
+        "path": "build/industrial-fabrication-002/review/measurement-assembly-fixtures/measurement-assembly-fixtures--fit-and-window-coupons--mating-rail--critical-1.png",
+        "sha256": "71e137ae1b8bc2659c86f0e5885669920ca075e9bf3a806bea960d70aa2ecc33"
+      },
+      {
+        "path": "build/industrial-fabrication-002/previews/measurement-assembly-fixtures--fit-and-window-coupons--assembled.png",
+        "sha256": "28d1c512d707670fd4f84c15dff194b092c23ffecb6f19c237558be8f810bc58"
+      }
+    ],
+    "new_coupon_observations": [
+      "Crown-down section: deposited Z0.24, 0.48 and 0.72 show a continuous broad crown footprint; the outside support foot is separate and accessible.",
+      "At Z5.76 and 6.00 the crown remains continuous. Guide walls start at Z6.24 on previously deposited material, with no added outward shelf.",
+      "Actual nut opening starts between Z8.40 and 8.64. Local support occupies its open channel and external side. Z12.80 shows the supported horizontal opening explicitly.",
+      "The roof closes across local bridge-role paths at Z15.84 after support extends to Z15.40. Z16.08, 17.76 and 18.00 retain continuous wall paths. No unexpected support region was found.",
+      "The rail has continuous first-layer paths at Z0.24, 0.48 and 0.72 and a supported top over infill. Its support probe is zero.",
+      "The actual-mesh assembly preview shows the section cheeks straddling the separate short rail; the declared seating pose is independently proven by STEP contact."
+    ]
+  },
+  "support_decision": {
+    "status": "RETAIN_ACCESSIBLE_LOCAL_SUPPORT",
+    "policy": "For the full sliding carriage and actual side-clamp section, print crown-down with supports allowed from the model as well as the bed. Build-plate-only can omit internal channel starts. Remove support before nuts, screws or rails are installed. Test the actual-interface coupon first.",
+    "full_carriage": {
+      "support_path_mm": 2672.0611283183744,
+      "estimated_added_mass_g": 0.67,
+      "estimated_added_time_seconds": 154,
+      "source_geometry_unchanged_from_prior_review": true,
+      "support_z_range_mm": [
+        0.24,
+        15.4
+      ],
+      "support_locations": "Outer wall approach, open rail channel, horizontal nut/screw opening only"
+    },
+    "coupon": {
+      "gcode_sha256": "52300fea797b4a41f9bfd0970c6c56986499fae41f6279f005c748b50127e92e",
+      "support_path_mm": 446.9217961209207,
+      "bounds_print_coordinates_mm": [
+        [
+          -6.082999999999998,
+          -15.407999999999987,
+          0.24
+        ],
+        [
+          6.082999999999998,
+          -5.719999999999999,
+          15.4
+        ]
+      ],
+      "regions": {
+        "outside outer wall": {
+          "path_mm": 67.57100000000034,
+          "z_min": 0.24,
+          "z_max": 13.72,
+          "x_abs_max": 6.082999999999998
+        },
+        "open rail channel": {
+          "path_mm": 73.72000000000008,
+          "z_min": 9.2,
+          "z_max": 15.4,
+          "x_abs_max": 1.5209999999999866
+        },
+        "horizontal nut/screw opening": {
+          "path_mm": 305.6307961209203,
+          "z_min": 9.2,
+          "z_max": 15.4,
+          "x_abs_max": 3.0829999999999984
+        }
+      },
+      "estimated_added_mass_g": 0.1,
+      "estimated_added_time_seconds": 23
+    },
+    "cleanup_acceptance": "Preserve the 2.5 mm backing wall and nominal 1.45 mm pocket-to-bore rim; require full nut-face seating, unobstructed measured 4 mm shank passage, screw release and rail travel. Removal force and post-cleanup fit require a physical print."
+  },
+  "parameter_trials": {
+    "status": "PASS",
+    "cases": [
+      {
+        "id": "longer-square-with-wider-blade-and-raised-rest",
+        "status": "PASS",
+        "overrides": {
+          "blade_face_offset": 4,
+          "blade_length": 185,
+          "blade_width": 28,
+          "height": 26,
+          "rest_rise": 5.4,
+          "rest_y": 24,
+          "stock_length": 110,
+          "stock_width": 28
+        },
+        "observed_rejection": null
+      },
+      {
+        "id": "longer-wider-pcb-with-deeper-components",
+        "status": "PASS",
+        "overrides": {
+          "board_length": 140,
+          "board_width": 90,
+          "component_drop": 6,
+          "post_bolt_length": 20,
+          "post_rise": 9
+        },
+        "observed_rejection": null
+      },
+      {
+        "id": "reject-pcb-component-collision",
+        "status": "PASS_EXPECTED_REJECTION",
+        "overrides": {
+          "component_drop": 7
+        },
+        "observed_rejection": "Board underside envelope reaches the carriage"
+      },
+      {
+        "id": "reject-thin-clamp-window-posts",
+        "status": "PASS_EXPECTED_REJECTION",
+        "overrides": {
+          "clamp_stations": [
+            40,
+            64
+          ]
+        },
+        "observed_rejection": "Clamp windows leave thin wall posts"
+      }
+    ]
+  },
+  "remaining_limits": [
+    "No parts have been physically printed or instrument-fitted. Actual instrument, board, hardware and clamp envelopes must be measured and substituted.",
+    "Support removal, sliding friction, first-layer expansion, nut retention, creep, torque and load capacity remain untested.",
+    "The micrometer and square models are generic contact-envelope witnesses, not manufacturer models. The owner must verify a stable centre of mass and keep sensitive surfaces unloaded.",
+    "PCB use is cold and unpowered; no thermal, ESD, soldering, clamping-pressure or board-stress qualification.",
+    "Corner angle is exact in CAD; printed angle, warpage, clamp loads and glue compatibility remain provisional.",
+    "Slicer figures use the declared generic 0.6 mm nozzle analysis profile. G-code is analysis only and must be regenerated for the actual printer."
+  ]
+}

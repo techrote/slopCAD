@@ -1,0 +1,55 @@
+{
+  "qualified_source_commit": "3c45193d621f7000ba4607fa3b48c9c0010bae57",
+  "model_publication_commit": "06fe05a1e90855a09e2b11ac0c57a18b32c5915a",
+  "run_id": 48198290393,
+  "artifacts": [
+    {
+      "id": 16236805391,
+      "name": "SLOPCAD-industrial-fabrication-002",
+      "bytes": 106692046,
+      "sha256": "1f9c1a5c875e5ea5114342ec10ea5167ffea56edab8cd6030a062063504df315",
+      "url": "https://github.com/techrote/slopCAD/actions/runs/48198290393/artifacts/16236805391"
+    },
+    {
+      "id": 16236371020,
+      "name": "SLOPCAD-catalogue-002",
+      "bytes": 2490948,
+      "sha256": "41706fb99371e03f47d9efa7495e39d463a847713462e2bdca050c9edd27e0f0",
+      "url": "https://github.com/techrote/slopCAD/actions/runs/48198290393/artifacts/16236371020"
+    },
+    {
+      "id": 16235597204,
+      "name": "fabrication2-measurement-assembly-fixtures",
+      "bytes": 28209397,
+      "sha256": "58ab19d17629be0d940b014573c7e28fc2cdf8812db2fb962ed2b222781cae3b",
+      "url": "https://github.com/techrote/slopCAD/actions/runs/48198290393/artifacts/16235597204"
+    },
+    {
+      "id": 16235315795,
+      "name": "fabrication2-tool-access-systems",
+      "bytes": 31196909,
+      "sha256": "102fd18f9d07c817d58ce3d2add08a6d15e75589be5949d6f83ad0019039ecad",
+      "url": "https://github.com/techrote/slopCAD/actions/runs/48198290393/artifacts/16235315795"
+    },
+    {
+      "id": 16233989447,
+      "name": "fabrication2-bench-service-systems",
+      "bytes": 43583347,
+      "sha256": "8865dca5a8dd84094c62554f2ffce52b03a324c70db7d55a9c34771198e84c17",
+      "url": "https://github.com/techrote/slopCAD/actions/runs/48198290393/artifacts/16233989447"
+    }
+  ],
+  "status": "DIGITAL_QUALIFICATION_AND_DELIVERY_PASS",
+  "physical_disposition": "Experimental / Draft / HOLD - unprinted",
+  "product_count": 12,
+  "variant_count": 17,
+  "stl_step_pair_entries": 41,
+  "actual_slices": 82,
+  "safe_parameter_cases": 6,
+  "expected_rejections": 7,
+  "common_regression_tests": 11,
+  "protected_history_files": 338,
+  "reviewed_pdf_pages": 32,
+  "review_type": "AI-assisted source, mesh, actual-toolpath and PDF review; no physical print performed",
+  "final_documentation_scope": "These review files add evidence only. The workflow qualified the stated source commit, not this subsequent documentary commit."
+}

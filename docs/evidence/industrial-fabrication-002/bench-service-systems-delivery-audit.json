@@ -1,0 +1,766 @@
+{
+  "artifact_id": 16233989447,
+  "artifact_sha256": "8865dca5a8dd84094c62554f2ffce52b03a324c70db7d55a9c34771198e84c17",
+  "artifact_size_bytes": 43583347,
+  "files": [
+    {
+      "path": "projects/bench-service-systems/README.md",
+      "sha256": "6d19b22334025eb78e60ef350c9b7fdc0dc11b66291f2697466ddcf6006b3bee",
+      "bytes": 7355
+    },
+    {
+      "path": "projects/bench-service-systems/__pycache__/model.cpython-312.pyc",
+      "sha256": "6d4f23c1d10376e88b8bde1a5cee4db058f316dce6cd3a60fb6a72ae1faa0997",
+      "bytes": 39954
+    },
+    {
+      "path": "projects/bench-service-systems/__pycache__/validate.cpython-312.pyc",
+      "sha256": "915a23bbdd82f9b4bbfee43feb39153186e88e2e8c6b0b4f755e9faedc019701",
+      "bytes": 45116
+    },
+    {
+      "path": "projects/bench-service-systems/abrasive-sheet-folio/README.md",
+      "sha256": "f8ca5af6deb8d8cdb55c67d832f6243fe2ce1be1251d03f605f8039b25390e7e",
+      "bytes": 2994
+    },
+    {
+      "path": "projects/bench-service-systems/abrasive-sheet-folio/abrasive-folio-base-sections.svg",
+      "sha256": "9eccd38c79664c23f0d158c600e05fefa869a8cbeb572fe51985b59bd6cf2e25",
+      "bytes": 109013
+    },
+    {
+      "path": "projects/bench-service-systems/abrasive-sheet-folio/abrasive-folio-base.step",
+      "sha256": "7e93ee5efa5febea258859b2e1513b6295a60ce294b283e61953a3ae044a459a",
+      "bytes": 133882
+    },
+    {
+      "path": "projects/bench-service-systems/abrasive-sheet-folio/abrasive-folio-base.stl",
+      "sha256": "29020a21422571d6c844b0610f098251c70f66bc8175390e969d6aef41f45499",
+      "bytes": 18084
+    },
+    {
+      "path": "projects/bench-service-systems/abrasive-sheet-folio/abrasive-folio-divider-sections.svg",
+      "sha256": "47bd7af881efad2fcf87f8a1c126dd82386d96acff6f9562b24a32d962c49dc4",
+      "bytes": 91530
+    },
+    {
+      "path": "projects/bench-service-systems/abrasive-sheet-folio/abrasive-folio-divider.step",
+      "sha256": "913a60614434552d2967bdbb525bd87011c48ee01ae45146eaaa92e370c45685",
+      "bytes": 38455
+    },
+    {
+      "path": "projects/bench-service-systems/abrasive-sheet-folio/abrasive-folio-divider.stl",
+      "sha256": "a50ac4f4119f1832d27db7e86116198bdc4e17def623aaba9f4f9ace2ef23d02",
+      "bytes": 5084
+    },
+    {
+      "path": "projects/bench-service-systems/abrasive-sheet-folio/exports.json",
+      "sha256": "cb0b98679a7c846a1ab568a93a72806835c3ac0515ec247971c81126e5585f15",
+      "bytes": 6625
+    },
+    {
+      "path": "projects/bench-service-systems/abrasive-sheet-folio/family-validation.json",
+      "sha256": "941094a80bd5a1ae015a240ce71e413695e99d270757433eaff09ed4cea1028d",
+      "bytes": 25985
+    },
+    {
+      "path": "projects/bench-service-systems/abrasive-sheet-folio/params.json",
+      "sha256": "feab5fc4ce9a529dcb4816c70b076283cd70fddfca83567df007b20c09221c9c",
+      "bytes": 539
+    },
+    {
+      "path": "projects/bench-service-systems/abrasive-sheet-folio/validation.json",
+      "sha256": "9d01450803abdcc5bbcc92accb0734cef01c59280b75b788e94d68c2d30c80f6",
+      "bytes": 6251
+    },
+    {
+      "path": "projects/bench-service-systems/axle-fit-coupon/README.md",
+      "sha256": "bdb4ec48549e222d176cbcf4279dacf07070e7121126f7d505c839b25a273de9",
+      "bytes": 1567
+    },
+    {
+      "path": "projects/bench-service-systems/axle-fit-coupon/axle-seat-section-sections.svg",
+      "sha256": "df1803545b317d2e4f6e1cee9f115e725cfc7b8d746ed59367ca133d28a42f52",
+      "bytes": 75621
+    },
+    {
+      "path": "projects/bench-service-systems/axle-fit-coupon/axle-seat-section.step",
+      "sha256": "1bcbc57655a8fab45f7e10b0a4e04f6dbb30faa28f5c4899ed5f57f976da190a",
+      "bytes": 21933
+    },
+    {
+      "path": "projects/bench-service-systems/axle-fit-coupon/axle-seat-section.stl",
+      "sha256": "880a08d55fa85e0c71465a59044f8a400c148f4ef5f1caa945858fecc906813b",
+      "bytes": 3084
+    },
+    {
+      "path": "projects/bench-service-systems/axle-fit-coupon/axle-test-bar-sections.svg",
+      "sha256": "33d56920b0528569cd005429c899911fa5f2ecf0f36574fa3212e3787f1ef328",
+      "bytes": 56827
+    },
+    {
+      "path": "projects/bench-service-systems/axle-fit-coupon/axle-test-bar.step",
+      "sha256": "7071908e17127e237e0c411c10193a918f84e5dbea4547152808b8a72837da52",
+      "bytes": 23212
+    },
+    {
+      "path": "projects/bench-service-systems/axle-fit-coupon/axle-test-bar.stl",
+      "sha256": "38d1f023f719504702de9b16c5887e4f40b8ffc3f7790a6e1d71f853fa9eee68",
+      "bytes": 3084
+    },
+    {
+      "path": "projects/bench-service-systems/axle-fit-coupon/axle-test-keeper.step",
+      "sha256": "8aa00fd3e1fac9c80273ea25b78f93c9853a0f1dae9ac619f1af3febfc964f7b",
+      "bytes": 14384
+    },
+    {
+      "path": "projects/bench-service-systems/axle-fit-coupon/axle-test-keeper-sections.svg",
+      "sha256": "72fa02222b605c7c6a3351b4fa34e97d8e6d82f567c22f44b299b2c33eb174ab",
+      "bytes": 68684
+    },
+    {
+      "path": "projects/bench-service-systems/axle-fit-coupon/axle-test-keeper.stl",
+      "sha256": "051972bdae36108d3110c77500e173d6ed57fa2961d9f76ea9c63804d7032672",
+      "bytes": 1884
+    },
+    {
+      "path": "projects/bench-service-systems/axle-fit-coupon/exports.json",
+      "sha256": "e21281dce8047c26749b55810624621441ab6a49f5192bedc1f7101755144e2b",
+      "bytes": 6993
+    },
+    {
+      "path": "projects/bench-service-systems/axle-fit-coupon/family-validation.json",
+      "sha256": "961eca10d47df0a23f275652708821813a3e684d266d0fbad2582d899a0e469f",
+      "bytes": 5570
+    },
+    {
+      "path": "projects/bench-service-systems/axle-fit-coupon/params.json",
+      "sha256": "96f2ef3739eb1c4d8ee2fc84cf705c2d53719bfae02a2d156dd7aac9ec8166cb",
+      "bytes": 755
+    },
+    {
+      "path": "projects/bench-service-systems/axle-fit-coupon/validation.json",
+      "sha256": "445490d878c0a944acc8385d94505dc6b32ebb2bde05fe93255b6a2b243537f9",
+      "bytes": 8470
+    },
+    {
+      "path": "projects/bench-service-systems/cable-loom-stand/README.md",
+      "sha256": "15b0a9c0c1fd714722381c7914c19fa56b249709cd90f4304e42055e93798d76",
+      "bytes": 2796
+    },
+    {
+      "path": "projects/bench-service-systems/cable-loom-stand/cable-loom-comb-sections.svg",
+      "sha256": "a40fa5dfe500496bf0d5f890d814860fece2d409f513c76627c1724afd5c4eb0",
+      "bytes": 111887
+    },
+    {
+      "path": "projects/bench-service-systems/cable-loom-stand/cable-loom-comb.step",
+      "sha256": "d29828ebac04f9d4d73d13ded26a0daa1e460404d23738a2f21ece015fa6a35f",
+      "bytes": 72175
+    },
+    {
+      "path": "projects/bench-service-systems/cable-loom-stand/cable-loom-comb.stl",
+      "sha256": "8c4a85f252b3a6df4936228ebb44a6e03cfaf127d670f2fc0cd5d5cb28f53fa4",
+      "bytes": 104284
+    },
+    {
+      "path": "projects/bench-service-systems/cable-loom-stand/cable-loom-foot-sections.svg",
+      "sha256": "b1550eb19890095104f7f98bb4e04020a3fd6a78ed4e5a321629b4ab774e7194",
+      "bytes": 82574
+    },
+    {
+      "path": "projects/bench-service-systems/cable-loom-stand/cable-loom-foot.step",
+      "sha256": "7b9bf16c848c31bfe7e86153b90da494b775e60b65e3d02baf8aa5a810ae4703",
+      "bytes": 70138
+    },
+    {
+      "path": "projects/bench-service-systems/cable-loom-stand/cable-loom-foot.stl",
+      "sha256": "92962a7f09ca375de56126dcce4652753d3f0ddb42b8c3685fef491244a5b460",
+      "bytes": 9684
+    },
+    {
+      "path": "projects/bench-service-systems/cable-loom-stand/exports.json",
+      "sha256": "8bd6a62899a0579ed5e0ac2b3a6284c7775f7e85fac4dd29e182b1bbed50a7f1",
+      "bytes": 5649
+    },
+    {
+      "path": "projects/bench-service-systems/cable-loom-stand/family-validation.json",
+      "sha256": "226be73cdbfb5332058d6a24a28111771e582e6b136a5e111602ab308b3ec352",
+      "bytes": 14299
+    },
+    {
+      "path": "projects/bench-service-systems/cable-loom-stand/params.json",
+      "sha256": "9a76d01e2344f76107602c044f709d168383d8220dc21078d62703daf1341b8c",
+      "bytes": 641
+    },
+    {
+      "path": "projects/bench-service-systems/cable-loom-stand/validation.json",
+      "sha256": "5137b70b61fd9d0bcd6bf68f828a0bfbe296a7d977818e972ccf3cfba35fb8ad",
+      "bytes": 6148
+    },
+    {
+      "path": "projects/bench-service-systems/design-history.md",
+      "sha256": "676e3c38c803d0273a7e60328c54c59605ae657261daa3ab49433458c4c10970",
+      "bytes": 5109
+    },
+    {
+      "path": "projects/bench-service-systems/evidence/comb-buried-diagonal-paths.png",
+      "sha256": "f53c4b1b2774475284983d24cfa0c04af8e1ebd156bfc6e1654731c690bad4c8",
+      "bytes": 63883
+    },
+    {
+      "path": "projects/bench-service-systems/evidence/folio-exterior-ledge-paths.png",
+      "sha256": "f43605aa2a57d1c4c3baaee3e224bad2701da7d211bcda4d6e707281c9137d1d",
+      "bytes": 44436
+    },
+    {
+      "path": "projects/bench-service-systems/evidence/qualification-e10f2a3.json",
+      "sha256": "feb46efb3b82adc3500af9838bf6a853df7304ca0f74656526bd7b2d4e01fd85",
+      "bytes": 42757
+    },
+    {
+      "path": "projects/bench-service-systems/evidence/rejected-119a78f.json",
+      "sha256": "c121df39c208c97e35d9049b65931d5ced45ac330e4e00f93e8fd02ab49a4295",
+      "bytes": 1825
+    },
+    {
+      "path": "projects/bench-service-systems/interface-coupons/README.md",
+      "sha256": "9353a053a3734b74aaaaca2ea9967263463b31a12ea66058c0d96c38c2a7696e",
+      "bytes": 1558
+    },
+    {
+      "path": "projects/bench-service-systems/interface-coupons/comb-fit-blade-sections.svg",
+      "sha256": "fb4763ad587a1f34d3a90da7070c455721756a914873e51277356625d8f2fbb9",
+      "bytes": 70195
+    },
+    {
+      "path": "projects/bench-service-systems/interface-coupons/comb-fit-blade.step",
+      "sha256": "46e66306646d70343ec7375279b8d131cbddb464b1cb3fd0276c09c6154a00ba",
+      "bytes": 13318
+    },
+    {
+      "path": "projects/bench-service-systems/interface-coupons/comb-fit-blade.stl",
+      "sha256": "c62c8455a7fa6463b70024ece8202c7cb99cf3b54db8a1af93891d6361f26588",
+      "bytes": 1484
+    },
+    {
+      "path": "projects/bench-service-systems/interface-coupons/exports.json",
+      "sha256": "66581a02a4b5e8bf7b1314cdd8ec299e3789f088905d5bff1f12f532a5c17bc2",
+      "bytes": 7640
+    },
+    {
+      "path": "projects/bench-service-systems/interface-coupons/family-validation.json",
+      "sha256": "206ac30e339d52ee0e82ec9ecb66c50c15f94991c225d2cc54935b1003a9889a",
+      "bytes": 14991
+    },
+    {
+      "path": "projects/bench-service-systems/interface-coupons/folio-fit-blade-sections.svg",
+      "sha256": "5b7a94fd8856987a4a1b0a8a66a47acc2923efe49f69f1044911b9c141540205",
+      "bytes": 71342
+    },
+    {
+      "path": "projects/bench-service-systems/interface-coupons/folio-fit-blade.step",
+      "sha256": "2d3314a29f1ac2cf4ca92617d831d66f7db6401f8a0089a0a88877b46fbb879d",
+      "bytes": 13316
+    },
+    {
+      "path": "projects/bench-service-systems/interface-coupons/folio-fit-blade.stl",
+      "sha256": "fd810281e966b72a2593c991faa22d19723ccb0d834f408ff0eabae4d7ca3880",
+      "bytes": 1484
+    },
+    {
+      "path": "projects/bench-service-systems/interface-coupons/interface-fit-block-sections.svg",
+      "sha256": "6e75dcf95e65d17b751dcee1cc7a294aeea58bba4dad1a51c5706e66e7d0d5ea",
+      "bytes": 82832
+    },
+    {
+      "path": "projects/bench-service-systems/interface-coupons/interface-fit-block.step",
+      "sha256": "a227e15a463e69a8662ccc7a5518dc3bcd9370adc91d83b8383b6c9e93bf2b93",
+      "bytes": 80740
+    },
+    {
+      "path": "projects/bench-service-systems/interface-coupons/interface-fit-block.stl",
+      "sha256": "82bc6f895aca669792332cdddbfb0714aaba924c6d282fbcc8ee6a02c759dbcb",
+      "bytes": 11084
+    },
+    {
+      "path": "projects/bench-service-systems/interface-coupons/params.json",
+      "sha256": "36d0052055e87a78bc0d909e13b9682a045ef0b441376097a5d8c1d8db9ebfed",
+      "bytes": 361
+    },
+    {
+      "path": "projects/bench-service-systems/interface-coupons/validation.json",
+      "sha256": "130f3a1dbf06a44dac43b7559ee9d7e51ff46a9c007fb578fa4979ce4c2fb441",
+      "bytes": 8613
+    },
+    {
+      "path": "projects/bench-service-systems/model.py",
+      "sha256": "2679a7374adfa469d64632d3c2ea1ee43644a6405cb4ff573b945568f3706588",
+      "bytes": 24316
+    },
+    {
+      "path": "projects/bench-service-systems/pour-section/README.md",
+      "sha256": "f6ce9fd40431763700108b7aa1d3b1ae452d10106c49473fde677eb6d17b7ed6",
+      "bytes": 1402
+    },
+    {
+      "path": "projects/bench-service-systems/pour-section/exports.json",
+      "sha256": "3d91013b654ac99f18153994f3b66053ffc3b4fe7b3184684af7ec0213d88c44",
+      "bytes": 3770
+    },
+    {
+      "path": "projects/bench-service-systems/parameter-trials.json",
+      "sha256": "aa48aff8ff4d7a7454b046b55ece264b856a748011816ebb23b5bd1456b8af5e",
+      "bytes": 2145
+    },
+    {
+      "path": "projects/bench-service-systems/pour-section/family-validation.json",
+      "sha256": "8b1aad71993a486ea01ee9c4567813b7996065ecbd7e5e3d1a4ae4297fcb4443",
+      "bytes": 3096
+    },
+    {
+      "path": "projects/bench-service-systems/pour-section/params.json",
+      "sha256": "4d6e3058d265b92d70b1b39dc0bfc68d2b3124d854cfa2a6489a1c260b688fe9",
+      "bytes": 522
+    },
+    {
+      "path": "projects/bench-service-systems/pour-section/pour-throat-section-sections.svg",
+      "sha256": "cddc731350d1b39c9deb5a26c5ad55732c3865c2791ddbd06bc164d2a3f7f139",
+      "bytes": 71587
+    },
+    {
+      "path": "projects/bench-service-systems/pour-section/pour-throat-section.step",
+      "sha256": "2062fb8de1f9f3fd204176e071befdb0f4386e991f3ad2ad86289a4169408b5f",
+      "bytes": 31277
+    },
+    {
+      "path": "projects/bench-service-systems/pour-section/pour-throat-section.stl",
+      "sha256": "e94c85781034cd1d6d9148d9a2e4a44856bde48b6c78b7c568b363dcfed8e5c6",
+      "bytes": 5684
+    },
+    {
+      "path": "projects/bench-service-systems/pour-section/validation.json",
+      "sha256": "9bb50ca6406c8de778045721a7efbb23be7c265746f11ff5714811acfadadc9a",
+      "bytes": 3713
+    },
+    {
+      "path": "projects/bench-service-systems/pour-sort-pan/README.md",
+      "sha256": "cc4d117a6ecfc2ffed40968ba11739a728f0f84c439585beb5fe813ef938b480",
+      "bytes": 2554
+    },
+    {
+      "path": "projects/bench-service-systems/pour-sort-pan/exports.json",
+      "sha256": "abe83e1bdc4bdbe351407e7b29a548c98df2c665ee17cd4c94ca97e65d099634",
+      "bytes": 3775
+    },
+    {
+      "path": "projects/bench-service-systems/pour-sort-pan/family-validation.json",
+      "sha256": "bb489fb2bac30299ecb7e8700de2d4a29cd0b2b371461d0853012d8d835b60ce",
+      "bytes": 4713
+    },
+    {
+      "path": "projects/bench-service-systems/pour-sort-pan/params.json",
+      "sha256": "7b96b5802cf4e4c7b833d2e09be449b73ead8f612538518dbde30c223b8507d4",
+      "bytes": 421
+    },
+    {
+      "path": "projects/bench-service-systems/pour-sort-pan/pour-sort-pan-sections.svg",
+      "sha256": "bd502f4fb7dc31fa856426012424c4522821cd35adc54a0d94eb406d59e577d7",
+      "bytes": 116588
+    },
+    {
+      "path": "projects/bench-service-systems/pour-sort-pan/pour-sort-pan.step",
+      "sha256": "0ab62b28b73ce647197e03fe5dd99a20b1b332ac4d0d6a481f923e7fdf0b2bc4",
+      "bytes": 114316
+    },
+    {
+      "path": "projects/bench-service-systems/pour-sort-pan/pour-sort-pan.stl",
+      "sha256": "fdef235f6adad6f8fcd061a3160432691e50fb1bbc80018fda9339ee6b59d598",
+      "bytes": 20984
+    },
+    {
+      "path": "projects/bench-service-systems/pour-sort-pan/validation.json",
+      "sha256": "beb21390969521ea80adb115749cdf5fe7fac8fb91e09aba2316f35a07cf10e5",
+      "bytes": 3739
+    },
+    {
+      "path": "projects/bench-service-systems/spool-payout-cradle/README.md",
+      "sha256": "1e346fcc8c28e047312be7a01b6f9fc8df6868394b073b92eb96a8d4c411a323",
+      "bytes": 2968
+    },
+    {
+      "path": "projects/bench-service-systems/spool-payout-cradle/exports.json",
+      "sha256": "1b08e15e421d9365a184d0007e2fef35699bb683172cd7734caa951a96725df2",
+      "bytes": 7583
+    },
+    {
+      "path": "projects/bench-service-systems/spool-payout-cradle/family-validation.json",
+      "sha256": "d8d83397eda11b0e9f7c3210947c35dae3e7d3120f0da19587bfa96eb13ae543",
+      "bytes": 8629
+    },
+    {
+      "path": "projects/bench-service-systems/spool-payout-cradle/params.json",
+      "sha256": "4d19b12c6df66c40625d32bb2383d712283d4ad286ae22096344a0170d13f6a5",
+      "bytes": 648
+    },
+    {
+      "path": "projects/bench-service-systems/spool-payout-cradle/spool-axle-sections.svg",
+      "sha256": "e1d556bf71a53df88c96d49895b35284ba6e4bf7f67ef65388ba87c50be8e1f4",
+      "bytes": 70109
+    },
+    {
+      "path": "projects/bench-service-systems/spool-payout-cradle/spool-axle.step",
+      "sha256": "cac003b75d36a7d8ec4f7177dcaba2cb11912231315a5c1ba00155ad0a715908",
+      "bytes": 33672
+    },
+    {
+      "path": "projects/bench-service-systems/spool-payout-cradle/spool-axle.stl",
+      "sha256": "06e1f07b127bc82a897565bd9b0a8efb12cd1f005557d50c6efdfda5584a842a",
+      "bytes": 4684
+    },
+    {
+      "path": "projects/bench-service-systems/spool-payout-cradle/spool-cradle-base-sections.svg",
+      "sha256": "c82c2c875eaf11bb45dc29399aaed208cf001570e7ab97c7462289e8f05367b8",
+      "bytes": 90631
+    },
+    {
+      "path": "projects/bench-service-systems/spool-payout-cradle/spool-cradle-base.step",
+      "sha256": "b6e52f06a17f26f52795f3394244d9ec6deeefa7e53e47243e6a92bd772ae956",
+      "bytes": 37719
+    },
+    {
+      "path": "projects/bench-service-systems/spool-payout-cradle/spool-cradle-base.stl",
+      "sha256": "6cfcda5bcf595b71025a3cec911b66bc32d5f44aa4730c0242f71dca6b06582b",
+      "bytes": 5484
+    },
+    {
+      "path": "projects/bench-service-systems/spool-payout-cradle/spool-keeper.step",
+      "sha256": "5fefb20d2775f2f4a511906d993d8151c675c72c27413c92942093b45c7b8450",
+      "bytes": 14384
+    },
+    {
+      "path": "projects/bench-service-systems/spool-payout-cradle/spool-keeper-sections.svg",
+      "sha256": "9e001726841aea2b6de4fe177b727563dc7975117982cfc4e3f7961e16676b61",
+      "bytes": 68646
+    },
+    {
+      "path": "projects/bench-service-systems/spool-payout-cradle/spool-keeper.stl",
+      "sha256": "051972bdae36108d3110c77500e173d6ed57fa2961d9f76ea9c63804d7032672",
+      "bytes": 1884
+    },
+    {
+      "path": "projects/bench-service-systems/spool-payout-cradle/validation.json",
+      "sha256": "063426a222fdd6a246602b5e191d4f7d9a0207058bf39930c9e4e6a8a2986067",
+      "bytes": 8404
+    },
+    {
+      "path": "projects/bench-service-systems/validate.py",
+      "sha256": "1053d1c5908171f0b906dab5ef375de21d00b48f52e51091dcf51da01c8af4c9",
+      "bytes": 26785
+    }
+  ],
+  "status": "AUTHENTICATED",
+  "parts": [
+    {
+      "variant": "abrasive-sheet-folio",
+      "part": "abrasive-folio-base",
+      "stl_sha256": "29020a21422571d6c844b0610f098251c70f66bc8175390e969d6aef41f45499",
+      "step_sha256": "7e93ee5efa5febea258859b2e1513b6295a60ce294b283e61953a3ae044a459a",
+      "triangles": 360,
+      "independent_bounds_mm": [
+        [
+          -72.0999984741211,
+          -40.0,
+          0.0
+        ],
+        [
+          72.0999984741211,
+          40.0,
+          16.0
+        ]
+      ],
+      "independent_signed_volume_mm3": 154710.31004059562
+    },
+    {
+      "variant": "abrasive-sheet-folio",
+      "part": "abrasive-folio-divider",
+      "stl_sha256": "a50ac4f4119f1832d27db7e86116198bdc4e17def623aaba9f4f9ace2ef23d02",
+      "step_sha256": "913a60614434552d2967bdbb525bd87011c48ee01ae45146eaaa92e370c45685",
+      "triangles": 100,
+      "independent_bounds_mm": [
+        [
+          -63.5,
+          -108.0,
+          0.0
+        ],
+        [
+          81.5,
+          1.77635686587003e-16,
+          5.599999904632568
+        ]
+      ],
+      "independent_signed_volume_mm3": 45982.589941379985
+    },
+    {
+      "variant": "axle-fit-coupon",
+      "part": "axle-seat-section",
+      "stl_sha256": "880a08d55fa85e0c71465a59044f8a400c148f4ef5f1caa945858fecc906813b",
+      "step_sha256": "1bcbc57655a8fab45f7e10b0a4e04f6dbb30faa28f5c4899ed5f57f976da190a",
+      "triangles": 60,
+      "independent_bounds_mm": [
+        [
+          -17.5,
+          -24.0,
+          0.0
+        ],
+        [
+          17.5,
+          24.0,
+          61.0
+        ]
+      ],
+      "independent_signed_volume_mm3": 26727.979244232178
+    },
+    {
+      "variant": "axle-fit-coupon",
+      "part": "axle-test-bar",
+      "stl_sha256": "38d1f023f719504702de9b16c5887e4f40b8ffc3f7790a6e1d71f853fa9eee68",
+      "step_sha256": "7071908e17127e237e0c411c10193a918f84e5dbea4547152808b8a72837da52",
+      "triangles": 60,
+      "independent_bounds_mm": [
+        [
+          -17.0,
+          -5.0,
+          0.0
+        ],
+        [
+          17.5,
+          5.0,
+          10.0
+        ]
+      ],
+      "independent_signed_volume_mm3": 2762.2562733423547
+    },
+    {
+      "variant": "axle-fit-coupon",
+      "part": "axle-test-keeper",
+      "stl_sha256": "051972bdae36108d3110c77500e173d6ed57fa2961d9f76ea9c63804d7032672",
+      "step_sha256": "8aa00fd3e1fac9c80273ea25b78f93c9853a0f1dae9ac619f1af3febfc964f7b",
+      "triangles": 36,
+      "independent_bounds_mm": [
+        [
+          -11.0,
+          0.0,
+          0.0
+        ],
+        [
+          11.0,
+          20.0,
+          3.200000047683716
+        ]
+      ],
+      "independent_signed_volume_mm3": 1168.0000204563141
+    },
+    {
+      "variant": "cable-loom-stand",
+      "part": "cable-loom-foot",
+      "stl_sha256": "92962a7f09ca375de56126dcce4652753d3f0ddb42b8c3685fef491244a5b460",
+      "step_sha256": "7b9bf16c848c31bfe7e86153b90da494b775e60b65e3d02baf8aa5a810ae4703",
+      "triangles": 192,
+      "independent_bounds_mm": [
+        [
+          -89.0,
+          -48.0,
+          0.0
+        ],
+        [
+          89.0,
+          48.0,
+          20.0
+        ]
+      ],
+      "independent_signed_volume_mm3": 145323.58114305363
+    },
+    {
+      "variant": "cable-loom-stand",
+      "part": "cable-loom-comb",
+      "stl_sha256": "8c4a85f252b3a6df4936228ebb44a6e03cfaf127d670f2fc0cd5d5cb28f53fa4",
+      "step_sha256": "d29828ebac04f9d4d73d13ded26a0daa1e460404d23738a2f21ece015fa6a35f",
+      "triangles": 2084,
+      "independent_bounds_mm": [
+        [
+          -79.0,
+          -4.440892098500626e-16,
+          0.0
+        ],
+        [
+          79.0,
+          100.0,
+          8.0
+        ]
+      ],
+      "independent_signed_volume_mm3": 70687.08057351036
+    },
+    {
+      "variant": "interface-coupons",
+      "part": "interface-fit-block",
+      "stl_sha256": "82bc6f895aca669792332cdddbfb0714aaba924c6d282fbcc8ee6a02c759dbcb",
+      "step_sha256": "a227e15a463e69a8662ccc7a5518dc3bcd9370adc91d83b8383b6c9e93bf2b93",
+      "triangles": 220,
+      "independent_bounds_mm": [
+        [
+          -54.0,
+          -33.0,
+          0.0
+        ],
+        [
+          54.0,
+          33.0,
+          16.0
+        ]
+      ],
+      "independent_signed_volume_mm3": 105439.97583381504
+    },
+    {
+      "variant": "interface-coupons",
+      "part": "folio-fit-blade",
+      "stl_sha256": "fd810281e966b72a2593c991faa22d19723ccb0d834f408ff0eabae4d7ca3880",
+      "step_sha256": "2d3314a29f1ac2cf4ca92617d831d66f7db6401f8a0089a0a88877b46fbb879d",
+      "triangles": 28,
+      "independent_bounds_mm": [
+        [
+          -9.0,
+          -1.77635686587003e-16,
+          0.0
+        ],
+        [
+          9.0,
+          24.0,
+          3.200000047683716
+        ]
+      ],
+      "independent_signed_volume_mm3": 1339.0800136756895
+    },
+    {
+      "variant": "interface-coupons",
+      "part": "comb-fit-blade",
+      "stl_sha256": "c62c8455a7fa6463b70024ece8202c7cb99cf3b54db8a1af93891d6361f26588",
+      "step_sha256": "46e66306646d70343ec7375279b8d131cbddb464b1cb3fd0276c09c6154a00ba",
+      "triangles": 28,
+      "independent_bounds_mm": [
+        [
+          -9.0,
+          -4.440892098500626e-16,
+          0.0
+        ],
+        [
+          9.0,
+          24.0,
+          8.0
+        ]
+      ],
+      "independent_signed_volume_mm3": 3231.359980430602
+    },
+    {
+      "variant": "pour-section",
+      "part": "pour-throat-section",
+      "stl_sha256": "e94c85781034cd1d6d9148d9a2e4a44856bde48b6c78b7c568b363dcfed8e5c6",
+      "step_sha256": "2062fb8de1f9f3fd204176e071befdb0f4386e991f3ad2ad86289a4169408b5f",
+      "triangles": 112,
+      "independent_bounds_mm": [
+        [
+          -31.0,
+          0.0,
+          0.0
+        ],
+        [
+          31.0,
+          49.0,
+          27.15913963317871
+        ]
+      ],
+      "independent_signed_volume_mm3": 17490.254469307725
+    },
+    {
+      "variant": "pour-sort-pan",
+      "part": "pour-sort-pan",
+      "stl_sha256": "fdef235f6adad6f8fcd061a3160432691e50fb1bbc80018fda9339ee6b59d598",
+      "step_sha256": "0ab62b28b73ce647197e03fe5dd99a20b1b332ac4d0d6a481f923e7fdf0b2bc4",
+      "triangles": 418,
+      "independent_bounds_mm": [
+        [
+          -94.19999694824219,
+          -104.0,
+          0.0
+        ],
+        [
+          94.19999694824219,
+          64.4000015258789,
+          28.0
+        ]
+      ],
+      "independent_signed_volume_mm3": 202628.73519303123
+    },
+    {
+      "variant": "spool-payout-cradle",
+      "part": "spool-cradle-base",
+      "stl_sha256": "6cfcda5bcf595b71025a3cec911b66bc32d5f44aa4730c0242f71dca6b06582b",
+      "step_sha256": "b6e52f06a17f26f52795f3394244d9ec6deeefa7e53e47243e6a92bd772ae956",
+      "triangles": 108,
+      "independent_bounds_mm": [
+        [
+          -57.0,
+          -49.0,
+          0.0
+        ],
+        [
+          57.0,
+          49.0,
+          61.0
+        ]
+      ],
+      "independent_signed_volume_mm3": 109294.85500335693
+    },
+    {
+      "variant": "spool-payout-cradle",
+      "part": "spool-axle",
+      "stl_sha256": "06e1f07b127bc82a897565bd9b0a8efb12cd1f005557d50c6efdfda5584a842a",
+      "step_sha256": "cac003b75d36a7d8ec4f7177dcaba2cb11912231315a5c1ba00155ad0a715908",
+      "triangles": 92,
+      "independent_bounds_mm": [
+        [
+          -46.5,
+          -5.0,
+          0.0
+        ],
+        [
+          46.5,
+          5.0,
+          10.0
+        ]
+      ],
+      "independent_signed_volume_mm3": 7512.737551845959
+    },
+    {
+      "variant": "spool-payout-cradle",
+      "part": "spool-keeper",
+      "stl_sha256": "051972bdae36108d3110c77500e173d6ed57fa2961d9f76ea9c63804d7032672",
+      "step_sha256": "5fefb20d2775f2f4a511906d993d8151c675c72c27413c92942093b45c7b8450",
+      "triangles": 36,
+      "independent_bounds_mm": [
+        [
+          -11.0,
+          0.0,
+          0.0
+        ],
+        [
+          11.0,
+          20.0,
+          3.200000047683716
+        ]
+      ],
+      "independent_signed_volume_mm3": 1168.0000204563141
+    }
+  ],
+  "scope": "Archive and file identity; independent binary-STL bounds and signed volume. Full topology, intersections and CAD gates remain in authenticated hosted receipts."
+}

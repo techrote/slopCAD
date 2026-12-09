@@ -1,0 +1,374 @@
+{
+  "coordinates": "right handed; X width, +Y rear, +Z print-up; bed Z=0",
+  "disposition": "Experimental / Draft / HOLD; unprinted",
+  "export_settings": {
+    "absolute_linear_deflection_mm": 0.01,
+    "angular_deflection_rad": 0.08,
+    "binary_stl": true,
+    "relative_deflection": false
+  },
+  "family": "measurement-assembly-fixtures",
+  "parameters": {
+    "base_bar_height": 4.8,
+    "board_end_clearance": 0.4,
+    "board_length": 100,
+    "board_side_margin": 2,
+    "board_thickness": 1.6,
+    "board_width": 70,
+    "bolt_clearance_d": 4.4,
+    "bolt_diameter": 4,
+    "carriage_length": 32,
+    "carriage_plate": 6,
+    "component_drop": 5,
+    "component_edge_keepout": 5.5,
+    "end_bar_width": 12,
+    "end_stop_clearance": 0.6,
+    "guide_depth": 12,
+    "guide_wall": 6,
+    "ledge_depth": 3.5,
+    "nut_af": 7,
+    "nut_depth": 3.5,
+    "nut_fit": 0.15,
+    "nut_thickness": 3.2,
+    "post_back": 13,
+    "post_bolt_back": 6.5,
+    "post_bolt_head_diameter": 8,
+    "post_bolt_head_height": 4,
+    "post_bolt_length": 18,
+    "post_rise": 8,
+    "post_stop_height": 3,
+    "post_width": 14,
+    "rail_board_margin": 14,
+    "rail_height": 16,
+    "rail_length": 200,
+    "rail_width": 12,
+    "slide_clearance": 0.35,
+    "thumb_bolt_length": 10,
+    "thumb_head_diameter": 14,
+    "thumb_head_height": 6
+  },
+  "parts": [
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -100.0,
+            -55.0,
+            0.0
+          ],
+          [
+            100.0,
+            55.0,
+            16.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 60,
+        "extents_mm": [
+          200.0,
+          110.0,
+          16.0
+        ],
+        "faces": 21,
+        "solids": 1,
+        "volume_mm3": 86584.8
+      },
+      "features": [],
+      "metadata": {
+        "assembly_poses": [
+          {
+            "rotate_xyz_deg": [
+              0,
+              0,
+              0
+            ],
+            "translate_mm": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "critical_z_mm": [
+          4.8,
+          16.0
+        ],
+        "disposition": "Experimental / Draft / HOLD; physical printing and fitting untested",
+        "hardware_is_measured_assumption": {
+          "post_fasteners": {
+            "bolt_diameter_mm": 4,
+            "head_diameter_envelope_mm": 8,
+            "head_height_mm": 4,
+            "nut_af_mm": 7,
+            "nut_thickness_mm": 3.2,
+            "quantity": 4,
+            "under_head_length_mm": 18
+          },
+          "side_clamps": {
+            "bolt_diameter_mm": 4,
+            "head_diameter_envelope_mm": 14,
+            "nut_af_mm": 7,
+            "nut_thickness_mm": 3.2,
+            "quantity": 4,
+            "under_head_length_mm": 10
+          }
+        },
+        "mechanism": {
+          "carriage_bottom_z": 4,
+          "carriage_local_top": 18,
+          "carriage_top_z": 22,
+          "end_centres": [
+            -50.4,
+            50.4
+          ],
+          "outer_y": 61.35,
+          "post_y": 26.0,
+          "rail_y": 49.0,
+          "slot_half": 6.35,
+          "travel_half": 71.4
+        },
+        "minimum_actual_face_feature_mm": 1.3,
+        "print_orientation": "Use the exported orientation, flat first face at Z=0",
+        "quantity": 1,
+        "role": "Open twin-rail base; side bolts clamp rails without printed threads",
+        "units": "mm",
+        "use": "Cold, unpowered inspection and light assembly; no soldering-temperature or ESD qualification"
+      },
+      "name": "rail-base",
+      "step": "rail-base.step",
+      "step_sha256": "ab21314ed28d48c2bed3d095372e2ebd488086f284d29d1d9a3a7310139b9987",
+      "stl": "rail-base.stl",
+      "stl_sha256": "051bc7179c4dfd74b29e582ed4a40b457d5e47a79caaedda8219368ad5b7b0b1"
+    },
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -16.0,
+            -61.35,
+            -7.920988867937021e-15
+          ],
+          [
+            16.0,
+            61.35,
+            18.000000000000007
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 96,
+        "extents_mm": [
+          32.0,
+          122.7,
+          18.000000000000014
+        ],
+        "faces": 36,
+        "solids": 1,
+        "volume_mm3": 32192.856300088915
+      },
+      "features": [],
+      "metadata": {
+        "assembly_instruction": "Rotate X180; rotate the right carriage Z180. Install nuts from the open rail channels before fitting.",
+        "assembly_poses": [
+          {
+            "rotate_xyz_deg": [
+              180,
+              0,
+              0
+            ],
+            "translate_mm": [
+              -50.4,
+              0,
+              22.0
+            ]
+          },
+          {
+            "rotate_xyz_deg": [
+              180,
+              0,
+              180
+            ],
+            "translate_mm": [
+              50.4,
+              0,
+              22.0
+            ]
+          }
+        ],
+        "critical_z_mm": [
+          6.0,
+          8.35,
+          15.65,
+          18.0
+        ],
+        "disposition": "Experimental / Draft / HOLD; physical printing and fitting untested",
+        "hardware_is_measured_assumption": {
+          "post_fasteners": {
+            "bolt_diameter_mm": 4,
+            "head_diameter_envelope_mm": 8,
+            "head_height_mm": 4,
+            "nut_af_mm": 7,
+            "nut_thickness_mm": 3.2,
+            "quantity": 4,
+            "under_head_length_mm": 18
+          },
+          "side_clamps": {
+            "bolt_diameter_mm": 4,
+            "head_diameter_envelope_mm": 14,
+            "nut_af_mm": 7,
+            "nut_thickness_mm": 3.2,
+            "quantity": 4,
+            "under_head_length_mm": 10
+          }
+        },
+        "minimum_actual_face_feature_mm": 1.3,
+        "print_orientation": "Use the exported orientation, flat first face at Z=0",
+        "quantity": 2,
+        "role": "Two independent guided carriages; supplied crown-down for printing",
+        "support_policy": "Local removable support recommended at the horizontal side nut/screw roofs. Allow support from the model as well as the bed; build-plate-only support can miss the internal rail-channel starts. Print crown-down as exported. Remove all support before inserting nuts or fitting rails, then check full nut backing contact, bolt passage and free sliding. Test the actual-interface coupon first.",
+        "units": "mm"
+      },
+      "name": "sliding-carriage",
+      "step": "sliding-carriage.step",
+      "step_sha256": "721c2d9287390da7ec58f2b6bf4299d4e4edfc5f769ced9374d1c51f60ca1c97",
+      "stl": "sliding-carriage.stl",
+      "stl_sha256": "419044cbe13bfb0a63ac3f0a2346976129d48c00405e4bc2c8e1ea4621901d2d"
+    },
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -13.0,
+            -7.0,
+            0.0
+          ],
+          [
+            3.5,
+            7.0,
+            11.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 57,
+        "extents_mm": [
+          16.5,
+          14.0,
+          11.0
+        ],
+        "faces": 22,
+        "solids": 1,
+        "volume_mm3": 2104.353458487836
+      },
+      "features": [],
+      "metadata": {
+        "assembly_poses": [
+          {
+            "rotate_xyz_deg": [
+              0,
+              0,
+              0
+            ],
+            "translate_mm": [
+              -50.4,
+              -26.0,
+              22
+            ]
+          },
+          {
+            "rotate_xyz_deg": [
+              0,
+              0,
+              0
+            ],
+            "translate_mm": [
+              -50.4,
+              26.0,
+              22
+            ]
+          },
+          {
+            "rotate_xyz_deg": [
+              0,
+              0,
+              180
+            ],
+            "translate_mm": [
+              50.4,
+              -26.0,
+              22
+            ]
+          },
+          {
+            "rotate_xyz_deg": [
+              0,
+              0,
+              180
+            ],
+            "translate_mm": [
+              50.4,
+              26.0,
+              22
+            ]
+          }
+        ],
+        "critical_z_mm": [
+          7.5,
+          8.0,
+          11.0
+        ],
+        "disposition": "Experimental / Draft / HOLD; physical printing and fitting untested",
+        "hardware_is_measured_assumption": {
+          "post_fasteners": {
+            "bolt_diameter_mm": 4,
+            "head_diameter_envelope_mm": 8,
+            "head_height_mm": 4,
+            "nut_af_mm": 7,
+            "nut_thickness_mm": 3.2,
+            "quantity": 4,
+            "under_head_length_mm": 18
+          },
+          "side_clamps": {
+            "bolt_diameter_mm": 4,
+            "head_diameter_envelope_mm": 14,
+            "nut_af_mm": 7,
+            "nut_thickness_mm": 3.2,
+            "quantity": 4,
+            "under_head_length_mm": 10
+          }
+        },
+        "minimum_actual_face_feature_mm": 1.3,
+        "print_orientation": "Use the exported orientation, flat first face at Z=0",
+        "quantity": 4,
+        "role": "Four bolted edge rests; backside components stay above the crossbars",
+        "units": "mm"
+      },
+      "name": "board-edge-rest",
+      "step": "board-edge-rest.step",
+      "step_sha256": "9c19b4693f45622fa1ee50039f397cf6e384d33925c14d0f9882895e2c118a7a",
+      "stl": "board-edge-rest.stl",
+      "stl_sha256": "a9212b545fb88c8908a020b4310c791199cfd66e6ca58524cca343f0ac3a30c2"
+    }
+  ],
+  "schema": 1,
+  "sources_sha256": {
+    "projects/measurement-assembly-fixtures/model.py": "41b65418a6dc2b605af41ad513f22c975f92b32a214af3199a7036c3dabb07f8",
+    "projects/measurement-assembly-fixtures/pcb-slide-cradle/params.json": "4d50e6b04702e3a751320cb228de516ee099b0a29241678dc050f2eb7115cba6",
+    "projects/measurement-assembly-fixtures/verification.py": "28275934c35071e98ffe25219d3437cefef607e08cff8da068b45797e42b7eae",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication2.py": "78012f09fcdbdd40e094d722a16f78d82cc2f48c9a0f301d51a68ecfdb3edcb7"
+  },
+  "status": "EXPORTED_PENDING_INDEPENDENT_VALIDATION",
+  "units": "mm",
+  "variant": "pcb-slide-cradle",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

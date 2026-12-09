@@ -1,0 +1,192 @@
+{
+  "exports_sha256": "5953e79dd7890e0e13034923bafc2bfdd6e3ab4556330340e359da906c94cdee",
+  "family": "tool-access-systems",
+  "parts": [
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 18448.0,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -84.0,
+            -55.0,
+            0.0
+          ],
+          [
+            84.0,
+            55.0,
+            28.649999618530273
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 3.814697286941282e-07,
+          "volume_relative_error": 5.369862374230337e-08
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          0.1342665907730451,
+          1.3197850073148703,
+          9.41242196264766
+        ],
+        "empty_uniform_solid_stability_margin_mm": 53.68021499268512,
+        "euler_characteristic": 2,
+        "extents_mm": [
+          168.0,
+          110.0,
+          28.649999618530273
+        ],
+        "mesh_sha256": "24dd26ec50821d91b3d027547908b09e1fc312f5a7f691466b641adfd170e5c4",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 30.256421308960807,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 72802.48938670712,
+        "triangles": 436,
+        "vertices_after_welding": 220,
+        "volume_mm3": 169209.67829537686,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "cutter-vault",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -84.0,
+            -55.0,
+            0.0
+          ],
+          [
+            84.0,
+            55.00000000000001,
+            28.65
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 330,
+        "extents_mm": [
+          168.0,
+          110.0,
+          28.65
+        ],
+        "faces": 125,
+        "solids": 1,
+        "volume_mm3": 169209.68738171735
+      }
+    },
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 18688.0,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -84.0,
+            -55.0,
+            0.0
+          ],
+          [
+            84.0,
+            67.0,
+            8.399999618530273
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 3.8146972691777137e-07,
+          "volume_relative_error": 6.088065540213996e-08
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          0.0,
+          0.7442941016638707,
+          1.7758434578292752
+        ],
+        "empty_uniform_solid_stability_margin_mm": 55.74429410166387,
+        "euler_characteristic": 0,
+        "extents_mm": [
+          168.0,
+          122.0,
+          8.399999618530273
+        ],
+        "mesh_sha256": "c470fd0cec225c89c1d459cafb32f5ca11aac6e1b400368e83a15e1a58ffa841",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 30.25646830635579,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 42179.77070429071,
+        "triangles": 112,
+        "vertices_after_welding": 56,
+        "volume_mm3": 59686.083633727685,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "sliding-cover",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -84.0,
+            -55.0,
+            0.0
+          ],
+          [
+            84.0,
+            67.0,
+            8.4
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 84,
+        "extents_mm": [
+          168.0,
+          122.0,
+          8.4
+        ],
+        "faces": 32,
+        "solids": 1,
+        "volume_mm3": 59686.07999999985
+      }
+    }
+  ],
+  "schema": 1,
+  "scope": "Solid/mesh/export checks; family measurements, slicing and physical fit are separate",
+  "sources_sha256": {
+    "projects/tool-access-systems/model.py": "df494349da1178c9717834ffdefbced4971e6bfca74513af5739095f433d48f1",
+    "projects/tool-access-systems/rotary-cutter-vault/params.json": "424a7aecdf59129a49509e3077bcadc73c47fb8a469aa08e53485c6f6897525b",
+    "projects/tool-access-systems/validate.py": "d3dcdfb615a9b255729d1e4f2a4ef440a43c7f5e0a1d9032f17f2479c5b7087d",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication2.py": "78012f09fcdbdd40e094d722a16f78d82cc2f48c9a0f301d51a68ecfdb3edcb7"
+  },
+  "status": "PASS",
+  "variant": "rotary-cutter-vault",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

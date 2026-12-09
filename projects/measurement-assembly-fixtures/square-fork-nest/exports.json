@@ -1,0 +1,272 @@
+{
+  "coordinates": "right handed; X width, +Y rear, +Z print-up; bed Z=0",
+  "disposition": "Experimental / Draft / HOLD; unprinted",
+  "export_settings": {
+    "absolute_linear_deflection_mm": 0.01,
+    "angular_deflection_rad": 0.08,
+    "binary_stl": true,
+    "relative_deflection": false
+  },
+  "family": "measurement-assembly-fixtures",
+  "parameters": {
+    "blade_face_offset": 3,
+    "blade_length": 170,
+    "blade_support_fraction": 0.55,
+    "blade_thickness": 3,
+    "blade_width": 24,
+    "floor": 5.4,
+    "foot_x": 8,
+    "foot_y": 14,
+    "height": 22,
+    "instrument_clearance": 2,
+    "rest_rise": 4.8,
+    "rest_x": 14,
+    "rest_y": 20,
+    "seat_clearance": 0.25,
+    "seat_depth": 3,
+    "stock_length": 100,
+    "stock_support_fraction": 0.32,
+    "stock_thickness": 9,
+    "stock_width": 24,
+    "top_bevel": 0.6,
+    "wall": 4
+  },
+  "parts": [
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -18.000000000000004,
+            -56.0,
+            0.0
+          ],
+          [
+            188.0,
+            56.0,
+            22.000000000000014
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 262,
+        "extents_mm": [
+          206.0,
+          112.0,
+          22.000000000000014
+        ],
+        "faces": 96,
+        "solids": 1,
+        "volume_mm3": 88246.06327647208
+      },
+      "features": [],
+      "metadata": {
+        "assembly_poses": [
+          {
+            "rotate_xyz_deg": [
+              0,
+              0,
+              0
+            ],
+            "translate_mm": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "contact_layout": {
+          "blade_end": 182.0,
+          "blade_half_y": 18.0,
+          "blade_seat": [
+            105.50000000000001,
+            38.0
+          ],
+          "blade_y": 38.0,
+          "stock_half_x": 18.0,
+          "stock_half_y": 56.0,
+          "stock_seats": [
+            [
+              0,
+              -32.0
+            ],
+            [
+              0,
+              32.0
+            ]
+          ]
+        },
+        "critical_z_mm": [
+          2.4000000000000004,
+          5.4,
+          8.2,
+          11.7,
+          21.4
+        ],
+        "disposition": "Experimental / Draft / HOLD; physical printing and fitting untested",
+        "instrument_envelope_is_assumed": true,
+        "minimum_actual_face_feature_mm": 1.3,
+        "print_orientation": "Use the exported orientation, flat first face at Z=0",
+        "quantity": 1,
+        "role": "Open L-shaped horizontal nest with independent stock/blade support heights",
+        "units": "mm"
+      },
+      "name": "square-nest",
+      "step": "square-nest.step",
+      "step_sha256": "43aec4a3218a023e4e946bdf908ac282e2fc8293bc079c5f89c157488b4339af",
+      "stl": "square-nest.stl",
+      "stl_sha256": "1b0376c3e9ddd0d0fc9e52de12afbebf25f9af6c0cc1b88b6eaeb44aa210e776"
+    },
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -7.0000001,
+            -10.0000001,
+            0.0
+          ],
+          [
+            7.0000001,
+            10.0000001,
+            7.8
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 56,
+        "extents_mm": [
+          14.0000002,
+          20.0000002,
+          7.8
+        ],
+        "faces": 26,
+        "solids": 1,
+        "volume_mm3": 1391.6640000000004
+      },
+      "features": [],
+      "metadata": {
+        "assembly_poses": [
+          {
+            "rotate_xyz_deg": [
+              0,
+              0,
+              0
+            ],
+            "translate_mm": [
+              0,
+              -32.0,
+              2.4000000000000004
+            ]
+          },
+          {
+            "rotate_xyz_deg": [
+              0,
+              0,
+              0
+            ],
+            "translate_mm": [
+              0,
+              32.0,
+              2.4000000000000004
+            ]
+          }
+        ],
+        "critical_z_mm": [
+          3.0,
+          6.0,
+          7.8
+        ],
+        "disposition": "Experimental / Draft / HOLD; physical printing and fitting untested",
+        "minimum_actual_face_feature_mm": 1.3,
+        "print_orientation": "Use the exported orientation, flat first face at Z=0",
+        "quantity": 2,
+        "role": "Stock-face rest; two required",
+        "units": "mm"
+      },
+      "name": "stock-rest",
+      "step": "stock-rest.step",
+      "step_sha256": "e5053c432fadda6477562554d03cd92be5e6bf99fc561220c978f3a923ed7aaa",
+      "stl": "stock-rest.stl",
+      "stl_sha256": "92f89f421de400615d47900e55a1b0a5b30c787cae822553113a54ad80d59293"
+    },
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -7.0000001,
+            -10.0000001,
+            0.0
+          ],
+          [
+            7.0000001,
+            10.0000001,
+            10.8
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 56,
+        "extents_mm": [
+          14.0000002,
+          20.0000002,
+          10.8
+        ],
+        "faces": 26,
+        "solids": 1,
+        "volume_mm3": 2219.9039999999995
+      },
+      "features": [],
+      "metadata": {
+        "assembly_poses": [
+          {
+            "rotate_xyz_deg": [
+              0,
+              0,
+              0
+            ],
+            "translate_mm": [
+              105.50000000000001,
+              38.0,
+              2.4000000000000004
+            ]
+          }
+        ],
+        "critical_z_mm": [
+          3.0,
+          6.0,
+          10.8
+        ],
+        "disposition": "Experimental / Draft / HOLD; physical printing and fitting untested",
+        "minimum_actual_face_feature_mm": 1.3,
+        "print_orientation": "Use the exported orientation, flat first face at Z=0",
+        "quantity": 1,
+        "role": "Raised blade-face rest, clear of both measuring edges",
+        "units": "mm"
+      },
+      "name": "blade-rest",
+      "step": "blade-rest.step",
+      "step_sha256": "c40ef442593d7e150778b6e6e3a5bd0e61968e7c1964ba34e51c327f4dc7bdf5",
+      "stl": "blade-rest.stl",
+      "stl_sha256": "b997c0447e0dc85fa35b1ac8584d4891d208ce8910c149ff915b1f6bec318dab"
+    }
+  ],
+  "schema": 1,
+  "sources_sha256": {
+    "projects/measurement-assembly-fixtures/model.py": "41b65418a6dc2b605af41ad513f22c975f92b32a214af3199a7036c3dabb07f8",
+    "projects/measurement-assembly-fixtures/square-fork-nest/params.json": "df986c7fd82d768c87903e73582206f2d6abbce4832c7014645cf8326fea40c6",
+    "projects/measurement-assembly-fixtures/verification.py": "28275934c35071e98ffe25219d3437cefef607e08cff8da068b45797e42b7eae",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication2.py": "78012f09fcdbdd40e094d722a16f78d82cc2f48c9a0f301d51a68ecfdb3edcb7"
+  },
+  "status": "EXPORTED_PENDING_INDEPENDENT_VALIDATION",
+  "units": "mm",
+  "variant": "square-fork-nest",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "coordinates": "right handed; X width, +Y rear, +Z print-up; bed Z=0",
+  "disposition": "Experimental / Draft / HOLD; unprinted",
+  "export_settings": {
+    "absolute_linear_deflection_mm": 0.01,
+    "angular_deflection_rad": 0.08,
+    "binary_stl": true,
+    "relative_deflection": false
+  },
+  "family": "bench-service-systems",
+  "parameters": {
+    "assessment_modulus_mpa": 1200,
+    "assessment_printed_mass_g": 100,
+    "assessment_pull_force_n": 0.75,
+    "assessment_spool_mass_g": 250,
+    "axis_height": 50,
+    "axle_af": 10,
+    "axle_end_margin": 7,
+    "base_depth": 98,
+    "base_thickness": 6,
+    "base_width": 114,
+    "buttress_width": 7,
+    "cradle_clearance": 0.35,
+    "keeper_axial_clearance": 0.35,
+    "keeper_height": 20,
+    "keeper_offset": 6.5,
+    "keeper_side_clearance": 0.3,
+    "keeper_thickness": 3.2,
+    "keeper_width": 22,
+    "notch_width": 6,
+    "spool_diameter": 72,
+    "spool_hub_diameter": 16,
+    "spool_side_clearance": 3,
+    "spool_width": 46,
+    "tower_depth": 38,
+    "tower_thickness": 7
+  },
+  "parts": [
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -57.0,
+            -49.0,
+            0.0
+          ],
+          [
+            57.0,
+            49.0,
+            61.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 84,
+        "extents_mm": [
+          114.0,
+          98.0,
+          61.0
+        ],
+        "faces": 32,
+        "solids": 1,
+        "volume_mm3": 109294.85517241377
+      },
+      "features": [],
+      "metadata": {
+        "assembly_poses": [
+          {
+            "rotate_xyz_deg": [
+              0,
+              0,
+              0
+            ],
+            "translate_mm": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "colour": "#596b72",
+        "critical_z_mm": [
+          6,
+          45.0,
+          61.0
+        ],
+        "design_class": "product_base",
+        "layer_start_mm": 0.24,
+        "loading_assumptions": {
+          "pull_force_n": 0.75,
+          "scope": "Stationary manual wire/solder payout; no hot tooling, powered feed or reel load rating",
+          "spool_mass_g": 250
+        },
+        "nozzle_start_mm": 0.6,
+        "physical_status": "Unprinted; fit, flow, loads and stability provisional",
+        "print_orientation": "As exported: flat face or foot on Z=0; +Z upward",
+        "purpose": "Broad-foot braced manual spool stand with open flat-bottom U-cradles",
+        "quantity": 1,
+        "supports": "Not intended; inspect actual slicer output for the retained orientation"
+      },
+      "name": "spool-cradle-base",
+      "step": "spool-cradle-base.step",
+      "step_sha256": "b6e52f06a17f26f52795f3394244d9ec6deeefa7e53e47243e6a92bd772ae956",
+      "stl": "spool-cradle-base.stl",
+      "stl_sha256": "6cfcda5bcf595b71025a3cec911b66bc32d5f44aa4730c0242f71dca6b06582b"
+    },
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -46.5,
+            -5.0,
+            0.0
+          ],
+          [
+            46.5,
+            5.0,
+            10.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 72,
+        "extents_mm": [
+          93.0,
+          10.0,
+          10.0
+        ],
+        "faces": 26,
+        "solids": 1,
+        "volume_mm3": 7512.73762867916
+      },
+      "features": [],
+      "metadata": {
+        "assembly_order": "Thread loose spool onto axle, lower axle into both cradles, then drop on both keepers",
+        "assembly_poses": [
+          {
+            "rotate_xyz_deg": [
+              0,
+              0,
+              0
+            ],
+            "translate_mm": [
+              0,
+              0,
+              45.0
+            ]
+          }
+        ],
+        "colour": "#b97942",
+        "critical_z_mm": [
+          2.9289321881345254,
+          5.0,
+          10
+        ],
+        "design_class": "product_component",
+        "layer_start_mm": 0.24,
+        "nozzle_start_mm": 0.6,
+        "physical_status": "Unprinted; fit, flow, loads and stability provisional",
+        "print_orientation": "As exported: flat face or foot on Z=0; +Z upward",
+        "purpose": "Horizontal-print octagonal axle with a broad flat bearing and two keeper notches",
+        "quantity": 1,
+        "supports": "Not intended; inspect actual slicer output for the retained orientation"
+      },
+      "name": "spool-axle",
+      "step": "spool-axle.step",
+      "step_sha256": "cac003b75d36a7d8ec4f7177dcaba2cb11912231315a5c1ba00155ad0a715908",
+      "stl": "spool-axle.stl",
+      "stl_sha256": "06e1f07b127bc82a897565bd9b0a8efb12cd1f005557d50c6efdfda5584a842a"
+    },
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -11.0,
+            0.0,
+            0.0
+          ],
+          [
+            11.0,
+            20.0,
+            3.2
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 30,
+        "extents_mm": [
+          22.0,
+          20.0,
+          3.2
+        ],
+        "faces": 12,
+        "solids": 1,
+        "volume_mm3": 1168.0
+      },
+      "features": [],
+      "metadata": {
+        "assembly_poses": [
+          {
+            "rotate_xyz_deg": [
+              90,
+              0,
+              90
+            ],
+            "translate_mm": [
+              -41.1,
+              0,
+              45.0
+            ]
+          },
+          {
+            "rotate_xyz_deg": [
+              90,
+              0,
+              90
+            ],
+            "translate_mm": [
+              37.9,
+              0,
+              45.0
+            ]
+          }
+        ],
+        "colour": "#426f7b",
+        "critical_z_mm": [
+          3.2
+        ],
+        "design_class": "product_component",
+        "layer_start_mm": 0.24,
+        "nozzle_start_mm": 0.6,
+        "physical_status": "Unprinted; fit, flow, loads and stability provisional",
+        "print_orientation": "As exported: flat face or foot on Z=0; +Z upward",
+        "purpose": "Removable open-bottom retaining plate; lift before removing the axle",
+        "quantity": 2,
+        "supports": "Not intended; inspect actual slicer output for the retained orientation"
+      },
+      "name": "spool-keeper",
+      "step": "spool-keeper.step",
+      "step_sha256": "5fefb20d2775f2f4a511906d993d8151c675c72c27413c92942093b45c7b8450",
+      "stl": "spool-keeper.stl",
+      "stl_sha256": "051972bdae36108d3110c77500e173d6ed57fa2961d9f76ea9c63804d7032672"
+    }
+  ],
+  "schema": 1,
+  "sources_sha256": {
+    "projects/bench-service-systems/model.py": "2679a7374adfa469d64632d3c2ea1ee43644a6405cb4ff573b945568f3706588",
+    "projects/bench-service-systems/spool-payout-cradle/params.json": "4d19b12c6df66c40625d32bb2383d712283d4ad286ae22096344a0170d13f6a5",
+    "projects/bench-service-systems/validate.py": "1053d1c5908171f0b906dab5ef375de21d00b48f52e51091dcf51da01c8af4c9",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication2.py": "78012f09fcdbdd40e094d722a16f78d82cc2f48c9a0f301d51a68ecfdb3edcb7"
+  },
+  "status": "EXPORTED_PENDING_INDEPENDENT_VALIDATION",
+  "units": "mm",
+  "variant": "spool-payout-cradle",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

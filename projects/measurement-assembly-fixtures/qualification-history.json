@@ -1,0 +1,106 @@
+{
+  "source_commit": "9f1e8df9b8f11440f95d3cd862c9ab222a4dd9ea",
+  "run_id": 48191219030,
+  "job_id": 147919229056,
+  "status": "REJECTED_CANDIDATE",
+  "common_geometry": "All 13 exported parts passed common mesh and STEP checks before family evaluation",
+  "passing_variants": [
+    "square-fork-nest",
+    "corner-clamp-fixture"
+  ],
+  "rejections": [
+    {
+      "variant": "micrometer-frame-cradle",
+      "error": "sleeve-thimble: interference 45.06 mm3",
+      "cause": "Right frame-rest crown projected into the declared sleeve underside",
+      "correction": "Move both arm contacts from Y=-14 to -18 mm and guard the complete sensitive half-width"
+    },
+    {
+      "variant": "pcb-slide-cradle",
+      "error": "PCB component envelope is too close to printed support",
+      "cause": "The 5.5 mm perimeter keepout left a 0.9 mm lateral gap from the inward ledge, below the declared 2 mm target",
+      "correction": "Shorten inward ledges from 5.0 to 3.5 mm, preserving the original 5.5 mm component-free perimeter. A 6.6 mm keepout candidate changed the board envelope and was superseded. Requalify actual board contact and at least 2 mm component clearance.",
+      "intermediate_source_commit": "b5089049607ea689f0d75754a74785c9e6e58507"
+    },
+    {
+      "variant": "fit-and-window-coupons",
+      "error": "hardware-gauge exposed face Z5.20000: closed-feature ligament 1.1250 mm",
+      "cause": "Concentric bolt and nut-seat cuts left an exposed annular bearing face below 1.3 mm",
+      "correction": "Use a measured 4 mm shank / 7 mm AF nut envelope, larger guide/post geometry and 4.2/4.4/4.6 mm versus 7.15/7.3/7.45 mm coupons. Preserve the annular-face test and actual nut bearing."
+    }
+  ],
+  "limitations": "Rejected geometry is not a retained qualified product. Corrected source must be executed and requalified independently.",
+  "second_candidate": {
+    "source_commit": "80dc03731c3d691e3381e015f897f88ef5a68b83",
+    "run_id": 48192411552,
+    "job_id": 147923391423,
+    "artifact_sha256": "ab57aea009a95efd594b17466e659e513015bbc24f6fb82f30394768296ad9d3",
+    "passing_variants": [
+      "square-fork-nest",
+      "pcb-slide-cradle",
+      "corner-clamp-fixture",
+      "fit-and-window-coupons"
+    ],
+    "measured_pcb_board_contact_mm2": 171.04000000000008,
+    "measured_component_gap_mm": 2.3999999999999986,
+    "measured_carriage_contact_mm2": [
+      768.0,
+      768.0
+    ],
+    "rejection": {
+      "variant": "micrometer-frame-cradle",
+      "error": "frame-cradle exposed face Z5.40000: isolated face/section feature is only 1.0000 mm",
+      "mesh_inspection": "Eight isolated right-triangular exposed floor patches, each 0.5 mm2 with 1 mm legs, where faceted guard toes met square base corners",
+      "correction": "Use flush square guard toes. Keep all exposed-face checks unchanged."
+    }
+  },
+  "third_candidate": {
+    "source_commit": "50ab0ff95c2d315b53ab99ca2c5ed0a83ee0dd16",
+    "run_id": 48193759084,
+    "job_id": 147928035067,
+    "artifact_id": 16231159979,
+    "artifact_sha256": "12f790686772c136639f5ffbdeb1d5e20cd0525517c505387ca335080744c88e",
+    "status": "DIGITAL_GEOMETRY_AND_PARAMETER_TRIALS_PASS",
+    "parts": 13,
+    "actual_slices": 26,
+    "nonzero_support_probe": {
+      "part": "sliding-carriage",
+      "support_path_mm": 2672.0611283183744,
+      "bounds_print_coordinates_mm": [
+        [
+          -6.083,
+          -65.144,
+          0.24
+        ],
+        [
+          6.083,
+          65.144,
+          15.4
+        ]
+      ],
+      "base_mass_g": 30.06,
+      "probe_mass_g": 30.73,
+      "base_time": "1h 30m 13s",
+      "probe_time": "1h 32m 47s",
+      "decision": "Retain compact geometry and accessible local supports; support may begin on the model as well as bed. Add an actual crown-down interface coupon and mating rail to test cleanup and fit before the full carriage."
+    },
+    "micrometer_transition_review": "Actual layers at Z5.28, 5.52 and 5.76 show fully backed flush guard starts, no outward shelf; automatic support probe is zero",
+    "new_coupon_qualification": "New section and rail require a fresh full family run; no physical printing has been performed"
+  },
+  "final_candidate": {
+    "source_commit": "f436317ca7b28104718a801aed0018b08ba024ed",
+    "run_id": 48196324376,
+    "job_id": 147936958946,
+    "artifact_id": 16232493971,
+    "artifact_sha256": "936e4d8c1e6d6c48e2bb59c86a2e7123ff69e5dbe4a2ce482f2890fd9db3a85d",
+    "status": "DIGITAL_GEOMETRY_PARAMETER_TRIALS_AND_SLICE_REVIEW_PASS",
+    "parts": 15,
+    "actual_slices": 30,
+    "new_actual_interface_coupon_contact_mm2": 287.9999999999999,
+    "new_actual_interface_coupon_support_path_mm": 446.9217961209207,
+    "support_policy": "Retain compact full carriage and actual section with local support allowed from model and bed; physical cleanup and fit must be tested on the section.",
+    "review": "manufacturing-review.md",
+    "unchanged_prior_meshes": 13,
+    "physical_printing": "Not performed"
+  }
+}

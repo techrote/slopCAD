@@ -1,0 +1,373 @@
+{
+  "coordinates": "right handed; X width, +Y rear, +Z print-up; bed Z=0",
+  "disposition": "Experimental / Draft / HOLD; unprinted",
+  "export_settings": {
+    "absolute_linear_deflection_mm": 0.01,
+    "angular_deflection_rad": 0.08,
+    "binary_stl": true,
+    "relative_deflection": false
+  },
+  "family": "tool-access-systems",
+  "parameters": {
+    "bearing_edge_mm": 3,
+    "body_land_depth_mm": 22,
+    "body_rear_bridge_mm": 4,
+    "body_y_mm": -30,
+    "corner_clip_mm": 4,
+    "finger_window_width_mm": 38,
+    "floor_mm": 4,
+    "frame_rail_mm": 7,
+    "guard_wall_mm": 3.2,
+    "handle_cheek_height_mm": 4,
+    "handle_cheek_mm": 2.4,
+    "handle_pad_depth_mm": 9,
+    "handle_pad_edge_mm": 2.4,
+    "handle_total_clearance_mm": 1,
+    "handle_y_mm": 55,
+    "lane_pitch_mm": 60,
+    "minimum_body_bearing_mm": 4,
+    "minimum_lane_gap_mm": 5,
+    "minimum_tip_floor_gap_mm": 3,
+    "pliers": [
+      {
+        "assumed_mass_g": 250,
+        "body_bearing_length_mm": 12,
+        "body_bearing_width_mm": 32,
+        "body_height_mm": 14,
+        "body_support_z_mm": 18,
+        "closed_handle_width_mm": 36,
+        "handle_center_spacing_mm": 26,
+        "handle_diameter_mm": 10,
+        "handle_support_z_mm": 18,
+        "head_length_mm": 35,
+        "neck_width_mm": 18,
+        "overall_length_mm": 150,
+        "tip_width_mm": 14,
+        "underbody_drop_mm": 8
+      },
+      {
+        "assumed_mass_g": 250,
+        "body_bearing_length_mm": 12,
+        "body_bearing_width_mm": 36,
+        "body_height_mm": 14,
+        "body_support_z_mm": 18,
+        "closed_handle_width_mm": 40,
+        "handle_center_spacing_mm": 30,
+        "handle_diameter_mm": 10,
+        "handle_support_z_mm": 18,
+        "head_length_mm": 40,
+        "neck_width_mm": 20,
+        "overall_length_mm": 170,
+        "tip_width_mm": 16,
+        "underbody_drop_mm": 8
+      },
+      {
+        "assumed_mass_g": 250,
+        "body_bearing_length_mm": 12,
+        "body_bearing_width_mm": 40,
+        "body_height_mm": 14,
+        "body_support_z_mm": 18,
+        "closed_handle_width_mm": 44,
+        "handle_center_spacing_mm": 34,
+        "handle_diameter_mm": 10,
+        "handle_support_z_mm": 18,
+        "head_length_mm": 45,
+        "neck_width_mm": 22,
+        "overall_length_mm": 190,
+        "tip_width_mm": 18,
+        "underbody_drop_mm": 8
+      }
+    ],
+    "rear_end_clearance_mm": 10,
+    "rear_guard_z_mm": 12,
+    "side_margin_mm": 8,
+    "throat_total_clearance_mm": 1,
+    "tip_end_clearance_mm": 10,
+    "tip_guard_z_mm": 13,
+    "tip_side_clearance_mm": 1.5
+  },
+  "parts": [
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -90.0,
+            -85.0,
+            0.0
+          ],
+          [
+            90.0,
+            125.00000000000001,
+            22.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 296,
+        "extents_mm": [
+          180.0,
+          210.0,
+          22.0
+        ],
+        "faces": 111,
+        "solids": 1,
+        "volume_mm3": 170731.99999999988
+      },
+      "features": [
+        {
+          "assumed_mass_g": 250,
+          "body_bearing_length_mm": 12,
+          "body_bearing_width_mm": 32,
+          "body_front_y_mm": -41.0,
+          "body_height_mm": 14,
+          "body_land_depth_mm": 22,
+          "body_rear_bridge_mm": 4,
+          "body_support_z_mm": 18,
+          "body_y_mm": -30,
+          "centre_x_mm": -60.0,
+          "closed_handle_width_mm": 36,
+          "finger_window_xy_bounds_mm": [
+            -79.0,
+            -12.0,
+            -41.0,
+            43.5
+          ],
+          "handle_center_spacing_mm": 26,
+          "handle_diameter_mm": 10,
+          "handle_support_z_mm": 18,
+          "handle_y_mm": 55,
+          "head_length_mm": 35,
+          "index": 0,
+          "kind": "plier_lane",
+          "neck_width_mm": 18,
+          "overall_length_mm": 150,
+          "throat_width_mm": 19,
+          "tip_width_mm": 14,
+          "underbody_drop_mm": 8
+        },
+        {
+          "assumed_mass_g": 250,
+          "body_bearing_length_mm": 12,
+          "body_bearing_width_mm": 36,
+          "body_front_y_mm": -41.0,
+          "body_height_mm": 14,
+          "body_land_depth_mm": 22,
+          "body_rear_bridge_mm": 4,
+          "body_support_z_mm": 18,
+          "body_y_mm": -30,
+          "centre_x_mm": 0.0,
+          "closed_handle_width_mm": 40,
+          "finger_window_xy_bounds_mm": [
+            -19.0,
+            -12.0,
+            19.0,
+            43.5
+          ],
+          "handle_center_spacing_mm": 30,
+          "handle_diameter_mm": 10,
+          "handle_support_z_mm": 18,
+          "handle_y_mm": 55,
+          "head_length_mm": 40,
+          "index": 1,
+          "kind": "plier_lane",
+          "neck_width_mm": 20,
+          "overall_length_mm": 170,
+          "throat_width_mm": 21,
+          "tip_width_mm": 16,
+          "underbody_drop_mm": 8
+        },
+        {
+          "assumed_mass_g": 250,
+          "body_bearing_length_mm": 12,
+          "body_bearing_width_mm": 40,
+          "body_front_y_mm": -41.0,
+          "body_height_mm": 14,
+          "body_land_depth_mm": 22,
+          "body_rear_bridge_mm": 4,
+          "body_support_z_mm": 18,
+          "body_y_mm": -30,
+          "centre_x_mm": 60.0,
+          "closed_handle_width_mm": 44,
+          "finger_window_xy_bounds_mm": [
+            41.0,
+            -12.0,
+            79.0,
+            43.5
+          ],
+          "handle_center_spacing_mm": 34,
+          "handle_diameter_mm": 10,
+          "handle_support_z_mm": 18,
+          "handle_y_mm": 55,
+          "head_length_mm": 45,
+          "index": 2,
+          "kind": "plier_lane",
+          "neck_width_mm": 22,
+          "overall_length_mm": 190,
+          "throat_width_mm": 23,
+          "tip_width_mm": 18,
+          "underbody_drop_mm": 8
+        }
+      ],
+      "metadata": {
+        "assembly_poses": [
+          {
+            "rotate_xyz_deg": [
+              0,
+              0,
+              0
+            ],
+            "translate_mm": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "assumed_tool_envelopes": [
+          {
+            "assumed_mass_g": 250,
+            "body_bearing_length_mm": 12,
+            "body_bearing_width_mm": 32,
+            "body_front_y_mm": -41.0,
+            "body_height_mm": 14,
+            "body_land_depth_mm": 22,
+            "body_rear_bridge_mm": 4,
+            "body_support_z_mm": 18,
+            "body_y_mm": -30,
+            "centre_x_mm": -60.0,
+            "closed_handle_width_mm": 36,
+            "finger_window_xy_bounds_mm": [
+              -79.0,
+              -12.0,
+              -41.0,
+              43.5
+            ],
+            "handle_center_spacing_mm": 26,
+            "handle_diameter_mm": 10,
+            "handle_support_z_mm": 18,
+            "handle_y_mm": 55,
+            "head_length_mm": 35,
+            "index": 0,
+            "kind": "plier_lane",
+            "neck_width_mm": 18,
+            "overall_length_mm": 150,
+            "throat_width_mm": 19,
+            "tip_width_mm": 14,
+            "underbody_drop_mm": 8
+          },
+          {
+            "assumed_mass_g": 250,
+            "body_bearing_length_mm": 12,
+            "body_bearing_width_mm": 36,
+            "body_front_y_mm": -41.0,
+            "body_height_mm": 14,
+            "body_land_depth_mm": 22,
+            "body_rear_bridge_mm": 4,
+            "body_support_z_mm": 18,
+            "body_y_mm": -30,
+            "centre_x_mm": 0.0,
+            "closed_handle_width_mm": 40,
+            "finger_window_xy_bounds_mm": [
+              -19.0,
+              -12.0,
+              19.0,
+              43.5
+            ],
+            "handle_center_spacing_mm": 30,
+            "handle_diameter_mm": 10,
+            "handle_support_z_mm": 18,
+            "handle_y_mm": 55,
+            "head_length_mm": 40,
+            "index": 1,
+            "kind": "plier_lane",
+            "neck_width_mm": 20,
+            "overall_length_mm": 170,
+            "throat_width_mm": 21,
+            "tip_width_mm": 16,
+            "underbody_drop_mm": 8
+          },
+          {
+            "assumed_mass_g": 250,
+            "body_bearing_length_mm": 12,
+            "body_bearing_width_mm": 40,
+            "body_front_y_mm": -41.0,
+            "body_height_mm": 14,
+            "body_land_depth_mm": 22,
+            "body_rear_bridge_mm": 4,
+            "body_support_z_mm": 18,
+            "body_y_mm": -30,
+            "centre_x_mm": 60.0,
+            "closed_handle_width_mm": 44,
+            "finger_window_xy_bounds_mm": [
+              41.0,
+              -12.0,
+              79.0,
+              43.5
+            ],
+            "handle_center_spacing_mm": 34,
+            "handle_diameter_mm": 10,
+            "handle_support_z_mm": 18,
+            "handle_y_mm": 55,
+            "head_length_mm": 45,
+            "index": 2,
+            "kind": "plier_lane",
+            "neck_width_mm": 22,
+            "overall_length_mm": 190,
+            "throat_width_mm": 23,
+            "tip_width_mm": 18,
+            "underbody_drop_mm": 8
+          }
+        ],
+        "critical_z_mm": [
+          0,
+          4,
+          13,
+          12,
+          18,
+          18,
+          18,
+          22,
+          22,
+          22
+        ],
+        "design_load_assumption": "Stationary storage; no carrying, drive torque, impact or strength rating",
+        "fixture_kind": "plier_rack",
+        "floor_mm": 4,
+        "handling": "Store closed pliers horizontally on measured hinge shoulders and handles; lift through middle windows. Guarded front bay protects pointed jaws.",
+        "material_starting_point": "PLA or PETG; dry stationary workshop storage",
+        "minimum_exposed_feature_mm": 1.3,
+        "nominal_frame_rail_mm": 7,
+        "physical_status": "UNPRINTED / Experimental / Draft / HOLD",
+        "print_orientation": "As exported, flat support face at Z=0",
+        "quantity": 1,
+        "title": "Open-throat body-and-handle plier rack",
+        "units": "mm"
+      },
+      "name": "plier-rack",
+      "step": "plier-rack.step",
+      "step_sha256": "51dc7dae7914b85ec3406694ee80217e2575fbf71efd991a84da1588ee260eb2",
+      "stl": "plier-rack.stl",
+      "stl_sha256": "0e534784ea5672692d93f6985118b6136c4a7b0fdcecb375f9fe8ff8d0d8e0c0"
+    }
+  ],
+  "schema": 1,
+  "sources_sha256": {
+    "projects/tool-access-systems/model.py": "df494349da1178c9717834ffdefbced4971e6bfca74513af5739095f433d48f1",
+    "projects/tool-access-systems/open-throat-plier-rack/params.json": "ab94f7c465b7f122944ad953bc70d4bf63ef4af6aa6e8f0a40f84a69578a84c9",
+    "projects/tool-access-systems/validate.py": "d3dcdfb615a9b255729d1e4f2a4ef440a43c7f5e0a1d9032f17f2479c5b7087d",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication2.py": "78012f09fcdbdd40e094d722a16f78d82cc2f48c9a0f301d51a68ecfdb3edcb7"
+  },
+  "status": "EXPORTED_PENDING_INDEPENDENT_VALIDATION",
+  "units": "mm",
+  "variant": "open-throat-plier-rack",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

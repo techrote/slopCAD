@@ -1,0 +1,19 @@
+{
+  "status": "AUTHENTICATED_AND_CONTENTS_VERIFIED",
+  "source_commit": "3c45193d621f7000ba4607fa3b48c9c0010bae57",
+  "artifact_id": 16236805391,
+  "outer_artifact_sha256": "1f9c1a5c875e5ea5114342ec10ea5167ffea56edab8cd6030a062063504df315",
+  "outer_artifact_bytes": 106692046,
+  "inner_archive_sha256": "364cffecea6ecbb1e30de2caec7321d367d75ef1199b397e23a56512ea6d153a",
+  "inner_archive_bytes": 106971212,
+  "file_entries": 774,
+  "zip_crc_status": "PASS",
+  "path_safety_status": "PASS",
+  "stl_step_pairs_hash_verified": 41,
+  "actual_gcode_files_hash_verified": 82,
+  "automatic_support_probes": 41,
+  "automatic_support_probes_with_paths": 2,
+  "source_bindings_verified": 26,
+  "catalogue_and_inventory_match_small_artifact": true,
+  "scope": "Independent complete archive authentication, ZIP integrity and path checks, source/export/receipt/section identities, and hashes of all82 actual G-code files. Does not rerun CAD or slicing."
+}

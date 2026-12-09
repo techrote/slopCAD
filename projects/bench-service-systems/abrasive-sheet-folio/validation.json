@@ -1,0 +1,192 @@
+{
+  "exports_sha256": "cb0b98679a7c846a1ab568a93a72806835c3ac0515ec247971c81126e5585f15",
+  "family": "bench-service-systems",
+  "parts": [
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 11343.999816894531,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -72.0999984741211,
+            -40.0,
+            0.0
+          ],
+          [
+            72.0999984741211,
+            40.0,
+            16.0
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 1.5258789147765128e-06,
+          "volume_relative_error": 7.562569815254312e-09
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          0.012869151547357875,
+          0.0002688125862183802,
+          7.47715183823098
+        ],
+        "empty_uniform_solid_stability_margin_mm": 39.99973118741378,
+        "euler_characteristic": 2,
+        "extents_mm": [
+          144.1999969482422,
+          80.0,
+          16.0
+        ],
+        "mesh_sha256": "29020a21422571d6c844b0610f098251c70f66bc8175390e969d6aef41f45499",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 0.0,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 42221.92824016256,
+        "triangles": 360,
+        "vertices_after_welding": 182,
+        "volume_mm3": 154710.31004059562,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "abrasive-folio-base",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -72.1,
+            -40.0000001,
+            0.0
+          ],
+          [
+            72.1,
+            40.0000001,
+            16.000000100001152
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 248,
+        "extents_mm": [
+          144.2,
+          80.0000002,
+          16.000000100001152
+        ],
+        "faces": 103,
+        "solids": 1,
+        "volume_mm3": 154710.30887058083
+      }
+    },
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 13884.000015258789,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -63.5,
+            -108.0,
+            0.0
+          ],
+          [
+            81.5,
+            1.77635686587003e-16,
+            5.599999904632568
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 9.536744283167309e-08,
+          "volume_relative_error": 1.2748307247437265e-09
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          1.241747532539737,
+          -54.52983230229304,
+          1.6924741147821174
+        ],
+        "empty_uniform_solid_stability_margin_mm": 53.47016769770696,
+        "euler_characteristic": 2,
+        "extents_mm": [
+          145.0,
+          108.0,
+          5.599999904632568
+        ],
+        "mesh_sha256": "a50ac4f4119f1832d27db7e86116198bdc4e17def623aaba9f4f9ace2ef23d02",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 44.999972252343504,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 30239.395535105352,
+        "triangles": 100,
+        "vertices_after_welding": 52,
+        "volume_mm3": 45982.589941379985,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "abrasive-folio-divider",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -63.5,
+            -108.0,
+            0.0
+          ],
+          [
+            81.5,
+            1.7763568394e-16,
+            5.600000000000009
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 80,
+        "extents_mm": [
+          145.0,
+          108.0,
+          5.600000000000009
+        ],
+        "faces": 30,
+        "solids": 1,
+        "volume_mm3": 45982.58999999993
+      }
+    }
+  ],
+  "schema": 1,
+  "scope": "Solid/mesh/export checks; family measurements, slicing and physical fit are separate",
+  "sources_sha256": {
+    "projects/bench-service-systems/abrasive-sheet-folio/params.json": "feab5fc4ce9a529dcb4816c70b076283cd70fddfca83567df007b20c09221c9c",
+    "projects/bench-service-systems/model.py": "2679a7374adfa469d64632d3c2ea1ee43644a6405cb4ff573b945568f3706588",
+    "projects/bench-service-systems/validate.py": "1053d1c5908171f0b906dab5ef375de21d00b48f52e51091dcf51da01c8af4c9",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication2.py": "78012f09fcdbdd40e094d722a16f78d82cc2f48c9a0f301d51a68ecfdb3edcb7"
+  },
+  "status": "PASS",
+  "variant": "abrasive-sheet-folio",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

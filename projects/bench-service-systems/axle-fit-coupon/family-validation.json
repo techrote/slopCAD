@@ -1,0 +1,159 @@
+{
+  "checks": {
+    "axle_bearing": {
+      "centre_of_mass_xy_mm": [
+        0.6055526323915695,
+        -3.5503262186373784e-14
+      ],
+      "contact_area_mm2": 28.994949366109985,
+      "contact_patches": [
+        {
+          "area_mm2": 28.994949366109985,
+          "z_mm": 45.0
+        }
+      ],
+      "downward_intersection_mm3": 1.4672474683054035,
+      "downward_probe_mm": 0.05,
+      "expected_contact_fraction": 1.0000344908269625,
+      "gap_mm": 4.440892098500626e-16,
+      "lifted_horizontal_contact_area_mm2": 0.0,
+      "lifted_negative_rejected": true,
+      "negative_lift_mm": 0.2,
+      "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+      "seated_intersection_mm3": 0.0,
+      "status": "PASS",
+      "support_hull_scope": "Convex hull of actual contact patches; appropriate to a rigid axle bridging two supports",
+      "unloaded_contact_hull_margin_mm": 2.071067811864964
+    },
+    "axle_normal_af_mm": [
+      10.0,
+      10.0
+    ],
+    "axle_withdrawal": {
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "samples": [
+        {
+          "intersection_mm3": 0.0,
+          "travel_mm": 0.0
+        },
+        {
+          "intersection_mm3": 0.0,
+          "travel_mm": 0.2
+        },
+        {
+          "intersection_mm3": 0.0,
+          "travel_mm": 3.0
+        },
+        {
+          "intersection_mm3": 0.0,
+          "travel_mm": 17.0
+        }
+      ],
+      "scope": "Named finite sample positions, not a continuous swept-volume proof",
+      "status": "PASS"
+    },
+    "cradle_openings": [
+      {
+        "open_width_mm": 10.699999809265137,
+        "side_wall_widths_mm": [
+          18.65000009536743,
+          18.65000009536743
+        ],
+        "x_mm": 0
+      }
+    ],
+    "keeper_slot_width_mm": 6.599999904632568,
+    "keepers": [
+      {
+        "base_intersection_mm3": 0.0,
+        "bearing": {
+          "centre_of_mass_xy_mm": [
+            -10.000000000000007,
+            -2.0541187662534926e-16
+          ],
+          "contact_area_mm2": 13.254833995936004,
+          "contact_patches": [
+            {
+              "area_mm2": 13.254833995936004,
+              "z_mm": 55.0
+            }
+          ],
+          "downward_intersection_mm3": 0.6707416997967675,
+          "downward_probe_mm": 0.05,
+          "expected_contact_fraction": null,
+          "gap_mm": 0.0,
+          "lifted_horizontal_contact_area_mm2": 0.0,
+          "lifted_negative_rejected": true,
+          "negative_lift_mm": 0.2,
+          "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+          "seated_intersection_mm3": 0.0,
+          "status": "PASS",
+          "support_hull_scope": "Convex hull of actual contact patches; appropriate to a rigid axle bridging two supports",
+          "unloaded_contact_hull_margin_mm": 1.5999999999999943
+        },
+        "index": 0,
+        "withdrawal": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "samples": [
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.2
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 3.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 12.0
+            }
+          ],
+          "scope": "Named finite sample positions, not a continuous swept-volume proof",
+          "status": "PASS"
+        }
+      }
+    ],
+    "measured_bottom_flat_width_mm": 4.1421356201171875
+  },
+  "exports_sha256": "e21281dce8047c26749b55810624621441ab6a49f5192bedc1f7101755144e2b",
+  "family": "bench-service-systems",
+  "limitations": [
+    "Section/ray probes are finite samples, not a global minimum-normal-thickness proof.",
+    "Virtual spool/cable/sheet envelopes are configured assumptions, not manufacturer measurements.",
+    "Contact/clearance geometry does not qualify material strength, long-term creep, adhesion or printed fit."
+  ],
+  "mesh_sha256": {
+    "axle-seat-section": "880a08d55fa85e0c71465a59044f8a400c148f4ef5f1caa945858fecc906813b",
+    "axle-test-bar": "38d1f023f719504702de9b16c5887e4f40b8ffc3f7790a6e1d71f853fa9eee68",
+    "axle-test-keeper": "051972bdae36108d3110c77500e173d6ed57fa2961d9f76ea9c63804d7032672"
+  },
+  "schema": 1,
+  "scope": "Final exported geometry and exact posed STEP witnesses; physical printing and actual slicing are separate gates",
+  "sources_sha256": {
+    "projects/bench-service-systems/axle-fit-coupon/params.json": "96f2ef3739eb1c4d8ee2fc84cf705c2d53719bfae02a2d156dd7aac9ec8166cb",
+    "projects/bench-service-systems/model.py": "2679a7374adfa469d64632d3c2ea1ee43644a6405cb4ff573b945568f3706588",
+    "projects/bench-service-systems/validate.py": "1053d1c5908171f0b906dab5ef375de21d00b48f52e51091dcf51da01c8af4c9",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication2.py": "78012f09fcdbdd40e094d722a16f78d82cc2f48c9a0f301d51a68ecfdb3edcb7"
+  },
+  "status": "PASS",
+  "step_sha256": {
+    "axle-seat-section": "1bcbc57655a8fab45f7e10b0a4e04f6dbb30faa28f5c4899ed5f57f976da190a",
+    "axle-test-bar": "7071908e17127e237e0c411c10193a918f84e5dbea4547152808b8a72837da52",
+    "axle-test-keeper": "8aa00fd3e1fac9c80273ea25b78f93c9853a0f1dae9ac619f1af3febfc964f7b"
+  },
+  "variant": "axle-fit-coupon"
+}

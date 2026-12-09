@@ -1,0 +1,1536 @@
+{
+  "actual_exported_mesh_sections": {
+    "frame-cradle": {
+      "exposed_horizontal_faces": [
+        {
+          "features": [
+            {
+              "area_mm2": 7168.0,
+              "isolated_region_short_span_mm": 73.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "normal_sign": -1,
+          "z_mm": 0.0
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 87.970001296997,
+              "isolated_region_short_span_mm": 8.5,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            },
+            {
+              "area_mm2": 87.97000167846636,
+              "isolated_region_short_span_mm": 8.5,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 1
+            },
+            {
+              "area_mm2": 87.97000167846636,
+              "isolated_region_short_span_mm": 8.5,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 2
+            }
+          ],
+          "normal_sign": 1,
+          "z_mm": 2.4
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 3876.0899953460703,
+              "isolated_region_short_span_mm": 63.0,
+              "minimum_closed_feature_ligament_mm": 3.75,
+              "region": 0
+            },
+            {
+              "area_mm2": 1428.0,
+              "isolated_region_short_span_mm": 28.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 1
+            }
+          ],
+          "normal_sign": 1,
+          "z_mm": 5.4
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 120.0,
+              "isolated_region_short_span_mm": 5.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "normal_sign": 1,
+          "z_mm": 7.4
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1195.0,
+              "isolated_region_short_span_mm": 73.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            },
+            {
+              "area_mm2": 145.0,
+              "isolated_region_short_span_mm": 6.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 1
+            },
+            {
+              "area_mm2": 140.0,
+              "isolated_region_short_span_mm": 5.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 2
+            }
+          ],
+          "normal_sign": 1,
+          "z_mm": 26.0
+        }
+      ],
+      "scope": "Finite transverse sections and every horizontal exposed face; closed-hole boundaries and isolated regions. Open notches, local floor and structural widths use named ray probes. Not a global thickness proof.",
+      "sections": [
+        {
+          "features": [
+            {
+              "area_mm2": 7168.0,
+              "isolated_region_short_span_mm": 73.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "z_mm": 0.001
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 7168.0,
+              "isolated_region_short_span_mm": 73.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "z_mm": 0.12
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 7168.0,
+              "isolated_region_short_span_mm": 73.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "z_mm": 0.5
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 7168.0,
+              "isolated_region_short_span_mm": 73.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "z_mm": 1.499
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 7167.999999999999,
+              "isolated_region_short_span_mm": 73.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "z_mm": 2.3990000000000005
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 6904.089995346067,
+              "isolated_region_short_span_mm": 73.0,
+              "minimum_closed_feature_ligament_mm": 8.75,
+              "region": 0
+            }
+          ],
+          "z_mm": 2.4010000000000002
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 6904.089995346069,
+              "isolated_region_short_span_mm": 73.0,
+              "minimum_closed_feature_ligament_mm": 8.75,
+              "region": 0
+            }
+          ],
+          "z_mm": 2.498
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 6904.08999534607,
+              "isolated_region_short_span_mm": 73.0,
+              "minimum_closed_feature_ligament_mm": 8.75,
+              "region": 0
+            }
+          ],
+          "z_mm": 3.4970000000000003
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 6904.08999534607,
+              "isolated_region_short_span_mm": 73.0,
+              "minimum_closed_feature_ligament_mm": 8.75,
+              "region": 0
+            }
+          ],
+          "z_mm": 4.496
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 6904.08999534607,
+              "isolated_region_short_span_mm": 73.0,
+              "minimum_closed_feature_ligament_mm": 8.75,
+              "region": 0
+            }
+          ],
+          "z_mm": 5.399
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1460.0000000000018,
+              "isolated_region_short_span_mm": 73.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            },
+            {
+              "area_mm2": 140.0,
+              "isolated_region_short_span_mm": 5.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 1
+            }
+          ],
+          "z_mm": 5.401000000000001
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1460.0,
+              "isolated_region_short_span_mm": 73.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            },
+            {
+              "area_mm2": 140.0,
+              "isolated_region_short_span_mm": 5.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 1
+            }
+          ],
+          "z_mm": 5.495000000000001
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1459.9999999999989,
+              "isolated_region_short_span_mm": 73.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            },
+            {
+              "area_mm2": 140.0,
+              "isolated_region_short_span_mm": 5.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 1
+            }
+          ],
+          "z_mm": 6.494000000000001
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1460.0,
+              "isolated_region_short_span_mm": 73.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            },
+            {
+              "area_mm2": 140.0,
+              "isolated_region_short_span_mm": 5.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 1
+            }
+          ],
+          "z_mm": 7.399
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1195.0000000000002,
+              "isolated_region_short_span_mm": 73.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            },
+            {
+              "area_mm2": 145.0,
+              "isolated_region_short_span_mm": 6.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 1
+            },
+            {
+              "area_mm2": 140.0,
+              "isolated_region_short_span_mm": 5.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 2
+            }
+          ],
+          "z_mm": 7.401000000000001
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 145.0,
+              "isolated_region_short_span_mm": 6.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            },
+            {
+              "area_mm2": 1195.000000000001,
+              "isolated_region_short_span_mm": 73.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 1
+            },
+            {
+              "area_mm2": 140.0,
+              "isolated_region_short_span_mm": 5.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 2
+            }
+          ],
+          "z_mm": 7.493
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1195.0000000000005,
+              "isolated_region_short_span_mm": 73.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            },
+            {
+              "area_mm2": 145.0,
+              "isolated_region_short_span_mm": 6.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 1
+            },
+            {
+              "area_mm2": 140.0,
+              "isolated_region_short_span_mm": 5.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 2
+            }
+          ],
+          "z_mm": 8.492
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 145.0,
+              "isolated_region_short_span_mm": 6.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            },
+            {
+              "area_mm2": 140.0,
+              "isolated_region_short_span_mm": 5.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 1
+            },
+            {
+              "area_mm2": 1195.0,
+              "isolated_region_short_span_mm": 73.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 2
+            }
+          ],
+          "z_mm": 9.491000000000001
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1194.9999999999998,
+              "isolated_region_short_span_mm": 73.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            },
+            {
+              "area_mm2": 145.0,
+              "isolated_region_short_span_mm": 6.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 1
+            },
+            {
+              "area_mm2": 140.0,
+              "isolated_region_short_span_mm": 5.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 2
+            }
+          ],
+          "z_mm": 10.490000000000002
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1195.0000000000011,
+              "isolated_region_short_span_mm": 73.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            },
+            {
+              "area_mm2": 145.0,
+              "isolated_region_short_span_mm": 6.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 1
+            },
+            {
+              "area_mm2": 140.0,
+              "isolated_region_short_span_mm": 5.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 2
+            }
+          ],
+          "z_mm": 11.489
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1194.9999999999998,
+              "isolated_region_short_span_mm": 73.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            },
+            {
+              "area_mm2": 145.0,
+              "isolated_region_short_span_mm": 6.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 1
+            },
+            {
+              "area_mm2": 140.0,
+              "isolated_region_short_span_mm": 5.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 2
+            }
+          ],
+          "z_mm": 12.488000000000001
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1195.0,
+              "isolated_region_short_span_mm": 73.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            },
+            {
+              "area_mm2": 145.0,
+              "isolated_region_short_span_mm": 6.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 1
+            },
+            {
+              "area_mm2": 140.0,
+              "isolated_region_short_span_mm": 5.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 2
+            }
+          ],
+          "z_mm": 13.487000000000002
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1195.0,
+              "isolated_region_short_span_mm": 73.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            },
+            {
+              "area_mm2": 145.0,
+              "isolated_region_short_span_mm": 6.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 1
+            },
+            {
+              "area_mm2": 140.0,
+              "isolated_region_short_span_mm": 5.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 2
+            }
+          ],
+          "z_mm": 14.486
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1195.0,
+              "isolated_region_short_span_mm": 73.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            },
+            {
+              "area_mm2": 145.0,
+              "isolated_region_short_span_mm": 6.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 1
+            },
+            {
+              "area_mm2": 140.0,
+              "isolated_region_short_span_mm": 5.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 2
+            }
+          ],
+          "z_mm": 15.485000000000001
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1195.0,
+              "isolated_region_short_span_mm": 73.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            },
+            {
+              "area_mm2": 145.0,
+              "isolated_region_short_span_mm": 6.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 1
+            },
+            {
+              "area_mm2": 140.0,
+              "isolated_region_short_span_mm": 5.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 2
+            }
+          ],
+          "z_mm": 16.484
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 145.0,
+              "isolated_region_short_span_mm": 6.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            },
+            {
+              "area_mm2": 1195.000000000001,
+              "isolated_region_short_span_mm": 73.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 1
+            },
+            {
+              "area_mm2": 140.0,
+              "isolated_region_short_span_mm": 5.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 2
+            }
+          ],
+          "z_mm": 17.483
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1195.0,
+              "isolated_region_short_span_mm": 73.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            },
+            {
+              "area_mm2": 145.0,
+              "isolated_region_short_span_mm": 6.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 1
+            },
+            {
+              "area_mm2": 140.0,
+              "isolated_region_short_span_mm": 5.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 2
+            }
+          ],
+          "z_mm": 18.482000000000003
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 145.0,
+              "isolated_region_short_span_mm": 6.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            },
+            {
+              "area_mm2": 1194.9999999999998,
+              "isolated_region_short_span_mm": 73.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 1
+            },
+            {
+              "area_mm2": 140.0,
+              "isolated_region_short_span_mm": 5.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 2
+            }
+          ],
+          "z_mm": 19.481
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 140.0,
+              "isolated_region_short_span_mm": 5.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            },
+            {
+              "area_mm2": 1195.0,
+              "isolated_region_short_span_mm": 73.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 1
+            },
+            {
+              "area_mm2": 145.0,
+              "isolated_region_short_span_mm": 6.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 2
+            }
+          ],
+          "z_mm": 20.480000000000004
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1194.9999999999998,
+              "isolated_region_short_span_mm": 73.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            },
+            {
+              "area_mm2": 145.0,
+              "isolated_region_short_span_mm": 6.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 1
+            },
+            {
+              "area_mm2": 140.0,
+              "isolated_region_short_span_mm": 5.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 2
+            }
+          ],
+          "z_mm": 21.479000000000003
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1195.0,
+              "isolated_region_short_span_mm": 73.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            },
+            {
+              "area_mm2": 145.0,
+              "isolated_region_short_span_mm": 6.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 1
+            },
+            {
+              "area_mm2": 140.0,
+              "isolated_region_short_span_mm": 5.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 2
+            }
+          ],
+          "z_mm": 22.478
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 145.0,
+              "isolated_region_short_span_mm": 6.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            },
+            {
+              "area_mm2": 1195.0,
+              "isolated_region_short_span_mm": 73.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 1
+            },
+            {
+              "area_mm2": 140.0,
+              "isolated_region_short_span_mm": 5.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 2
+            }
+          ],
+          "z_mm": 23.477000000000004
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1195.0,
+              "isolated_region_short_span_mm": 73.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            },
+            {
+              "area_mm2": 145.0,
+              "isolated_region_short_span_mm": 6.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 1
+            },
+            {
+              "area_mm2": 140.0,
+              "isolated_region_short_span_mm": 5.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 2
+            }
+          ],
+          "z_mm": 24.476000000000003
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1195.0000000000014,
+              "isolated_region_short_span_mm": 73.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            },
+            {
+              "area_mm2": 145.0,
+              "isolated_region_short_span_mm": 6.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 1
+            },
+            {
+              "area_mm2": 139.99999999999997,
+              "isolated_region_short_span_mm": 5.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 2
+            }
+          ],
+          "z_mm": 25.475
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1194.9999999999998,
+              "isolated_region_short_span_mm": 73.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            },
+            {
+              "area_mm2": 144.99999999999997,
+              "isolated_region_short_span_mm": 6.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 1
+            },
+            {
+              "area_mm2": 140.0,
+              "isolated_region_short_span_mm": 5.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 2
+            }
+          ],
+          "z_mm": 25.999
+        }
+      ],
+      "status": "PASS"
+    },
+    "frame-rest": {
+      "exposed_horizontal_faces": [
+        {
+          "features": [
+            {
+              "area_mm2": 78.71999977111818,
+              "isolated_region_short_span_mm": 8.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "normal_sign": -1,
+          "z_mm": 0.0
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 140.07999946594236,
+              "isolated_region_short_span_mm": 12.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "normal_sign": 1,
+          "z_mm": 9.0
+        }
+      ],
+      "scope": "Finite transverse sections and every horizontal exposed face; closed-hole boundaries and isolated regions. Open notches, local floor and structural widths use named ray probes. Not a global thickness proof.",
+      "sections": [
+        {
+          "features": [
+            {
+              "area_mm2": 78.71999977111818,
+              "isolated_region_short_span_mm": 8.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "z_mm": 0.001
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 78.71999977111818,
+              "isolated_region_short_span_mm": 8.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "z_mm": 0.12
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 78.71999977111818,
+              "isolated_region_short_span_mm": 8.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "z_mm": 0.5
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 78.71999977111818,
+              "isolated_region_short_span_mm": 8.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "z_mm": 1.499
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 78.71999977111818,
+              "isolated_region_short_span_mm": 8.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "z_mm": 2.498
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 78.71999977111818,
+              "isolated_region_short_span_mm": 8.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "z_mm": 2.999
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 78.74704159194744,
+              "isolated_region_short_span_mm": 8.001999999999999,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "z_mm": 3.001
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 92.6084356117706,
+              "isolated_region_short_span_mm": 8.994000000000002,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "z_mm": 3.4970000000000003
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 123.24502893298964,
+              "isolated_region_short_span_mm": 10.992,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "z_mm": 4.496
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 140.04568129244615,
+              "isolated_region_short_span_mm": 11.998,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "z_mm": 4.999
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 140.07999946594236,
+              "isolated_region_short_span_mm": 12.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "z_mm": 5.001
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 140.07999946594236,
+              "isolated_region_short_span_mm": 12.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "z_mm": 5.495000000000001
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 140.0799994659424,
+              "isolated_region_short_span_mm": 12.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "z_mm": 6.494000000000001
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 140.07999946594234,
+              "isolated_region_short_span_mm": 12.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "z_mm": 7.493
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 140.07999946594236,
+              "isolated_region_short_span_mm": 12.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "z_mm": 8.492
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 140.07999946594236,
+              "isolated_region_short_span_mm": 12.0,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "z_mm": 8.999
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  "exports_sha256": "1d7b86cfdd122b976e95e671414693eff6c8c3b881f5376daf93d4f44963fb1f",
+  "family": "measurement-assembly-fixtures",
+  "functional_checks": {
+    "frame": {
+      "contact": {
+        "contact_area_mm2": 420.24,
+        "contact_patches": [
+          {
+            "area_mm2": 140.08,
+            "z_mm": 11.4
+          },
+          {
+            "area_mm2": 140.07999999999998,
+            "z_mm": 11.4
+          },
+          {
+            "area_mm2": 140.07999999999998,
+            "z_mm": 11.4
+          }
+        ],
+        "downward_intersection_mm3": 21.012000000000306,
+        "downward_probe_mm": 0.05,
+        "expected_contact_fraction": null,
+        "gap_mm": 0.0,
+        "lifted_horizontal_contact_area_mm2": 0.0,
+        "lifted_negative_rejected": true,
+        "negative_lift_mm": 0.2,
+        "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+        "seated_intersection_mm3": 0.0,
+        "status": "PASS"
+      },
+      "fit": {
+        "intersection_mm3": 0,
+        "minimum_gap_mm": 0.0
+      },
+      "label": "Generic frame bands",
+      "scope": "Declared generic flat contact/envelope witness; replace with measured instrument geometry before relying on fit.",
+      "withdrawal": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "samples": [
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 0.0
+          },
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 0.2
+          },
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 1.0
+          },
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 5.0
+          },
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 15.0
+          },
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 40.0
+          }
+        ],
+        "scope": "Named finite sample positions, not a continuous swept-volume proof",
+        "status": "PASS"
+      }
+    },
+    "named_mesh_probes": [
+      {
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "label": "Thimble branch floor",
+        "material_mm": 5.400000095367432,
+        "minimum_mm": 5,
+        "point_mm": [
+          61.0,
+          -18,
+          2
+        ]
+      },
+      {
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "label": "Micrometer exterior guard",
+        "material_mm": 5.0,
+        "minimum_mm": 4,
+        "point_mm": [
+          -52.5,
+          0,
+          20
+        ]
+      }
+    ],
+    "sensitive_measuring_parts": {
+      "anvil": {
+        "intersection_mm3": 0,
+        "minimum_gap_mm": 3.0,
+        "withdrawal": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "samples": [
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 1.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 10.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 35.0
+            }
+          ],
+          "scope": "Named finite sample positions, not a continuous swept-volume proof",
+          "status": "PASS"
+        }
+      },
+      "sleeve-thimble": {
+        "intersection_mm3": 0,
+        "minimum_gap_mm": 1.0,
+        "withdrawal": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "samples": [
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 1.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 10.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 35.0
+            }
+          ],
+          "scope": "Named finite sample positions, not a continuous swept-volume proof",
+          "status": "PASS"
+        }
+      },
+      "spindle": {
+        "intersection_mm3": 0,
+        "minimum_gap_mm": 1.4142135623730951,
+        "withdrawal": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "samples": [
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 1.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 10.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 35.0
+            }
+          ],
+          "scope": "Named finite sample positions, not a continuous swept-volume proof",
+          "status": "PASS"
+        }
+      }
+    },
+    "support_seating": [
+      {
+        "contact": {
+          "contact_area_mm2": 78.72000000000001,
+          "contact_patches": [
+            {
+              "area_mm2": 78.72000000000001,
+              "z_mm": 2.4000000000000004
+            }
+          ],
+          "downward_intersection_mm3": 3.935999999999951,
+          "downward_probe_mm": 0.05,
+          "expected_contact_fraction": 1.0000000029075435,
+          "gap_mm": 4.440892098500626e-16,
+          "lifted_horizontal_contact_area_mm2": 0.0,
+          "lifted_negative_rejected": true,
+          "negative_lift_mm": 0.2,
+          "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+          "seated_intersection_mm3": 0.0,
+          "status": "PASS"
+        },
+        "pose": {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            -41,
+            2.4000000000000004
+          ]
+        },
+        "removal": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "samples": [
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.2
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 1.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 3.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 12.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 35.0
+            }
+          ],
+          "scope": "Named finite sample positions, not a continuous swept-volume proof",
+          "status": "PASS"
+        },
+        "socket_floor": {
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "label": "Frame rest 0 socket floor",
+          "material_mm": 2.4000000953674316,
+          "minimum_mm": 2.4,
+          "point_mm": [
+            0,
+            -41,
+            1.2000000000000002
+          ]
+        },
+        "socket_x": {
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "expected_mm": 8.5,
+          "label": "Frame rest 0 socket X",
+          "opening_mm": 8.5,
+          "point_mm": [
+            0,
+            -41,
+            3.4000000000000004
+          ]
+        },
+        "socket_y": {
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "expected_mm": 10.5,
+          "label": "Frame rest 0 socket Y",
+          "opening_mm": 10.5,
+          "point_mm": [
+            0,
+            -41,
+            3.4000000000000004
+          ]
+        }
+      },
+      {
+        "contact": {
+          "contact_area_mm2": 78.72,
+          "contact_patches": [
+            {
+              "area_mm2": 78.72,
+              "z_mm": 2.4000000000000004
+            }
+          ],
+          "downward_intersection_mm3": 3.9359999999999506,
+          "downward_probe_mm": 0.05,
+          "expected_contact_fraction": 1.0000000029075433,
+          "gap_mm": 4.440892098500626e-16,
+          "lifted_horizontal_contact_area_mm2": 0.0,
+          "lifted_negative_rejected": true,
+          "negative_lift_mm": 0.2,
+          "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+          "seated_intersection_mm3": 0.0,
+          "status": "PASS"
+        },
+        "pose": {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            -41.0,
+            -18,
+            2.4000000000000004
+          ]
+        },
+        "removal": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "samples": [
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.2
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 1.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 3.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 12.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 35.0
+            }
+          ],
+          "scope": "Named finite sample positions, not a continuous swept-volume proof",
+          "status": "PASS"
+        },
+        "socket_floor": {
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "label": "Frame rest 1 socket floor",
+          "material_mm": 2.4000000953674316,
+          "minimum_mm": 2.4,
+          "point_mm": [
+            -41.0,
+            -18,
+            1.2000000000000002
+          ]
+        },
+        "socket_x": {
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "expected_mm": 8.5,
+          "label": "Frame rest 1 socket X",
+          "opening_mm": 8.5,
+          "point_mm": [
+            -41.0,
+            -18,
+            3.4000000000000004
+          ]
+        },
+        "socket_y": {
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "expected_mm": 10.5,
+          "label": "Frame rest 1 socket Y",
+          "opening_mm": 10.5,
+          "point_mm": [
+            -41.0,
+            -18,
+            3.4000000000000004
+          ]
+        }
+      },
+      {
+        "contact": {
+          "contact_area_mm2": 78.72,
+          "contact_patches": [
+            {
+              "area_mm2": 78.72,
+              "z_mm": 2.4000000000000004
+            }
+          ],
+          "downward_intersection_mm3": 3.9359999999999506,
+          "downward_probe_mm": 0.05,
+          "expected_contact_fraction": 1.0000000029075433,
+          "gap_mm": 4.440892098500626e-16,
+          "lifted_horizontal_contact_area_mm2": 0.0,
+          "lifted_negative_rejected": true,
+          "negative_lift_mm": 0.2,
+          "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+          "seated_intersection_mm3": 0.0,
+          "status": "PASS"
+        },
+        "pose": {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            41.0,
+            -18,
+            2.4000000000000004
+          ]
+        },
+        "removal": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "samples": [
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.2
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 1.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 3.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 12.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 35.0
+            }
+          ],
+          "scope": "Named finite sample positions, not a continuous swept-volume proof",
+          "status": "PASS"
+        },
+        "socket_floor": {
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "label": "Frame rest 2 socket floor",
+          "material_mm": 2.4000000953674316,
+          "minimum_mm": 2.4,
+          "point_mm": [
+            41.0,
+            -18,
+            1.2000000000000002
+          ]
+        },
+        "socket_x": {
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "expected_mm": 8.5,
+          "label": "Frame rest 2 socket X",
+          "opening_mm": 8.5,
+          "point_mm": [
+            41.0,
+            -18,
+            3.4000000000000004
+          ]
+        },
+        "socket_y": {
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "expected_mm": 10.5,
+          "label": "Frame rest 2 socket Y",
+          "opening_mm": 10.5,
+          "point_mm": [
+            41.0,
+            -18,
+            3.4000000000000004
+          ]
+        }
+      }
+    ]
+  },
+  "minimum_required_exposed_feature_mm": 1.3,
+  "qualification_scope": "Exact reimported STEP + independent STL measurements; actual slicer evidence is separate. No physical fit, strength, creep, printed angle or instrument manufacturer fit certification.",
+  "sources_sha256": {
+    "projects/measurement-assembly-fixtures/micrometer-frame-cradle/params.json": "5cd61bc40dee88af946d480ed9e5a3fea47fce20d8cbdcef6f169b1e0121c734",
+    "projects/measurement-assembly-fixtures/model.py": "41b65418a6dc2b605af41ad513f22c975f92b32a214af3199a7036c3dabb07f8",
+    "projects/measurement-assembly-fixtures/verification.py": "28275934c35071e98ffe25219d3437cefef607e08cff8da068b45797e42b7eae",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication2.py": "78012f09fcdbdd40e094d722a16f78d82cc2f48c9a0f301d51a68ecfdb3edcb7"
+  },
+  "status": "PASS",
+  "validated_exports": {
+    "frame-cradle": {
+      "step_sha256": "6f8d90d153c49f71485298935a6105955483e510fe6419081644862ef3d7abd0",
+      "stl_sha256": "523abc9e78066b7b6560aff3f32e26cda91568a2ac517366f7f6381042deb72d"
+    },
+    "frame-rest": {
+      "step_sha256": "1ce2f69a884ee57ac90bd0148fd8f05cd7a6bbc526dc0f87b961b88fec7a807c",
+      "stl_sha256": "8b4f9e1fad780a9a7f47055e5ceaacd879b55f0707e126bd497b9d2bbd2aeb9a"
+    }
+  },
+  "validation_source_sha256": "28275934c35071e98ffe25219d3437cefef607e08cff8da068b45797e42b7eae",
+  "variant": "micrometer-frame-cradle"
+}

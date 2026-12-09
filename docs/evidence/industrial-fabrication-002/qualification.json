@@ -1,0 +1,1420 @@
+{
+  "status": "GEOMETRY_AND_GENERIC_SLICING_PASS",
+  "physical_status": "UNPRINTED; fit/strength/stability provisional",
+  "disposition": "Experimental / Draft / HOLD",
+  "source_commit": "3c45193d621f7000ba4607fa3b48c9c0010bae57",
+  "product_count": 12,
+  "variant_count": 17,
+  "printable_part_count": 41,
+  "part_count_scope": "Exported component/coupon entries; repeated geometry and quantities are separate",
+  "actual_slice_count": 82,
+  "automatic_support_probe_count": 41,
+  "automatic_support_probes_with_paths": 2,
+  "parts": [
+    {
+      "family": "tool-access-systems",
+      "variant": "fit-coupons",
+      "part": "socket-drive-fit-ladder",
+      "quantity": 1,
+      "dimensions_mm": [
+        120.0,
+        24.0,
+        14.0000001
+      ],
+      "solid_volume_mm3": 15087.239750000004,
+      "stl_sha256": "8b41b9b39d093eb3f1c8267e2a2acc9ccbf0eb0a39f9a8d95ff78244c02c7be5",
+      "step_sha256": "d5704ee14f903bdc54162bcc88e8b9e64faa81c8e0779e95bd816218374e77de",
+      "slice_profile_filament_g": "16.08",
+      "slice_profile_estimated_time": "57m 46s",
+      "automatic_support_probe_filament_g": "16.08",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "tool-access-systems",
+      "variant": "fit-coupons",
+      "part": "l-key-entry-coupon",
+      "quantity": 1,
+      "dimensions_mm": [
+        43.24,
+        65.0,
+        56.0
+      ],
+      "solid_volume_mm3": 41255.4116602418,
+      "stl_sha256": "f6c70db3da67be0386baf33e8443e53ca6b6e15e066d16dc29ee84efbf49d8df",
+      "step_sha256": "383d6f8562b3da101c178f6f54d5ef60447055997910301ff8e76a926ebf1ae0",
+      "slice_profile_filament_g": "35.53",
+      "slice_profile_estimated_time": "1h 39m 33s",
+      "automatic_support_probe_filament_g": "35.53",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "tool-access-systems",
+      "variant": "fit-coupons",
+      "part": "plier-yoke-section",
+      "quantity": 1,
+      "dimensions_mm": [
+        38.0,
+        22.0,
+        18.0
+      ],
+      "solid_volume_mm3": 10259.999999999998,
+      "stl_sha256": "bd26e7b6403e452bf0e9f9bed0b1d75033c8b7d9cede7335f828b45431df6e3d",
+      "step_sha256": "1eef1b5eed892648d14ebf0cbc854624bf3652b5bf5c70b1813765ff2ef41bf5",
+      "slice_profile_filament_g": "10.13",
+      "slice_profile_estimated_time": "27m 25s",
+      "automatic_support_probe_filament_g": "10.13",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "tool-access-systems",
+      "variant": "fit-coupons",
+      "part": "track-fit-receiver",
+      "quantity": 1,
+      "dimensions_mm": [
+        72.0,
+        30.0,
+        7.95
+      ],
+      "solid_volume_mm3": 11847.742268384702,
+      "stl_sha256": "7a8e9023c5d5e2797373e1aefda0ccaa1b5e028729b8107d03217748049582d3",
+      "step_sha256": "61f7723fe5dc7083d1b254a4faad7c23d2bd92e7a5f833148dd911c5d9e5a076",
+      "slice_profile_filament_g": "14.18",
+      "slice_profile_estimated_time": "37m 45s",
+      "automatic_support_probe_filament_g": "14.18",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "tool-access-systems",
+      "variant": "fit-coupons",
+      "part": "track-fit-slider",
+      "quantity": 1,
+      "dimensions_mm": [
+        20.0,
+        26.0,
+        8.4
+      ],
+      "solid_volume_mm3": 2040.48,
+      "stl_sha256": "cdd164c8bde438e8dabed93325a3d82674a5546c1234df3db7a0965829635058",
+      "step_sha256": "4f57c9c3e9192a8926547e5959427e01cdc3cd1a295fe234f43751a09d754763",
+      "slice_profile_filament_g": "2.49",
+      "slice_profile_estimated_time": "7m 6s",
+      "automatic_support_probe_filament_g": "2.49",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "tool-access-systems",
+      "variant": "open-throat-plier-rack",
+      "part": "plier-rack",
+      "quantity": 1,
+      "dimensions_mm": [
+        180.0,
+        210.0,
+        22.0
+      ],
+      "solid_volume_mm3": 170731.99999999988,
+      "stl_sha256": "0e534784ea5672692d93f6985118b6136c4a7b0fdcecb375f9fe8ff8d0d8e0c0",
+      "step_sha256": "51dc7dae7914b85ec3406694ee80217e2575fbf71efd991a84da1588ee260eb2",
+      "slice_profile_filament_g": "167.47",
+      "slice_profile_estimated_time": "7h 24m 32s",
+      "automatic_support_probe_filament_g": "167.47",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "tool-access-systems",
+      "variant": "rotary-cutter-vault",
+      "part": "cutter-vault",
+      "quantity": 1,
+      "dimensions_mm": [
+        168.0,
+        110.0,
+        28.650000000000002
+      ],
+      "solid_volume_mm3": 169209.6873817042,
+      "stl_sha256": "24dd26ec50821d91b3d027547908b09e1fc312f5a7f691466b641adfd170e5c4",
+      "step_sha256": "2d2c1bbfb690cf941089a89dd286ccce5448707cfe0a8a0f375fd2847340fb04",
+      "slice_profile_filament_g": "160.49",
+      "slice_profile_estimated_time": "7h 37m 0s",
+      "automatic_support_probe_filament_g": "160.49",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "tool-access-systems",
+      "variant": "rotary-cutter-vault",
+      "part": "sliding-cover",
+      "quantity": 1,
+      "dimensions_mm": [
+        168.0,
+        122.0,
+        8.4
+      ],
+      "solid_volume_mm3": 59686.080000000016,
+      "stl_sha256": "c470fd0cec225c89c1d459cafb32f5ca11aac6e1b400368e83a15e1a58ffa841",
+      "step_sha256": "92535eb06f797d0559786cb7324782d3d564ab42976fb1d742d978e401e51dfe",
+      "slice_profile_filament_g": "68.63",
+      "slice_profile_estimated_time": "2h 44m 29s",
+      "automatic_support_probe_filament_g": "68.63",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "tool-access-systems",
+      "variant": "side-entry-l-key-dock",
+      "part": "l-key-dock",
+      "quantity": 1,
+      "dimensions_mm": [
+        115.24,
+        65.0,
+        56.0
+      ],
+      "solid_volume_mm3": 111135.05516011502,
+      "stl_sha256": "e2b9f2bef70508645d2b7dffb6645ea283bbfffc39a6c4e64f6839fc3fec2f90",
+      "step_sha256": "419c10da248e219880f9f6f3b0aa34e244fa11b51f78fb30c93d3ea308fdd93e",
+      "slice_profile_filament_g": "89.77",
+      "slice_profile_estimated_time": "4h 3m 47s",
+      "automatic_support_probe_filament_g": "89.77",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "tool-access-systems",
+      "variant": "socket-post-cassette",
+      "part": "socket-cassette",
+      "quantity": 1,
+      "dimensions_mm": [
+        123.0,
+        70.0,
+        16.0000001
+      ],
+      "solid_volume_mm3": 43295.330062482804,
+      "stl_sha256": "6ab29078b93dc5221098d0439606d6d1ae3641e2b0b8e292036cfa51ec68d978",
+      "step_sha256": "0c8a3a89c28c98f4baf489188892959c83da2c04288aede4b99c5a83dec3172b",
+      "slice_profile_filament_g": "41.62",
+      "slice_profile_estimated_time": "2h 5m 36s",
+      "automatic_support_probe_filament_g": "41.62",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "tool-access-systems",
+      "variant": "socket-post-cassette",
+      "part": "socket-nest",
+      "quantity": 1,
+      "dimensions_mm": [
+        130.90000000000003,
+        77.9,
+        8.0
+      ],
+      "solid_volume_mm3": 41568.73619966102,
+      "stl_sha256": "9d9a563aec890e4e24bc37738624151277250b706cca277485b119c4be0c35ac",
+      "step_sha256": "43a2087af1819f48dacc60aa371767f82d87f689fa4794ffb5f00c6bf38f6cc9",
+      "slice_profile_filament_g": "42.84",
+      "slice_profile_estimated_time": "1h 43m 47s",
+      "automatic_support_probe_filament_g": "42.84",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "measurement-assembly-fixtures",
+      "variant": "corner-clamp-fixture",
+      "part": "corner-fixture",
+      "quantity": 1,
+      "dimensions_mm": [
+        144.0,
+        144.0,
+        38.0
+      ],
+      "solid_volume_mm3": 116153.57078933217,
+      "stl_sha256": "50491b287f56de659a31391184bc1fcb403d93e60a36a19a4c156afe67f5ce01",
+      "step_sha256": "fb965f4abf377a0b5c05742a8aa960f5cfbca8a1eed2df84f557e1049a5d8ddc",
+      "slice_profile_filament_g": "112.93",
+      "slice_profile_estimated_time": "4h 58m 14s",
+      "automatic_support_probe_filament_g": "112.93",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "measurement-assembly-fixtures",
+      "variant": "fit-and-window-coupons",
+      "part": "seat-gauge",
+      "quantity": 1,
+      "dimensions_mm": [
+        114.0,
+        38.0,
+        12.0
+      ],
+      "solid_volume_mm3": 33755.66999999997,
+      "stl_sha256": "f29b10a80d9f6c5694551fab7fe90083e283bd8433cb570070a046de360a37e1",
+      "step_sha256": "8448c9e26335d663e610850363eb8ccd48564efb77d4270bbeb53d0026c71f57",
+      "slice_profile_filament_g": "34.17",
+      "slice_profile_estimated_time": "1h 30m 32s",
+      "automatic_support_probe_filament_g": "34.17",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "measurement-assembly-fixtures",
+      "variant": "fit-and-window-coupons",
+      "part": "rest-gauge",
+      "quantity": 1,
+      "dimensions_mm": [
+        14.0000002,
+        20.0000002,
+        7.8
+      ],
+      "solid_volume_mm3": 1391.6640000000004,
+      "stl_sha256": "92f89f421de400615d47900e55a1b0a5b30c787cae822553113a54ad80d59293",
+      "step_sha256": "f644a2069d74599468e57f4da244c6ffe567721daf5e8967a505df6a04a6f75e",
+      "slice_profile_filament_g": "1.68",
+      "slice_profile_estimated_time": "6m 15s",
+      "automatic_support_probe_filament_g": "1.68",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "measurement-assembly-fixtures",
+      "variant": "fit-and-window-coupons",
+      "part": "hardware-gauge",
+      "quantity": 1,
+      "dimensions_mm": [
+        80.0,
+        28.0,
+        8.0
+      ],
+      "solid_volume_mm3": 17085.72900911396,
+      "stl_sha256": "79691f0e6239aa449eaaeab699772ca9bdedf227a9378a3f717388cff6d7cc4f",
+      "step_sha256": "546d3886b27f41a86863ab7a83cf52dd6cea22149ca10871aa70ac221e62eaec",
+      "slice_profile_filament_g": "14.13",
+      "slice_profile_estimated_time": "43m 51s",
+      "automatic_support_probe_filament_g": "14.13",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "measurement-assembly-fixtures",
+      "variant": "fit-and-window-coupons",
+      "part": "window-section",
+      "quantity": 1,
+      "dimensions_mm": [
+        42.0,
+        48.0,
+        38.0
+      ],
+      "solid_volume_mm3": 21179.51673507244,
+      "stl_sha256": "9dc0c0df2afb867a42c274bf2016d39ea6b6591cd52bea7401937ae83d6dc8b8",
+      "step_sha256": "8baa3671b48044383d9a7ebb481c55ded8503cd27855f2081a985a14e4a8f1b6",
+      "slice_profile_filament_g": "21.25",
+      "slice_profile_estimated_time": "1h 0m 49s",
+      "automatic_support_probe_filament_g": "21.25",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "measurement-assembly-fixtures",
+      "variant": "fit-and-window-coupons",
+      "part": "side-clamp-section",
+      "quantity": 1,
+      "dimensions_mm": [
+        24.0,
+        24.70000000000001,
+        18.000000000000004
+      ],
+      "solid_volume_mm3": 6813.260000704711,
+      "stl_sha256": "02e6a63c039c3313733fda09ee6a8b1044071dc4bb4ae5bc85ffc376a318211a",
+      "step_sha256": "df4d0c3b4ba58fcf9dfb02b1d13c316a0950b12ecdfe653a99df286341912b4e",
+      "slice_profile_filament_g": "7.34",
+      "slice_profile_estimated_time": "23m 25s",
+      "automatic_support_probe_filament_g": "7.44",
+      "automatic_support_path_mm": 446.9217961209207,
+      "support_policy": "Local removable support recommended at the horizontal side nut/screw roofs. Allow support from the model as well as the bed; build-plate-only support can miss the internal rail-channel starts. Print crown-down as exported. Remove all support before inserting nuts or fitting rails, then check full nut backing contact, bolt passage and free sliding. Test the actual-interface coupon first."
+    },
+    {
+      "family": "measurement-assembly-fixtures",
+      "variant": "fit-and-window-coupons",
+      "part": "mating-rail",
+      "quantity": 1,
+      "dimensions_mm": [
+        48.0,
+        12.0,
+        16.0
+      ],
+      "solid_volume_mm3": 9144.0,
+      "stl_sha256": "782b5aba344575a957ca5e8206b5095a1f24707cf78be74d875ea9019b7ff444",
+      "step_sha256": "e2940a61f16cc7bea52da15cee99eecbc73ffeedd33abfa06ef28401e772de66",
+      "slice_profile_filament_g": "7.58",
+      "slice_profile_estimated_time": "20m 6s",
+      "automatic_support_probe_filament_g": "7.58",
+      "automatic_support_path_mm": 0,
+      "support_policy": "Print base-down as exported; no supports are intended for the upright rail."
+    },
+    {
+      "family": "measurement-assembly-fixtures",
+      "variant": "micrometer-frame-cradle",
+      "part": "frame-cradle",
+      "quantity": 1,
+      "dimensions_mm": [
+        166.0,
+        73.0,
+        26.000000000000004
+      ],
+      "solid_volume_mm3": 68643.46999999997,
+      "stl_sha256": "523abc9e78066b7b6560aff3f32e26cda91568a2ac517366f7f6381042deb72d",
+      "step_sha256": "6f8d90d153c49f71485298935a6105955483e510fe6419081644862ef3d7abd0",
+      "slice_profile_filament_g": "70.94",
+      "slice_profile_estimated_time": "3h 6m 24s",
+      "automatic_support_probe_filament_g": "70.94",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "measurement-assembly-fixtures",
+      "variant": "micrometer-frame-cradle",
+      "part": "frame-rest",
+      "quantity": 3,
+      "dimensions_mm": [
+        12.0000002,
+        12.0000002,
+        9.0
+      ],
+      "solid_volume_mm3": 1012.8533333333334,
+      "stl_sha256": "8b4f9e1fad780a9a7f47055e5ceaacd879b55f0707e126bd497b9d2bbd2aeb9a",
+      "step_sha256": "1ce2f69a884ee57ac90bd0148fd8f05cd7a6bbc526dc0f87b961b88fec7a807c",
+      "slice_profile_filament_g": "1.26",
+      "slice_profile_estimated_time": "6m 25s",
+      "automatic_support_probe_filament_g": "1.26",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "measurement-assembly-fixtures",
+      "variant": "pcb-slide-cradle",
+      "part": "rail-base",
+      "quantity": 1,
+      "dimensions_mm": [
+        200.0,
+        110.0,
+        16.0
+      ],
+      "solid_volume_mm3": 86584.8,
+      "stl_sha256": "051bc7179c4dfd74b29e582ed4a40b457d5e47a79caaedda8219368ad5b7b0b1",
+      "step_sha256": "ab21314ed28d48c2bed3d095372e2ebd488086f284d29d1d9a3a7310139b9987",
+      "slice_profile_filament_g": "72.44",
+      "slice_profile_estimated_time": "3h 2m 7s",
+      "automatic_support_probe_filament_g": "72.44",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "measurement-assembly-fixtures",
+      "variant": "pcb-slide-cradle",
+      "part": "sliding-carriage",
+      "quantity": 2,
+      "dimensions_mm": [
+        32.0,
+        122.7,
+        18.000000000000014
+      ],
+      "solid_volume_mm3": 32192.856300088915,
+      "stl_sha256": "419044cbe13bfb0a63ac3f0a2346976129d48c00405e4bc2c8e1ea4621901d2d",
+      "step_sha256": "721c2d9287390da7ec58f2b6bf4299d4e4edfc5f769ced9374d1c51f60ca1c97",
+      "slice_profile_filament_g": "30.06",
+      "slice_profile_estimated_time": "1h 30m 13s",
+      "automatic_support_probe_filament_g": "30.73",
+      "automatic_support_path_mm": 2672.0611283183744,
+      "support_policy": "Local removable support recommended at the horizontal side nut/screw roofs. Allow support from the model as well as the bed; build-plate-only support can miss the internal rail-channel starts. Print crown-down as exported. Remove all support before inserting nuts or fitting rails, then check full nut backing contact, bolt passage and free sliding. Test the actual-interface coupon first."
+    },
+    {
+      "family": "measurement-assembly-fixtures",
+      "variant": "pcb-slide-cradle",
+      "part": "board-edge-rest",
+      "quantity": 4,
+      "dimensions_mm": [
+        16.5,
+        14.0,
+        11.0
+      ],
+      "solid_volume_mm3": 2104.353458487836,
+      "stl_sha256": "a9212b545fb88c8908a020b4310c791199cfd66e6ca58524cca343f0ac3a30c2",
+      "step_sha256": "9c19b4693f45622fa1ee50039f397cf6e384d33925c14d0f9882895e2c118a7a",
+      "slice_profile_filament_g": "2.65",
+      "slice_profile_estimated_time": "11m 19s",
+      "automatic_support_probe_filament_g": "2.65",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "measurement-assembly-fixtures",
+      "variant": "square-fork-nest",
+      "part": "square-nest",
+      "quantity": 1,
+      "dimensions_mm": [
+        206.0,
+        112.0,
+        22.000000000000014
+      ],
+      "solid_volume_mm3": 88246.06327647208,
+      "stl_sha256": "1b0376c3e9ddd0d0fc9e52de12afbebf25f9af6c0cc1b88b6eaeb44aa210e776",
+      "step_sha256": "43aec4a3218a023e4e946bdf908ac282e2fc8293bc079c5f89c157488b4339af",
+      "slice_profile_filament_g": "91.51",
+      "slice_profile_estimated_time": "3h 53m 1s",
+      "automatic_support_probe_filament_g": "91.51",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "measurement-assembly-fixtures",
+      "variant": "square-fork-nest",
+      "part": "stock-rest",
+      "quantity": 2,
+      "dimensions_mm": [
+        14.0000002,
+        20.0000002,
+        7.8
+      ],
+      "solid_volume_mm3": 1391.6640000000004,
+      "stl_sha256": "92f89f421de400615d47900e55a1b0a5b30c787cae822553113a54ad80d59293",
+      "step_sha256": "e5053c432fadda6477562554d03cd92be5e6bf99fc561220c978f3a923ed7aaa",
+      "slice_profile_filament_g": "1.68",
+      "slice_profile_estimated_time": "6m 15s",
+      "automatic_support_probe_filament_g": "1.68",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "measurement-assembly-fixtures",
+      "variant": "square-fork-nest",
+      "part": "blade-rest",
+      "quantity": 1,
+      "dimensions_mm": [
+        14.0000002,
+        20.0000002,
+        10.8
+      ],
+      "solid_volume_mm3": 2219.9039999999995,
+      "stl_sha256": "b997c0447e0dc85fa35b1ac8584d4891d208ce8910c149ff915b1f6bec318dab",
+      "step_sha256": "c40ef442593d7e150778b6e6e3a5bd0e61968e7c1964ba34e51c327f4dc7bdf5",
+      "slice_profile_filament_g": "2.30",
+      "slice_profile_estimated_time": "8m 0s",
+      "automatic_support_probe_filament_g": "2.30",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "bench-service-systems",
+      "variant": "abrasive-sheet-folio",
+      "part": "abrasive-folio-base",
+      "quantity": 1,
+      "dimensions_mm": [
+        144.2,
+        80.0000002,
+        16.000000100000005
+      ],
+      "solid_volume_mm3": 154710.3088705881,
+      "stl_sha256": "29020a21422571d6c844b0610f098251c70f66bc8175390e969d6aef41f45499",
+      "step_sha256": "7e93ee5efa5febea258859b2e1513b6295a60ce294b283e61953a3ae044a459a",
+      "slice_profile_filament_g": "120.03",
+      "slice_profile_estimated_time": "4h 54m 43s",
+      "automatic_support_probe_filament_g": "120.03",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "bench-service-systems",
+      "variant": "abrasive-sheet-folio",
+      "part": "abrasive-folio-divider",
+      "quantity": 5,
+      "dimensions_mm": [
+        145.0,
+        108.0,
+        5.600000000000011
+      ],
+      "solid_volume_mm3": 45982.590000000004,
+      "stl_sha256": "a50ac4f4119f1832d27db7e86116198bdc4e17def623aaba9f4f9ace2ef23d02",
+      "step_sha256": "913a60614434552d2967bdbb525bd87011c48ee01ae45146eaaa92e370c45685",
+      "slice_profile_filament_g": "49.71",
+      "slice_profile_estimated_time": "1h 59m 6s",
+      "automatic_support_probe_filament_g": "49.71",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "bench-service-systems",
+      "variant": "axle-fit-coupon",
+      "part": "axle-seat-section",
+      "quantity": 1,
+      "dimensions_mm": [
+        35.0,
+        48.0,
+        61.0
+      ],
+      "solid_volume_mm3": 26727.979310344832,
+      "stl_sha256": "880a08d55fa85e0c71465a59044f8a400c148f4ef5f1caa945858fecc906813b",
+      "step_sha256": "1bcbc57655a8fab45f7e10b0a4e04f6dbb30faa28f5c4899ed5f57f976da190a",
+      "slice_profile_filament_g": "26.35",
+      "slice_profile_estimated_time": "1h 20m 30s",
+      "automatic_support_probe_filament_g": "26.35",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "bench-service-systems",
+      "variant": "axle-fit-coupon",
+      "part": "axle-test-bar",
+      "quantity": 1,
+      "dimensions_mm": [
+        34.5,
+        10.0,
+        10.0
+      ],
+      "solid_volume_mm3": 2762.2562646441534,
+      "stl_sha256": "38d1f023f719504702de9b16c5887e4f40b8ffc3f7790a6e1d71f853fa9eee68",
+      "step_sha256": "7071908e17127e237e0c411c10193a918f84e5dbea4547152808b8a72837da52",
+      "slice_profile_filament_g": "2.97",
+      "slice_profile_estimated_time": "8m 32s",
+      "automatic_support_probe_filament_g": "2.97",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "bench-service-systems",
+      "variant": "axle-fit-coupon",
+      "part": "axle-test-keeper",
+      "quantity": 1,
+      "dimensions_mm": [
+        22.0,
+        20.0,
+        3.2
+      ],
+      "solid_volume_mm3": 1168.0,
+      "stl_sha256": "051972bdae36108d3110c77500e173d6ed57fa2961d9f76ea9c63804d7032672",
+      "step_sha256": "8aa00fd3e1fac9c80273ea25b78f93c9853a0f1dae9ac619f1af3febfc964f7b",
+      "slice_profile_filament_g": "1.39",
+      "slice_profile_estimated_time": "4m 7s",
+      "automatic_support_probe_filament_g": "1.39",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "bench-service-systems",
+      "variant": "cable-loom-stand",
+      "part": "cable-loom-foot",
+      "quantity": 1,
+      "dimensions_mm": [
+        178.0,
+        96.0,
+        20.0000001
+      ],
+      "solid_volume_mm3": 145323.57917077784,
+      "stl_sha256": "92962a7f09ca375de56126dcce4652753d3f0ddb42b8c3685fef491244a5b460",
+      "step_sha256": "7b9bf16c848c31bfe7e86153b90da494b775e60b65e3d02baf8aa5a810ae4703",
+      "slice_profile_filament_g": "116.99",
+      "slice_profile_estimated_time": "4h 47m 4s",
+      "automatic_support_probe_filament_g": "116.99",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "bench-service-systems",
+      "variant": "cable-loom-stand",
+      "part": "cable-loom-comb",
+      "quantity": 1,
+      "dimensions_mm": [
+        158.0,
+        100.0,
+        8.00000000000001
+      ],
+      "solid_volume_mm3": 70686.78860125745,
+      "stl_sha256": "8c4a85f252b3a6df4936228ebb44a6e03cfaf127d670f2fc0cd5d5cb28f53fa4",
+      "step_sha256": "d29828ebac04f9d4d73d13ded26a0daa1e460404d23738a2f21ece015fa6a35f",
+      "slice_profile_filament_g": "61.83",
+      "slice_profile_estimated_time": "2h 40m 35s",
+      "automatic_support_probe_filament_g": "61.83",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "bench-service-systems",
+      "variant": "interface-coupons",
+      "part": "interface-fit-block",
+      "quantity": 1,
+      "dimensions_mm": [
+        108.0,
+        66.0,
+        16.0
+      ],
+      "solid_volume_mm3": 105439.97640039792,
+      "stl_sha256": "82bc6f895aca669792332cdddbfb0714aaba924c6d282fbcc8ee6a02c759dbcb",
+      "step_sha256": "a227e15a463e69a8662ccc7a5518dc3bcd9370adc91d83b8383b6c9e93bf2b93",
+      "slice_profile_filament_g": "66.43",
+      "slice_profile_estimated_time": "2h 41m 23s",
+      "automatic_support_probe_filament_g": "66.43",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "bench-service-systems",
+      "variant": "interface-coupons",
+      "part": "folio-fit-blade",
+      "quantity": 3,
+      "dimensions_mm": [
+        18.0,
+        24.0,
+        3.200000000000003
+      ],
+      "solid_volume_mm3": 1339.0800000000002,
+      "stl_sha256": "fd810281e966b72a2593c991faa22d19723ccb0d834f408ff0eabae4d7ca3880",
+      "step_sha256": "2d3314a29f1ac2cf4ca92617d831d66f7db6401f8a0089a0a88877b46fbb879d",
+      "slice_profile_filament_g": "1.56",
+      "slice_profile_estimated_time": "4m 13s",
+      "automatic_support_probe_filament_g": "1.56",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "bench-service-systems",
+      "variant": "interface-coupons",
+      "part": "comb-fit-blade",
+      "quantity": 3,
+      "dimensions_mm": [
+        18.0,
+        24.0,
+        8.000000000000004
+      ],
+      "solid_volume_mm3": 3231.3599999999997,
+      "stl_sha256": "c62c8455a7fa6463b70024ece8202c7cb99cf3b54db8a1af93891d6361f26588",
+      "step_sha256": "46e66306646d70343ec7375279b8d131cbddb464b1cb3fd0276c09c6154a00ba",
+      "slice_profile_filament_g": "2.90",
+      "slice_profile_estimated_time": "7m 54s",
+      "automatic_support_probe_filament_g": "2.90",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "bench-service-systems",
+      "variant": "pour-section",
+      "part": "pour-throat-section",
+      "quantity": 1,
+      "dimensions_mm": [
+        62.000000200000024,
+        49.00000020000001,
+        27.159139984946243
+      ],
+      "solid_volume_mm3": 17490.253006788476,
+      "stl_sha256": "e94c85781034cd1d6d9148d9a2e4a44856bde48b6c78b7c568b363dcfed8e5c6",
+      "step_sha256": "2062fb8de1f9f3fd204176e071befdb0f4386e991f3ad2ad86289a4169408b5f",
+      "slice_profile_filament_g": "17.20",
+      "slice_profile_estimated_time": "47m 49s",
+      "automatic_support_probe_filament_g": "17.20",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "bench-service-systems",
+      "variant": "pour-sort-pan",
+      "part": "pour-sort-pan",
+      "quantity": 1,
+      "dimensions_mm": [
+        188.4000002,
+        168.4000002,
+        28.000000100000005
+      ],
+      "solid_volume_mm3": 202628.74637370108,
+      "stl_sha256": "fdef235f6adad6f8fcd061a3160432691e50fb1bbc80018fda9339ee6b59d598",
+      "step_sha256": "0ab62b28b73ce647197e03fe5dd99a20b1b332ac4d0d6a481f923e7fdf0b2bc4",
+      "slice_profile_filament_g": "160.65",
+      "slice_profile_estimated_time": "6h 43m 14s",
+      "automatic_support_probe_filament_g": "160.65",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "bench-service-systems",
+      "variant": "spool-payout-cradle",
+      "part": "spool-cradle-base",
+      "quantity": 1,
+      "dimensions_mm": [
+        114.0,
+        98.0,
+        61.0
+      ],
+      "solid_volume_mm3": 109294.85517241377,
+      "stl_sha256": "6cfcda5bcf595b71025a3cec911b66bc32d5f44aa4730c0242f71dca6b06582b",
+      "step_sha256": "b6e52f06a17f26f52795f3394244d9ec6deeefa7e53e47243e6a92bd772ae956",
+      "slice_profile_filament_g": "95.13",
+      "slice_profile_estimated_time": "4h 19m 36s",
+      "automatic_support_probe_filament_g": "95.13",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "bench-service-systems",
+      "variant": "spool-payout-cradle",
+      "part": "spool-axle",
+      "quantity": 1,
+      "dimensions_mm": [
+        93.0,
+        10.0,
+        10.0
+      ],
+      "solid_volume_mm3": 7512.73762867916,
+      "stl_sha256": "06e1f07b127bc82a897565bd9b0a8efb12cd1f005557d50c6efdfda5584a842a",
+      "step_sha256": "cac003b75d36a7d8ec4f7177dcaba2cb11912231315a5c1ba00155ad0a715908",
+      "slice_profile_filament_g": "7.89",
+      "slice_profile_estimated_time": "21m 21s",
+      "automatic_support_probe_filament_g": "7.89",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "bench-service-systems",
+      "variant": "spool-payout-cradle",
+      "part": "spool-keeper",
+      "quantity": 2,
+      "dimensions_mm": [
+        22.0,
+        20.0,
+        3.2
+      ],
+      "solid_volume_mm3": 1168.0,
+      "stl_sha256": "051972bdae36108d3110c77500e173d6ed57fa2961d9f76ea9c63804d7032672",
+      "step_sha256": "5fefb20d2775f2f4a511906d993d8151c675c72c27413c92942093b45c7b8450",
+      "slice_profile_filament_g": "1.39",
+      "slice_profile_estimated_time": "4m 7s",
+      "automatic_support_probe_filament_g": "1.39",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    }
+  ],
+  "variants": [
+    {
+      "family": "tool-access-systems",
+      "variant": "fit-coupons",
+      "exports_sha256": "9a99b2dbd25f6244967d7fe1db799dd368c9aab6cb5427ccbcdcfcd2288673d9",
+      "common_validation_sha256": "2f21fb9410d7bd37bee09d2c0dfd142d1bc1c3001e90ef4f5542032678e16cf4",
+      "family_validation_sha256": "a0561c9c487ba4cf5b8380e19465538a1a58fd0e46c83e1333641ad645446a51",
+      "section_views_sha256": {
+        "socket-drive-fit-ladder-sections.svg": "59f37cf146ed7791cd9c393f68bc58c1643156e17847c3c5a9a023481ed8c84a",
+        "l-key-entry-coupon-sections.svg": "6c8d0790d4be320b41cae19815ddb3fff232970d68e9a61acafc09ab692e46f7",
+        "plier-yoke-section-sections.svg": "a92df04918ece8db5856c78c281160738887778fa2b480ab3b10c596342b2522",
+        "track-fit-receiver-sections.svg": "d37cfecd36652d29d156c633dcf24e3c8e3cc466111e8b49b3a3c6dd3de692db",
+        "track-fit-slider-sections.svg": "b13fabe646eeda7b14ea3385ec9971bfa3e90e3d5ceb58bcdd0807f22c568b78"
+      }
+    },
+    {
+      "family": "tool-access-systems",
+      "variant": "open-throat-plier-rack",
+      "exports_sha256": "36cb0bdb71bb8d49fd46d148fb33d3f14ef7b4f3d58095bf982a60d41862bef3",
+      "common_validation_sha256": "f595d0e8cb6b882c6d7b330334ef2cdafdf761d2396a93a0f7af285e5219e9cf",
+      "family_validation_sha256": "bea030c110f70cbb7c0f7f8467e98ee98867fccbf91768e121e8f64c0b403e20",
+      "section_views_sha256": {
+        "plier-rack-sections.svg": "5e8094524445f44ba51a8370cfcc6f47fc93b0e1040d9f54b54856dc0325f9cd"
+      }
+    },
+    {
+      "family": "tool-access-systems",
+      "variant": "rotary-cutter-vault",
+      "exports_sha256": "5953e79dd7890e0e13034923bafc2bfdd6e3ab4556330340e359da906c94cdee",
+      "common_validation_sha256": "2d9304dfc52ea3f2307eb8d5ca1e0802005df1efd94faba5153f4f62c96887c8",
+      "family_validation_sha256": "fd5f7dee33a613b5759c9e934b4e51cb13dcde61a4d7327bbdb26265ce1825f4",
+      "section_views_sha256": {
+        "cutter-vault-sections.svg": "205901630d685e505803ce04e33000de2e4c6bbdb1fee1485e0ad1a0f85c1e90",
+        "sliding-cover-sections.svg": "cb65c8e1bc123c8532c983188d0da32b66005de44d37fc35592ece77de69d80d"
+      }
+    },
+    {
+      "family": "tool-access-systems",
+      "variant": "side-entry-l-key-dock",
+      "exports_sha256": "b3d7d99c8f9997cd13b08c118a8d706019de0a871d71657f1359e0349cd7c360",
+      "common_validation_sha256": "732a1181a46f60f8fef5a2bfdfe1c5888f90c09940b7d8a783297e1a43969b66",
+      "family_validation_sha256": "743338ea154e0faf9cbbcf07d921e49a2458f9eb7664bed0ca8839b45b294fe5",
+      "section_views_sha256": {
+        "l-key-dock-sections.svg": "c741038203dbc91792fedbe48f61d0e32182893cd71063eb1c918f78a6389ba1"
+      }
+    },
+    {
+      "family": "tool-access-systems",
+      "variant": "socket-post-cassette",
+      "exports_sha256": "3a64fbf2160c6c289af64acec790dbb6e2344c8082cb6ce141151a0948ed97a7",
+      "common_validation_sha256": "c600acaba3da2eef8c12901a24a3ff5e1a59fe7073c540c1612179fb97f6eaa0",
+      "family_validation_sha256": "97f95e32765a7c332d94efe34b9d2ee69b286ea79654437ee1b5ba87e1b5bb79",
+      "section_views_sha256": {
+        "socket-cassette-sections.svg": "ab74c346c4d03aa3e1408c43178fa5ce9fe076d02a41733dea130611dcef7dfa",
+        "socket-nest-sections.svg": "4282be6e836a43f293435701a06e927ed4b7d1f36b1fa59083c07177159af71d"
+      }
+    },
+    {
+      "family": "measurement-assembly-fixtures",
+      "variant": "corner-clamp-fixture",
+      "exports_sha256": "b40a5b90e3f94bdfeca689245fce019055a57469e96e84b2d49ed8e5290e08fb",
+      "common_validation_sha256": "81299f31faf09054175e81f8bec30f64ed358fed428f52c4c0943173a1aa7851",
+      "family_validation_sha256": "3f0e217a18bf0731aaecec27cd77796af96db5a526294ff35a809a3b95b560b5",
+      "section_views_sha256": {
+        "corner-fixture-sections.svg": "365262d2ce6ee24fcfb03046d8ae74992e32cdebf93eee5a5a6e3a150412f86b"
+      }
+    },
+    {
+      "family": "measurement-assembly-fixtures",
+      "variant": "fit-and-window-coupons",
+      "exports_sha256": "77f70cf7e887fc46d41e9a75741229a2435a38c6a18647cbb62ff5a6a0805091",
+      "common_validation_sha256": "d9085d54ff4a4f304d73b926ca6495c2df467eb2e76e106bff783f073e31b44a",
+      "family_validation_sha256": "85dbb62bdbe612e5c51640f116a6d7b93a803aa4e45d4d3b3502b6dec97650a2",
+      "section_views_sha256": {
+        "seat-gauge-sections.svg": "1ff821b68e656d61dfea567edd4f8090a1ce3db5c49a22ee62e1535679016ee0",
+        "rest-gauge-sections.svg": "0299c07d7a8d380c7549751b4c34121d70474cdf1266e3d7e8f4541be8d156b9",
+        "hardware-gauge-sections.svg": "a8cf308fc926f33cf0660bce5f05f47caa31d88f9127f845b67fb851f3292735",
+        "window-section-sections.svg": "e1d0e799e63b67e58ab10c9713c5dba7854f022cdc61bcfb72fa016abe38c036",
+        "side-clamp-section-sections.svg": "3661be4c3b39310cc7ee912d60e769bac001375604e57f406da163c18bcd1b0e",
+        "mating-rail-sections.svg": "72cfa26016737321277dc5f7cc8d0d3a57bdd3108d398cbc771684c22bf2aa83"
+      }
+    },
+    {
+      "family": "measurement-assembly-fixtures",
+      "variant": "micrometer-frame-cradle",
+      "exports_sha256": "1d7b86cfdd122b976e95e671414693eff6c8c3b881f5376daf93d4f44963fb1f",
+      "common_validation_sha256": "8890f339960b56fb1115ba3c8e815c2535ed1f19e29a229e0d1f6cd161726e54",
+      "family_validation_sha256": "4fdf9e717551f71e40b5297195a78a27faf3bcc55438676a9dcadbf1c51492b6",
+      "section_views_sha256": {
+        "frame-cradle-sections.svg": "357f1eeb00cdac6ad7945d07342eddbead5214cbfe298081f31f1db3f113731f",
+        "frame-rest-sections.svg": "3b299cb7b42df67f8547abe15e92ae1ffbe8262ee69a0c19763b508378353f22"
+      }
+    },
+    {
+      "family": "measurement-assembly-fixtures",
+      "variant": "pcb-slide-cradle",
+      "exports_sha256": "f3a96191e142802ff2aa123ceb3aac3427a7e01b908dfec8590c99920570f2a2",
+      "common_validation_sha256": "cb397a0efd732b3904fb0ac65e34ebe1c1a1369e12fd30ed3dce85648970c03c",
+      "family_validation_sha256": "97572a9b44db8d083a294996ab0a5e1cbfc3b3502194f7106ed2c834ff7757f2",
+      "section_views_sha256": {
+        "rail-base-sections.svg": "ef58a5a1f60413961e3eb1255800ec68dba26b7765060c611e17f5f682a5b90e",
+        "sliding-carriage-sections.svg": "e771032e5a65c7799b7d05679555e323d57ac9053db5b08c80ddea6e6165d3d5",
+        "board-edge-rest-sections.svg": "8ea6780e1c85f1fdbbb31dde1cf3d7f10b7c98427bcdf5a640a03e20984cc3b6"
+      }
+    },
+    {
+      "family": "measurement-assembly-fixtures",
+      "variant": "square-fork-nest",
+      "exports_sha256": "176bd07acad5cc915cacd995ee9f0f80c8e474c6ab674954165401b59ed7d3f8",
+      "common_validation_sha256": "7577c57ab2db03a57a9410f85280638a23e58c9ade49f4bec37a0ed460aa6cd5",
+      "family_validation_sha256": "8163b228ce67a7fff6bfad919d42d1e067c8e569078fd587820b37cbe34d0d93",
+      "section_views_sha256": {
+        "square-nest-sections.svg": "a0bb3d6cde151cc29da22da9681f133cb31b1d44c26dc53d72be79e8f71c46d2",
+        "stock-rest-sections.svg": "e282816a0f9387c898898ca0a3b08d942ca964eb810fe8f5ca9cca17a846b0fd",
+        "blade-rest-sections.svg": "3002be38576d107c6bc16c2e6382924b01f5fa4a882bd26f3010b8823c5eb911"
+      }
+    },
+    {
+      "family": "bench-service-systems",
+      "variant": "abrasive-sheet-folio",
+      "exports_sha256": "cb0b98679a7c846a1ab568a93a72806835c3ac0515ec247971c81126e5585f15",
+      "common_validation_sha256": "9d01450803abdcc5bbcc92accb0734cef01c59280b75b788e94d68c2d30c80f6",
+      "family_validation_sha256": "941094a80bd5a1ae015a240ce71e413695e99d270757433eaff09ed4cea1028d",
+      "section_views_sha256": {
+        "abrasive-folio-base-sections.svg": "9eccd38c79664c23f0d158c600e05fefa869a8cbeb572fe51985b59bd6cf2e25",
+        "abrasive-folio-divider-sections.svg": "47bd7af881efad2fcf87f8a1c126dd82386d96acff6f9562b24a32d962c49dc4"
+      }
+    },
+    {
+      "family": "bench-service-systems",
+      "variant": "axle-fit-coupon",
+      "exports_sha256": "e21281dce8047c26749b55810624621441ab6a49f5192bedc1f7101755144e2b",
+      "common_validation_sha256": "445490d878c0a944acc8385d94505dc6b32ebb2bde05fe93255b6a2b243537f9",
+      "family_validation_sha256": "961eca10d47df0a23f275652708821813a3e684d266d0fbad2582d899a0e469f",
+      "section_views_sha256": {
+        "axle-seat-section-sections.svg": "df1803545b317d2e4f6e1cee9f115e725cfc7b8d746ed59367ca133d28a42f52",
+        "axle-test-bar-sections.svg": "33d56920b0528569cd005429c899911fa5f2ecf0f36574fa3212e3787f1ef328",
+        "axle-test-keeper-sections.svg": "72fa02222b605c7c6a3351b4fa34e97d8e6d82f567c22f44b299b2c33eb174ab"
+      }
+    },
+    {
+      "family": "bench-service-systems",
+      "variant": "cable-loom-stand",
+      "exports_sha256": "8bd6a62899a0579ed5e0ac2b3a6284c7775f7e85fac4dd29e182b1bbed50a7f1",
+      "common_validation_sha256": "5137b70b61fd9d0bcd6bf68f828a0bfbe296a7d977818e972ccf3cfba35fb8ad",
+      "family_validation_sha256": "226be73cdbfb5332058d6a24a28111771e582e6b136a5e111602ab308b3ec352",
+      "section_views_sha256": {
+        "cable-loom-foot-sections.svg": "b1550eb19890095104f7f98bb4e04020a3fd6a78ed4e5a321629b4ab774e7194",
+        "cable-loom-comb-sections.svg": "a40fa5dfe500496bf0d5f890d814860fece2d409f513c76627c1724afd5c4eb0"
+      }
+    },
+    {
+      "family": "bench-service-systems",
+      "variant": "interface-coupons",
+      "exports_sha256": "66581a02a4b5e8bf7b1314cdd8ec299e3789f088905d5bff1f12f532a5c17bc2",
+      "common_validation_sha256": "130f3a1dbf06a44dac43b7559ee9d7e51ff46a9c007fb578fa4979ce4c2fb441",
+      "family_validation_sha256": "206ac30e339d52ee0e82ec9ecb66c50c15f94991c225d2cc54935b1003a9889a",
+      "section_views_sha256": {
+        "interface-fit-block-sections.svg": "6e75dcf95e65d17b751dcee1cc7a294aeea58bba4dad1a51c5706e66e7d0d5ea",
+        "folio-fit-blade-sections.svg": "5b7a94fd8856987a4a1b0a8a66a47acc2923efe49f69f1044911b9c141540205",
+        "comb-fit-blade-sections.svg": "fb4763ad587a1f34d3a90da7070c455721756a914873e51277356625d8f2fbb9"
+      }
+    },
+    {
+      "family": "bench-service-systems",
+      "variant": "pour-section",
+      "exports_sha256": "3d91013b654ac99f18153994f3b66053ffc3b4fe7b3184684af7ec0213d88c44",
+      "common_validation_sha256": "9bb50ca6406c8de778045721a7efbb23be7c265746f11ff5714811acfadadc9a",
+      "family_validation_sha256": "8b1aad71993a486ea01ee9c4567813b7996065ecbd7e5e3d1a4ae4297fcb4443",
+      "section_views_sha256": {
+        "pour-throat-section-sections.svg": "cddc731350d1b39c9deb5a26c5ad55732c3865c2791ddbd06bc164d2a3f7f139"
+      }
+    },
+    {
+      "family": "bench-service-systems",
+      "variant": "pour-sort-pan",
+      "exports_sha256": "abe83e1bdc4bdbe351407e7b29a548c98df2c665ee17cd4c94ca97e65d099634",
+      "common_validation_sha256": "beb21390969521ea80adb115749cdf5fe7fac8fb91e09aba2316f35a07cf10e5",
+      "family_validation_sha256": "bb489fb2bac30299ecb7e8700de2d4a29cd0b2b371461d0853012d8d835b60ce",
+      "section_views_sha256": {
+        "pour-sort-pan-sections.svg": "bd502f4fb7dc31fa856426012424c4522821cd35adc54a0d94eb406d59e577d7"
+      }
+    },
+    {
+      "family": "bench-service-systems",
+      "variant": "spool-payout-cradle",
+      "exports_sha256": "1b08e15e421d9365a184d0007e2fef35699bb683172cd7734caa951a96725df2",
+      "common_validation_sha256": "063426a222fdd6a246602b5e191d4f7d9a0207058bf39930c9e4e6a8a2986067",
+      "family_validation_sha256": "d8d83397eda11b0e9f7c3210947c35dae3e7d3120f0da19587bfa96eb13ae543",
+      "section_views_sha256": {
+        "spool-cradle-base-sections.svg": "c82c2c875eaf11bb45dc29399aaed208cf001570e7ab97c7462289e8f05367b8",
+        "spool-axle-sections.svg": "e1d556bf71a53df88c96d49895b35284ba6e4bf7f67ef65388ba87c50be8e1f4",
+        "spool-keeper-sections.svg": "9e001726841aea2b6de4fe177b727563dc7975117982cfc4e3f7961e16676b61"
+      }
+    }
+  ],
+  "parameter_trials": [
+    {
+      "cases": [
+        {
+          "common_validation_sha256": "0b9d4aa0a6eb377e6a142a538b2f4654ebe620b9fb1776835817cdc80f11ffec",
+          "expect": "pass",
+          "family_validation_sha256": "2d1a1253523f4315ef093c23f44c3c13b03afbd1e4232db6c9983ac5a4419594",
+          "id": "socket-looser-posts-wider-pack",
+          "overrides": {
+            "column_pitch_mm": 31,
+            "post_total_clearance_mm": 0.5,
+            "row_pitch_mm": 36
+          },
+          "params_sha256": "14bae58f6996f0811f1db646875f8350ce49de33bb2e08879016f6880176ca50",
+          "parts": 2,
+          "purpose": "Change storage-drive fit and outer-envelope packing while retaining measured boss bearing and keyed nesting.",
+          "status": "PASS",
+          "variant": "socket-post-cassette"
+        },
+        {
+          "common_validation_sha256": "b98043ea25499978e5460e596d7a9bd7be3b763ea69e05ba736fd1c75d122ca2",
+          "expect": "pass",
+          "family_validation_sha256": "5c4ce54dd675521a770f7421aa84d5db935ed559a12e567aea2f192b5bcab544",
+          "id": "vault-clearance-and-raised-rests",
+          "overrides": {
+            "head_floor_clearance_mm": 2.5,
+            "head_roof_clearance_mm": 6,
+            "support_y_mm": [
+              11,
+              33
+            ],
+            "track_clearance_mm": 0.45
+          },
+          "params_sha256": "44bbcfe3a1c603e0f84e6d6c23b2ede4879e47551d71ac987702eb1301e741ea",
+          "parts": 2,
+          "purpose": "Qualify changed track clearance, raised head/rest geometry and displaced support points with actual cover seating and withdrawal.",
+          "status": "PASS",
+          "variant": "rotary-cutter-vault"
+        },
+        {
+          "expect": "reject",
+          "id": "reject-socket-collision",
+          "observed_rejection": "Socket outer envelopes overlap or lack handling gap",
+          "overrides": {
+            "column_pitch_mm": 22
+          },
+          "params_sha256": "be99c345a640a7267b959010643eba443c0a68fc4e4ce34d944438a0d316a5ef",
+          "purpose": "Reject socket outer envelopes that overlap or lose the stated handling gap.",
+          "status": "PASS_EXPECTED_REJECTION",
+          "variant": "socket-post-cassette"
+        },
+        {
+          "expect": "reject",
+          "id": "reject-vault-thin-track-wall",
+          "observed_rejection": "Vault groove leaves insufficient side wall",
+          "overrides": {
+            "rail_wall_mm": 8
+          },
+          "params_sha256": "eccb0b90f77de7b78710c75cfc4b3476eee1ca06fdcf69b895ad5ee0c6164b47",
+          "purpose": "Reject a groove that would consume the structural side walls.",
+          "status": "PASS_EXPECTED_REJECTION",
+          "variant": "rotary-cutter-vault"
+        }
+      ],
+      "definitions_sha256": "dffff3319d7664439cc4185198da9d24ef5a80167be36e679a6bd9b7278c42bb",
+      "family": "tool-access-systems",
+      "scope": "Named parameter witnesses only; not arbitrary parameter-space certification",
+      "sources_sha256": {
+        "projects/tool-access-systems/model.py": "df494349da1178c9717834ffdefbced4971e6bfca74513af5739095f433d48f1",
+        "projects/tool-access-systems/parameter-trials.json": "dffff3319d7664439cc4185198da9d24ef5a80167be36e679a6bd9b7278c42bb",
+        "projects/tool-access-systems/rotary-cutter-vault/params.json": "424a7aecdf59129a49509e3077bcadc73c47fb8a469aa08e53485c6f6897525b",
+        "projects/tool-access-systems/socket-post-cassette/params.json": "817d06efc3d4d62ebbc5c2aab74bf6659aaaf34d8ded09b6e4049cf14cf0eaba",
+        "projects/tool-access-systems/validate.py": "d3dcdfb615a9b255729d1e4f2a4ef440a43c7f5e0a1d9032f17f2479c5b7087d",
+        "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+        "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+        "tools/fabrication2.py": "78012f09fcdbdd40e094d722a16f78d82cc2f48c9a0f301d51a68ecfdb3edcb7",
+        "tools/parameter_trials2.py": "356744f635bc0dea9bbaf898b0e65b863933b69ddb7fa8bf281ed23d104119f1"
+      },
+      "sources_unchanged_during_run": true,
+      "status": "PASS"
+    },
+    {
+      "cases": [
+        {
+          "common_validation_sha256": "3da2c247b5a1a667b311f0b4efb990fcb2ada399bf8f653fb12d6dfec462ee06",
+          "expect": "pass",
+          "family_validation_sha256": "2a5ea724eb9bd079fb1f04745a5914226099dd9dd1525c5eb95b02869c5d7df1",
+          "id": "longer-square-with-wider-blade-and-raised-rest",
+          "overrides": {
+            "blade_face_offset": 4,
+            "blade_length": 185,
+            "blade_width": 28,
+            "height": 26,
+            "rest_rise": 5.4,
+            "rest_y": 24,
+            "stock_length": 110,
+            "stock_width": 28
+          },
+          "params_sha256": "2f89549dc4b111a4c99fae86550fd5d4915aa335c7e3bcd5c97c00c22366b476",
+          "parts": 3,
+          "purpose": "Change the instrument envelope, independent support offset and access guard height; requalify actual exported geometry and contact.",
+          "status": "PASS",
+          "variant": "square-fork-nest"
+        },
+        {
+          "common_validation_sha256": "bfa3d519e4d55054146de5e591647872c52d074cf9da20f4ce006e62b8b5badc",
+          "expect": "pass",
+          "family_validation_sha256": "eb20dbe3b9a5d2f61a78395b4ea04c93091753cf2737c7b03db340eef93a04a5",
+          "id": "longer-wider-pcb-with-deeper-components",
+          "overrides": {
+            "board_length": 140,
+            "board_width": 90,
+            "component_drop": 6,
+            "post_bolt_length": 20,
+            "post_rise": 9
+          },
+          "params_sha256": "3ee59e5074658d36b9a5c08576b3614b65ae783a83196df2101c8951dc1acf20",
+          "parts": 3,
+          "purpose": "Exercise rail travel, wider board edge positions and deeper component clearance with a measured longer post fastener.",
+          "status": "PASS",
+          "variant": "pcb-slide-cradle"
+        },
+        {
+          "expect": "reject",
+          "id": "reject-pcb-component-collision",
+          "observed_rejection": "Board underside envelope reaches the carriage",
+          "overrides": {
+            "component_drop": 7
+          },
+          "params_sha256": "741e231ddb0d20168f04cd6951a70619d60397def57ea0662e913157064fc0dd",
+          "purpose": "Reject a board underside envelope that approaches the moving crossbar too closely.",
+          "status": "PASS_EXPECTED_REJECTION",
+          "variant": "pcb-slide-cradle"
+        },
+        {
+          "expect": "reject",
+          "id": "reject-thin-clamp-window-posts",
+          "observed_rejection": "Clamp windows leave thin wall posts",
+          "overrides": {
+            "clamp_stations": [
+              40,
+              64
+            ]
+          },
+          "params_sha256": "efd9eb2ef5179dd0ff5236f7f853f3151cc6fcdfae1987c72aa3f22f1efc8b2a",
+          "purpose": "Reject close access windows that cut away the structural wall post.",
+          "status": "PASS_EXPECTED_REJECTION",
+          "variant": "corner-clamp-fixture"
+        }
+      ],
+      "definitions_sha256": "6bc1c916b489e0c26cc2b5e6ca7d1b392f530f758725b9e52d4ea12133212451",
+      "family": "measurement-assembly-fixtures",
+      "scope": "Named parameter witnesses only; not arbitrary parameter-space certification",
+      "sources_sha256": {
+        "projects/measurement-assembly-fixtures/corner-clamp-fixture/params.json": "368433e20dc60c191073621e4741c193bd9847c7767a55088783ca38d69de8b6",
+        "projects/measurement-assembly-fixtures/model.py": "41b65418a6dc2b605af41ad513f22c975f92b32a214af3199a7036c3dabb07f8",
+        "projects/measurement-assembly-fixtures/parameter-trials.json": "6bc1c916b489e0c26cc2b5e6ca7d1b392f530f758725b9e52d4ea12133212451",
+        "projects/measurement-assembly-fixtures/pcb-slide-cradle/params.json": "4d50e6b04702e3a751320cb228de516ee099b0a29241678dc050f2eb7115cba6",
+        "projects/measurement-assembly-fixtures/square-fork-nest/params.json": "df986c7fd82d768c87903e73582206f2d6abbce4832c7014645cf8326fea40c6",
+        "projects/measurement-assembly-fixtures/verification.py": "28275934c35071e98ffe25219d3437cefef607e08cff8da068b45797e42b7eae",
+        "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+        "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+        "tools/fabrication2.py": "78012f09fcdbdd40e094d722a16f78d82cc2f48c9a0f301d51a68ecfdb3edcb7",
+        "tools/parameter_trials2.py": "356744f635bc0dea9bbaf898b0e65b863933b69ddb7fa8bf281ed23d104119f1"
+      },
+      "sources_unchanged_during_run": true,
+      "status": "PASS"
+    },
+    {
+      "cases": [
+        {
+          "common_validation_sha256": "2931df776b332c1adad9ed4bc82c32063557c2dfd7e187f5584e44f1c60be3d4",
+          "expect": "pass",
+          "family_validation_sha256": "5c57e76ef500abe1738b8cc4f86ad9f71cef6d5629c9efe16eb94f4e43d8d629",
+          "id": "compact-spool-and-smaller-axle",
+          "overrides": {
+            "axis_height": 45,
+            "axle_af": 9,
+            "cradle_clearance": 0.45,
+            "keeper_side_clearance": 0.35,
+            "spool_diameter": 60,
+            "spool_hub_diameter": 14,
+            "spool_width": 36
+          },
+          "params_sha256": "da8c2f5b64a9ef425b3d94b3287c0c94c37450813932953915bc76c3dc6c2273",
+          "parts": 3,
+          "purpose": "Qualify a materially different small-spool, hub, axle and bearing configuration, including actual support and end-retainer assembly.",
+          "status": "PASS",
+          "variant": "spool-payout-cradle"
+        },
+        {
+          "common_validation_sha256": "1b9e885093238ba8fdc6344b1058644aed3e76c1da3f58710a40efa852e8db86",
+          "expect": "pass",
+          "family_validation_sha256": "684379a5e9d66e507c837a6fed74d67fbc3ca618de1229caae30f1d1196f9a3e",
+          "id": "wider-sheet-thicker-stacks",
+          "overrides": {
+            "grade_bays": 3,
+            "sheet_height": 150,
+            "sheet_width": 125,
+            "stack_thickness": 10
+          },
+          "params_sha256": "b49e61389ed92c1367e9fd25c44ea66781c3c58ac98d14664c98ab491fdba41e",
+          "parts": 2,
+          "purpose": "Qualify wider/taller cut sheets, thicker grade stacks and a different bay count while checking real separator seating and usable stack volumes.",
+          "status": "PASS",
+          "variant": "abrasive-sheet-folio"
+        },
+        {
+          "expect": "reject",
+          "id": "reject-weak-pour-wall",
+          "observed_rejection": "Pan structural walls must be at least 3.2 mm and floor at least 4.2 mm",
+          "overrides": {
+            "wall": 1.6
+          },
+          "params_sha256": "fbf07e8e7924738ea58ac4f6b001fc933290715a7851b52a96d8af1324f72b23",
+          "purpose": "Reject thin pouring cheeks and basin walls before generating a fragile product.",
+          "status": "PASS_EXPECTED_REJECTION",
+          "variant": "pour-sort-pan"
+        },
+        {
+          "expect": "reject",
+          "id": "reject-overlapping-cable-slots",
+          "observed_rejection": "Adjacent cable slots must retain at least 5.0 mm of top ligament",
+          "overrides": {
+            "slot_pitch": 10
+          },
+          "params_sha256": "623e733d6e9d19f75c30bbb79723d3af3b47e4387ce27389ea66ec4f7f93c773",
+          "purpose": "Reject crowded open channels that remove the material needed between cable teeth.",
+          "status": "PASS_EXPECTED_REJECTION",
+          "variant": "cable-loom-stand"
+        },
+        {
+          "expect": "reject",
+          "id": "reject-thin-folio-foot-ledge",
+          "observed_rejection": "Actual exposed folio foot ledge width=0.6000 mm on ledge_top, below 1.3 mm",
+          "overrides": {
+            "base_ledge_projection": 0.6
+          },
+          "params_sha256": "bcba0628572d207bd50184014702aecd2266f4e107667a631aa5d5384a319740",
+          "purpose": "Generate and independently reject a 0.6 mm exposed exterior ledge from the final STL horizontal faces; the nominal source setting is admitted so closed-cavity checks cannot mask this feature.",
+          "status": "PASS_EXPECTED_REJECTION",
+          "variant": "abrasive-sheet-folio"
+        }
+      ],
+      "definitions_sha256": "aa48aff8ff4d7a7454b046b55ece264b856a748011816ebb23b5bd1456b8af5e",
+      "family": "bench-service-systems",
+      "scope": "Named parameter witnesses only; not arbitrary parameter-space certification",
+      "sources_sha256": {
+        "projects/bench-service-systems/abrasive-sheet-folio/params.json": "feab5fc4ce9a529dcb4816c70b076283cd70fddfca83567df007b20c09221c9c",
+        "projects/bench-service-systems/cable-loom-stand/params.json": "9a76d01e2344f76107602c044f709d168383d8220dc21078d62703daf1341b8c",
+        "projects/bench-service-systems/model.py": "2679a7374adfa469d64632d3c2ea1ee43644a6405cb4ff573b945568f3706588",
+        "projects/bench-service-systems/parameter-trials.json": "aa48aff8ff4d7a7454b046b55ece264b856a748011816ebb23b5bd1456b8af5e",
+        "projects/bench-service-systems/pour-sort-pan/params.json": "7b96b5802cf4e4c7b833d2e09be449b73ead8f612538518dbde30c223b8507d4",
+        "projects/bench-service-systems/spool-payout-cradle/params.json": "4d19b12c6df66c40625d32bb2383d712283d4ad286ae22096344a0170d13f6a5",
+        "projects/bench-service-systems/validate.py": "1053d1c5908171f0b906dab5ef375de21d00b48f52e51091dcf51da01c8af4c9",
+        "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+        "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+        "tools/fabrication2.py": "78012f09fcdbdd40e094d722a16f78d82cc2f48c9a0f301d51a68ecfdb3edcb7",
+        "tools/parameter_trials2.py": "356744f635bc0dea9bbaf898b0e65b863933b69ddb7fa8bf281ed23d104119f1"
+      },
+      "sources_unchanged_during_run": true,
+      "status": "PASS"
+    }
+  ],
+  "critical_layer_evidence": [
+    {
+      "status": "ACTUAL_GCODE_FEATURES_EXTRACTED",
+      "family": "tool-access-systems",
+      "source_run": "48198290393",
+      "source_commit": "3c45193d621f7000ba4607fa3b48c9c0010bae57",
+      "slicer_version": "PrusaSlicer-2.7.2+UNKNOWN based on Slic3r (with GUI support)",
+      "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+      "production_exports_sha256": {
+        "fit-coupons": "9a99b2dbd25f6244967d7fe1db799dd368c9aab6cb5427ccbcdcfcd2288673d9",
+        "open-throat-plier-rack": "36cb0bdb71bb8d49fd46d148fb33d3f14ef7b4f3d58095bf982a60d41862bef3",
+        "rotary-cutter-vault": "5953e79dd7890e0e13034923bafc2bfdd6e3ab4556330340e359da906c94cdee",
+        "side-entry-l-key-dock": "b3d7d99c8f9997cd13b08c118a8d706019de0a871d71657f1359e0349cd7c360",
+        "socket-post-cassette": "3a64fbf2160c6c289af64acec790dbb6e2344c8082cb6ce141151a0948ed97a7"
+      },
+      "authenticated_actual_slices": 22,
+      "sources_sha256": {
+        "tools/review_fabrication2.py": "6741b1396a71ef0745d66f778650780c8db684310e17325c52aea04fdef991f9",
+        "tools/slice_fabrication2.py": "4ba836d0133cf28e48c15a6d02df6104da1d2e74c8b707e3ee7c06162fbe1c05",
+        "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738"
+      },
+      "outputs_sha256": {
+        "tool-access-systems--fit-coupons--l-key-entry-coupon--critical-2.png": "968dc4fb7ac1d5f9eafb617163c43a6a2bfef7cc562eb9ba800340e23f05851a",
+        "tool-access-systems--fit-coupons--l-key-entry-coupon--critical-3.png": "dc0f76be5d18e9f229d6191d193e7ca255682b90f48d404d2d04592d4d57ca4a",
+        "README.md": "4bfa281df915beb3cb2e8483d824332a151f181764556bb5944fe5028d3f4d28",
+        "tool-access-systems--side-entry-l-key-dock--l-key-dock--critical-2.png": "8b5374efecdcee3b6e54fe6b74e1041e80e4a41dfef71fa71c5ece794f5dfd0c",
+        "tool-access-systems--socket-post-cassette--socket-cassette--critical-2.png": "5a588d3d9b25c79c73a013ac63e39b8ed1cc05be00d74163e97cf0f805c0c9a4",
+        "tool-access-systems--rotary-cutter-vault--sliding-cover--critical-1.png": "e0b53d1a4f71a2e1551bf98448ad26484569df06eeeba9ec0bdf1fb04caacd38",
+        "tool-access-systems--fit-coupons--l-key-entry-coupon--critical-1.png": "3a0cf5c99417f356839fdfe44c3a369e25501797aa5339b41583a10775523eb7",
+        "tool-access-systems--fit-coupons--track-fit-slider--critical-2.png": "e6357cad97c6a5072ff8df57860e3d53232072f9dc638a5af178848de2719d3f",
+        "tool-access-systems--rotary-cutter-vault--cutter-vault--critical-1.png": "6926c28125d3ece8394e32e9d157ffc6d2173cb9ff9732c37ab74429d3ff6292",
+        "critical-layer-findings.json": "b696f4eb1046d91c8df2a15487aea468834a6ed69328d6394acc8de74b5fe1c0",
+        "tool-access-systems--socket-post-cassette--socket-nest--critical-1.png": "d93756fd81f0da49450acd0465c3c033d954d327ee107218f266f18bb60caf47",
+        "tool-access-systems--open-throat-plier-rack--plier-rack--critical-1.png": "dac0a16fc09a757aeadbe7a54230faeeff3c0d035885642c827dd62da3d8edc3",
+        "tool-access-systems--side-entry-l-key-dock--l-key-dock--critical-1.png": "b84c59fb3fa1e86c2b4da3e5cb132f73f16f890059ba1feb1b235289e31c8399",
+        "tool-access-systems--side-entry-l-key-dock--l-key-dock--critical-3.png": "2b548b649246ee9a55b6347caed8a8abb5d42e3c86fd85790a57e82f071a9033",
+        "tool-access-systems--fit-coupons--plier-yoke-section--critical-2.png": "794045c7ffefe9ee896e681239b0ca0bb318ae3dfbbd68240d03c68c575b53a9",
+        "tool-access-systems--socket-post-cassette--socket-cassette--critical-1.png": "343c8829eefb78ede03c43145cd11d31957c1ccb58690029912c13fff8791a75",
+        "tool-access-systems--fit-coupons--plier-yoke-section--critical-1.png": "1e45077533eed37b7ac72accf6a1a07c7eba0a7ee5cccf1f0dfdd7bb41835cb4",
+        "tool-access-systems--fit-coupons--track-fit-slider--critical-1.png": "a77f271c52a352982be76970c39a6621a5df8bee2f45b152987eed4623d9c9cb",
+        "tool-access-systems--rotary-cutter-vault--cutter-vault--critical-2.png": "fc892806a46000a51dad4f72254f0f8fc7cdce8489798ff3d5135dbce8e5adce",
+        "tool-access-systems--fit-coupons--socket-drive-fit-ladder--critical-1.png": "34732e37f2e359da7f4059a9c1a2fb9cc8adb53619ee808de35398d8f8d4bc3f",
+        "tool-access-systems--fit-coupons--track-fit-receiver--critical-1.png": "508678b00e5cb285c1dbffb79850df0af56d15eec2434a2cf9b5a893a7590dfd",
+        "tool-access-systems--rotary-cutter-vault--cutter-vault--critical-3.png": "55f080d36904b46ca84081a08e8ea02b98e6097dc15352225af734225c2273f4",
+        "tool-access-systems--open-throat-plier-rack--plier-rack--critical-3.png": "7ca354086d0d5a4c1151b1d63c01b6a80091966e012e1f03a347fc612f86e4ba",
+        "tool-access-systems--open-throat-plier-rack--plier-rack--critical-2.png": "171e3ae18c02332d3887d175cdc159e6d747f6e8b466f615fac5c4d2e7390db9",
+        "tool-access-systems--rotary-cutter-vault--sliding-cover--critical-2.png": "0dffb8a0f0170a68679c20f06b6ee3c0ef6b2a830f21925fb28f2f22827251b6",
+        "tool-access-systems--side-entry-l-key-dock--l-key-dock--critical-4.png": "a073a3e4854a61c799ab4755cd48206e52f2c558a92eff30a7f6c57638efce7c"
+      },
+      "scope": "Actual critical-path extraction; no physical manufacturing certification"
+    },
+    {
+      "status": "ACTUAL_GCODE_FEATURES_EXTRACTED",
+      "family": "measurement-assembly-fixtures",
+      "source_run": "48198290393",
+      "source_commit": "3c45193d621f7000ba4607fa3b48c9c0010bae57",
+      "slicer_version": "PrusaSlicer-2.7.2+UNKNOWN based on Slic3r (with GUI support)",
+      "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+      "production_exports_sha256": {
+        "corner-clamp-fixture": "b40a5b90e3f94bdfeca689245fce019055a57469e96e84b2d49ed8e5290e08fb",
+        "fit-and-window-coupons": "77f70cf7e887fc46d41e9a75741229a2435a38c6a18647cbb62ff5a6a0805091",
+        "micrometer-frame-cradle": "1d7b86cfdd122b976e95e671414693eff6c8c3b881f5376daf93d4f44963fb1f",
+        "pcb-slide-cradle": "f3a96191e142802ff2aa123ceb3aac3427a7e01b908dfec8590c99920570f2a2",
+        "square-fork-nest": "176bd07acad5cc915cacd995ee9f0f80c8e474c6ab674954165401b59ed7d3f8"
+      },
+      "authenticated_actual_slices": 30,
+      "sources_sha256": {
+        "tools/review_fabrication2.py": "6741b1396a71ef0745d66f778650780c8db684310e17325c52aea04fdef991f9",
+        "tools/slice_fabrication2.py": "4ba836d0133cf28e48c15a6d02df6104da1d2e74c8b707e3ee7c06162fbe1c05",
+        "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738"
+      },
+      "outputs_sha256": {
+        "README.md": "4bfa281df915beb3cb2e8483d824332a151f181764556bb5944fe5028d3f4d28",
+        "measurement-assembly-fixtures--square-fork-nest--square-nest--critical-2.png": "38ea5a62c9a7158828fad067f9f63ef30a70a8666c65bb27faffd626d9d7495e",
+        "measurement-assembly-fixtures--micrometer-frame-cradle--frame-rest--critical-2.png": "3d8e50d18cd5e9c7e3a7fdd9c2a87d87387b108f882b9f131a914980e3fbd674",
+        "measurement-assembly-fixtures--pcb-slide-cradle--board-edge-rest--critical-1.png": "81b59ceb531a9d1aa0cf1315c68c1001ff21163dd1127cd9075152a21bc6d995",
+        "measurement-assembly-fixtures--square-fork-nest--blade-rest--critical-1.png": "5026fb9c858041a0fbb3c6d5739e23385fe398b9e04eb9cc7a2ca587fcc58789",
+        "measurement-assembly-fixtures--micrometer-frame-cradle--frame-rest--critical-1.png": "23339456398106c5496318de441b4d5bf4b9522423bf744909ab338b42c02573",
+        "measurement-assembly-fixtures--pcb-slide-cradle--sliding-carriage--support-probe--critical-1.png": "1f0a63c74050f6e788a755bc2b3abc542da8df8f7192e35ee1fd508b188169b7",
+        "measurement-assembly-fixtures--fit-and-window-coupons--side-clamp-section--critical-1.png": "bd87c0ffc6ddeefd9f7568b4c50f893aa9d3288848f3635822e2bc64b4ceb89f",
+        "measurement-assembly-fixtures--fit-and-window-coupons--window-section--critical-1.png": "ac8057431688309a86526e48312b223e51ff3fc8ea8ca2e09ddbf6f1d66798fa",
+        "measurement-assembly-fixtures--micrometer-frame-cradle--frame-cradle--critical-2.png": "6eba1c49833d225cc464c736b873af55dd56c805c0f40e14be937ef9ff9f9632",
+        "measurement-assembly-fixtures--square-fork-nest--stock-rest--critical-2.png": "693dea072cf0c646a26b0911938298381b767672eaae2d57393a12b46f1b9aec",
+        "measurement-assembly-fixtures--fit-and-window-coupons--rest-gauge--critical-2.png": "6ebbd28f04a2c2523c91d7bc02b7cf4f99cb30f688d92caa82ef56e1e9d38280",
+        "measurement-assembly-fixtures--pcb-slide-cradle--sliding-carriage--support-probe--critical-2.png": "1a63d943c25339c45f7ced5112aae35e8936cd57a8b71582a7c555907db14f8a",
+        "measurement-assembly-fixtures--pcb-slide-cradle--rail-base--critical-2.png": "8508d2279ca26f26c7c42b042a86cf4f71867e8574ca617c07b4c56937f6d967",
+        "measurement-assembly-fixtures--pcb-slide-cradle--sliding-carriage--critical-1.png": "dac7867681fb66a4d3a646f06efbfb7a8852d78eb4247add0027be9a76518281",
+        "measurement-assembly-fixtures--fit-and-window-coupons--side-clamp-section--critical-2.png": "8e58f41562a51aa171fce20eabc27610d02010386f3b84f4fe19ea55821aff01",
+        "measurement-assembly-fixtures--square-fork-nest--square-nest--critical-3.png": "2be06af9ef3b9f83fefd3d64452ef5aff4a4d3bb51852b9c5549fe269d026337",
+        "measurement-assembly-fixtures--pcb-slide-cradle--sliding-carriage--critical-2.png": "0f3ebf6206cbe62e87fb73ccb54199a1e4a7591dfb6427435875a667d7a9d53b",
+        "measurement-assembly-fixtures--fit-and-window-coupons--rest-gauge--critical-1.png": "ba600680cd084f3697b5e58ed6bec0dc071caac12a9ceed123764e99aed5e715",
+        "critical-layer-findings.json": "253292f8571da54d09665da9d35e28825e03ef0442f564bf99ae812fefda3d0b",
+        "measurement-assembly-fixtures--fit-and-window-coupons--window-section--critical-2.png": "50b07a3a877332b17b898747e17bcb2aca95738e9d56d6f0a3e2c87d22d2749f",
+        "measurement-assembly-fixtures--pcb-slide-cradle--rail-base--critical-1.png": "8571417c10f888f46e05e89295fe5bd3fb6717a595ff0f131aef38c472653c70",
+        "measurement-assembly-fixtures--corner-clamp-fixture--corner-fixture--critical-3.png": "73fdf490855351bd23ead73af9896ac1844d5aba34426405fb5c022b757d7179",
+        "measurement-assembly-fixtures--corner-clamp-fixture--corner-fixture--critical-1.png": "f1306a02d0153cb8a1dec2a6071751bba94e7ef406c858af568d0eaa4e649380",
+        "measurement-assembly-fixtures--fit-and-window-coupons--hardware-gauge--critical-1.png": "7e8d2711f295ea1d5ed88ae18e68769839dca3db608bd29a697a5e73d7bf6503",
+        "measurement-assembly-fixtures--square-fork-nest--blade-rest--critical-2.png": "9b3ffb268f1848cd997624d156166d9249bda24becde3de84800696efca6e5f9",
+        "measurement-assembly-fixtures--corner-clamp-fixture--corner-fixture--critical-2.png": "6f16c69af7f005c1dd16a4d3a2c9e32fc516093af569b216c48399a3a991e6e2",
+        "measurement-assembly-fixtures--micrometer-frame-cradle--frame-cradle--critical-1.png": "dbfb9731bad8ef4e3eb4d3c935114d7892a1593b46157abd9744d8d76f7a0140",
+        "measurement-assembly-fixtures--pcb-slide-cradle--board-edge-rest--critical-2.png": "e4135b468be99a36634eb96ad90dcdeb3cf45ae7c153e76877d41cdea7677396",
+        "measurement-assembly-fixtures--fit-and-window-coupons--side-clamp-section--support-probe--critical-1.png": "d5702662fd118acd73c888116961423dc9a27dc88ea558733873e910852b6406",
+        "measurement-assembly-fixtures--square-fork-nest--stock-rest--critical-1.png": "97c60f77a213a95880ba892737849ca535a585115fe2363402e744ef65347e87",
+        "measurement-assembly-fixtures--fit-and-window-coupons--seat-gauge--critical-1.png": "d44df38d1c042f45544a4f0613dbd170237c9ace8c99f5219ca3c3b58d85d092",
+        "measurement-assembly-fixtures--fit-and-window-coupons--mating-rail--critical-1.png": "71e137ae1b8bc2659c86f0e5885669920ca075e9bf3a806bea960d70aa2ecc33",
+        "measurement-assembly-fixtures--fit-and-window-coupons--side-clamp-section--support-probe--critical-2.png": "2edccfb0f074eb00490298676089861558b3792f73d03f6e00954ddf973a0e90",
+        "measurement-assembly-fixtures--square-fork-nest--square-nest--critical-1.png": "bc247cc433b1d0e51efc2d759fa5e9c143ba4421fd8cda361122ec5376214f9a",
+        "measurement-assembly-fixtures--fit-and-window-coupons--seat-gauge--critical-2.png": "4c5703cad16ccf3a45b9388ab7b3cd08fbddf1a352f31d6ed12dae1981b1b5ab"
+      },
+      "scope": "Actual critical-path extraction; no physical manufacturing certification"
+    },
+    {
+      "status": "ACTUAL_GCODE_FEATURES_EXTRACTED",
+      "family": "bench-service-systems",
+      "source_run": "48198290393",
+      "source_commit": "3c45193d621f7000ba4607fa3b48c9c0010bae57",
+      "slicer_version": "PrusaSlicer-2.7.2+UNKNOWN based on Slic3r (with GUI support)",
+      "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+      "production_exports_sha256": {
+        "abrasive-sheet-folio": "cb0b98679a7c846a1ab568a93a72806835c3ac0515ec247971c81126e5585f15",
+        "axle-fit-coupon": "e21281dce8047c26749b55810624621441ab6a49f5192bedc1f7101755144e2b",
+        "cable-loom-stand": "8bd6a62899a0579ed5e0ac2b3a6284c7775f7e85fac4dd29e182b1bbed50a7f1",
+        "interface-coupons": "66581a02a4b5e8bf7b1314cdd8ec299e3789f088905d5bff1f12f532a5c17bc2",
+        "pour-section": "3d91013b654ac99f18153994f3b66053ffc3b4fe7b3184684af7ec0213d88c44",
+        "pour-sort-pan": "abe83e1bdc4bdbe351407e7b29a548c98df2c665ee17cd4c94ca97e65d099634",
+        "spool-payout-cradle": "1b08e15e421d9365a184d0007e2fef35699bb683172cd7734caa951a96725df2"
+      },
+      "authenticated_actual_slices": 30,
+      "sources_sha256": {
+        "tools/review_fabrication2.py": "6741b1396a71ef0745d66f778650780c8db684310e17325c52aea04fdef991f9",
+        "tools/slice_fabrication2.py": "4ba836d0133cf28e48c15a6d02df6104da1d2e74c8b707e3ee7c06162fbe1c05",
+        "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738"
+      },
+      "outputs_sha256": {
+        "README.md": "4bfa281df915beb3cb2e8483d824332a151f181764556bb5944fe5028d3f4d28",
+        "bench-service-systems--cable-loom-stand--cable-loom-comb--critical-2.png": "7070f43aefa09755dac5c792b218ec716f9e270a905acfdc73e70b30dd89ea12",
+        "bench-service-systems--interface-coupons--comb-fit-blade--critical-2.png": "70c2fc8751c0ec907e26ae0e957cb6d78d30262f11e08e9123109d640a018876",
+        "bench-service-systems--abrasive-sheet-folio--abrasive-folio-divider--critical-1.png": "011964e058c6473c945b935e0ec4bc2cb87b3d33a985bc7a1f37b08dd95b7170",
+        "bench-service-systems--axle-fit-coupon--axle-seat-section--critical-1.png": "17ab2cfd4de6a2564468180ab39cbfd13b8d3d6f849ade21f057113362397100",
+        "bench-service-systems--interface-coupons--interface-fit-block--critical-1.png": "ae4bb074bcbf9e529d8de58f4e2124f062b7225e04988b26f5879cd4dc680173",
+        "bench-service-systems--spool-payout-cradle--spool-cradle-base--critical-2.png": "2bb5d192aad2e9ac8a03c2cefdf071e725217dc434131b6a4aff4b8b9c422c83",
+        "bench-service-systems--pour-sort-pan--pour-sort-pan--critical-1.png": "a21ec94ec6179e4fcc18ba1ba77e161c8cc24c852b10b7bbd73115702f4a01c3",
+        "bench-service-systems--interface-coupons--folio-fit-blade--critical-1.png": "0edd25b0b145dc0a4b7110f3c2b8726fe04c203bd192ded827063b458e073c17",
+        "bench-service-systems--axle-fit-coupon--axle-test-bar--critical-1.png": "269460838d9e34ec0f0935df78401f0d77942a59436d82be9f870646920a1753",
+        "bench-service-systems--interface-coupons--comb-fit-blade--critical-1.png": "435e2c75853270175c35b7b57068bfc8be64c79dd9484ce0492def4563d96790",
+        "bench-service-systems--interface-coupons--interface-fit-block--critical-2.png": "f64547f559bb30164aab55ef1f7b341ced8a86ae92d6a0f2e72d69668fd86506",
+        "bench-service-systems--spool-payout-cradle--spool-axle--critical-1.png": "4dd142889d43902bbf4906e33cc518ec63f9b98107366de040b7c34225e96223",
+        "critical-layer-findings.json": "d43cb259f42b79cee7819093897b2d0610fdcd9d4e206006c281dcd8940bc921",
+        "bench-service-systems--axle-fit-coupon--axle-test-keeper--critical-1.png": "42d859c3e303ac77dd62f603c7ca8f5ed111359b934236cbb8d844b62ed7ca9b",
+        "bench-service-systems--abrasive-sheet-folio--abrasive-folio-divider--critical-2.png": "3da4470ae0c963be6f986ab712f61e107135698aa4186fb032b626838c9d314d",
+        "bench-service-systems--abrasive-sheet-folio--abrasive-folio-base--critical-2.png": "22da8970df591086be806a77da04c06668826a023b380de7cd11082a2f9447ac",
+        "bench-service-systems--axle-fit-coupon--axle-seat-section--critical-2.png": "f7553cd33a7cd65d60fda4df74c5e0623fcba97cc6267f399b73e6b3294b8a48",
+        "bench-service-systems--pour-section--pour-throat-section--critical-2.png": "42e96b45630bd4ae51a88efef913f6930443de4f2d22ff34c1cc72e125009454",
+        "bench-service-systems--spool-payout-cradle--spool-cradle-base--critical-1.png": "c2d2eb2d57f7e4c456bbe2495e76c4bd7fee807e82f02e971c0f89fd5abb7752",
+        "bench-service-systems--abrasive-sheet-folio--abrasive-folio-base--critical-1.png": "4d3649e9fa78d3cd60c4d3cd6e3583edd66d578adebf492aa907e7b2819d70be",
+        "bench-service-systems--pour-sort-pan--pour-sort-pan--critical-2.png": "2ac96a5c53a457f88cc64ac7a0c523c09555897aec6a5219bbc602203167a369",
+        "bench-service-systems--cable-loom-stand--cable-loom-foot--critical-1.png": "ab38019a112ddeb3c16d130a36e27806c1be8db16e562d9289747f87b4304e5b",
+        "bench-service-systems--spool-payout-cradle--spool-axle--critical-2.png": "586511508f5b0bb1fd5038761e9ec63641412f2507f64daf9cec56d0aa00b3db",
+        "bench-service-systems--spool-payout-cradle--spool-keeper--critical-1.png": "57e22341b25b274ed284cce5e68401d546891bf845d993d8740ef9ee583a7ce6",
+        "bench-service-systems--pour-section--pour-throat-section--critical-1.png": "4cfba88799612926c301813a2b1a645fd023ad8b4de9a1f96993e38fabd544b5",
+        "bench-service-systems--cable-loom-stand--cable-loom-foot--critical-2.png": "2454c0a9cdb5e0e923aa0752e089c31e4c26a3343d864d4acf3682c25c5440ba",
+        "bench-service-systems--cable-loom-stand--cable-loom-comb--critical-1.png": "57a82706928db4b5369842fb592e9c6a93ed6d868b3dd66cda8e7ba42b321f1c"
+      },
+      "scope": "Actual critical-path extraction; no physical manufacturing certification"
+    }
+  ]
+}
