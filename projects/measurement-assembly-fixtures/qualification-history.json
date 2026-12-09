@@ -1,0 +1,32 @@
+{
+  "source_commit": "9f1e8df9b8f11440f95d3cd862c9ab222a4dd9ea",
+  "run_id": 48191219030,
+  "job_id": 147919229056,
+  "status": "REJECTED_CANDIDATE",
+  "common_geometry": "All 13 exported parts passed common mesh and STEP checks before family evaluation",
+  "passing_variants": [
+    "square-fork-nest",
+    "corner-clamp-fixture"
+  ],
+  "rejections": [
+    {
+      "variant": "micrometer-frame-cradle",
+      "error": "sleeve-thimble: interference 45.06 mm3",
+      "cause": "Right frame-rest crown projected into the declared sleeve underside",
+      "correction": "Move both arm contacts from Y=-14 to -18 mm and guard the complete sensitive half-width"
+    },
+    {
+      "variant": "pcb-slide-cradle",
+      "error": "PCB component envelope is too close to printed support",
+      "cause": "The 5.5 mm perimeter keepout left a 0.9 mm lateral gap from the inward ledge, below the declared 2 mm target",
+      "correction": "Declare a 6.6 mm component-free perimeter and guard it against actual ledge depth/end gap"
+    },
+    {
+      "variant": "fit-and-window-coupons",
+      "error": "hardware-gauge exposed face Z5.20000: closed-feature ligament 1.1250 mm",
+      "cause": "Concentric bolt and nut-seat cuts left an exposed annular bearing face below 1.3 mm",
+      "correction": "Use a measured 4 mm shank / 7 mm AF nut envelope, larger guide/post geometry and 4.2/4.4/4.6 mm versus 7.15/7.3/7.45 mm coupons. Preserve the annular-face test and actual nut bearing."
+    }
+  ],
+  "limitations": "Rejected geometry is not a retained qualified product. Corrected source must be executed and requalified independently."
+}

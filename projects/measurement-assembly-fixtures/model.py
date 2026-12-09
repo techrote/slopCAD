@@ -76,6 +76,12 @@ def rest_geometry(p, rise=None):
     return join(*pieces)
 
 
+def rest_layers(p,rise=None):
+    rise=p["rest_rise"] if rise is None else rise
+    ramp=max((p["rest_x"]-p["foot_x"])/2,(p["rest_y"]-p["foot_y"])/2)
+    return [p["seat_depth"],p["seat_depth"]+ramp,p["seat_depth"]+rise]
+
+
 def seat(x,y,p,clearance=None):
     c = p["seat_clearance"] if clearance is None else clearance
     return block(p["foot_x"]+2*c,p["foot_y"]+2*c,p["seat_depth"]+1,
@@ -153,10 +159,10 @@ def square_nest(p):
                  critical=[az,p["floor"],contact-2,contact+p["blade_face_offset"]-1.5,p["height"]-p["top_bevel"]],
                  contact_layout=d,instrument_envelope_is_assumed=True),
             part("stock-rest",rest_geometry(p),"Stock-face rest; two required",[pose(x,y,az) for x,y in d["stock_seats"]],
-                 [p["seat_depth"],p["seat_depth"]+p["rest_rise"]]),
+                 rest_layers(p)),
             part("blade-rest",rest_geometry(p,p["rest_rise"]+p["blade_face_offset"]),
                  "Raised blade-face rest, clear of both measuring edges",[pose(*d["blade_seat"],az)],
-                 [p["seat_depth"],p["seat_depth"]+p["rest_rise"]+p["blade_face_offset"]])]
+                 rest_layers(p,p["rest_rise"]+p["blade_face_offset"]))]
 
 
 def micrometer_layout(p):
@@ -174,6 +180,8 @@ def micrometer_cradle(p):
          "Micrometer rest reaches outside the measured frame contact band")
     need(p["rest_rise"]-p["sensitive_drop"] >= 2, "Micrometer spindle/anvil underside lacks clearance")
     need(-b+p["rest_y"] < p["arm_contact_y"] < -p["rest_y"]/2-2, "Arm contacts are not separated from back or axis")
+    need(p["arm_contact_y"]+p["rest_y"]/2<=-p["sensitive_half_width"]-2,
+         "Frame rest approaches the sensitive sleeve envelope")
     need(p["height"] >= p["floor"]+p["rest_rise"]+p["frame_thickness"]+1.5,
          "Micrometer frame exceeds guards")
     need(d["end"]+a+s <= 230, "Micrometer cradle exceeds the supported footprint")
@@ -199,7 +207,7 @@ def micrometer_cradle(p):
                  critical=[az,z,z+p["rest_rise"]-p["sensitive_drop"]-1,p["height"]],
                  contact_layout=d,instrument_envelope_is_assumed=True),
             part("frame-rest",rest_geometry(p),"Three removable flat frame rests; no spindle or anvil loading",
-                 [pose(x,y,az) for x,y in d["contacts"]],[p["seat_depth"],p["seat_depth"]+p["rest_rise"]])]
+                 [pose(x,y,az) for x,y in d["contacts"]],rest_layers(p))]
 
 
 def hex_prism(af,height,x=0,y=0,z=0,axis="z",sign=1):
@@ -236,8 +244,11 @@ def pcb_guard(p,d):
     need(p["guide_wall"]-p["nut_depth"]>=2,"Nut back wall is too thin")
     need(p["nut_depth"]>=p["nut_thickness"]+.25,"Nut recess is too shallow")
     need(p["bolt_clearance_d"]>=p["bolt_diameter"]+.4,"Bolt clearance is too small")
+    need((p["nut_af"]+2*p["nut_fit"]-p["bolt_clearance_d"])/2>=1.3,
+         "Exposed nut seat annulus is below the 1.3 mm face-feature minimum")
     need(p["post_rise"]-p["component_drop"]>=2,"Board underside envelope reaches the carriage")
-    need(p["component_edge_keepout"]>=p["ledge_depth"]+.5,"Board components approach the edge rests")
+    need(p["component_edge_keepout"]>=p["ledge_depth"]-p["board_end_clearance"]+2,
+         "Board components approach the edge rests")
     need(d["post_y"]-p["post_width"]/2>=8,"Board edge rests overlap at the centre")
     need(p["board_length"]>=p["carriage_length"]+2,"PCB carriages overlap at the selected board length")
     need(max(abs(x) for x in d["end_centres"])<=d["travel_half"],"Board length exceeds collision-free carriage travel")
@@ -383,7 +394,7 @@ def coupons(p):
                  critical=[p["floor"]-p["seat_depth"],p["floor"],p["coupon_height"]],
                  clearance_each_side_mm=p["coupon_clearances"]),
             part("rest-gauge",rest_geometry(p),"Actual stock-rest mechanism for the socket coupon",
-                 [pose(centres[1],0,p["floor"]-p["seat_depth"])],[p["seat_depth"],p["seat_depth"]+p["rest_rise"]]),
+                 [pose(centres[1],0,p["floor"]-p["seat_depth"])],rest_layers(p)),
             part("hardware-gauge",hardware.clean(),"Three measured-bolt and hex-nut fits; hardware is not supplied",
                  [pose(0,60,0)],[8-p["nut_depth"],8],bolt_holes_mm=p["gauge_bolt_holes"],nut_pockets_af_mm=p["gauge_nut_pockets"]),
             part("window-section",section,"Full-height gabled access window and gusset print section",
