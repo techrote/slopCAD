@@ -19,7 +19,8 @@
       "variant": "pcb-slide-cradle",
       "error": "PCB component envelope is too close to printed support",
       "cause": "The 5.5 mm perimeter keepout left a 0.9 mm lateral gap from the inward ledge, below the declared 2 mm target",
-      "correction": "Declare a 6.6 mm component-free perimeter and guard it against actual ledge depth/end gap"
+      "correction": "Shorten inward ledges from 5.0 to 3.5 mm, preserving the original 5.5 mm component-free perimeter. A 6.6 mm keepout candidate changed the board envelope and was superseded. Requalify actual board contact and at least 2 mm component clearance.",
+      "intermediate_source_commit": "b5089049607ea689f0d75754a74785c9e6e58507"
     },
     {
       "variant": "fit-and-window-coupons",

@@ -22,9 +22,12 @@ edge-stop tops are Z = 33 mm. Export receipts provide actual bounding dimensions
 The plate underside bears directly on both rails at Z = 16 mm. Guide cheeks
 extend to Z = 4 mm, clear of the desktop. Each guide channel has 0.35 mm side
 clearance. The default carriage centres are X = ±50.4 mm; the board ends have
-0.4 mm clearance from their backstops. Edge rests sit at Y = ±26 mm. A 6.6 mm
+0.4 mm clearance from their backstops. Edge rests sit at Y = ±26 mm. A 5.5 mm
 unpopulated perimeter permits the specified underside component envelope to
-drop 5 mm while retaining a 3 mm gap over the moving crossbar.
+drop 5 mm while retaining a 3 mm gap over the moving crossbar. The inward ledges
+are 3.5 mm deep; at the 0.4 mm end clearance they support a 3.1 mm strip of
+the board and leave a nominal 2.4 mm lateral gap to that original component
+envelope. Both distances and the remaining bearing area require exported checks.
 
 ## Measured hardware assumptions
 
@@ -100,3 +103,12 @@ approach and actual STL guide widths, hex AF, bolt bores and pocket walls.
 Physical sliding friction, nut retention, clamp grip, creep, electrical/ESD
 behaviour, thermal performance and loaded stability remain untested. Remove
 the board from this fixture before powered or hot work.
+
+## Retained rejection and geometry correction
+
+The first candidate used 5 mm inward ledges with the same 5.5 mm component-free
+perimeter. Its actual clearance check rejected the resulting 0.9 mm lateral gap.
+A larger 6.6 mm bare perimeter was considered as a different board envelope,
+then replaced by shorter 3.5 mm ledges so the original 5.5 mm envelope remains
+the fitting target. This is a geometry correction, not a claim that any real
+board has the assumed perimeter. Inspect the actual board before using it.
