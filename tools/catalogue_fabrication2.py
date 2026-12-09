@@ -126,9 +126,9 @@ def main():
     top=H-195;cw=(W-96)/3;ch=128
     for i,r in enumerate(grid):
         col,row=i%3,i//3;x=42+col*(cw+6);y=top-row*ch
-        c.drawImage(ImageReader(str(r["preview"])),x,y-94,width=cw,height=94,preserveAspectRatio=True,anchor="c")
+        c.drawImage(ImageReader(str(r["assembly_preview"] or r["preview"])),x,y-94,width=cw,height=94,preserveAspectRatio=True,anchor="c")
         paragraph(c,r["product"]["title"],x,y-98,cw,size=8.5,color=INK)
-    paragraph(c,"Each image is rendered from the delivered STL triangles. Views show one of each unique printable part; repeat quantities are in the part tables. Page views use independent scales. Fit and section coupons follow the twelve products.",42,115,W-84,size=9)
+    paragraph(c,"Each image is rendered from the delivered STL triangles, assembled at recorded poses where applicable. Product pages show separate printable parts and repeat quantities. Views use independent scales. Fit and section coupons follow the twelve products.",42,115,W-84,size=9)
     footer(1);c.showPage()
     for page,r in enumerate(records,2):
         data=r["manifest"];product=r["product"];family,variant=r["key"]
@@ -229,16 +229,16 @@ def main():
     # A self-contained visual index complements the portable PDF.
     cards=[]
     for r in records:
-        encoded=base64.b64encode(r["preview"].read_bytes()).decode()
+        encoded=base64.b64encode((r["assembly_preview"] or r["preview"]).read_bytes()).decode()
         family,variant=r["key"]
-        dims="; ".join(p["name"]+": "+" x ".join(f"{v:.2f}" for v in p["cad"]["extents_mm"])+" mm" for p in r["manifest"]["parts"])
+        dims="; ".join(p["name"]+f' / quantity {p.get("metadata",{}).get("quantity",1)}: '+" x ".join(f"{v:.2f}" for v in p["cad"]["extents_mm"])+" mm" for p in r["manifest"]["parts"])
         url=f"https://github.com/techrote/slopCAD/tree/renaissance/industrial-fabrication-002/projects/{family}/{variant}"
         assembly_html=""
         if r["assembly_preview"]:
-            assembly_encoded=base64.b64encode(r["assembly_preview"].read_bytes()).decode()
-            assembly_html=f'<details><summary>Actual component assembly</summary><img src="data:image/png;base64,{assembly_encoded}" alt="Assembly from delivered STL components and recorded rigid poses"></details>'
+            assembly_encoded=base64.b64encode(r["preview"].read_bytes()).decode()
+            assembly_html=f'<details><summary>Separate printable parts</summary><img src="data:image/png;base64,{assembly_encoded}" alt="Separate printable parts rendered from the delivered STL files"></details>'
         cards.append(f'<article data-family="{family}"><img src="data:image/png;base64,{encoded}" alt="Actual STL geometry of {html.escape(r["product"]["title"])}"><div class="content"><small>{family}</small><h2>{html.escape(r["product"]["title"])}</h2><p>{html.escape(r["product"]["purpose"])}</p><p class="dims">{html.escape(dims)}</p><a href="{url}">Source, STL, STEP and instructions</a>{assembly_html}<details><summary>Editable parameters</summary><pre>{html.escape(json.dumps(r["manifest"]["parameters"],indent=2))}</pre></details></div></article>')
-    html_text='<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SLOPCAD fabrication catalogue</title><style>body{margin:0;background:#eef3f4;color:#173039;font:16px system-ui,sans-serif}header{background:#173039;color:white;padding:48px 5vw}h1{font-size:42px;margin:0 0 10px}main{padding:24px 4vw;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px}article{background:white;border-radius:8px;overflow:hidden}img{width:100%;display:block}.content{padding:22px}h2{margin:8px 0 12px;font-size:24px}small,.dims{color:#52666d}.dims{font-size:13px}p{line-height:1.6}a{color:#176d79}pre{overflow:auto;font-size:12px}details{margin-top:18px}footer{padding:24px 5vw}</style><header><h1>SLOPCAD</h1><h2>Industrial Fabrication Renaissance II</h2><p>Twelve useful products, three families, editable CAD. Actual mesh-derived previews.</p><p>Experimental / Draft / HOLD. All models are unprinted; fit and strength remain provisional.</p></header><main>'+''.join(cards)+'</main><footer>Views show separate printable pieces at independent scales. Every source folder includes its parameters, orientation and measurement checklist. The complete delivery includes critical mesh sections and actual slicer evidence where available.</footer></html>'
+    html_text='<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SLOPCAD fabrication catalogue</title><style>body{margin:0;background:#eef3f4;color:#173039;font:16px system-ui,sans-serif}header{background:#173039;color:white;padding:48px 5vw}h1{font-size:42px;margin:0 0 10px}main{padding:24px 4vw;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px}article{background:white;border-radius:8px;overflow:hidden}img{width:100%;display:block}.content{padding:22px}h2{margin:8px 0 12px;font-size:24px}small,.dims{color:#52666d}.dims{font-size:13px}p{line-height:1.6}a{color:#176d79}pre{overflow:auto;font-size:12px}details{margin-top:18px}footer{padding:24px 5vw}</style><header><h1>SLOPCAD</h1><h2>Industrial Fabrication Renaissance II</h2><p>Twelve useful products, three families, editable CAD. Actual mesh-derived previews.</p><p>Experimental / Draft / HOLD. All models are unprinted; fit and strength remain provisional.</p></header><main>'+''.join(cards)+'</main><footer>Primary views show assemblies at recorded poses where applicable. Expand each card to see separate printable pieces; all views use independent scales. Every source folder includes its parameters, orientation and measurement checklist. The complete delivery includes critical mesh sections and actual slicer evidence where available.</footer></html>'
     (args.output/"SLOPCAD-industrial-fabrication-002-catalogue.html").write_text(html_text)
     receipt={"status":"DRAFT" if args.allow_unqualified else "PASS","products_present":len(grid),
         "variants":len(records),"pdf_sha256":digest(pdf),"missing_products":sorted(missing),
