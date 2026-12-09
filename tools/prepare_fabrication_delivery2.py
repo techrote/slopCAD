@@ -95,12 +95,18 @@ def main():
                 probes=[s for s in slices if s["family"]==family and s["variant"]==variant and s["part"]==part["name"] and s["supports_enabled"]]
                 require(len(probes)==1,f"Expected one enabled automatic support probe for {family}/{variant}/{part['name']}")
                 require(probes[0]["source_stl_sha256"]==part["stl_sha256"],"Support probe is from a different mesh")
+                if probes[0]["support_deposited_path_length_mm"]>1e-6:
+                    require(bool(str(metadata.get("support_policy","")).strip()),
+                            f"Undocumented generated supports: {family}/{variant}/{part['name']}")
                 row={"family":family,"variant":variant,"part":part["name"],
                     "quantity":part.get("metadata",{}).get("quantity",1),
                     "dimensions_mm":part["cad"]["extents_mm"],"solid_volume_mm3":part["cad"]["volume_mm3"],
                     "stl_sha256":part["stl_sha256"],"step_sha256":part["step_sha256"],
                     "slice_profile_filament_g":candidates[0]["slicer_filament_used_g"],
-                    "slice_profile_estimated_time":candidates[0]["slicer_estimated_time"]}
+                    "slice_profile_estimated_time":candidates[0]["slicer_estimated_time"],
+                    "automatic_support_probe_filament_g":probes[0]["slicer_filament_used_g"],
+                    "automatic_support_path_mm":probes[0]["support_deposited_path_length_mm"],
+                    "support_policy":metadata.get("support_policy","")}
                 rows.append(row)
             section_views=[manifest.parent/(p["name"]+"-sections.svg") for p in data["parts"]]
             for path in section_views:

@@ -176,6 +176,11 @@ def main():
                 try: masses.append(float(value)*part.get("metadata",{}).get("quantity",1))
                 except (TypeError,ValueError): break
             mass_note=f" Complete listed quantities: {sum(masses):.1f} g estimated, supports disabled." if len(masses)==len(data["parts"]) else ""
+            support_slices={s["part"]:s for s in r["slices"] if s["supports_enabled"]}
+            support_parts=[part["name"] for part in data["parts"] if support_slices.get(part["name"],{}).get("support_deposited_path_length_mm",0)>1e-6]
+            if support_parts and all(part["name"] in support_slices for part in data["parts"]):
+                support_mass=sum(float(support_slices[part["name"]]["slicer_filament_used_g"])*part.get("metadata",{}).get("quantity",1) for part in data["parts"])
+                mass_note+=f" Automatic-support evaluation: {support_mass:.1f} g total; paths generated on "+", ".join(support_parts)+"."
             y=paragraph(c,"Actual generic 0.6 mm PrusaSlicer evaluation is included in the delivery's slicing directory."+mass_note+" Profile-specific estimates and layer views require review before printing.",42,y-8,W-84,size=8.5)
         else:
             y=paragraph(c,"No slicer result is included for this page at generation time. Mesh checks are not slicer qualification.",42,y-8,W-84,size=8.5)
