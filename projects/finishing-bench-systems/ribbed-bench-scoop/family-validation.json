@@ -1,0 +1,165 @@
+{
+  "checks": {
+    "actual_handle_closed_rim_min_mm": 6.0,
+    "actual_horizontal_leading_land_mm": 3.1999969482421875,
+    "actual_rib_cap_lands": [
+      {
+        "actual_exposed_cap_widths_mm": [
+          1.4000015258789062,
+          1.4000015258789062
+        ],
+        "y_mm": -45,
+        "z_mm": 16.813333333333333
+      },
+      {
+        "actual_exposed_cap_widths_mm": [
+          1.4000015258789062,
+          1.4000015258789062
+        ],
+        "y_mm": -10,
+        "z_mm": 23.502222222222223
+      },
+      {
+        "actual_exposed_cap_widths_mm": [
+          1.4000015258789062,
+          1.4000015258789062
+        ],
+        "y_mm": 12,
+        "z_mm": 27.706666666666667
+      }
+    ],
+    "cheek_chords": [
+      {
+        "central_opening_mm": 98.4000015258789,
+        "widths_mm": [
+          4.799999237060547,
+          4.799999237060547
+        ],
+        "y_mm": -55
+      },
+      {
+        "central_opening_mm": 98.4000015258789,
+        "widths_mm": [
+          4.799999237060547,
+          4.799999237060547
+        ],
+        "y_mm": -25
+      },
+      {
+        "central_opening_mm": 98.4000015258789,
+        "widths_mm": [
+          4.799999237060547,
+          4.799999237060547
+        ],
+        "y_mm": 8
+      }
+    ],
+    "floor_columns": [
+      {
+        "bottom_z_mm": 0.0,
+        "thickness_mm": 2.4,
+        "top_z_mm": 2.4,
+        "xy_mm": [
+          0.0,
+          -78.4
+        ]
+      },
+      {
+        "bottom_z_mm": 0.0,
+        "thickness_mm": 3.900001,
+        "top_z_mm": 3.900001,
+        "xy_mm": [
+          0.0,
+          -71.6
+        ]
+      },
+      {
+        "bottom_z_mm": 0.0,
+        "thickness_mm": 5.4,
+        "top_z_mm": 5.4,
+        "xy_mm": [
+          0.0,
+          -64.39999999999999
+        ]
+      }
+    ],
+    "grip_depth": {
+      "bottom_z_mm": 0.0,
+      "thickness_mm": 14.0,
+      "top_z_mm": 14.0,
+      "xy_mm": [
+        13.0,
+        73.0
+      ]
+    },
+    "item_path_samples": [
+      {
+        "centre_mm": [
+          0,
+          -78,
+          6.4
+        ],
+        "intersection_mm3": 0.0
+      },
+      {
+        "centre_mm": [
+          0,
+          -66,
+          9.4
+        ],
+        "intersection_mm3": 0.0
+      },
+      {
+        "centre_mm": [
+          0,
+          -40,
+          9.4
+        ],
+        "intersection_mm3": 0.0
+      },
+      {
+        "centre_mm": [
+          0,
+          0,
+          9.4
+        ],
+        "intersection_mm3": 0.0
+      }
+    ],
+    "loading": {
+      "assumed_contents_g": 150,
+      "scope": "Unloaded bed footprint checked separately. This finite geometric path is not a flow, grip or carrying rating."
+    },
+    "nose_thickness_mm": 2.4,
+    "rear_wall_chord_mm": 4.799999237060547,
+    "source_profile": "Independent final STL triangles and ray hits"
+  },
+  "exports_sha256": "a06584a8429efdace71ee9fedb28da6dc764dbb5713c3912e704c897a67b079f",
+  "family": "finishing-bench-systems",
+  "limitations": [
+    "Finite sections and rays are not a global minimum-normal-thickness proof.",
+    "Declared item, abrasive and panel dimensions are configured envelopes, not manufacturer measurements.",
+    "No printed fit, friction, flow, wear, strength or creep certification."
+  ],
+  "mesh_sha256": {
+    "ribbed-scoop": "ac7a29dc90066b27c5b771baaee76e3e11deaea3367afcefaa56c350e72e7699"
+  },
+  "schema": 1,
+  "scope": "Actual exported STL measurements and exact posed STEP contact/finite-path witnesses. Slicing and physical trials are separate gates.",
+  "sources_sha256": {
+    "projects/finishing-bench-systems/model.py": "30a32ffa676d79515d2b66ca7277aea3b95faaced0f57d25a322ba20059ffec3",
+    "projects/finishing-bench-systems/ribbed-bench-scoop/params.json": "db573ea99651744079565cb593675c85d846c8bd6eb5aeb15d3fc46ab0e641ce",
+    "projects/finishing-bench-systems/verify.py": "47364244cb5246f0f0cbcb324917ad212813ff75eaf1268aaab73d0eeb86057e",
+    "requirements-fabrication.txt": "077e310843d78b42740577e6892c8bf5bfcdbe20b823735e674a1a600d1051c8",
+    "requirements-fabrication3.txt": "1e94dc3a3f6001bad4afdeb0ff56b44ea84cf2888a89ba5d3f4606085d8db45a",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fab3lib.py": "67a953ab3035e6a56e45f0fa3ecb1e37ecda486466df4422336ae088ee2b24cc",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication3.py": "9de3ee8f9d783791c4be50077c72ee6620dd012464582f33fbb0c511e9701df9"
+  },
+  "status": "PASS",
+  "step_sha256": {
+    "ribbed-scoop": "a8d7c44063f59a2cb9148381fe0f89151872d945cf455568f17aadd49a824ca0"
+  },
+  "variant": "ribbed-bench-scoop"
+}

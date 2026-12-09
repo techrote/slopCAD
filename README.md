@@ -88,3 +88,36 @@ for the exact generating source and per-part identities.
 The [completed Collection II engineering review](docs/evidence/industrial-fabrication-002/parent-review.md)
 records the assembled dimensions, retained design corrections, supported
 interfaces, physical-fit checklist and verified catalogue/archive downloads.
+
+## Industrial Fabrication Renaissance III
+
+Twelve additional mechanisms extend the library into tool handling, manual
+layout and finishing. All remain Experimental / Draft / HOLD and unprinted.
+
+- [Tool handling systems](projects/tool-handling-systems/): graduated spanner gallery, T-handle suspension dock, rotating collet carousel and indexed file guard.
+- [Layout assist fixtures](projects/layout-assist-fixtures/): centre-finding square, beam-compass heads, twin V-saddles and depth-collar setting station.
+- [Finishing bench systems](projects/finishing-bench-systems/): wedge-lock sanding shoe, gated parts hopper, indexed panel easel and ribbed bench scoop.
+
+[Collection III conventions and reproduction](docs/industrial-fabrication-003-standard.md) · [Collection III product index](docs/industrial-fabrication-collection-003.json)
+
+Use Python 3.12 and install `requirements-fabrication3.txt`, which resolves the
+earlier compatible dependency ranges without changing previous requirements.
+
+```sh
+.venv/bin/python tools/fabrication3.py generate --family tool-handling-systems --variant graduated-spanner-gallery --output build/regenerated-003
+.venv/bin/python tools/fabrication3.py validate --family tool-handling-systems --variant graduated-spanner-gallery --output build/regenerated-003
+.venv/bin/python tools/check_fabrication_history3.py
+```
+
+The third workflow checks exact solids and independent exported meshes, directed
+contact/stop witnesses, parameter changes, actual base and automatic-support
+slices, and source-bound critical-layer evidence. Its catalogue distinguishes
+empty printed-component envelopes from real tools, workpieces and hardware.
+Print the relevant fit coupons before full assemblies. Both earlier collections
+and their historical receipts retain their identities.
+
+The [completed Collection III engineering review](docs/evidence/industrial-fabrication-003/parent-review.md)
+records the retained design corrections, physical-fit priorities, successful
+hosted qualification and verified catalogue/archive identities. The
+[delivery audit](docs/evidence/industrial-fabrication-003/delivery-review.json)
+binds the twelve product kits to their published sources and printable models.

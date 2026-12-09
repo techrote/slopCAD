@@ -1,0 +1,701 @@
+--- local/Z63.6
++++ hosted-run3/Z63.6
+@@ -1,61 +1,94 @@
+ ;Z:63.6
+ ;HEIGHT:0.239998
+ G1 Z63.6 F7800 ; simple layer change
+-G1 X208.645 Y193.955 ; move to first layer point
+-;TYPE:Perimeter
+-;WIDTH:0.659999
+-G1 F900
+-G1 X208.645 Y195.2 E4.67299 ; perimeter
+-G1 X208.645 Y206.045 E5.33145 ; perimeter
+-G1 X205.859 Y206.045 E5.5006 ; perimeter
+-G1 X206.07 Y205.622 E5.5293 ; perimeter
+-G1 X206.155 Y205.026 E5.56585 ; perimeter
+-G1 X206.155 Y194.974 E6.17617 ; perimeter
+-G1 X206.07 Y194.378 E6.21272 ; perimeter
+-G1 X205.859 Y193.955 E6.24142 ; perimeter
+-G1 X208.555 Y193.955 E6.40511 ; perimeter
++G1 E2.5974 F2400 ; retract
++G1 Z63.6 F7800 ; lift
++G1 X219.121 Y193.321 ; move to first layer point
++G1 E4.5974 F2400 ;  ; unretract
++;TYPE:Perimeter
++;WIDTH:0.608761
++G1 F900
++G1 X219.679 Y193.321 E4.62843 ; perimeter
++G1 X219.679 Y193.6 E4.64394 ; perimeter
++G1 X219.679 Y206.679 E5.37118 ; perimeter
++G1 X219.121 Y206.679 E5.40221 ; perimeter
++G1 X219.121 Y193.411 E6.13995 ; perimeter
++G1 X219.121 Y193.411 F7800 ; move to first perimeter point
++G1 X218.538 Y192.738 ; move to first perimeter point
++;WIDTH:0.659999
++G1 F900
++G1 X220.262 Y192.738 E6.24462 ; perimeter
++G1 X220.262 Y193.6 E6.29696 ; perimeter
++G1 X220.262 Y207.262 E7.12646 ; perimeter
++G1 X218.538 Y207.262 E7.23113 ; perimeter
++G1 X218.538 Y192.828 E8.1075 ; perimeter
++G1 X218.538 Y192.828 F7800 ; move to first perimeter point
++G1 X217.93 Y192.13 ; move to first perimeter point
++;TYPE:External perimeter
++G1 F900
++G1 X220.87 Y192.13 E8.286 ; perimeter
++G1 X220.87 Y193.6 E8.37525 ; perimeter
++G1 X220.87 Y207.87 E9.24167 ; perimeter
++G1 X217.93 Y207.87 E9.42017 ; perimeter
++G1 X217.93 Y192.22 E10.37037 ; perimeter
++G1 X218.523 Y192.131 F7800 ; move inwards before travel
++G1 E8.37037 F2400 ; retract
++G92 E0 ; reset extrusion distance
++G1 X208.645 Y193.955 F7800 ; move to first perimeter point
++G1 E2 F2400 ;  ; unretract
++;TYPE:Perimeter
++G1 F900
++G1 X208.645 Y195.2 E2.07559 ; perimeter
++G1 X208.645 Y206.045 E2.73405 ; perimeter
++G1 X205.859 Y206.045 E2.9032 ; perimeter
++G1 X206.07 Y205.622 E2.9319 ; perimeter
++G1 X206.155 Y205.026 E2.96845 ; perimeter
++G1 X206.155 Y194.974 E3.57877 ; perimeter
++G1 X206.07 Y194.378 E3.61532 ; perimeter
++G1 X205.859 Y193.955 E3.64402 ; perimeter
++G1 X208.555 Y193.955 E3.80771 ; perimeter
+ G1 X208.555 Y193.955 F7800 ; move to first perimeter point
+ G1 X209.253 Y193.347 ; move to first perimeter point
+ G1 F900
+-G1 X209.253 Y195.2 E6.51762 ; perimeter
+-G1 X209.253 Y206.653 E7.213 ; perimeter
+-G1 X205.6 Y206.653 E7.4348 ; perimeter
++G1 X209.253 Y195.2 E3.92022 ; perimeter
++G1 X209.253 Y206.653 E4.6156 ; perimeter
++G1 X205.6 Y206.653 E4.8374 ; perimeter
+ ;WIDTH:0.677252
+-G1 X204.813 Y206.644 E7.48394 ; perimeter
++G1 X204.813 Y206.644 E4.88654 ; perimeter
+ ;WIDTH:0.714794
+-G1 X204.642 Y206.626 E7.49532 ; perimeter
++G1 X204.642 Y206.626 E4.89792 ; perimeter
+ ;WIDTH:0.752335
+-G1 X204.471 Y206.607 E7.50735 ; perimeter
+-;WIDTH:0.789876
+-G1 X204.3 Y206.588 E7.52003 ; perimeter
+-G1 X204.448 Y206.517 E7.53212 ; perimeter
++G1 X204.471 Y206.607 E4.90995 ; perimeter
++;WIDTH:0.789876
++G1 X204.3 Y206.588 E4.92263 ; perimeter
++G1 X204.448 Y206.517 E4.93472 ; perimeter
+ ;WIDTH:0.752335
+-G1 X204.597 Y206.446 E7.54366 ; perimeter
++G1 X204.597 Y206.446 E4.94626 ; perimeter
+ ;WIDTH:0.714794
+-G1 X204.746 Y206.376 E7.55456 ; perimeter
++G1 X204.746 Y206.376 E4.95716 ; perimeter
+ ;WIDTH:0.677252
+-G1 X205.243 Y205.938 E7.59592 ; perimeter
+-;WIDTH:0.659999
+-G1 X205.486 Y205.452 E7.62891 ; perimeter
+-G1 X205.547 Y205.026 E7.65504 ; perimeter
+-G1 X205.547 Y195.2 E8.25163 ; perimeter
+-G1 X205.486 Y194.548 E8.29139 ; perimeter
+-G1 X205.243 Y194.062 E8.32438 ; perimeter
+-G1 X204.742 Y193.632 E8.36447 ; perimeter
++G1 X205.243 Y205.938 E4.99852 ; perimeter
++;WIDTH:0.659999
++G1 X205.486 Y205.452 E5.03151 ; perimeter
++G1 X205.547 Y205.026 E5.05764 ; perimeter
++G1 X205.547 Y195.2 E5.65423 ; perimeter
++G1 X205.486 Y194.548 E5.69399 ; perimeter
++G1 X205.243 Y194.062 E5.72698 ; perimeter
++G1 X204.742 Y193.632 E5.76707 ; perimeter
+ ;WIDTH:0.69534
+-G1 X204.503 Y193.555 E8.3806 ; perimeter
++G1 X204.503 Y193.555 E5.7832 ; perimeter
+ ;WIDTH:0.73068
+-G1 X204.264 Y193.477 E8.39764 ; perimeter
+-;WIDTH:0.76602
+-G1 X204.026 Y193.4 E8.41547 ; perimeter
+-G1 X204.288 Y193.382 E8.43419 ; perimeter
++G1 X204.264 Y193.477 E5.80024 ; perimeter
++;WIDTH:0.76602
++G1 X204.026 Y193.4 E5.81807 ; perimeter
++G1 X204.288 Y193.382 E5.83679 ; perimeter
+ ;WIDTH:0.73068
+-G1 X204.551 Y193.365 E8.45205 ; perimeter
++G1 X204.551 Y193.365 E5.85465 ; perimeter
+ ;WIDTH:0.69534
+-G1 X204.813 Y193.347 E8.46892 ; perimeter
+-;WIDTH:0.659999
+-G1 X209.163 Y193.347 E8.73303 ; perimeter
+-G1 E6.73303 F2400 ; retract
++G1 X204.813 Y193.347 E5.87152 ; perimeter
++;WIDTH:0.659999
++G1 X209.163 Y193.347 E6.13563 ; perimeter
++G1 E4.13563 F2400 ; retract
+ G92 E0 ; reset extrusion distance
+ G1 X181.495 Y193.495 F7800 ; move to first perimeter point
+ G1 E2 F2400 ;  ; unretract
+@@ -226,35 +259,4 @@
+ G1 X207.186 Y205.042 E4.10854 ; infill
+ G1 X207.158 Y205.014 E4.11045 ; infill
+ G1 X207.158 Y195.2 E4.5843 ; infill
+-G1 E2.5843 ; retract
+-G92 E0 ; reset extrusion distance
+-G1 X219.121 Y193.321 F7800 ; move to first perimeter point
+-G1 E2 F2400 ;  ; unretract
+-;TYPE:Perimeter
+-;WIDTH:0.608761
+-G1 F900
+-G1 X219.679 Y193.321 E2.03103 ; perimeter
+-G1 X219.679 Y193.6 E2.04654 ; perimeter
+-G1 X219.679 Y206.679 E2.77378 ; perimeter
+-G1 X219.121 Y206.679 E2.80481 ; perimeter
+-G1 X219.121 Y193.411 E3.54255 ; perimeter
+-G1 X219.121 Y193.411 F7800 ; move to first perimeter point
+-G1 X218.538 Y192.738 ; move to first perimeter point
+-;WIDTH:0.659999
+-G1 F900
+-G1 X220.262 Y192.738 E3.64722 ; perimeter
+-G1 X220.262 Y193.6 E3.69956 ; perimeter
+-G1 X220.262 Y207.262 E4.52906 ; perimeter
+-G1 X218.538 Y207.262 E4.63373 ; perimeter
+-G1 X218.538 Y192.828 E5.5101 ; perimeter
+-G1 X218.538 Y192.828 F7800 ; move to first perimeter point
+-G1 X217.93 Y192.13 ; move to first perimeter point
+-;TYPE:External perimeter
+-G1 F900
+-G1 X220.87 Y192.13 E5.6886 ; perimeter
+-G1 X220.87 Y193.6 E5.77785 ; perimeter
+-G1 X220.87 Y207.87 E6.64427 ; perimeter
+-G1 X217.93 Y207.87 E6.82277 ; perimeter
+-G1 X217.93 Y192.22 E7.77297 ; perimeter
+-G1 X218.523 Y192.131 F7800 ; move inwards before travel
+ ;LAYER_CHANGE
+--- local/Z66.24
++++ hosted-run3/Z66.24
+@@ -1,61 +1,94 @@
+ ;Z:66.24
+ ;HEIGHT:0.239998
+ G1 Z66.24 F7800 ; simple layer change
+-G1 X208.645 Y193.955 ; move to first layer point
+-;TYPE:Perimeter
+-;WIDTH:0.659999
+-G1 F900
+-G1 X208.645 Y195.2 E4.65989 ; perimeter
+-G1 X208.645 Y206.045 E5.31835 ; perimeter
+-G1 X205.859 Y206.045 E5.4875 ; perimeter
+-G1 X206.07 Y205.622 E5.5162 ; perimeter
+-G1 X206.155 Y205.026 E5.55275 ; perimeter
+-G1 X206.155 Y194.974 E6.16307 ; perimeter
+-G1 X206.07 Y194.378 E6.19962 ; perimeter
+-G1 X205.859 Y193.955 E6.22832 ; perimeter
+-G1 X208.555 Y193.955 E6.39201 ; perimeter
++G1 E2.5843 F2400 ; retract
++G1 Z66.24 F7800 ; lift
++G1 X219.121 Y193.321 ; move to first layer point
++G1 E4.5843 F2400 ;  ; unretract
++;TYPE:Perimeter
++;WIDTH:0.608761
++G1 F900
++G1 X219.679 Y193.321 E4.61533 ; perimeter
++G1 X219.679 Y193.6 E4.63084 ; perimeter
++G1 X219.679 Y206.679 E5.35808 ; perimeter
++G1 X219.121 Y206.679 E5.38911 ; perimeter
++G1 X219.121 Y193.411 E6.12685 ; perimeter
++G1 X219.121 Y193.411 F7800 ; move to first perimeter point
++G1 X218.538 Y192.738 ; move to first perimeter point
++;WIDTH:0.659999
++G1 F900
++G1 X220.262 Y192.738 E6.23152 ; perimeter
++G1 X220.262 Y193.6 E6.28386 ; perimeter
++G1 X220.262 Y207.262 E7.11336 ; perimeter
++G1 X218.538 Y207.262 E7.21803 ; perimeter
++G1 X218.538 Y192.828 E8.0944 ; perimeter
++G1 X218.538 Y192.828 F7800 ; move to first perimeter point
++G1 X217.93 Y192.13 ; move to first perimeter point
++;TYPE:External perimeter
++G1 F900
++G1 X220.87 Y192.13 E8.2729 ; perimeter
++G1 X220.87 Y193.6 E8.36215 ; perimeter
++G1 X220.87 Y207.87 E9.22857 ; perimeter
++G1 X217.93 Y207.87 E9.40707 ; perimeter
++G1 X217.93 Y192.22 E10.35727 ; perimeter
++G1 X218.523 Y192.131 F7800 ; move inwards before travel
++G1 E8.35727 F2400 ; retract
++G92 E0 ; reset extrusion distance
++G1 X208.645 Y193.955 F7800 ; move to first perimeter point
++G1 E2 F2400 ;  ; unretract
++;TYPE:Perimeter
++G1 F900
++G1 X208.645 Y195.2 E2.07559 ; perimeter
++G1 X208.645 Y206.045 E2.73405 ; perimeter
++G1 X205.859 Y206.045 E2.9032 ; perimeter
++G1 X206.07 Y205.622 E2.9319 ; perimeter
++G1 X206.155 Y205.026 E2.96845 ; perimeter
++G1 X206.155 Y194.974 E3.57877 ; perimeter
++G1 X206.07 Y194.378 E3.61532 ; perimeter
++G1 X205.859 Y193.955 E3.64402 ; perimeter
++G1 X208.555 Y193.955 E3.80771 ; perimeter
+ G1 X208.555 Y193.955 F7800 ; move to first perimeter point
+ G1 X209.253 Y193.347 ; move to first perimeter point
+ G1 F900
+-G1 X209.253 Y195.2 E6.50452 ; perimeter
+-G1 X209.253 Y206.653 E7.1999 ; perimeter
+-G1 X205.6 Y206.653 E7.4217 ; perimeter
++G1 X209.253 Y195.2 E3.92022 ; perimeter
++G1 X209.253 Y206.653 E4.6156 ; perimeter
++G1 X205.6 Y206.653 E4.8374 ; perimeter
+ ;WIDTH:0.677252
+-G1 X204.813 Y206.644 E7.47084 ; perimeter
++G1 X204.813 Y206.644 E4.88654 ; perimeter
+ ;WIDTH:0.714794
+-G1 X204.642 Y206.626 E7.48222 ; perimeter
++G1 X204.642 Y206.626 E4.89792 ; perimeter
+ ;WIDTH:0.752335
+-G1 X204.471 Y206.607 E7.49425 ; perimeter
+-;WIDTH:0.789876
+-G1 X204.3 Y206.588 E7.50693 ; perimeter
+-G1 X204.448 Y206.517 E7.51902 ; perimeter
++G1 X204.471 Y206.607 E4.90995 ; perimeter
++;WIDTH:0.789876
++G1 X204.3 Y206.588 E4.92263 ; perimeter
++G1 X204.448 Y206.517 E4.93472 ; perimeter
+ ;WIDTH:0.752335
+-G1 X204.597 Y206.446 E7.53056 ; perimeter
++G1 X204.597 Y206.446 E4.94626 ; perimeter
+ ;WIDTH:0.714794
+-G1 X204.746 Y206.376 E7.54146 ; perimeter
++G1 X204.746 Y206.376 E4.95716 ; perimeter
+ ;WIDTH:0.677252
+-G1 X205.243 Y205.938 E7.58282 ; perimeter
+-;WIDTH:0.659999
+-G1 X205.486 Y205.452 E7.61581 ; perimeter
+-G1 X205.547 Y205.026 E7.64194 ; perimeter
+-G1 X205.547 Y195.2 E8.23853 ; perimeter
+-G1 X205.486 Y194.548 E8.27829 ; perimeter
+-G1 X205.243 Y194.062 E8.31128 ; perimeter
+-G1 X204.742 Y193.632 E8.35137 ; perimeter
++G1 X205.243 Y205.938 E4.99852 ; perimeter
++;WIDTH:0.659999
++G1 X205.486 Y205.452 E5.03151 ; perimeter
++G1 X205.547 Y205.026 E5.05764 ; perimeter
++G1 X205.547 Y195.2 E5.65423 ; perimeter
++G1 X205.486 Y194.548 E5.69399 ; perimeter
++G1 X205.243 Y194.062 E5.72698 ; perimeter
++G1 X204.742 Y193.632 E5.76707 ; perimeter
+ ;WIDTH:0.69534
+-G1 X204.503 Y193.555 E8.3675 ; perimeter
++G1 X204.503 Y193.555 E5.7832 ; perimeter
+ ;WIDTH:0.73068
+-G1 X204.264 Y193.477 E8.38454 ; perimeter
+-;WIDTH:0.76602
+-G1 X204.026 Y193.4 E8.40237 ; perimeter
+-G1 X204.288 Y193.382 E8.42109 ; perimeter
++G1 X204.264 Y193.477 E5.80024 ; perimeter
++;WIDTH:0.76602
++G1 X204.026 Y193.4 E5.81807 ; perimeter
++G1 X204.288 Y193.382 E5.83679 ; perimeter
+ ;WIDTH:0.73068
+-G1 X204.551 Y193.365 E8.43895 ; perimeter
++G1 X204.551 Y193.365 E5.85465 ; perimeter
+ ;WIDTH:0.69534
+-G1 X204.813 Y193.347 E8.45582 ; perimeter
+-;WIDTH:0.659999
+-G1 X209.163 Y193.347 E8.71993 ; perimeter
+-G1 E6.71993 F2400 ; retract
++G1 X204.813 Y193.347 E5.87152 ; perimeter
++;WIDTH:0.659999
++G1 X209.163 Y193.347 E6.13563 ; perimeter
++G1 E4.13563 F2400 ; retract
+ G92 E0 ; reset extrusion distance
+ G1 X181.495 Y193.495 F7800 ; move to first perimeter point
+ G1 E2 F2400 ;  ; unretract
+@@ -227,35 +260,4 @@
+ G1 X207.642 Y205.042 E4.10172 ; infill
+ G1 X207.642 Y194.958 E4.58861 ; infill
+ G1 X207.46 Y194.958 E4.5974 ; infill
+-G1 E2.5974 ; retract
+-G92 E0 ; reset extrusion distance
+-G1 X219.121 Y193.321 F7800 ; move to first perimeter point
+-G1 E2 F2400 ;  ; unretract
+-;TYPE:Perimeter
+-;WIDTH:0.608761
+-G1 F900
+-G1 X219.679 Y193.321 E2.03103 ; perimeter
+-G1 X219.679 Y193.6 E2.04654 ; perimeter
+-G1 X219.679 Y206.679 E2.77378 ; perimeter
+-G1 X219.121 Y206.679 E2.80481 ; perimeter
+-G1 X219.121 Y193.411 E3.54255 ; perimeter
+-G1 X219.121 Y193.411 F7800 ; move to first perimeter point
+-G1 X218.538 Y192.738 ; move to first perimeter point
+-;WIDTH:0.659999
+-G1 F900
+-G1 X220.262 Y192.738 E3.64722 ; perimeter
+-G1 X220.262 Y193.6 E3.69956 ; perimeter
+-G1 X220.262 Y207.262 E4.52906 ; perimeter
+-G1 X218.538 Y207.262 E4.63373 ; perimeter
+-G1 X218.538 Y192.828 E5.5101 ; perimeter
+-G1 X218.538 Y192.828 F7800 ; move to first perimeter point
+-G1 X217.93 Y192.13 ; move to first perimeter point
+-;TYPE:External perimeter
+-G1 F900
+-G1 X220.87 Y192.13 E5.6886 ; perimeter
+-G1 X220.87 Y193.6 E5.77785 ; perimeter
+-G1 X220.87 Y207.87 E6.64427 ; perimeter
+-G1 X217.93 Y207.87 E6.82277 ; perimeter
+-G1 X217.93 Y192.22 E7.77297 ; perimeter
+-G1 X218.523 Y192.131 F7800 ; move inwards before travel
+ ;LAYER_CHANGE
+--- local/Z85.92
++++ hosted-run3/Z85.92
+@@ -1,61 +1,94 @@
+ ;Z:85.92
+ ;HEIGHT:0.239998
+ G1 Z85.92 F7800 ; simple layer change
+-G1 X208.645 Y193.955 ; move to first layer point
+-;TYPE:Perimeter
+-;WIDTH:0.659999
+-G1 F900
+-G1 X208.645 Y195.2 E4.65989 ; perimeter
+-G1 X208.645 Y206.045 E5.31835 ; perimeter
+-G1 X205.859 Y206.045 E5.4875 ; perimeter
+-G1 X206.07 Y205.622 E5.5162 ; perimeter
+-G1 X206.155 Y205.026 E5.55275 ; perimeter
+-G1 X206.155 Y194.974 E6.16307 ; perimeter
+-G1 X206.07 Y194.378 E6.19962 ; perimeter
+-G1 X205.859 Y193.955 E6.22832 ; perimeter
+-G1 X208.555 Y193.955 E6.39201 ; perimeter
++G1 E2.5843 F2400 ; retract
++G1 Z85.92 F7800 ; lift
++G1 X219.121 Y206.679 ; move to first layer point
++G1 E4.5843 F2400 ;  ; unretract
++;TYPE:Perimeter
++;WIDTH:0.608761
++G1 F900
++G1 X219.121 Y193.321 E5.32705 ; perimeter
++G1 X219.679 Y193.321 E5.35808 ; perimeter
++G1 X219.679 Y193.6 E5.37359 ; perimeter
++G1 X219.679 Y206.679 E6.10083 ; perimeter
++G1 X219.211 Y206.679 E6.12685 ; perimeter
++G1 X219.211 Y206.679 F7800 ; move to first perimeter point
++G1 X218.538 Y207.262 ; move to first perimeter point
++;WIDTH:0.659999
++G1 F900
++G1 X218.538 Y192.738 E7.00869 ; perimeter
++G1 X220.262 Y192.738 E7.11336 ; perimeter
++G1 X220.262 Y193.6 E7.1657 ; perimeter
++G1 X220.262 Y207.262 E7.9952 ; perimeter
++G1 X218.628 Y207.262 E8.09441 ; perimeter
++G1 X218.628 Y207.262 F7800 ; move to first perimeter point
++G1 X217.93 Y207.87 ; move to first perimeter point
++;TYPE:External perimeter
++G1 F900
++G1 X217.93 Y192.13 E9.05008 ; perimeter
++G1 X220.87 Y192.13 E9.22858 ; perimeter
++G1 X220.87 Y193.6 E9.31783 ; perimeter
++G1 X220.87 Y207.87 E10.18425 ; perimeter
++G1 X218.02 Y207.87 E10.35729 ; perimeter
++G1 X217.931 Y207.277 F7800 ; move inwards before travel
++G1 E8.35729 F2400 ; retract
++G92 E0 ; reset extrusion distance
++G1 X208.645 Y193.955 F7800 ; move to first perimeter point
++G1 E2 F2400 ;  ; unretract
++;TYPE:Perimeter
++G1 F900
++G1 X208.645 Y195.2 E2.07559 ; perimeter
++G1 X208.645 Y206.045 E2.73405 ; perimeter
++G1 X205.859 Y206.045 E2.9032 ; perimeter
++G1 X206.07 Y205.622 E2.9319 ; perimeter
++G1 X206.155 Y205.026 E2.96845 ; perimeter
++G1 X206.155 Y194.974 E3.57877 ; perimeter
++G1 X206.07 Y194.378 E3.61532 ; perimeter
++G1 X205.859 Y193.955 E3.64402 ; perimeter
++G1 X208.555 Y193.955 E3.80771 ; perimeter
+ G1 X208.555 Y193.955 F7800 ; move to first perimeter point
+ G1 X209.253 Y193.347 ; move to first perimeter point
+ G1 F900
+-G1 X209.253 Y195.2 E6.50452 ; perimeter
+-G1 X209.253 Y206.653 E7.1999 ; perimeter
+-G1 X205.6 Y206.653 E7.4217 ; perimeter
++G1 X209.253 Y195.2 E3.92022 ; perimeter
++G1 X209.253 Y206.653 E4.6156 ; perimeter
++G1 X205.6 Y206.653 E4.8374 ; perimeter
+ ;WIDTH:0.677252
+-G1 X204.813 Y206.644 E7.47084 ; perimeter
++G1 X204.813 Y206.644 E4.88654 ; perimeter
+ ;WIDTH:0.714793
+-G1 X204.642 Y206.626 E7.48222 ; perimeter
++G1 X204.642 Y206.626 E4.89792 ; perimeter
+ ;WIDTH:0.752334
+-G1 X204.471 Y206.607 E7.49425 ; perimeter
++G1 X204.471 Y206.607 E4.90995 ; perimeter
+ ;WIDTH:0.789874
+-G1 X204.3 Y206.588 E7.50693 ; perimeter
+-G1 X204.448 Y206.517 E7.51902 ; perimeter
++G1 X204.3 Y206.588 E4.92263 ; perimeter
++G1 X204.448 Y206.517 E4.93472 ; perimeter
+ ;WIDTH:0.752334
+-G1 X204.597 Y206.446 E7.53056 ; perimeter
++G1 X204.597 Y206.446 E4.94626 ; perimeter
+ ;WIDTH:0.714793
+-G1 X204.746 Y206.376 E7.54146 ; perimeter
++G1 X204.746 Y206.376 E4.95716 ; perimeter
+ ;WIDTH:0.677252
+-G1 X205.243 Y205.938 E7.58282 ; perimeter
+-;WIDTH:0.659999
+-G1 X205.486 Y205.452 E7.61581 ; perimeter
+-G1 X205.547 Y205.026 E7.64194 ; perimeter
+-G1 X205.547 Y195.2 E8.23853 ; perimeter
+-G1 X205.486 Y194.548 E8.27829 ; perimeter
+-G1 X205.243 Y194.062 E8.31128 ; perimeter
+-G1 X204.742 Y193.632 E8.35137 ; perimeter
++G1 X205.243 Y205.938 E4.99852 ; perimeter
++;WIDTH:0.659999
++G1 X205.486 Y205.452 E5.03151 ; perimeter
++G1 X205.547 Y205.026 E5.05764 ; perimeter
++G1 X205.547 Y195.2 E5.65423 ; perimeter
++G1 X205.486 Y194.548 E5.69399 ; perimeter
++G1 X205.243 Y194.062 E5.72698 ; perimeter
++G1 X204.742 Y193.632 E5.76707 ; perimeter
+ ;WIDTH:0.69534
+-G1 X204.503 Y193.555 E8.3675 ; perimeter
++G1 X204.503 Y193.555 E5.7832 ; perimeter
+ ;WIDTH:0.73068
+-G1 X204.264 Y193.477 E8.38454 ; perimeter
+-;WIDTH:0.76602
+-G1 X204.026 Y193.4 E8.40237 ; perimeter
+-G1 X204.288 Y193.382 E8.42109 ; perimeter
++G1 X204.264 Y193.477 E5.80024 ; perimeter
++;WIDTH:0.76602
++G1 X204.026 Y193.4 E5.81807 ; perimeter
++G1 X204.288 Y193.382 E5.83679 ; perimeter
+ ;WIDTH:0.73068
+-G1 X204.551 Y193.365 E8.43895 ; perimeter
++G1 X204.551 Y193.365 E5.85465 ; perimeter
+ ;WIDTH:0.69534
+-G1 X204.813 Y193.347 E8.45582 ; perimeter
+-;WIDTH:0.659999
+-G1 X209.163 Y193.347 E8.71993 ; perimeter
+-G1 E6.71993 F2400 ; retract
++G1 X204.813 Y193.347 E5.87152 ; perimeter
++;WIDTH:0.659999
++G1 X209.163 Y193.347 E6.13563 ; perimeter
++G1 E4.13563 F2400 ; retract
+ G92 E0 ; reset extrusion distance
+ G1 X181.495 Y193.495 F7800 ; move to first perimeter point
+ G1 E2 F2400 ;  ; unretract
+@@ -227,36 +260,4 @@
+ G1 X207.642 Y205.042 E4.10172 ; infill
+ G1 X207.642 Y194.958 E4.58861 ; infill
+ G1 X207.46 Y194.958 E4.5974 ; infill
+-G1 E2.5974 ; retract
+-G92 E0 ; reset extrusion distance
+-G1 X219.121 Y206.679 F7800 ; move to first perimeter point
+-G1 E2 F2400 ;  ; unretract
+-;TYPE:Perimeter
+-;WIDTH:0.608761
+-G1 F900
+-G1 X219.121 Y193.321 E2.74275 ; perimeter
+-G1 X219.679 Y193.321 E2.77378 ; perimeter
+-G1 X219.679 Y193.6 E2.78929 ; perimeter
+-G1 X219.679 Y206.679 E3.51653 ; perimeter
+-G1 X219.211 Y206.679 E3.54255 ; perimeter
+-G1 X219.211 Y206.679 F7800 ; move to first perimeter point
+-G1 X218.538 Y207.262 ; move to first perimeter point
+-;WIDTH:0.659999
+-G1 F900
+-G1 X218.538 Y192.738 E4.42439 ; perimeter
+-G1 X220.262 Y192.738 E4.52906 ; perimeter
+-G1 X220.262 Y193.6 E4.5814 ; perimeter
+-G1 X220.262 Y207.262 E5.4109 ; perimeter
+-G1 X218.628 Y207.262 E5.51011 ; perimeter
+-G1 X218.628 Y207.262 F7800 ; move to first perimeter point
+-G1 X217.93 Y207.87 ; move to first perimeter point
+-;TYPE:External perimeter
+-G1 F900
+-G1 X217.93 Y192.13 E6.46578 ; perimeter
+-G1 X220.87 Y192.13 E6.64428 ; perimeter
+-G1 X220.87 Y193.6 E6.73353 ; perimeter
+-G1 X220.87 Y207.87 E7.59995 ; perimeter
+-G1 X218.02 Y207.87 E7.77299 ; perimeter
+-G1 X217.931 Y207.277 F7800 ; move inwards before travel
+-M106 S193.8 ; enable fan
+ ;LAYER_CHANGE
+--- local/Z86.4
++++ hosted-run3/Z86.4
+@@ -1,61 +1,94 @@
+ ;Z:86.4
+ ;HEIGHT:0.239998
+ G1 Z86.4 F7800 ; simple layer change
+-G1 X208.645 Y193.955 ; move to first layer point
+-;TYPE:Perimeter
+-;WIDTH:0.659999
+-G1 F900
+-G1 X208.645 Y195.2 E4.65989 ; perimeter
+-G1 X208.645 Y206.045 E5.31835 ; perimeter
+-G1 X205.859 Y206.045 E5.4875 ; perimeter
+-G1 X206.07 Y205.622 E5.5162 ; perimeter
+-G1 X206.155 Y205.026 E5.55275 ; perimeter
+-G1 X206.155 Y194.974 E6.16307 ; perimeter
+-G1 X206.07 Y194.378 E6.19962 ; perimeter
+-G1 X205.859 Y193.955 E6.22832 ; perimeter
+-G1 X208.555 Y193.955 E6.39201 ; perimeter
++G1 E2.5843 F2400 ; retract
++G1 Z86.4 F7800 ; lift
++G1 X219.121 Y206.679 ; move to first layer point
++G1 E4.5843 F2400 ;  ; unretract
++;TYPE:Perimeter
++;WIDTH:0.608761
++G1 F900
++G1 X219.121 Y193.321 E5.32705 ; perimeter
++G1 X219.679 Y193.321 E5.35808 ; perimeter
++G1 X219.679 Y193.6 E5.37359 ; perimeter
++G1 X219.679 Y206.679 E6.10083 ; perimeter
++G1 X219.211 Y206.679 E6.12685 ; perimeter
++G1 X219.211 Y206.679 F7800 ; move to first perimeter point
++G1 X218.538 Y207.262 ; move to first perimeter point
++;WIDTH:0.659999
++G1 F900
++G1 X218.538 Y192.738 E7.00869 ; perimeter
++G1 X220.262 Y192.738 E7.11336 ; perimeter
++G1 X220.262 Y193.6 E7.1657 ; perimeter
++G1 X220.262 Y207.262 E7.9952 ; perimeter
++G1 X218.628 Y207.262 E8.09441 ; perimeter
++G1 X218.628 Y207.262 F7800 ; move to first perimeter point
++G1 X217.93 Y207.87 ; move to first perimeter point
++;TYPE:External perimeter
++G1 F900
++G1 X217.93 Y192.13 E9.05008 ; perimeter
++G1 X220.87 Y192.13 E9.22858 ; perimeter
++G1 X220.87 Y193.6 E9.31783 ; perimeter
++G1 X220.87 Y207.87 E10.18425 ; perimeter
++G1 X218.02 Y207.87 E10.35729 ; perimeter
++G1 X217.931 Y207.277 F7800 ; move inwards before travel
++G1 E8.35729 F2400 ; retract
++G92 E0 ; reset extrusion distance
++G1 X208.645 Y193.955 F7800 ; move to first perimeter point
++G1 E2 F2400 ;  ; unretract
++;TYPE:Perimeter
++G1 F900
++G1 X208.645 Y195.2 E2.07559 ; perimeter
++G1 X208.645 Y206.045 E2.73405 ; perimeter
++G1 X205.859 Y206.045 E2.9032 ; perimeter
++G1 X206.07 Y205.622 E2.9319 ; perimeter
++G1 X206.155 Y205.026 E2.96845 ; perimeter
++G1 X206.155 Y194.974 E3.57877 ; perimeter
++G1 X206.07 Y194.378 E3.61532 ; perimeter
++G1 X205.859 Y193.955 E3.64402 ; perimeter
++G1 X208.555 Y193.955 E3.80771 ; perimeter
+ G1 X208.555 Y193.955 F7800 ; move to first perimeter point
+ G1 X209.253 Y193.347 ; move to first perimeter point
+ G1 F900
+-G1 X209.253 Y195.2 E6.50452 ; perimeter
+-G1 X209.253 Y206.653 E7.1999 ; perimeter
+-G1 X205.6 Y206.653 E7.4217 ; perimeter
++G1 X209.253 Y195.2 E3.92022 ; perimeter
++G1 X209.253 Y206.653 E4.6156 ; perimeter
++G1 X205.6 Y206.653 E4.8374 ; perimeter
+ ;WIDTH:0.677252
+-G1 X204.813 Y206.644 E7.47084 ; perimeter
++G1 X204.813 Y206.644 E4.88654 ; perimeter
+ ;WIDTH:0.714794
+-G1 X204.642 Y206.626 E7.48222 ; perimeter
++G1 X204.642 Y206.626 E4.89792 ; perimeter
+ ;WIDTH:0.752335
+-G1 X204.471 Y206.607 E7.49425 ; perimeter
+-;WIDTH:0.789876
+-G1 X204.3 Y206.588 E7.50693 ; perimeter
+-G1 X204.448 Y206.517 E7.51902 ; perimeter
++G1 X204.471 Y206.607 E4.90995 ; perimeter
++;WIDTH:0.789876
++G1 X204.3 Y206.588 E4.92263 ; perimeter
++G1 X204.448 Y206.517 E4.93472 ; perimeter
+ ;WIDTH:0.752335
+-G1 X204.597 Y206.446 E7.53056 ; perimeter
++G1 X204.597 Y206.446 E4.94626 ; perimeter
+ ;WIDTH:0.714794
+-G1 X204.746 Y206.376 E7.54146 ; perimeter
++G1 X204.746 Y206.376 E4.95716 ; perimeter
+ ;WIDTH:0.677252
+-G1 X205.243 Y205.938 E7.58282 ; perimeter
+-;WIDTH:0.659999
+-G1 X205.486 Y205.452 E7.61581 ; perimeter
+-G1 X205.547 Y205.026 E7.64194 ; perimeter
+-G1 X205.547 Y195.2 E8.23853 ; perimeter
+-G1 X205.486 Y194.548 E8.27829 ; perimeter
+-G1 X205.243 Y194.062 E8.31128 ; perimeter
+-G1 X204.742 Y193.632 E8.35137 ; perimeter
++G1 X205.243 Y205.938 E4.99852 ; perimeter
++;WIDTH:0.659999
++G1 X205.486 Y205.452 E5.03151 ; perimeter
++G1 X205.547 Y205.026 E5.05764 ; perimeter
++G1 X205.547 Y195.2 E5.65423 ; perimeter
++G1 X205.486 Y194.548 E5.69399 ; perimeter
++G1 X205.243 Y194.062 E5.72698 ; perimeter
++G1 X204.742 Y193.632 E5.76707 ; perimeter
+ ;WIDTH:0.69534
+-G1 X204.503 Y193.555 E8.3675 ; perimeter
++G1 X204.503 Y193.555 E5.7832 ; perimeter
+ ;WIDTH:0.73068
+-G1 X204.264 Y193.477 E8.38454 ; perimeter
+-;WIDTH:0.76602
+-G1 X204.026 Y193.4 E8.40237 ; perimeter
+-G1 X204.288 Y193.382 E8.42109 ; perimeter
++G1 X204.264 Y193.477 E5.80024 ; perimeter
++;WIDTH:0.76602
++G1 X204.026 Y193.4 E5.81807 ; perimeter
++G1 X204.288 Y193.382 E5.83679 ; perimeter
+ ;WIDTH:0.73068
+-G1 X204.551 Y193.365 E8.43895 ; perimeter
++G1 X204.551 Y193.365 E5.85465 ; perimeter
+ ;WIDTH:0.69534
+-G1 X204.813 Y193.347 E8.45582 ; perimeter
+-;WIDTH:0.659999
+-G1 X209.163 Y193.347 E8.71993 ; perimeter
+-G1 E6.71993 F2400 ; retract
++G1 X204.813 Y193.347 E5.87152 ; perimeter
++;WIDTH:0.659999
++G1 X209.163 Y193.347 E6.13563 ; perimeter
++G1 E4.13563 F2400 ; retract
+ G92 E0 ; reset extrusion distance
+ G1 X181.495 Y193.495 F7800 ; move to first perimeter point
+ G1 E2 F2400 ;  ; unretract
+@@ -227,36 +260,4 @@
+ G1 X207.642 Y205.042 E4.10172 ; infill
+ G1 X207.642 Y194.958 E4.58861 ; infill
+ G1 X207.46 Y194.958 E4.5974 ; infill
+-G1 E2.5974 ; retract
+-G92 E0 ; reset extrusion distance
+-G1 X219.121 Y206.679 F7800 ; move to first perimeter point
+-G1 E2 F2400 ;  ; unretract
+-;TYPE:Perimeter
+-;WIDTH:0.608761
+-G1 F900
+-G1 X219.121 Y193.321 E2.74275 ; perimeter
+-G1 X219.679 Y193.321 E2.77378 ; perimeter
+-G1 X219.679 Y193.6 E2.78929 ; perimeter
+-G1 X219.679 Y206.679 E3.51653 ; perimeter
+-G1 X219.211 Y206.679 E3.54255 ; perimeter
+-G1 X219.211 Y206.679 F7800 ; move to first perimeter point
+-G1 X218.538 Y207.262 ; move to first perimeter point
+-;WIDTH:0.659999
+-G1 F900
+-G1 X218.538 Y192.738 E4.42439 ; perimeter
+-G1 X220.262 Y192.738 E4.52906 ; perimeter
+-G1 X220.262 Y193.6 E4.5814 ; perimeter
+-G1 X220.262 Y207.262 E5.4109 ; perimeter
+-G1 X218.628 Y207.262 E5.51011 ; perimeter
+-G1 X218.628 Y207.262 F7800 ; move to first perimeter point
+-G1 X217.93 Y207.87 ; move to first perimeter point
+-;TYPE:External perimeter
+-G1 F900
+-G1 X217.93 Y192.13 E6.46578 ; perimeter
+-G1 X220.87 Y192.13 E6.64428 ; perimeter
+-G1 X220.87 Y193.6 E6.73353 ; perimeter
+-G1 X220.87 Y207.87 E7.59995 ; perimeter
+-G1 X218.02 Y207.87 E7.77299 ; perimeter
+-G1 X217.931 Y207.277 F7800 ; move inwards before travel
+-M106 S193.8 ; enable fan
+ ;LAYER_CHANGE

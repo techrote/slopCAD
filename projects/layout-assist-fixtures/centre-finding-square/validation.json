@@ -1,0 +1,195 @@
+{
+  "exports_sha256": "1ca50153d607e1f5e61ddb45cf328e2b94a8cba09e695bd618c049db97d24ac3",
+  "family": "layout-assist-fixtures",
+  "parts": [
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 5326.538980459523,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -60.81118392944336,
+            -46.66904830932617,
+            0.0
+          ],
+          [
+            80.0,
+            80.0,
+            18.0
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 7.510140349609173e-07,
+          "volume_relative_error": 4.2826756373081405e-07
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          4.0395295390946435,
+          7.926472742559057,
+          5.808998687368389
+        ],
+        "empty_uniform_solid_stability_margin_mm": 45.48720796286752,
+        "euler_characteristic": -2,
+        "extents_mm": [
+          140.81118392944336,
+          126.66904830932617,
+          18.0
+        ],
+        "mesh_sha256": "bca2b3282f18a64647c3995e74ec3dd5a3a12231c7a5180dd3c6ae1cf078b7d3",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 0.0,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 18029.02524731945,
+        "triangles": 1368,
+        "vertices_after_welding": 682,
+        "volume_mm3": 46188.66913514681,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "centre-head",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -60.81118318204,
+            -46.66904755831,
+            0.0
+          ],
+          [
+            80.0,
+            80.0,
+            18.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 81,
+        "extents_mm": [
+          140.81118318204,
+          126.66904755831,
+          18.0
+        ],
+        "faces": 31,
+        "solids": 1,
+        "volume_mm3": 46188.64935404564
+      }
+    },
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 1409.5974647320093,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -54.44722366333008,
+            -40.30508804321289,
+            0.0
+          ],
+          [
+            0.7071067690849304,
+            14.849242210388184,
+            6.5
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 1.5155796830867985e-06,
+          "volume_relative_error": 5.9188134119138355e-06
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          -26.87308866972744,
+          -12.724891659390796,
+          3.147134243115949
+        ],
+        "empty_uniform_solid_stability_margin_mm": 14.999999938941835,
+        "euler_characteristic": -2,
+        "extents_mm": [
+          55.15433043241501,
+          55.154330253601074,
+          6.5
+        ],
+        "mesh_sha256": "1804067cc563e0f9c7a4b8b83b9b66d5f30525a1d2c05105e67b384c01222a83",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 0.0,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 4022.63219533795,
+        "triangles": 1300,
+        "vertices_after_welding": 648,
+        "volume_mm3": 8858.633422524108,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "rule-clamp",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -54.447222151360506,
+            -40.30508652763,
+            0.0
+          ],
+          [
+            0.7071067811885072,
+            14.849242404919504,
+            6.5
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 30,
+        "extents_mm": [
+          55.154328932549014,
+          55.154328932549504,
+          6.5
+        ],
+        "faces": 12,
+        "solids": 1,
+        "volume_mm3": 8858.580990235638
+      }
+    }
+  ],
+  "schema": 1,
+  "scope": "Solid/mesh/export checks; family measurements, slicing and physical fit are separate",
+  "sources_sha256": {
+    "projects/layout-assist-fixtures/centre-finding-square/params.json": "d373a79e15961ce8dd26d94cf253dca6c1de6c446611638f57acfb48d4f90322",
+    "projects/layout-assist-fixtures/model.py": "062e8a2b4a2c8b8904ed76e0be3e40af875da91db6c33d4720207271e3aa6293",
+    "projects/layout-assist-fixtures/verification.py": "fe266cddf2fc2d29cbc9fd972507e8bbd4a14d6841d20576bb2e77362e3c9bda",
+    "requirements-fabrication.txt": "077e310843d78b42740577e6892c8bf5bfcdbe20b823735e674a1a600d1051c8",
+    "requirements-fabrication3.txt": "1e94dc3a3f6001bad4afdeb0ff56b44ea84cf2888a89ba5d3f4606085d8db45a",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fab3lib.py": "67a953ab3035e6a56e45f0fa3ecb1e37ecda486466df4422336ae088ee2b24cc",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication3.py": "9de3ee8f9d783791c4be50077c72ee6620dd012464582f33fbb0c511e9701df9"
+  },
+  "status": "PASS",
+  "variant": "centre-finding-square",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

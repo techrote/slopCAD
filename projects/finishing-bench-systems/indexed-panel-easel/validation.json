@@ -1,0 +1,361 @@
+{
+  "exports_sha256": "02045d520b31b5c38ba9f7aeb0047404651019ff0b6fe99ee42ee61c9d3a83fe",
+  "family": "finishing-bench-systems",
+  "parts": [
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 33550.0,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -86.0,
+            -98.0,
+            0.0
+          ],
+          [
+            86.0,
+            98.0,
+            18.0
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 0.0,
+          "volume_relative_error": 2.2918891125834166e-08
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          2.386071259512279e-15,
+          -2.386071259512279e-15,
+          5.037570302679716
+        ],
+        "empty_uniform_solid_stability_margin_mm": 86.0,
+        "euler_characteristic": 2,
+        "extents_mm": [
+          172.0,
+          196.0,
+          18.0
+        ],
+        "mesh_sha256": "922775f7517c9c8d86620b09a55a54f92c63b3a222c55f89f1e6fa0414db6e9e",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 0.0,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 85443.86972664055,
+        "triangles": 124,
+        "vertices_after_welding": 64,
+        "volume_mm3": 260210.88596374495,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "easel-foot",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -86.0,
+            -98.0,
+            0.0
+          ],
+          [
+            86.0,
+            98.0,
+            18.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 96,
+        "extents_mm": [
+          172.0,
+          196.0,
+          18.0
+        ],
+        "faces": 40,
+        "solids": 1,
+        "volume_mm3": 260210.88000000012
+      }
+    },
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 9864.0,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -90.0,
+            -12.0,
+            0.0
+          ],
+          [
+            90.0,
+            50.0,
+            10.0
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 2.842170943040401e-14,
+          "volume_relative_error": 3.5643978252134857e-09
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          0.12635671711435884,
+          21.74808932471651,
+          4.952069515689865
+        ],
+        "empty_uniform_solid_stability_margin_mm": 28.25191067528349,
+        "euler_characteristic": 2,
+        "extents_mm": [
+          180.0,
+          62.0,
+          10.0
+        ],
+        "mesh_sha256": "c56a42922ac4db9293ac4c28a6fca5053f3f7b2650d398eb57b683c71a8533b9",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 0.0,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 25468.7143132303,
+        "triangles": 92,
+        "vertices_after_welding": 48,
+        "volume_mm3": 96081.53628370182,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "left-receiver",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -90.0,
+            -12.0,
+            0.0
+          ],
+          [
+            90.0,
+            50.00000000000907,
+            10.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 72,
+        "extents_mm": [
+          180.0,
+          62.00000000000907,
+          10.0
+        ],
+        "faces": 26,
+        "solids": 1,
+        "volume_mm3": 96081.53662617313
+      }
+    },
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 9864.0,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -90.0,
+            -12.0,
+            0.0
+          ],
+          [
+            90.0,
+            50.0,
+            10.0
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 2.842170943040401e-14,
+          "volume_relative_error": 3.564397673759672e-09
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          -0.12635671711435884,
+          21.74808932471651,
+          4.952069515689865
+        ],
+        "empty_uniform_solid_stability_margin_mm": 28.25191067528349,
+        "euler_characteristic": 2,
+        "extents_mm": [
+          180.0,
+          62.0,
+          10.0
+        ],
+        "mesh_sha256": "a8e90e584a5d46565e3747ae29bdbbb68a015b2ae59e9f20c9be775e3adfa4e5",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 0.0,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 25468.7143132303,
+        "triangles": 92,
+        "vertices_after_welding": 48,
+        "volume_mm3": 96081.53628370182,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "right-receiver",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -90.0,
+            -12.0,
+            0.0
+          ],
+          [
+            90.0,
+            50.00000000001067,
+            10.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 72,
+        "extents_mm": [
+          180.0,
+          62.00000000001067,
+          10.0
+        ],
+        "faces": 26,
+        "solids": 1,
+        "volume_mm3": 96081.53662617509
+      }
+    },
+    {
+      "mesh": {
+        "bed_contact_area_mm2": 14220.0,
+        "bed_contact_components": 1,
+        "bounds_mm": [
+          [
+            -74.0,
+            0.0,
+            0.0
+          ],
+          [
+            74.0,
+            140.0,
+            22.0
+          ]
+        ],
+        "cad_agreement": {
+          "maximum_bounds_error_mm": 0.0,
+          "volume_relative_error": 1.462092599908252e-16
+        },
+        "connected_components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "empty_uniform_solid_centre_of_mass_mm": [
+          0.0,
+          57.432481311791655,
+          4.570291777188329
+        ],
+        "empty_uniform_solid_stability_margin_mm": 57.43248131179166,
+        "euler_characteristic": -2,
+        "extents_mm": [
+          148.0,
+          140.0,
+          22.0
+        ],
+        "mesh_sha256": "932456ecf48fec12400475c96ca64dc0a4c0273dd116b030d101ffbdec692af3",
+        "nonmanifold_edges": 0,
+        "overhang_screen": {
+          "angle_convention": "degrees from vertical; horizontal underside is 90",
+          "maximum_downward_angle_deg": 0.0,
+          "nonbed_downward_area_over_45deg_mm2": 0.0,
+          "nonbed_downward_area_over_60deg_mm2": 0.0,
+          "scope": "Normal-angle screen only; bridging and toolpaths require separate review"
+        },
+        "positive_volume": true,
+        "self_intersecting_triangles_meshlab": 0,
+        "stability_scope": "Empty homogeneous solid, not unknown infill or loaded tools",
+        "status": "PASS",
+        "surface_area_mm2": 39584.0,
+        "triangles": 68,
+        "vertices_after_welding": 32,
+        "volume_mm3": 99528.0,
+        "wall_thickness_scope": "Family-specific measurements; no global all-surface minimum claimed",
+        "watertight": true,
+        "winding_consistent": true
+      },
+      "name": "panel-cradle",
+      "step_roundtrip": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -74.0,
+            0.0,
+            0.0
+          ],
+          [
+            74.0,
+            140.0,
+            22.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 48,
+        "extents_mm": [
+          148.0,
+          140.0,
+          22.0
+        ],
+        "faces": 18,
+        "solids": 1,
+        "volume_mm3": 99528.00000000001
+      }
+    }
+  ],
+  "schema": 1,
+  "scope": "Solid/mesh/export checks; family measurements, slicing and physical fit are separate",
+  "sources_sha256": {
+    "projects/finishing-bench-systems/indexed-panel-easel/params.json": "a114d61a40de5093fefdf963c60b31180c0e0b9ed8583a7209a9633c6938fe9d",
+    "projects/finishing-bench-systems/model.py": "30a32ffa676d79515d2b66ca7277aea3b95faaced0f57d25a322ba20059ffec3",
+    "projects/finishing-bench-systems/verify.py": "47364244cb5246f0f0cbcb324917ad212813ff75eaf1268aaab73d0eeb86057e",
+    "requirements-fabrication.txt": "077e310843d78b42740577e6892c8bf5bfcdbe20b823735e674a1a600d1051c8",
+    "requirements-fabrication3.txt": "1e94dc3a3f6001bad4afdeb0ff56b44ea84cf2888a89ba5d3f4606085d8db45a",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fab3lib.py": "67a953ab3035e6a56e45f0fa3ecb1e37ecda486466df4422336ae088ee2b24cc",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication3.py": "9de3ee8f9d783791c4be50077c72ee6620dd012464582f33fbb0c511e9701df9"
+  },
+  "status": "PASS",
+  "variant": "indexed-panel-easel",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

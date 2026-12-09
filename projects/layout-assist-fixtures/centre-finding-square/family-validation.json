@@ -1,0 +1,1301 @@
+{
+  "actual_exported_mesh_sections": {
+    "centre-head": {
+      "exposed_horizontal_faces": [
+        {
+          "features": [
+            {
+              "area_mm2": 5326.538980459523,
+              "isolated_region_short_span_mm": 108.56854329085564,
+              "minimum_closed_feature_ligament_mm": 4.8004336885530625,
+              "region": 0
+            }
+          ],
+          "normal_sign": -1,
+          "z_mm": 0.0
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 30.949185694917215,
+              "isolated_region_short_span_mm": 7.2999981133276926,
+              "minimum_closed_feature_ligament_mm": 1.4500485296470884,
+              "region": 0
+            },
+            {
+              "area_mm2": 30.949199573768965,
+              "isolated_region_short_span_mm": 7.300001288117758,
+              "minimum_closed_feature_ligament_mm": 1.4500478033904474,
+              "region": 1
+            }
+          ],
+          "normal_sign": 1,
+          "z_mm": 2.5
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 4060.800628454997,
+              "isolated_region_short_span_mm": 103.47737460118242,
+              "minimum_closed_feature_ligament_mm": 3.3499992797854325,
+              "region": 0
+            }
+          ],
+          "normal_sign": 1,
+          "z_mm": 6.0
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1203.8399667358399,
+              "isolated_region_short_span_mm": 87.19999980926514,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "normal_sign": 1,
+          "z_mm": 18.0
+        }
+      ],
+      "scope": "Finite transverse sections and every horizontal exposed face; closed-hole boundaries and isolated regions. Open notches, local floor and structural widths use named ray probes. Not a global thickness proof.",
+      "sections": [
+        {
+          "features": [
+            {
+              "area_mm2": 5326.538980459523,
+              "isolated_region_short_span_mm": 108.56854329085564,
+              "minimum_closed_feature_ligament_mm": 4.800433688553062,
+              "region": 0
+            }
+          ],
+          "z_mm": 0.001
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 5326.5389804595225,
+              "isolated_region_short_span_mm": 108.56854329085564,
+              "minimum_closed_feature_ligament_mm": 4.800433688553063,
+              "region": 0
+            }
+          ],
+          "z_mm": 0.12
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 5326.538980459523,
+              "isolated_region_short_span_mm": 108.56854329085564,
+              "minimum_closed_feature_ligament_mm": 4.800433688553063,
+              "region": 0
+            }
+          ],
+          "z_mm": 0.5
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 5326.538980459523,
+              "isolated_region_short_span_mm": 108.56854329085564,
+              "minimum_closed_feature_ligament_mm": 4.800433688553063,
+              "region": 0
+            }
+          ],
+          "z_mm": 1.499
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 5326.5389804595225,
+              "isolated_region_short_span_mm": 108.56854329085564,
+              "minimum_closed_feature_ligament_mm": 4.8004336885530625,
+              "region": 0
+            }
+          ],
+          "z_mm": 2.498
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 5326.5389804595225,
+              "isolated_region_short_span_mm": 108.56854329085564,
+              "minimum_closed_feature_ligament_mm": 4.8004336885530625,
+              "region": 0
+            }
+          ],
+          "z_mm": 2.499
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 5264.640595190836,
+              "isolated_region_short_span_mm": 108.56854329085564,
+              "minimum_closed_feature_ligament_mm": 3.3499992797854317,
+              "region": 0
+            }
+          ],
+          "z_mm": 2.501
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 5264.640595190838,
+              "isolated_region_short_span_mm": 108.56854329085564,
+              "minimum_closed_feature_ligament_mm": 3.3499992797854343,
+              "region": 0
+            }
+          ],
+          "z_mm": 3.4970000000000003
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 5264.640595190836,
+              "isolated_region_short_span_mm": 108.56854329085564,
+              "minimum_closed_feature_ligament_mm": 3.349999279785431,
+              "region": 0
+            }
+          ],
+          "z_mm": 4.496
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 5264.640595190836,
+              "isolated_region_short_span_mm": 108.56854329085564,
+              "minimum_closed_feature_ligament_mm": 3.3499992797854343,
+              "region": 0
+            }
+          ],
+          "z_mm": 5.495000000000001
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 5264.640595190837,
+              "isolated_region_short_span_mm": 108.56854329085564,
+              "minimum_closed_feature_ligament_mm": 3.3499992797854317,
+              "region": 0
+            }
+          ],
+          "z_mm": 5.999
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1203.8399667358399,
+              "isolated_region_short_span_mm": 87.19999980926514,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "z_mm": 6.001
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1203.8399667358399,
+              "isolated_region_short_span_mm": 87.19999980926514,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "z_mm": 6.494000000000001
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1203.8399667358399,
+              "isolated_region_short_span_mm": 87.19999980926514,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "z_mm": 7.493
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1203.8399667358399,
+              "isolated_region_short_span_mm": 87.19999980926514,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "z_mm": 8.492
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1203.8399667358399,
+              "isolated_region_short_span_mm": 87.19999980926514,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "z_mm": 9.491000000000001
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1203.8399667358399,
+              "isolated_region_short_span_mm": 87.19999980926514,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "z_mm": 10.490000000000002
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1203.8399667358399,
+              "isolated_region_short_span_mm": 87.19999980926514,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "z_mm": 11.489
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1203.8399667358399,
+              "isolated_region_short_span_mm": 87.19999980926514,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "z_mm": 12.488000000000001
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1203.8399667358399,
+              "isolated_region_short_span_mm": 87.19999980926514,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "z_mm": 13.487000000000002
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1203.83996673584,
+              "isolated_region_short_span_mm": 87.19999980926514,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "z_mm": 14.486
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1203.8399667358399,
+              "isolated_region_short_span_mm": 87.19999980926514,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "z_mm": 15.485000000000001
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1203.8399667358399,
+              "isolated_region_short_span_mm": 87.19999980926514,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "z_mm": 16.484
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1203.8399667358399,
+              "isolated_region_short_span_mm": 87.19999980926514,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "z_mm": 17.483
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1203.8399667358399,
+              "isolated_region_short_span_mm": 87.19999980926514,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "z_mm": 17.999
+        }
+      ],
+      "status": "PASS"
+    },
+    "rule-clamp": {
+      "exposed_horizontal_faces": [
+        {
+          "features": [
+            {
+              "area_mm2": 1409.5974647320093,
+              "isolated_region_short_span_mm": 30.00000079312419,
+              "minimum_closed_feature_ligament_mm": 4.800434731478228,
+              "region": 0
+            }
+          ],
+          "normal_sign": -1,
+          "z_mm": 0.0
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 607.4999790797197,
+              "isolated_region_short_span_mm": 20.24999992739053,
+              "minimum_closed_feature_ligament_mm": null,
+              "region": 0
+            }
+          ],
+          "normal_sign": 1,
+          "z_mm": 6.0
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 404.798735411389,
+              "isolated_region_short_span_mm": 14.000002289211201,
+              "minimum_closed_feature_ligament_mm": 4.800434668565171,
+              "region": 0
+            },
+            {
+              "area_mm2": 397.298730668957,
+              "isolated_region_short_span_mm": 13.75000134518558,
+              "minimum_closed_feature_ligament_mm": 4.550434400364108,
+              "region": 1
+            }
+          ],
+          "normal_sign": 1,
+          "z_mm": 6.5
+        }
+      ],
+      "scope": "Finite transverse sections and every horizontal exposed face; closed-hole boundaries and isolated regions. Open notches, local floor and structural widths use named ray probes. Not a global thickness proof.",
+      "sections": [
+        {
+          "features": [
+            {
+              "area_mm2": 1409.5974647220496,
+              "isolated_region_short_span_mm": 30.000000793135314,
+              "minimum_closed_feature_ligament_mm": 4.800434731478228,
+              "region": 0
+            }
+          ],
+          "z_mm": 0.001
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1409.5974635528016,
+              "isolated_region_short_span_mm": 30.000000794458842,
+              "minimum_closed_feature_ligament_mm": 4.80043473147823,
+              "region": 0
+            }
+          ],
+          "z_mm": 0.12
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1409.5974600307698,
+              "isolated_region_short_span_mm": 30.00000079868523,
+              "minimum_closed_feature_ligament_mm": 4.800434731478229,
+              "region": 0
+            }
+          ],
+          "z_mm": 0.5
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1409.5974523095817,
+              "isolated_region_short_span_mm": 30.00000080979619,
+              "minimum_closed_feature_ligament_mm": 4.8004347314782265,
+              "region": 0
+            }
+          ],
+          "z_mm": 1.499
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1409.5974468168347,
+              "isolated_region_short_span_mm": 30.000000820907157,
+              "minimum_closed_feature_ligament_mm": 4.800434731478229,
+              "region": 0
+            }
+          ],
+          "z_mm": 2.498
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1409.597443552529,
+              "isolated_region_short_span_mm": 30.00000083201812,
+              "minimum_closed_feature_ligament_mm": 4.80043473147823,
+              "region": 0
+            }
+          ],
+          "z_mm": 3.4970000000000003
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1409.5974425166653,
+              "isolated_region_short_span_mm": 30.00000084312908,
+              "minimum_closed_feature_ligament_mm": 4.800434731478229,
+              "region": 0
+            }
+          ],
+          "z_mm": 4.496
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1409.5974437092427,
+              "isolated_region_short_span_mm": 30.00000085424004,
+              "minimum_closed_feature_ligament_mm": 4.800434731478228,
+              "region": 0
+            }
+          ],
+          "z_mm": 5.495000000000001
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 1409.5974451566299,
+              "isolated_region_short_span_mm": 30.00000085984557,
+              "minimum_closed_feature_ligament_mm": 4.80043473147823,
+              "region": 0
+            }
+          ],
+          "z_mm": 5.999
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 397.29873066895703,
+              "isolated_region_short_span_mm": 13.75000134518558,
+              "minimum_closed_feature_ligament_mm": 4.550434400364108,
+              "region": 0
+            },
+            {
+              "area_mm2": 404.798735411389,
+              "isolated_region_short_span_mm": 14.000002289211203,
+              "minimum_closed_feature_ligament_mm": 4.800434668565171,
+              "region": 1
+            }
+          ],
+          "z_mm": 6.001
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 397.298730668957,
+              "isolated_region_short_span_mm": 13.75000134518558,
+              "minimum_closed_feature_ligament_mm": 4.550434400364106,
+              "region": 0
+            },
+            {
+              "area_mm2": 404.7987354113889,
+              "isolated_region_short_span_mm": 14.000002289211201,
+              "minimum_closed_feature_ligament_mm": 4.8004346685651695,
+              "region": 1
+            }
+          ],
+          "z_mm": 6.494000000000001
+        },
+        {
+          "features": [
+            {
+              "area_mm2": 397.298730668957,
+              "isolated_region_short_span_mm": 13.750001345185582,
+              "minimum_closed_feature_ligament_mm": 4.55043440036411,
+              "region": 0
+            },
+            {
+              "area_mm2": 404.798735411389,
+              "isolated_region_short_span_mm": 14.000002289211201,
+              "minimum_closed_feature_ligament_mm": 4.80043466856517,
+              "region": 1
+            }
+          ],
+          "z_mm": 6.499
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  "exports_sha256": "1ca50153d607e1f5e61ddb45cf328e2b94a8cba09e695bd618c049db97d24ac3",
+  "family": "layout-assist-fixtures",
+  "functional_checks": {
+    "actual_cap_side_datum_mm": 19.999999489127177,
+    "actual_head_to_cap_gap_mm": 0.2999999999999998,
+    "actual_inboard_plate_area_mm2": 0.0,
+    "actual_mesh_fence_planes": [
+      {
+        "area_mm2": 720.0,
+        "label": "Actual centre fence",
+        "maximum_plane_spread_mm": 0.0,
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_mm": 0.0
+      },
+      {
+        "area_mm2": 720.0,
+        "label": "Actual centre fence",
+        "maximum_plane_spread_mm": 0.0,
+        "normal": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "offset_mm": 0.0
+      }
+    ],
+    "actual_rule_working_edge_t_mm": -5.108728231562054e-07,
+    "actual_rule_working_face_z_mm": 2.220446049250313e-16,
+    "cap_horizontal_compression_area_mm2": 599.9999999999336,
+    "cap_horizontal_compression_patches": [
+      {
+        "area_mm2": 599.9999999999336,
+        "z_mm": -0.7999999999999999
+      }
+    ],
+    "cap_release": {
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "samples": [
+        {
+          "intersection_mm3": 0.0,
+          "travel_mm": 0.0
+        },
+        {
+          "intersection_mm3": 0.0,
+          "travel_mm": 0.2
+        },
+        {
+          "intersection_mm3": 0.0,
+          "travel_mm": 0.8
+        },
+        {
+          "intersection_mm3": 0.0,
+          "travel_mm": 3.0
+        },
+        {
+          "intersection_mm3": 0.0,
+          "travel_mm": 12.0
+        }
+      ],
+      "scope": "Named finite sample positions, not a continuous swept-volume proof",
+      "status": "PASS"
+    },
+    "cap_to_rule_bearing": {
+      "contact_kind": "planar",
+      "gap_mm": 2.220446049250313e-16,
+      "planar_contact_area_mm2": 614.9999999999347,
+      "planar_contact_patches": [
+        {
+          "area_mm2": 15.000000000001112,
+          "fixed_face_centre_mm": [
+            4.949747468305836,
+            33.23401871576773,
+            -0.4
+          ],
+          "normal_from_fixed": [
+            -0.7071067811865475,
+            0.7071067811865476,
+            0.0
+          ]
+        },
+        {
+          "area_mm2": 599.9999999999336,
+          "fixed_face_centre_mm": [
+            12.0208152801713,
+            26.16295090390227,
+            -0.8
+          ],
+          "normal_from_fixed": [
+            -0.0,
+            0.0,
+            -1.0
+          ]
+        }
+      ],
+      "press_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "press_intersection_mm3": 30.000000000000476,
+      "press_mm": 0.05,
+      "release_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "release_mm": 0.7,
+      "released_gap_mm": 0.19999999999999973,
+      "released_negative_rejected": true,
+      "scope": "Exact configured geometric contact and finite directional probes. Tangent contact is not positive-area bearing. No friction, calibration, strength or physical-fit claim.",
+      "seated_intersection_mm3": 0.0,
+      "status": "PASS"
+    },
+    "hardware": [
+      {
+        "driver_access_radius_mm": 5.0,
+        "nut_to_head_backing": {
+          "contact_kind": "planar",
+          "gap_mm": 0.0,
+          "planar_contact_area_mm2": 27.2299363420629,
+          "planar_contact_patches": [
+            {
+              "area_mm2": 27.2299363420629,
+              "fixed_face_centre_mm": [
+                -14.849242404917057,
+                -24.74873734152786,
+                2.5
+              ],
+              "normal_from_fixed": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            }
+          ],
+          "press_direction": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "press_intersection_mm3": 1.3614968171031403,
+          "press_mm": 0.05,
+          "release_direction": [
+            -0.0,
+            -0.0,
+            1.0
+          ],
+          "release_mm": 0.2,
+          "released_gap_mm": 0.14999999999390415,
+          "released_negative_rejected": true,
+          "scope": "Exact configured geometric contact and finite directional probes. Tangent contact is not positive-area bearing. No friction, calibration, strength or physical-fit claim.",
+          "seated_intersection_mm3": 0.0,
+          "status": "PASS"
+        },
+        "screw_head_to_cap": {
+          "contact_kind": "planar",
+          "gap_mm": 8.881784197001252e-16,
+          "planar_contact_area_mm2": 35.06017401406205,
+          "planar_contact_patches": [
+            {
+              "area_mm2": 35.06017401406205,
+              "fixed_face_centre_mm": [
+                -26.870057685086024,
+                -12.727922061355537,
+                -6.799999999999999
+              ],
+              "normal_from_fixed": [
+                -0.0,
+                -0.0,
+                -1.0
+              ]
+            }
+          ],
+          "press_direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "press_intersection_mm3": 1.7530087007030966,
+          "press_mm": 0.05,
+          "release_direction": [
+            -0.0,
+            -0.0,
+            -1.0
+          ],
+          "release_mm": 0.2,
+          "released_gap_mm": 0.20000000000000107,
+          "released_negative_rejected": true,
+          "scope": "Exact configured geometric contact and finite directional probes. Tangent contact is not positive-area bearing. No friction, calibration, strength or physical-fit claim.",
+          "seated_intersection_mm3": 0.0,
+          "status": "PASS"
+        }
+      },
+      {
+        "driver_access_radius_mm": 5.0,
+        "nut_to_head_backing": {
+          "contact_kind": "planar",
+          "gap_mm": 0.0,
+          "planar_contact_area_mm2": 27.229936342062935,
+          "planar_contact_patches": [
+            {
+              "area_mm2": 27.229936342062935,
+              "fixed_face_centre_mm": [
+                -38.89087296525118,
+                -0.7071067811875491,
+                2.5
+              ],
+              "normal_from_fixed": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            }
+          ],
+          "press_direction": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "press_intersection_mm3": 1.3614968171031392,
+          "press_mm": 0.05,
+          "release_direction": [
+            -0.0,
+            -0.0,
+            1.0
+          ],
+          "release_mm": 0.2,
+          "released_gap_mm": 0.14999999999408736,
+          "released_negative_rejected": true,
+          "scope": "Exact configured geometric contact and finite directional probes. Tangent contact is not positive-area bearing. No friction, calibration, strength or physical-fit claim.",
+          "seated_intersection_mm3": 0.0,
+          "status": "PASS"
+        },
+        "screw_head_to_cap": {
+          "contact_kind": "planar",
+          "gap_mm": 8.881784197001252e-16,
+          "planar_contact_area_mm2": 35.06017401406214,
+          "planar_contact_patches": [
+            {
+              "area_mm2": 35.06017401406214,
+              "fixed_face_centre_mm": [
+                -26.870057685086024,
+                -12.727922061355537,
+                -6.799999999999999
+              ],
+              "normal_from_fixed": [
+                -0.0,
+                -0.0,
+                -1.0
+              ]
+            }
+          ],
+          "press_direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "press_intersection_mm3": 1.7530087007030977,
+          "press_mm": 0.05,
+          "release_direction": [
+            -0.0,
+            -0.0,
+            -1.0
+          ],
+          "release_mm": 0.2,
+          "released_gap_mm": 0.19999999999989843,
+          "released_negative_rejected": true,
+          "scope": "Exact configured geometric contact and finite directional probes. Tangent contact is not positive-area bearing. No friction, calibration, strength or physical-fit claim.",
+          "seated_intersection_mm3": 0.0,
+          "status": "PASS"
+        }
+      }
+    ],
+    "head_underside_plane": {
+      "area_mm2": 5326.538980459523,
+      "label": "Actual complete underside/end datum",
+      "maximum_plane_spread_mm": 0.0,
+      "normal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "offset_mm": 0.0
+    },
+    "head_underside_to_rule_bearing": {
+      "contact_area_mm2": 1160.0,
+      "contact_patches": [
+        {
+          "area_mm2": 1160.0,
+          "z_mm": 0.0
+        }
+      ],
+      "downward_intersection_mm3": 58.00000000000006,
+      "downward_probe_mm": 0.05,
+      "expected_contact_fraction": null,
+      "gap_mm": 0.0,
+      "lifted_horizontal_contact_area_mm2": 0.0,
+      "lifted_negative_rejected": true,
+      "negative_lift_mm": 0.2,
+      "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+      "seated_intersection_mm3": 0.0,
+      "status": "PASS"
+    },
+    "limits": "The complete assembly is reversed onto stock for use. Rule upper face and stock end coincide at Z0 in display coordinates; the rule body lies below the stock, outside its volume. Ideal cylindrical side contacts are lines. Printed angle, datum texture, grip, wear and marking accuracy remain untested.",
+    "named_mesh_probes": [
+      {
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "expected_mm": 20.25,
+        "label": "Actual underside-cap rule channel",
+        "opening_mm": 20.24999942162833,
+        "point_mm": [
+          -28.0,
+          10.0,
+          6.25
+        ]
+      },
+      {
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "label": "Rule cap structural floor",
+        "material_mm": 6.0,
+        "minimum_mm": 5,
+        "point_mm": [
+          -28.0,
+          10.0,
+          3.0
+        ]
+      },
+      {
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "label": "Head plate over rule",
+        "material_mm": 6.0,
+        "minimum_mm": 6,
+        "point_mm": [
+          -28.0,
+          10.0,
+          3.0
+        ]
+      },
+      {
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "expected_mm": 4.4,
+        "label": "Cap bolt bore",
+        "opening_mm": 4.399130249766287,
+        "point_mm": [
+          -28.0,
+          -7.0,
+          2
+        ]
+      },
+      {
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "expected_mm": 7.3,
+        "label": "Head nut AF",
+        "opening_mm": 7.300000726432074,
+        "point_mm": [
+          -28.0,
+          -7.0,
+          3.5
+        ]
+      },
+      {
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "label": "Head nut backing",
+        "material_mm": 2.5,
+        "minimum_mm": 2.5,
+        "point_mm": [
+          -28.0,
+          -4.2,
+          1
+        ]
+      },
+      {
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "expected_mm": 4.4,
+        "label": "Cap bolt bore",
+        "opening_mm": 4.39913153524212,
+        "point_mm": [
+          -28.0,
+          27.0,
+          2
+        ]
+      },
+      {
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "expected_mm": 7.3,
+        "label": "Head nut AF",
+        "opening_mm": 7.29999807118088,
+        "point_mm": [
+          -28.0,
+          27.0,
+          3.5
+        ]
+      },
+      {
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "label": "Head nut backing",
+        "material_mm": 2.5,
+        "minimum_mm": 2.5,
+        "point_mm": [
+          -28.0,
+          29.8,
+          1
+        ]
+      }
+    ],
+    "stock_diameter_contacts": [
+      {
+        "actual_stock_axis_xy_mm": [
+          10.0,
+          10.0
+        ],
+        "fence_x_tangency": {
+          "contact_kind": "tangent",
+          "gap_mm": 1.7763568394002505e-15,
+          "planar_contact_area_mm2": 0.0,
+          "planar_contact_patches": [],
+          "press_direction": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "press_intersection_mm3": 0.6661664432351035,
+          "press_mm": 0.05,
+          "release_direction": [
+            1.0,
+            -0.0,
+            -0.0
+          ],
+          "release_mm": 0.2,
+          "released_gap_mm": 0.1999999999999993,
+          "released_negative_rejected": true,
+          "scope": "Exact configured geometric contact and finite directional probes. Tangent contact is not positive-area bearing. No friction, calibration, strength or physical-fit claim.",
+          "seated_intersection_mm3": 0.0,
+          "status": "PASS"
+        },
+        "fence_y_tangency": {
+          "contact_kind": "tangent",
+          "gap_mm": 1.7763568394002505e-15,
+          "planar_contact_area_mm2": 0.0,
+          "planar_contact_patches": [],
+          "press_direction": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "press_intersection_mm3": 0.6661664432351391,
+          "press_mm": 0.05,
+          "release_direction": [
+            -0.0,
+            1.0,
+            -0.0
+          ],
+          "release_mm": 0.2,
+          "released_gap_mm": 0.1999999999999993,
+          "released_negative_rejected": true,
+          "scope": "Exact configured geometric contact and finite directional probes. Tangent contact is not positive-area bearing. No friction, calibration, strength or physical-fit claim.",
+          "seated_intersection_mm3": 0.0,
+          "status": "PASS"
+        },
+        "rule_body_z_interval_mm": [
+          -0.8,
+          0
+        ],
+        "rule_stock_solid_intersection_mm3": 0,
+        "stock_diameter_mm": 20.0,
+        "stock_end_plane_mm": -0.0,
+        "withdrawal": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "samples": [
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.2
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 1.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 5.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 25.0
+            }
+          ],
+          "scope": "Named finite sample positions, not a continuous swept-volume proof",
+          "status": "PASS"
+        },
+        "working_edge_to_axis_mm": 5.108728231562054e-07,
+        "working_face_to_stock_end_mm": 2.220446049250313e-16
+      },
+      {
+        "actual_stock_axis_xy_mm": [
+          20.0,
+          20.0
+        ],
+        "fence_x_tangency": {
+          "contact_kind": "tangent",
+          "gap_mm": 0.0,
+          "planar_contact_area_mm2": 0.0,
+          "planar_contact_patches": [],
+          "press_direction": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "press_intersection_mm3": 0.9424554092349481,
+          "press_mm": 0.05,
+          "release_direction": [
+            1.0,
+            -0.0,
+            -0.0
+          ],
+          "release_mm": 0.2,
+          "released_gap_mm": 0.1999999999999993,
+          "released_negative_rejected": true,
+          "scope": "Exact configured geometric contact and finite directional probes. Tangent contact is not positive-area bearing. No friction, calibration, strength or physical-fit claim.",
+          "seated_intersection_mm3": 0.0,
+          "status": "PASS"
+        },
+        "fence_y_tangency": {
+          "contact_kind": "tangent",
+          "gap_mm": 0.0,
+          "planar_contact_area_mm2": 0.0,
+          "planar_contact_patches": [],
+          "press_direction": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "press_intersection_mm3": 0.9424554092339483,
+          "press_mm": 0.05,
+          "release_direction": [
+            -0.0,
+            1.0,
+            -0.0
+          ],
+          "release_mm": 0.2,
+          "released_gap_mm": 0.1999999999999993,
+          "released_negative_rejected": true,
+          "scope": "Exact configured geometric contact and finite directional probes. Tangent contact is not positive-area bearing. No friction, calibration, strength or physical-fit claim.",
+          "seated_intersection_mm3": 0.0,
+          "status": "PASS"
+        },
+        "rule_body_z_interval_mm": [
+          -0.8,
+          0
+        ],
+        "rule_stock_solid_intersection_mm3": 0,
+        "stock_diameter_mm": 40.0,
+        "stock_end_plane_mm": -0.0,
+        "withdrawal": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "samples": [
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.2
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 1.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 5.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 25.0
+            }
+          ],
+          "scope": "Named finite sample positions, not a continuous swept-volume proof",
+          "status": "PASS"
+        },
+        "working_edge_to_axis_mm": 5.108728231562054e-07,
+        "working_face_to_stock_end_mm": 2.220446049250313e-16
+      },
+      {
+        "actual_stock_axis_xy_mm": [
+          35.0,
+          35.0
+        ],
+        "fence_x_tangency": {
+          "contact_kind": "tangent",
+          "gap_mm": 0.0,
+          "planar_contact_area_mm2": 0.0,
+          "planar_contact_patches": [],
+          "press_direction": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "press_intersection_mm3": 1.2469518335836673,
+          "press_mm": 0.05,
+          "release_direction": [
+            1.0,
+            -0.0,
+            -0.0
+          ],
+          "release_mm": 0.2,
+          "released_gap_mm": 0.20000000000000284,
+          "released_negative_rejected": true,
+          "scope": "Exact configured geometric contact and finite directional probes. Tangent contact is not positive-area bearing. No friction, calibration, strength or physical-fit claim.",
+          "seated_intersection_mm3": 0.0,
+          "status": "PASS"
+        },
+        "fence_y_tangency": {
+          "contact_kind": "tangent",
+          "gap_mm": 0.0,
+          "planar_contact_area_mm2": 0.0,
+          "planar_contact_patches": [],
+          "press_direction": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "press_intersection_mm3": 1.2469518335824346,
+          "press_mm": 0.05,
+          "release_direction": [
+            -0.0,
+            1.0,
+            -0.0
+          ],
+          "release_mm": 0.2,
+          "released_gap_mm": 0.20000000000000284,
+          "released_negative_rejected": true,
+          "scope": "Exact configured geometric contact and finite directional probes. Tangent contact is not positive-area bearing. No friction, calibration, strength or physical-fit claim.",
+          "seated_intersection_mm3": 0.0,
+          "status": "PASS"
+        },
+        "rule_body_z_interval_mm": [
+          -0.8,
+          0
+        ],
+        "rule_stock_solid_intersection_mm3": 0,
+        "stock_diameter_mm": 70.0,
+        "stock_end_plane_mm": -0.0,
+        "withdrawal": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "samples": [
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.2
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 1.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 5.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 25.0
+            }
+          ],
+          "scope": "Named finite sample positions, not a continuous swept-volume proof",
+          "status": "PASS"
+        },
+        "working_edge_to_axis_mm": 5.108728231562054e-07,
+        "working_face_to_stock_end_mm": 2.220446049250313e-16
+      }
+    ]
+  },
+  "minimum_required_exposed_feature_mm": 1.3,
+  "qualification_scope": "Exact reimported STEP and independent STL measurements; actual slicer evidence is separate. No physical fit, strength, creep, printed angle, friction or calibrated metrology claim.",
+  "sources_sha256": {
+    "projects/layout-assist-fixtures/centre-finding-square/params.json": "d373a79e15961ce8dd26d94cf253dca6c1de6c446611638f57acfb48d4f90322",
+    "projects/layout-assist-fixtures/model.py": "062e8a2b4a2c8b8904ed76e0be3e40af875da91db6c33d4720207271e3aa6293",
+    "projects/layout-assist-fixtures/verification.py": "fe266cddf2fc2d29cbc9fd972507e8bbd4a14d6841d20576bb2e77362e3c9bda",
+    "requirements-fabrication.txt": "077e310843d78b42740577e6892c8bf5bfcdbe20b823735e674a1a600d1051c8",
+    "requirements-fabrication3.txt": "1e94dc3a3f6001bad4afdeb0ff56b44ea84cf2888a89ba5d3f4606085d8db45a",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fab3lib.py": "67a953ab3035e6a56e45f0fa3ecb1e37ecda486466df4422336ae088ee2b24cc",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication3.py": "9de3ee8f9d783791c4be50077c72ee6620dd012464582f33fbb0c511e9701df9"
+  },
+  "status": "PASS",
+  "validated_exports": {
+    "centre-head": {
+      "step_sha256": "f7e3f840923f45586d7d175f98c1880f84d13d1856f25ebac85cb783e6ddb0bd",
+      "stl_sha256": "bca2b3282f18a64647c3995e74ec3dd5a3a12231c7a5180dd3c6ae1cf078b7d3"
+    },
+    "rule-clamp": {
+      "step_sha256": "05eddfb8d058a61eb46aa420f535b9d91356f19862e8718dc7a10d28bccde776",
+      "stl_sha256": "1804067cc563e0f9c7a4b8b83b9b66d5f30525a1d2c05105e67b384c01222a83"
+    }
+  },
+  "validation_source_sha256": "fe266cddf2fc2d29cbc9fd972507e8bbd4a14d6841d20576bb2e77362e3c9bda",
+  "variant": "centre-finding-square"
+}

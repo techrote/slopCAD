@@ -1,0 +1,298 @@
+{
+  "coordinates": "right handed; X width, +Y rear, +Z print-up; bed Z=0",
+  "disposition": "Experimental / Draft / HOLD; unprinted",
+  "export_settings": {
+    "absolute_linear_deflection_mm": 0.01,
+    "angular_deflection_rad": 0.08,
+    "binary_stl": true,
+    "relative_deflection": false
+  },
+  "family": "tool-handling-systems",
+  "parameters": {
+    "assumed_tool_mass_g": 180,
+    "blade_clearance_mm": 2,
+    "blade_length_mm": 180,
+    "blade_thickness_mm": 6,
+    "blade_width_mm": 18,
+    "collar_mm": 4,
+    "collar_overhang_mm": 4,
+    "extension_heights_mm": [
+      170,
+      190,
+      210
+    ],
+    "extension_length_mm": 122,
+    "fit_clearance_mm": 0.35,
+    "foot_depth_mm": 60,
+    "foot_mm": 4,
+    "foot_width_mm": 80,
+    "handle_bearing_depth_mm": 16,
+    "handle_bearing_width_mm": 32,
+    "handle_diameter_mm": 28,
+    "handle_height_mm": 70,
+    "handle_shoulder_height_mm": 8,
+    "key_end_allowance_mm": 2,
+    "key_from_top_mm": 25,
+    "key_head_depth_mm": 6,
+    "key_head_width_mm": 14,
+    "key_height_mm": 6,
+    "key_side_clearance_mm": 0.4,
+    "key_spine_mm": 14,
+    "key_vertical_clearance_mm": 0.8,
+    "key_width_mm": 6,
+    "minimum_overlap_mm": 32,
+    "minimum_tip_gap_mm": 10,
+    "outer_floor_mm": 6,
+    "outer_height_mm": 126,
+    "selected_extension_index": 2,
+    "wall_mm": 3.2
+  },
+  "parts": [
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -33.0000001,
+            -30.0000001,
+            0.0
+          ],
+          [
+            47.0000001,
+            30.0000001,
+            126.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 80,
+        "extents_mm": [
+          80.0000002,
+          60.0000002,
+          126.0
+        ],
+        "faces": 32,
+        "solids": 1,
+        "volume_mm3": 76898.53976708162
+      },
+      "features": [],
+      "metadata": {
+        "assembly_poses": [
+          {
+            "rotate_xyz_deg": [
+              0,
+              0,
+              0
+            ],
+            "translate_mm": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "coupon": false,
+        "critical_z_mm": [
+          0,
+          4,
+          6,
+          101,
+          107.8,
+          126
+        ],
+        "design_load_assumption": "Stationary storage and gentle manual operation; no carrying, drive torque or load rating",
+        "handling": "Hold the broad foot when retrieving a tool. The keyed sheath protects a measured blade envelope; it is not a transport latch or a universal file handle.",
+        "key_body_bearing_z_mm": 101,
+        "minimum_exposed_feature_mm": 1.3,
+        "physical_status": "UNPRINTED / Experimental / Draft / HOLD",
+        "print_orientation": "As exported: planar base face on Z=0",
+        "quantity": 1,
+        "structural_targets_mm": {
+          "floor": 6,
+          "wall": 3.2
+        },
+        "support_policy": "Inspect the short horizontal key-window roofs. If the selected slicer generates local support, allow it inside the open tube and remove through both side ports before inserting the extension/key. Print the actual window coupon in the same orientation first.",
+        "title": "Footed protective sheath body",
+        "units": "mm"
+      },
+      "name": "guard-body",
+      "step": "guard-body.step",
+      "step_sha256": "4ef3b21a9dbe7bc6c2a8e8728a35c154379fd48e1f18dee53fcd41e2fa09fea6",
+      "stl": "guard-body.stl",
+      "stl_sha256": "5b1439b01a360ebc088f7cc1968db99c3ae706cd9a191fed2edf0c1b2d5319c0"
+    },
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -18.2,
+            -12.2,
+            0.0
+          ],
+          [
+            32.2,
+            12.2,
+            122.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 72,
+        "extents_mm": [
+          50.400000000000006,
+          24.4,
+          122.0
+        ],
+        "faces": 27,
+        "solids": 1,
+        "volume_mm3": 57856.51199999999
+      },
+      "features": [],
+      "metadata": {
+        "assembly_poses": [
+          {
+            "rotate_xyz_deg": [
+              180,
+              0,
+              0
+            ],
+            "translate_mm": [
+              0,
+              0,
+              210
+            ]
+          }
+        ],
+        "coupon": false,
+        "critical_z_mm": [
+          0,
+          4,
+          63,
+          69.8,
+          83,
+          89.8,
+          103,
+          109.8,
+          122
+        ],
+        "design_load_assumption": "Stationary storage and gentle manual operation; no carrying, drive torque or load rating",
+        "handling": "Remove the tool before changing length. Align the selected window, insert the offset key fully and verify its two outside bearing lands.",
+        "minimum_exposed_feature_mm": 1.3,
+        "physical_status": "UNPRINTED / Experimental / Draft / HOLD",
+        "print_orientation": "Print collar/cropped face down as exported; invert X180 for assembly.",
+        "protected_channel_mm": [
+          22,
+          10
+        ],
+        "quantity": 1,
+        "retained_settings": [
+          {
+            "maximum_blade_length_mm": 154,
+            "mouth_z_mm": 170
+          },
+          {
+            "maximum_blade_length_mm": 174,
+            "mouth_z_mm": 190
+          },
+          {
+            "maximum_blade_length_mm": 194,
+            "mouth_z_mm": 210
+          }
+        ],
+        "support_policy": "Inspect the short horizontal key-window roofs. If the selected slicer generates local support, allow it inside the open tube and remove through both side ports before inserting the extension/key. Print the actual window coupon in the same orientation first.",
+        "title": "Indexed telescoping guard extension",
+        "units": "mm"
+      },
+      "name": "guard-extension",
+      "step": "guard-extension.step",
+      "step_sha256": "3e0620c8cb42bb0f7f0b4054fd75ecdb25283e8ecc6e30b7c98a722b5f2ce46c",
+      "stl": "guard-extension.stl",
+      "stl_sha256": "2ff837ba0ad53dacbb1c789bda8958f54321997041772e6fc60d5c0cdd502525"
+    },
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -7.0,
+            -18.1,
+            0.0
+          ],
+          [
+            7.0,
+            13.75,
+            6.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 24,
+        "extents_mm": [
+          14.0,
+          31.85,
+          6.0
+        ],
+        "faces": 10,
+        "solids": 1,
+        "volume_mm3": 1434.6
+      },
+      "features": [],
+      "metadata": {
+        "assembly_poses": [
+          {
+            "rotate_xyz_deg": [
+              0,
+              0,
+              0
+            ],
+            "translate_mm": [
+              21.2,
+              0,
+              101
+            ]
+          }
+        ],
+        "coupon": false,
+        "critical_z_mm": [
+          0,
+          6
+        ],
+        "design_load_assumption": "Stationary storage and gentle manual operation; no carrying, drive torque or load rating",
+        "handling": "The key remains outside the protected blade channel. It is manually removable and has no snap latch; check full engagement before use.",
+        "minimum_exposed_feature_mm": 1.3,
+        "physical_status": "UNPRINTED / Experimental / Draft / HOLD",
+        "print_orientation": "As exported: planar base face on Z=0",
+        "quantity": 1,
+        "title": "Removable offset locking key",
+        "units": "mm"
+      },
+      "name": "guard-key",
+      "step": "guard-key.step",
+      "step_sha256": "f778c5cd3842322c3d98dc8a3f697d7df7937c42bd3edad6be940d3a23687647",
+      "stl": "guard-key.stl",
+      "stl_sha256": "fb508919d895e2071745ac0400f0952c241650f6594f10688c66f1e3633cde4c"
+    }
+  ],
+  "schema": 1,
+  "sources_sha256": {
+    "projects/tool-handling-systems/indexed-file-guard/params.json": "b9e49f29226aff6cbd95ec112962c51f10fcb15582f9c0fec3e704a7e60cd0e3",
+    "projects/tool-handling-systems/model.py": "2c3c84a9c40501eda9841473c07c09971d449e26eafea00276b754f50cefe538",
+    "projects/tool-handling-systems/seed_presets.py": "61ed95d252261a51abacf6413665e08c2600aa6aa0bfae1619298ef96981f471",
+    "projects/tool-handling-systems/verification.py": "dbbe0350c203f74083bb4312314a698fa2ce350c1c14a6bdcb8d97444155c52c",
+    "requirements-fabrication.txt": "077e310843d78b42740577e6892c8bf5bfcdbe20b823735e674a1a600d1051c8",
+    "requirements-fabrication3.txt": "1e94dc3a3f6001bad4afdeb0ff56b44ea84cf2888a89ba5d3f4606085d8db45a",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fab3lib.py": "67a953ab3035e6a56e45f0fa3ecb1e37ecda486466df4422336ae088ee2b24cc",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication3.py": "9de3ee8f9d783791c4be50077c72ee6620dd012464582f33fbb0c511e9701df9"
+  },
+  "status": "EXPORTED_PENDING_INDEPENDENT_VALIDATION",
+  "units": "mm",
+  "variant": "indexed-file-guard",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

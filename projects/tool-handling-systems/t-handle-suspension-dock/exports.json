@@ -1,0 +1,338 @@
+{
+  "coordinates": "right handed; X width, +Y rear, +Z print-up; bed Z=0",
+  "disposition": "Experimental / Draft / HOLD; unprinted",
+  "export_settings": {
+    "absolute_linear_deflection_mm": 0.01,
+    "angular_deflection_rad": 0.08,
+    "binary_stl": true,
+    "relative_deflection": false
+  },
+  "family": "tool-handling-systems",
+  "parameters": {
+    "base_depth_mm": 100,
+    "base_width_mm": 224,
+    "base_window_depth_mm": 52,
+    "base_window_width_mm": 100,
+    "bridge_depth_mm": 36,
+    "bridge_mm": 6.4,
+    "bridge_width_mm": 210,
+    "driver_pitch_mm": 50,
+    "drivers": [
+      {
+        "assumed_mass_g": 100,
+        "handle_diameter_mm": 14,
+        "handle_length_mm": 38,
+        "stem_diameter_mm": 6,
+        "stem_length_mm": 100
+      },
+      {
+        "assumed_mass_g": 100,
+        "handle_diameter_mm": 14,
+        "handle_length_mm": 40,
+        "stem_diameter_mm": 8,
+        "stem_length_mm": 110
+      },
+      {
+        "assumed_mass_g": 100,
+        "handle_diameter_mm": 14,
+        "handle_length_mm": 42,
+        "stem_diameter_mm": 10,
+        "stem_length_mm": 115
+      }
+    ],
+    "fit_clearance_mm": 0.35,
+    "floor_mm": 6,
+    "minimum_handle_gap_mm": 8,
+    "minimum_tip_gap_mm": 10,
+    "receiver_wall_mm": 6,
+    "root_depth_mm": 14,
+    "root_width_mm": 26,
+    "shoulder_width_mm": 42,
+    "stem_total_clearance_mm": 0.8,
+    "tongue_width_mm": 16,
+    "upper_seat_y_mm": 126,
+    "upper_shoulder_mm": 28,
+    "upright_length_mm": 140,
+    "upright_thickness_mm": 8,
+    "upright_x_mm": 86
+  },
+  "parts": [
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -112.0,
+            -50.0,
+            0.0
+          ],
+          [
+            112.0,
+            50.0,
+            20.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 96,
+        "extents_mm": [
+          224.0,
+          100.0,
+          20.0
+        ],
+        "faces": 38,
+        "solids": 1,
+        "volume_mm3": 119126.40000000004
+      },
+      "features": [],
+      "metadata": {
+        "assembly_poses": [
+          {
+            "rotate_xyz_deg": [
+              0,
+              0,
+              0
+            ],
+            "translate_mm": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "critical_z_mm": [
+          0,
+          6,
+          20
+        ],
+        "design_load_assumption": "Stationary storage and gentle manual operation; no carrying, drive torque or load rating",
+        "minimum_exposed_feature_mm": 1.3,
+        "physical_status": "UNPRINTED / Experimental / Draft / HOLD",
+        "print_orientation": "As exported: planar base face on Z=0",
+        "quantity": 1,
+        "root_bearing_z_mm": 6,
+        "root_socket_mm": [
+          26.7,
+          8.7,
+          14
+        ],
+        "structural_targets_mm": {
+          "floor": 6,
+          "receiver_wall": 6
+        },
+        "title": "Broad open suspension base",
+        "units": "mm"
+      },
+      "name": "suspension-base",
+      "step": "suspension-base.step",
+      "step_sha256": "ee022506ac5765a78aa524ceef6fc023ed41757df7aa161f83e4ff0a555a541b",
+      "stl": "suspension-base.stl",
+      "stl_sha256": "7d1b253abdda055afb0ccd28c04682c851d5237988e1661beb692995fe1dd926"
+    },
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -21.0,
+            0.0,
+            0.0
+          ],
+          [
+            21.0,
+            140.0,
+            8.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 63,
+        "extents_mm": [
+          42.0,
+          140.0,
+          8.0
+        ],
+        "faces": 23,
+        "solids": 1,
+        "volume_mm3": 31304.000000000004
+      },
+      "features": [],
+      "metadata": {
+        "assembly_poses": [
+          {
+            "rotate_xyz_deg": [
+              90,
+              0,
+              0
+            ],
+            "translate_mm": [
+              -86,
+              4.0,
+              6
+            ]
+          },
+          {
+            "rotate_xyz_deg": [
+              90,
+              0,
+              0
+            ],
+            "translate_mm": [
+              86,
+              4.0,
+              6
+            ]
+          }
+        ],
+        "critical_z_mm": [
+          0,
+          8
+        ],
+        "design_load_assumption": "Stationary storage and gentle manual operation; no carrying, drive torque or load rating",
+        "handling": "Insert the two uprights fully into their separate base sockets before seating the bridge.",
+        "minimum_exposed_feature_mm": 1.3,
+        "physical_status": "UNPRINTED / Experimental / Draft / HOLD",
+        "print_orientation": "Print flat as exported; rotate X90 for assembly.",
+        "quantity": 2,
+        "root_mm": [
+          26,
+          8,
+          14
+        ],
+        "title": "Flat-printed trussed suspension upright",
+        "units": "mm",
+        "upper_shoulder_assembly_z_mm": 132
+      },
+      "name": "suspension-upright",
+      "step": "suspension-upright.step",
+      "step_sha256": "a0628eb6e92960c98db0c7c5d5847b507dfaf1d4ce0d3eea68c77bd13002ffeb",
+      "stl": "suspension-upright.stl",
+      "stl_sha256": "6ee9d5cef1aa17cd724cea5d3db034cfe2fdb4734fdbdf4c551d9e2acaa1f75e"
+    },
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -105.0,
+            -18.0,
+            0.0
+          ],
+          [
+            105.0,
+            18.0,
+            6.4
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 84,
+        "extents_mm": [
+          210.0,
+          36.0,
+          6.4
+        ],
+        "faces": 30,
+        "solids": 1,
+        "volume_mm3": 42674.217962791445
+      },
+      "features": [
+        {
+          "assumed_mass_g": 100,
+          "bridge_top_z_mm": 138.4,
+          "centre_x_mm": -50.0,
+          "handle_axis_z_mm": 145.4,
+          "handle_diameter_mm": 14,
+          "handle_length_mm": 38,
+          "index": 0,
+          "kind": "t_handle",
+          "slot_width_mm": 6.8,
+          "stem_diameter_mm": 6,
+          "stem_length_mm": 100
+        },
+        {
+          "assumed_mass_g": 100,
+          "bridge_top_z_mm": 138.4,
+          "centre_x_mm": 0.0,
+          "handle_axis_z_mm": 145.4,
+          "handle_diameter_mm": 14,
+          "handle_length_mm": 40,
+          "index": 1,
+          "kind": "t_handle",
+          "slot_width_mm": 8.8,
+          "stem_diameter_mm": 8,
+          "stem_length_mm": 110
+        },
+        {
+          "assumed_mass_g": 100,
+          "bridge_top_z_mm": 138.4,
+          "centre_x_mm": 50.0,
+          "handle_axis_z_mm": 145.4,
+          "handle_diameter_mm": 14,
+          "handle_length_mm": 42,
+          "index": 2,
+          "kind": "t_handle",
+          "slot_width_mm": 10.8,
+          "stem_diameter_mm": 10,
+          "stem_length_mm": 115
+        }
+      ],
+      "metadata": {
+        "assembly_poses": [
+          {
+            "rotate_xyz_deg": [
+              0,
+              0,
+              0
+            ],
+            "translate_mm": [
+              0,
+              0,
+              132
+            ]
+          }
+        ],
+        "critical_z_mm": [
+          0,
+          6.4
+        ],
+        "design_load_assumption": "Stationary storage and gentle manual operation; no carrying, drive torque or load rating",
+        "handling": "Cross-handles bear on the bridge while stems hang clear. Lift the handle, then withdraw forwards through its open throat. No clamp pressure on stems.",
+        "minimum_exposed_feature_mm": 1.3,
+        "physical_status": "UNPRINTED / Experimental / Draft / HOLD",
+        "print_orientation": "As exported: planar base face on Z=0",
+        "quantity": 1,
+        "shoulder_contact_width_each_upright_mm": 11.3,
+        "support_assumption": "All three printable part types use broad flat faces; supports are not intended.",
+        "title": "Open-loading cross-handle suspension bridge",
+        "units": "mm"
+      },
+      "name": "suspension-bridge",
+      "step": "suspension-bridge.step",
+      "step_sha256": "0a0306fac70eda9496c3834af0f3fa76f47da4446a4901e6ab410797c959ec08",
+      "stl": "suspension-bridge.stl",
+      "stl_sha256": "351ff61dfdd2e32012aac9ed62f02b403abc1b46aac36146779eb5ea995b618a"
+    }
+  ],
+  "schema": 1,
+  "sources_sha256": {
+    "projects/tool-handling-systems/model.py": "2c3c84a9c40501eda9841473c07c09971d449e26eafea00276b754f50cefe538",
+    "projects/tool-handling-systems/seed_presets.py": "61ed95d252261a51abacf6413665e08c2600aa6aa0bfae1619298ef96981f471",
+    "projects/tool-handling-systems/t-handle-suspension-dock/params.json": "6f470daba177504d36f56256af4c861d562ee250a501730f1911bb65ad7eef22",
+    "projects/tool-handling-systems/verification.py": "dbbe0350c203f74083bb4312314a698fa2ce350c1c14a6bdcb8d97444155c52c",
+    "requirements-fabrication.txt": "077e310843d78b42740577e6892c8bf5bfcdbe20b823735e674a1a600d1051c8",
+    "requirements-fabrication3.txt": "1e94dc3a3f6001bad4afdeb0ff56b44ea84cf2888a89ba5d3f4606085d8db45a",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fab3lib.py": "67a953ab3035e6a56e45f0fa3ecb1e37ecda486466df4422336ae088ee2b24cc",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication3.py": "9de3ee8f9d783791c4be50077c72ee6620dd012464582f33fbb0c511e9701df9"
+  },
+  "status": "EXPORTED_PENDING_INDEPENDENT_VALIDATION",
+  "units": "mm",
+  "variant": "t-handle-suspension-dock",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

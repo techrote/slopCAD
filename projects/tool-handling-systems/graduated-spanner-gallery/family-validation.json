@@ -1,0 +1,2132 @@
+{
+  "disposition": "Experimental / Draft / HOLD; unprinted",
+  "evidence": {
+    "source": "Actual final STL and independently imported final STEP",
+    "step_sha256": {
+      "spanner-gallery": "de43677f92d90103068216fa199f4484c41baa950b4ae2b9d23455f324157730"
+    },
+    "stl_sha256": {
+      "spanner-gallery": "fc8146860fffd8b85e432b324d0fc55a424e6ac734a3239663980284ad493647"
+    }
+  },
+  "exports_sha256": "1311bfad580f6df1b402441acc7f0601c8e7c5dc1abc90acaf005268058fadcf",
+  "family": "tool-handling-systems",
+  "limitations": [
+    "No physical prints, fitted hardware, load testing or wear testing.",
+    "All instrument/tool envelopes are editable assumptions requiring measurement.",
+    "Finite sectional and displacement witnesses do not establish a global minimum-thickness or continuous-motion theorem.",
+    "Slicer evidence is separate; these receipts alone do not qualify a print."
+  ],
+  "mechanisms": {
+    "actual_floor_frame": {
+      "components": 1,
+      "holes": 15,
+      "minimum_hole_to_exterior_mm": 11.0,
+      "minimum_hole_to_hole_mm": 5.999999999999999,
+      "offset_core_components": [
+        1
+      ],
+      "solid_area_mm2": 38249.99990081787
+    },
+    "loaded_neighbours": [
+      {
+        "actual_envelope_gap_mm": 22.0,
+        "indices": [
+          0,
+          1
+        ]
+      },
+      {
+        "actual_envelope_gap_mm": 62.0,
+        "indices": [
+          0,
+          2
+        ]
+      },
+      {
+        "actual_envelope_gap_mm": 102.03920815059278,
+        "indices": [
+          0,
+          3
+        ]
+      },
+      {
+        "actual_envelope_gap_mm": 142.40786495134319,
+        "indices": [
+          0,
+          4
+        ]
+      },
+      {
+        "actual_envelope_gap_mm": 18.0,
+        "indices": [
+          1,
+          2
+        ]
+      },
+      {
+        "actual_envelope_gap_mm": 58.0,
+        "indices": [
+          1,
+          3
+        ]
+      },
+      {
+        "actual_envelope_gap_mm": 98.01147891956329,
+        "indices": [
+          1,
+          4
+        ]
+      },
+      {
+        "actual_envelope_gap_mm": 14.0,
+        "indices": [
+          2,
+          3
+        ]
+      },
+      {
+        "actual_envelope_gap_mm": 54.0,
+        "indices": [
+          2,
+          4
+        ]
+      },
+      {
+        "actual_envelope_gap_mm": 10.0,
+        "indices": [
+          3,
+          4
+        ]
+      }
+    ],
+    "stability": {
+      "items": [
+        {
+          "centre_of_mass_mm": [
+            0.061186025548808594,
+            5.380066640487492e-15,
+            2.779633794353044
+          ],
+          "inside_hull_margin_mm": 106.0,
+          "item": "spanner-gallery"
+        },
+        {
+          "centre_of_mass_mm": [
+            -83.99999999999999,
+            -2.598556290779795e-15,
+            12.0
+          ],
+          "inside_hull_margin_mm": 23.000000000000014,
+          "item": "spanner-0"
+        },
+        {
+          "centre_of_mass_mm": [
+            -42.0,
+            1.7164325581937782e-15,
+            14.25
+          ],
+          "inside_hull_margin_mm": 65.0,
+          "item": "spanner-1"
+        },
+        {
+          "centre_of_mass_mm": [
+            -9.958787950023451e-17,
+            -2.2916401934435986e-15,
+            16.499999999999996
+          ],
+          "inside_hull_margin_mm": 106.0,
+          "item": "spanner-2"
+        },
+        {
+          "centre_of_mass_mm": [
+            42.0,
+            1.0021980184825656e-14,
+            18.750000000000007
+          ],
+          "inside_hull_margin_mm": 65.0,
+          "item": "spanner-3"
+        },
+        {
+          "centre_of_mass_mm": [
+            84.0,
+            0.0,
+            21.0
+          ],
+          "inside_hull_margin_mm": 23.0,
+          "item": "spanner-4"
+        }
+      ],
+      "scope": "Every declared component/tool centre is inside the actual bed-contact convex hull, so any positive weighting is statically inside it. Empty homogeneous printed solids and uniform assumed tool envelopes; no lateral-force, tipping impulse, grip, friction or carrying claim.",
+      "status": "PASS"
+    },
+    "tools": [
+      {
+        "actual_finger_window_width_mm": 24.0,
+        "actual_head_floor": {
+          "actual_floor_z_mm": 4.0,
+          "actual_remaining_floor_mm": 4.0,
+          "xy_mm": [
+            -84.0,
+            49.0
+          ]
+        },
+        "actual_supports": [
+          {
+            "actual_channel_width_mm": 9.199996948242188,
+            "cheeks": {
+              "end_xy_mm": [
+                -76.10000152587891,
+                -25.2
+              ],
+              "material_widths_mm": [
+                3.2000045776367188,
+                3.2000045776367188
+              ],
+              "required_mm": 3.2,
+              "start_xy_mm": [
+                -91.89999847412109,
+                -25.2
+              ],
+              "z_mm": 10.5
+            },
+            "y_mm": -25.2
+          },
+          {
+            "actual_channel_width_mm": 9.199996948242188,
+            "cheeks": {
+              "end_xy_mm": [
+                -76.10000152587891,
+                25.2
+              ],
+              "material_widths_mm": [
+                3.2000045776367188,
+                3.2000045776367188
+              ],
+              "required_mm": 3.2,
+              "start_xy_mm": [
+                -91.89999847412109,
+                25.2
+              ],
+              "z_mm": 10.5
+            },
+            "y_mm": 25.2
+          }
+        ],
+        "bearing": {
+          "contact_area_mm2": 128.0,
+          "contact_patches": [
+            {
+              "area_mm2": 64.0,
+              "z_mm": 10.0
+            },
+            {
+              "area_mm2": 64.0,
+              "z_mm": 10.0
+            }
+          ],
+          "downward_intersection_mm3": 6.400000000000091,
+          "downward_probe_mm": 0.05,
+          "expected_contact_fraction": 1.0,
+          "gap_mm": 0.0,
+          "lifted_horizontal_contact_area_mm2": 0.0,
+          "lifted_negative_rejected": true,
+          "negative_lift_mm": 0.2,
+          "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+          "seated_intersection_mm3": 0.0,
+          "status": "PASS"
+        },
+        "head_floor_clearance_mm": 6.0,
+        "index": 0,
+        "scope": "Two measured flat noncritical waist patches; conservative rectangular head and waist envelope, no manufacturer jaw profile.",
+        "withdrawal": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "samples": [
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 1.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 5.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 25.0
+            }
+          ],
+          "scope": "Named finite sample positions, not a continuous swept-volume proof",
+          "status": "PASS"
+        }
+      },
+      {
+        "actual_finger_window_width_mm": 24.0,
+        "actual_head_floor": {
+          "actual_floor_z_mm": 4.0,
+          "actual_remaining_floor_mm": 4.0,
+          "xy_mm": [
+            -42.0,
+            58.0
+          ]
+        },
+        "actual_supports": [
+          {
+            "actual_channel_width_mm": 10.199996948242188,
+            "cheeks": {
+              "end_xy_mm": [
+                -33.6000015258789,
+                -29.4
+              ],
+              "material_widths_mm": [
+                3.200000762939453,
+                3.200000762939453
+              ],
+              "required_mm": 3.2,
+              "start_xy_mm": [
+                -50.3999984741211,
+                -29.4
+              ],
+              "z_mm": 12.5
+            },
+            "y_mm": -29.4
+          },
+          {
+            "actual_channel_width_mm": 10.199996948242188,
+            "cheeks": {
+              "end_xy_mm": [
+                -33.6000015258789,
+                29.4
+              ],
+              "material_widths_mm": [
+                3.200000762939453,
+                3.200000762939453
+              ],
+              "required_mm": 3.2,
+              "start_xy_mm": [
+                -50.3999984741211,
+                29.4
+              ],
+              "z_mm": 12.5
+            },
+            "y_mm": 29.4
+          }
+        ],
+        "bearing": {
+          "contact_area_mm2": 144.0,
+          "contact_patches": [
+            {
+              "area_mm2": 72.0,
+              "z_mm": 12.0
+            },
+            {
+              "area_mm2": 72.0,
+              "z_mm": 12.0
+            }
+          ],
+          "downward_intersection_mm3": 7.200000000000102,
+          "downward_probe_mm": 0.05,
+          "expected_contact_fraction": 1.0,
+          "gap_mm": 0.0,
+          "lifted_horizontal_contact_area_mm2": 0.0,
+          "lifted_negative_rejected": true,
+          "negative_lift_mm": 0.2,
+          "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+          "seated_intersection_mm3": 0.0,
+          "status": "PASS"
+        },
+        "head_floor_clearance_mm": 8.0,
+        "index": 1,
+        "scope": "Two measured flat noncritical waist patches; conservative rectangular head and waist envelope, no manufacturer jaw profile.",
+        "withdrawal": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "samples": [
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 1.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 5.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 25.0
+            }
+          ],
+          "scope": "Named finite sample positions, not a continuous swept-volume proof",
+          "status": "PASS"
+        }
+      },
+      {
+        "actual_finger_window_width_mm": 24.0,
+        "actual_head_floor": {
+          "actual_floor_z_mm": 4.0,
+          "actual_remaining_floor_mm": 4.0,
+          "xy_mm": [
+            0.0,
+            67.0
+          ]
+        },
+        "actual_supports": [
+          {
+            "actual_channel_width_mm": 12.199999809265137,
+            "cheeks": {
+              "end_xy_mm": [
+                9.399999904632567,
+                -33.6
+              ],
+              "material_widths_mm": [
+                3.200000286102295,
+                3.200000286102295
+              ],
+              "required_mm": 3.2,
+              "start_xy_mm": [
+                -9.399999904632567,
+                -33.6
+              ],
+              "z_mm": 14.5
+            },
+            "y_mm": -33.6
+          },
+          {
+            "actual_channel_width_mm": 12.199999809265137,
+            "cheeks": {
+              "end_xy_mm": [
+                9.399999904632567,
+                33.6
+              ],
+              "material_widths_mm": [
+                3.200000286102295,
+                3.200000286102295
+              ],
+              "required_mm": 3.2,
+              "start_xy_mm": [
+                -9.399999904632567,
+                33.6
+              ],
+              "z_mm": 14.5
+            },
+            "y_mm": 33.6
+          }
+        ],
+        "bearing": {
+          "contact_area_mm2": 176.0,
+          "contact_patches": [
+            {
+              "area_mm2": 88.0,
+              "z_mm": 14.0
+            },
+            {
+              "area_mm2": 88.0,
+              "z_mm": 14.0
+            }
+          ],
+          "downward_intersection_mm3": 8.800000000000125,
+          "downward_probe_mm": 0.05,
+          "expected_contact_fraction": 1.0,
+          "gap_mm": 0.0,
+          "lifted_horizontal_contact_area_mm2": 0.0,
+          "lifted_negative_rejected": true,
+          "negative_lift_mm": 0.2,
+          "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+          "seated_intersection_mm3": 0.0,
+          "status": "PASS"
+        },
+        "head_floor_clearance_mm": 10.0,
+        "index": 2,
+        "scope": "Two measured flat noncritical waist patches; conservative rectangular head and waist envelope, no manufacturer jaw profile.",
+        "withdrawal": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "samples": [
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 1.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 5.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 25.0
+            }
+          ],
+          "scope": "Named finite sample positions, not a continuous swept-volume proof",
+          "status": "PASS"
+        }
+      },
+      {
+        "actual_finger_window_width_mm": 24.0,
+        "actual_head_floor": {
+          "actual_floor_z_mm": 4.0,
+          "actual_remaining_floor_mm": 4.0,
+          "xy_mm": [
+            42.0,
+            76.0
+          ]
+        },
+        "actual_supports": [
+          {
+            "actual_channel_width_mm": 13.199996948242188,
+            "cheeks": {
+              "end_xy_mm": [
+                51.8999984741211,
+                -37.8
+              ],
+              "material_widths_mm": [
+                3.200000762939453,
+                3.200000762939453
+              ],
+              "required_mm": 3.2,
+              "start_xy_mm": [
+                32.1000015258789,
+                -37.8
+              ],
+              "z_mm": 16.5
+            },
+            "y_mm": -37.8
+          },
+          {
+            "actual_channel_width_mm": 13.199996948242188,
+            "cheeks": {
+              "end_xy_mm": [
+                51.8999984741211,
+                37.8
+              ],
+              "material_widths_mm": [
+                3.200000762939453,
+                3.200000762939453
+              ],
+              "required_mm": 3.2,
+              "start_xy_mm": [
+                32.1000015258789,
+                37.8
+              ],
+              "z_mm": 16.5
+            },
+            "y_mm": 37.8
+          }
+        ],
+        "bearing": {
+          "contact_area_mm2": 192.0,
+          "contact_patches": [
+            {
+              "area_mm2": 96.0,
+              "z_mm": 16.0
+            },
+            {
+              "area_mm2": 96.0,
+              "z_mm": 16.0
+            }
+          ],
+          "downward_intersection_mm3": 9.60000000000014,
+          "downward_probe_mm": 0.05,
+          "expected_contact_fraction": 1.0,
+          "gap_mm": 0.0,
+          "lifted_horizontal_contact_area_mm2": 0.0,
+          "lifted_negative_rejected": true,
+          "negative_lift_mm": 0.2,
+          "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+          "seated_intersection_mm3": 0.0,
+          "status": "PASS"
+        },
+        "head_floor_clearance_mm": 12.0,
+        "index": 3,
+        "scope": "Two measured flat noncritical waist patches; conservative rectangular head and waist envelope, no manufacturer jaw profile.",
+        "withdrawal": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "samples": [
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 1.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 5.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 25.0
+            }
+          ],
+          "scope": "Named finite sample positions, not a continuous swept-volume proof",
+          "status": "PASS"
+        }
+      },
+      {
+        "actual_finger_window_width_mm": 24.0,
+        "actual_head_floor": {
+          "actual_floor_z_mm": 4.0,
+          "actual_remaining_floor_mm": 4.0,
+          "xy_mm": [
+            84.0,
+            85.0
+          ]
+        },
+        "actual_supports": [
+          {
+            "actual_channel_width_mm": 15.199996948242188,
+            "cheeks": {
+              "end_xy_mm": [
+                94.89999847412109,
+                -42.0
+              ],
+              "material_widths_mm": [
+                3.2000045776367188,
+                3.2000045776367188
+              ],
+              "required_mm": 3.2,
+              "start_xy_mm": [
+                73.10000152587891,
+                -42.0
+              ],
+              "z_mm": 18.5
+            },
+            "y_mm": -42.0
+          },
+          {
+            "actual_channel_width_mm": 15.199996948242188,
+            "cheeks": {
+              "end_xy_mm": [
+                94.89999847412109,
+                42.0
+              ],
+              "material_widths_mm": [
+                3.2000045776367188,
+                3.2000045776367188
+              ],
+              "required_mm": 3.2,
+              "start_xy_mm": [
+                73.10000152587891,
+                42.0
+              ],
+              "z_mm": 18.5
+            },
+            "y_mm": 42.0
+          }
+        ],
+        "bearing": {
+          "contact_area_mm2": 223.99999999999994,
+          "contact_patches": [
+            {
+              "area_mm2": 111.99999999999997,
+              "z_mm": 18.0
+            },
+            {
+              "area_mm2": 111.99999999999997,
+              "z_mm": 18.0
+            }
+          ],
+          "downward_intersection_mm3": 11.200000000000163,
+          "downward_probe_mm": 0.05,
+          "expected_contact_fraction": 0.9999999999999998,
+          "gap_mm": 0.0,
+          "lifted_horizontal_contact_area_mm2": 0.0,
+          "lifted_negative_rejected": true,
+          "negative_lift_mm": 0.2,
+          "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+          "seated_intersection_mm3": 0.0,
+          "status": "PASS"
+        },
+        "head_floor_clearance_mm": 14.0,
+        "index": 4,
+        "scope": "Two measured flat noncritical waist patches; conservative rectangular head and waist envelope, no manufacturer jaw profile.",
+        "withdrawal": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "samples": [
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 1.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 5.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 25.0
+            }
+          ],
+          "scope": "Named finite sample positions, not a continuous swept-volume proof",
+          "status": "PASS"
+        }
+      }
+    ]
+  },
+  "parts": {
+    "spanner-gallery": {
+      "all_horizontal_faces": [
+        {
+          "components": 1,
+          "holes": 5,
+          "minimum_hole_to_exterior_mm": 11.0,
+          "minimum_hole_to_hole_mm": 18.0,
+          "normal_z": -1,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 39722.00004577637,
+          "z_mm": 0.0
+        },
+        {
+          "components": 1,
+          "holes": 15,
+          "minimum_hole_to_exterior_mm": 11.0,
+          "minimum_hole_to_hole_mm": 5.999999999999999,
+          "normal_z": 1,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 38249.99990081787,
+          "z_mm": 4.0
+        },
+        {
+          "components": 2,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "normal_z": 1,
+          "offset_core_components": [
+            1,
+            1
+          ],
+          "solid_area_mm2": 147.199951171875,
+          "z_mm": 10.0
+        },
+        {
+          "components": 2,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "normal_z": 1,
+          "offset_core_components": [
+            1,
+            1
+          ],
+          "solid_area_mm2": 163.19999008177547,
+          "z_mm": 12.0
+        },
+        {
+          "components": 4,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "normal_z": 1,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 102.400146484375,
+          "z_mm": 13.2
+        },
+        {
+          "components": 2,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "normal_z": 1,
+          "offset_core_components": [
+            1,
+            1
+          ],
+          "solid_area_mm2": 195.19995040893627,
+          "z_mm": 14.0
+        },
+        {
+          "components": 4,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "normal_z": 1,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 102.40004882813082,
+          "z_mm": 15.2
+        },
+        {
+          "components": 2,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "normal_z": 1,
+          "offset_core_components": [
+            1,
+            1
+          ],
+          "solid_area_mm2": 211.199951171875,
+          "z_mm": 16.0
+        },
+        {
+          "components": 4,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "normal_z": 1,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 102.39998474120875,
+          "z_mm": 17.2
+        },
+        {
+          "components": 2,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "normal_z": 1,
+          "offset_core_components": [
+            1,
+            1
+          ],
+          "solid_area_mm2": 243.199951171875,
+          "z_mm": 18.0
+        },
+        {
+          "components": 4,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "normal_z": 1,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 102.4000244140625,
+          "z_mm": 19.2
+        },
+        {
+          "components": 4,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "normal_z": 1,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 102.400146484375,
+          "z_mm": 21.2
+        }
+      ],
+      "minimum_exposed_feature_mm": 1.3,
+      "scope": "Every actual horizontal triangle-face union, both normal signs; 0.9 mm horizontal sections and \u00b10.001/0.05 mm around actual/declared transitions. Complete cutter/exterior boundary distances and offset cores. Finite scoped measurements, not a global thickness theorem.",
+      "sections": [
+        {
+          "components": 1,
+          "holes": 5,
+          "minimum_hole_to_exterior_mm": 11.0,
+          "minimum_hole_to_hole_mm": 18.0,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 39722.000045776374,
+          "z_mm": 0.001
+        },
+        {
+          "components": 1,
+          "holes": 5,
+          "minimum_hole_to_exterior_mm": 11.0,
+          "minimum_hole_to_hole_mm": 17.999999999999996,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 39722.00004577636,
+          "z_mm": 0.05
+        },
+        {
+          "components": 1,
+          "holes": 5,
+          "minimum_hole_to_exterior_mm": 11.000000000000002,
+          "minimum_hole_to_hole_mm": 17.999999999999996,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 39722.00004577637,
+          "z_mm": 0.3
+        },
+        {
+          "components": 1,
+          "holes": 5,
+          "minimum_hole_to_exterior_mm": 11.0,
+          "minimum_hole_to_hole_mm": 18.0,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 39722.00004577636,
+          "z_mm": 1.2
+        },
+        {
+          "components": 1,
+          "holes": 5,
+          "minimum_hole_to_exterior_mm": 10.999999999999998,
+          "minimum_hole_to_hole_mm": 17.999999999999996,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 39722.00004577637,
+          "z_mm": 2.1
+        },
+        {
+          "components": 1,
+          "holes": 5,
+          "minimum_hole_to_exterior_mm": 11.0,
+          "minimum_hole_to_hole_mm": 17.999999999999996,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 39722.00004577637,
+          "z_mm": 3.0
+        },
+        {
+          "components": 1,
+          "holes": 5,
+          "minimum_hole_to_exterior_mm": 11.0,
+          "minimum_hole_to_hole_mm": 18.0,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 39722.00004577637,
+          "z_mm": 3.9
+        },
+        {
+          "components": 1,
+          "holes": 5,
+          "minimum_hole_to_exterior_mm": 11.0,
+          "minimum_hole_to_hole_mm": 17.999999999999996,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 39722.00004577636,
+          "z_mm": 3.95
+        },
+        {
+          "components": 1,
+          "holes": 5,
+          "minimum_hole_to_exterior_mm": 11.0,
+          "minimum_hole_to_hole_mm": 18.0,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 39722.000045776374,
+          "z_mm": 3.999
+        },
+        {
+          "components": 10,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1472.0001449584888,
+          "z_mm": 4.001
+        },
+        {
+          "components": 10,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1472.0001449584888,
+          "z_mm": 4.05
+        },
+        {
+          "components": 10,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1472.0001449584888,
+          "z_mm": 4.8
+        },
+        {
+          "components": 10,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1472.0001449584888,
+          "z_mm": 5.7
+        },
+        {
+          "components": 10,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1472.0001449584888,
+          "z_mm": 6.6
+        },
+        {
+          "components": 10,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1472.0001449584888,
+          "z_mm": 7.5
+        },
+        {
+          "components": 10,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1472.0001449584888,
+          "z_mm": 8.4
+        },
+        {
+          "components": 10,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1472.0001449584888,
+          "z_mm": 9.3
+        },
+        {
+          "components": 10,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1472.0001449584888,
+          "z_mm": 9.95
+        },
+        {
+          "components": 10,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1472.0001449584888,
+          "z_mm": 9.999
+        },
+        {
+          "components": 12,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1324.8001937866138,
+          "z_mm": 10.001
+        },
+        {
+          "components": 12,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1324.8001937866138,
+          "z_mm": 10.05
+        },
+        {
+          "components": 12,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1324.8001937866138,
+          "z_mm": 10.2
+        },
+        {
+          "components": 12,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1324.8001937866138,
+          "z_mm": 11.1
+        },
+        {
+          "components": 12,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1324.8001937866138,
+          "z_mm": 11.95
+        },
+        {
+          "components": 12,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1324.8001937866138,
+          "z_mm": 11.999
+        },
+        {
+          "components": 14,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1161.6002037048383,
+          "z_mm": 12.0
+        },
+        {
+          "components": 14,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1161.6002037048383,
+          "z_mm": 12.001
+        },
+        {
+          "components": 14,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1161.6002037048383,
+          "z_mm": 12.05
+        },
+        {
+          "components": 14,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1161.6002037048383,
+          "z_mm": 12.9
+        },
+        {
+          "components": 14,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1161.6002037048383,
+          "z_mm": 13.15
+        },
+        {
+          "components": 14,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1161.6002037048383,
+          "z_mm": 13.199
+        },
+        {
+          "components": 10,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1059.2000572204633,
+          "z_mm": 13.201
+        },
+        {
+          "components": 10,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1059.2000572204633,
+          "z_mm": 13.25
+        },
+        {
+          "components": 10,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1059.2000572204633,
+          "z_mm": 13.8
+        },
+        {
+          "components": 10,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1059.2000572204633,
+          "z_mm": 13.95
+        },
+        {
+          "components": 10,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1059.2000572204633,
+          "z_mm": 13.999
+        },
+        {
+          "components": 12,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 864.0001068115271,
+          "z_mm": 14.001
+        },
+        {
+          "components": 12,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 864.0001068115271,
+          "z_mm": 14.05
+        },
+        {
+          "components": 12,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 864.0001068115271,
+          "z_mm": 14.7
+        },
+        {
+          "components": 12,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 864.0001068115271,
+          "z_mm": 15.15
+        },
+        {
+          "components": 12,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 864.0001068115271,
+          "z_mm": 15.199
+        },
+        {
+          "components": 8,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 761.6000579833963,
+          "z_mm": 15.201
+        },
+        {
+          "components": 8,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 761.6000579833963,
+          "z_mm": 15.25
+        },
+        {
+          "components": 8,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 761.6000579833963,
+          "z_mm": 15.6
+        },
+        {
+          "components": 8,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 761.6000579833963,
+          "z_mm": 15.95
+        },
+        {
+          "components": 8,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 761.6000579833963,
+          "z_mm": 15.999
+        },
+        {
+          "components": 10,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 550.4001068115213,
+          "z_mm": 16.001
+        },
+        {
+          "components": 10,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 550.4001068115213,
+          "z_mm": 16.05
+        },
+        {
+          "components": 10,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 550.4001068115213,
+          "z_mm": 16.5
+        },
+        {
+          "components": 10,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 550.4001068115213,
+          "z_mm": 17.15
+        },
+        {
+          "components": 10,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 550.4001068115213,
+          "z_mm": 17.199
+        },
+        {
+          "components": 6,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 448.0001220703125,
+          "z_mm": 17.201
+        },
+        {
+          "components": 6,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 448.0001220703125,
+          "z_mm": 17.25
+        },
+        {
+          "components": 6,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 448.0001220703125,
+          "z_mm": 17.4
+        },
+        {
+          "components": 6,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 448.0001220703125,
+          "z_mm": 17.95
+        },
+        {
+          "components": 6,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 448.0001220703125,
+          "z_mm": 17.999
+        },
+        {
+          "components": 8,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 204.8001708984375,
+          "z_mm": 18.001
+        },
+        {
+          "components": 8,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 204.8001708984375,
+          "z_mm": 18.05
+        },
+        {
+          "components": 8,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 204.8001708984375,
+          "z_mm": 18.3
+        },
+        {
+          "components": 8,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 204.8001708984375,
+          "z_mm": 19.15
+        },
+        {
+          "components": 8,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 204.8001708984375,
+          "z_mm": 19.199
+        },
+        {
+          "components": 8,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 204.80015740645538,
+          "z_mm": 19.2
+        },
+        {
+          "components": 4,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 102.400146484375,
+          "z_mm": 19.201
+        },
+        {
+          "components": 4,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 102.400146484375,
+          "z_mm": 19.25
+        },
+        {
+          "components": 4,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 102.400146484375,
+          "z_mm": 20.1
+        },
+        {
+          "components": 4,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 102.400146484375,
+          "z_mm": 21.0
+        },
+        {
+          "components": 4,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 102.400146484375,
+          "z_mm": 21.15
+        },
+        {
+          "components": 4,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 102.400146484375,
+          "z_mm": 21.199
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  "sources_sha256": {
+    "projects/tool-handling-systems/graduated-spanner-gallery/params.json": "ff153ec4279e75989d49a25b8612378dcf396e9b4b8449fc0b6152e208c89439",
+    "projects/tool-handling-systems/model.py": "2c3c84a9c40501eda9841473c07c09971d449e26eafea00276b754f50cefe538",
+    "projects/tool-handling-systems/seed_presets.py": "61ed95d252261a51abacf6413665e08c2600aa6aa0bfae1619298ef96981f471",
+    "projects/tool-handling-systems/verification.py": "dbbe0350c203f74083bb4312314a698fa2ce350c1c14a6bdcb8d97444155c52c",
+    "requirements-fabrication.txt": "077e310843d78b42740577e6892c8bf5bfcdbe20b823735e674a1a600d1051c8",
+    "requirements-fabrication3.txt": "1e94dc3a3f6001bad4afdeb0ff56b44ea84cf2888a89ba5d3f4606085d8db45a",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fab3lib.py": "67a953ab3035e6a56e45f0fa3ecb1e37ecda486466df4422336ae088ee2b24cc",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication3.py": "9de3ee8f9d783791c4be50077c72ee6620dd012464582f33fbb0c511e9701df9"
+  },
+  "status": "PASS",
+  "variant": "graduated-spanner-gallery"
+}

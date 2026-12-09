@@ -1,0 +1,286 @@
+{
+  "coordinates": "right handed; X width, +Y rear, +Z print-up; bed Z=0",
+  "disposition": "Experimental / Draft / HOLD; unprinted",
+  "export_settings": {
+    "absolute_linear_deflection_mm": 0.01,
+    "angular_deflection_rad": 0.08,
+    "binary_stl": true,
+    "relative_deflection": false
+  },
+  "family": "layout-assist-fixtures",
+  "parameters": {
+    "axis_height": 35,
+    "base_floor": 6,
+    "base_length": 182,
+    "base_start_x": -22,
+    "base_width": 78,
+    "bolt_clearance": 0.4,
+    "bolt_diameter": 4,
+    "bolt_head_diameter": 8,
+    "bolt_head_height": 4.5,
+    "bolt_length": 18,
+    "channel_end": 96,
+    "channel_start": 18,
+    "collar_bore_clearance": 0.2,
+    "collar_diameter": 18,
+    "collar_driver_diameter": 6,
+    "collar_thickness": 8,
+    "datum_clearance": 0.3,
+    "datum_floor": 2.4,
+    "datum_foot_x": 14,
+    "datum_height": 44,
+    "datum_wall": 6,
+    "datum_width": 52,
+    "depth": 32,
+    "depth_max": 55,
+    "depth_min": 18,
+    "fork_opening": 10,
+    "fork_thickness": 8,
+    "fork_width": 34,
+    "guide_end": 96,
+    "guide_height": 8,
+    "guide_start": 6,
+    "guide_wall": 6,
+    "gusset_overlap": 2,
+    "gusset_run": 30,
+    "gusset_width": 6,
+    "nut_af": 7,
+    "nut_backwall": 2.5,
+    "nut_channel_floor": 2.5,
+    "nut_channel_width": 7.3,
+    "nut_pocket_af": 7.3,
+    "nut_pocket_depth": 3.5,
+    "nut_thickness": 3.2,
+    "plain_shank_end": 150,
+    "plain_shank_start": 100,
+    "sled_bolt_x": 24,
+    "sled_height": 12,
+    "sled_length": 48,
+    "sled_start_x": -10,
+    "sled_width": 52,
+    "slide_clearance": 0.3,
+    "support_thickness": 16,
+    "support_top": 40,
+    "support_width": 30,
+    "support_x": [
+      108,
+      136
+    ],
+    "tool_diameter": 8,
+    "tool_length": 156,
+    "tool_tip_length": 8,
+    "v_root_width": 2.6
+  },
+  "parts": [
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -22.0,
+            -39.0,
+            0.0
+          ],
+          [
+            160.0,
+            39.0,
+            40.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 132,
+        "extents_mm": [
+          182.0,
+          78.0,
+          40.0
+        ],
+        "faces": 52,
+        "solids": 1,
+        "volume_mm3": 117423.80305189584
+      },
+      "features": [],
+      "metadata": {
+        "assembly_poses": [
+          {
+            "rotate_xyz_deg": [
+              0,
+              0,
+              0
+            ],
+            "translate_mm": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "critical_z_mm": [
+          0,
+          2.4,
+          2.5,
+          6,
+          14,
+          29.25166604983954,
+          40
+        ],
+        "minimum_actual_face_feature_mm": 1.3,
+        "physical_status": "UNPRINTED / Experimental / Draft / HOLD",
+        "print_orientation": "As exported; the supplied flat face is on Z=0",
+        "quantity": 1,
+        "role": "Underside nut-channel slide and two plain-shank V rests",
+        "units": "mm"
+      },
+      "name": "station-base",
+      "step": "station-base.step",
+      "step_sha256": "77d0f5d52f26c9e6526fe11ba1b7057b2950d2bccd23524de9eea63ee40a5016",
+      "stl": "station-base.stl",
+      "stl_sha256": "1dec7b77c9b263398fc4be40dc881508ee6e91f14b43e6f46701c22d9cd1aeaf"
+    },
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -10.0,
+            -26.0,
+            0.0
+          ],
+          [
+            38.0,
+            26.0,
+            41.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 71,
+        "extents_mm": [
+          48.0,
+          52.0,
+          41.0
+        ],
+        "faces": 28,
+        "solids": 1,
+        "volume_mm3": 43247.37703332054
+      },
+      "features": [],
+      "metadata": {
+        "assembly_poses": [
+          {
+            "rotate_xyz_deg": [
+              0,
+              0,
+              0
+            ],
+            "translate_mm": [
+              32,
+              0,
+              6
+            ]
+          }
+        ],
+        "critical_z_mm": [
+          0,
+          12,
+          24.0,
+          29,
+          41.0
+        ],
+        "minimum_actual_face_feature_mm": 1.3,
+        "physical_status": "UNPRINTED / Experimental / Draft / HOLD",
+        "print_orientation": "As exported; the supplied flat face is on Z=0",
+        "quantity": 1,
+        "role": "Accessible collar fork and opposed lateral measuring ears",
+        "units": "mm"
+      },
+      "name": "collar-stop",
+      "step": "collar-stop.step",
+      "step_sha256": "e33790b407e9712caa6b4dda11b5c89152b3569755c19aa5f3e6d473eb277d23",
+      "stl": "collar-stop.stl",
+      "stl_sha256": "dbf243f746d3b5e56132b34f9df02d712995a2739271f04893df8fa19e3989e5"
+    },
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -14.0,
+            -26.0,
+            0.0
+          ],
+          [
+            0.0,
+            26.0,
+            41.6
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 18,
+        "extents_mm": [
+          14.0,
+          52.0,
+          41.6
+        ],
+        "faces": 8,
+        "solids": 1,
+        "volume_mm3": 17887.999999999996
+      },
+      "features": [],
+      "metadata": {
+        "assembly_poses": [
+          {
+            "rotate_xyz_deg": [
+              0,
+              0,
+              0
+            ],
+            "translate_mm": [
+              0,
+              0,
+              2.4
+            ]
+          }
+        ],
+        "critical_z_mm": [
+          0,
+          3.6,
+          20,
+          41.6
+        ],
+        "minimum_actual_face_feature_mm": 1.3,
+        "physical_status": "UNPRINTED / Experimental / Draft / HOLD",
+        "print_orientation": "As exported; the supplied flat face is on Z=0",
+        "quantity": 1,
+        "role": "Replaceable flat tip datum with measuring wings",
+        "units": "mm"
+      },
+      "name": "tip-datum",
+      "step": "tip-datum.step",
+      "step_sha256": "ee5faae0b5eb74b0226fece921235400ceca958b84b6eaeead55ed319fa7bb24",
+      "stl": "tip-datum.stl",
+      "stl_sha256": "6fba9f43834d1287313578b32c6c7c16b7c6377898bd84a31928c0bed7cead02"
+    }
+  ],
+  "schema": 1,
+  "sources_sha256": {
+    "projects/layout-assist-fixtures/depth-collar-setting-station/params.json": "a78ed8a020cefe891bb8a6de0ff0b7c7759b0a8ced8cdba32d5aaad4f88ec3fa",
+    "projects/layout-assist-fixtures/model.py": "3644b5cbff6e2c212eb9a38ca2d7b2a69e0d4fd40608a0829052e7d6ed09909a",
+    "projects/layout-assist-fixtures/verification.py": "fb90c795d0b7c1829e8d7a0465e5fa1c15ed66ba537c60be5c6cefbc514c5ef3",
+    "requirements-fabrication.txt": "077e310843d78b42740577e6892c8bf5bfcdbe20b823735e674a1a600d1051c8",
+    "requirements-fabrication3.txt": "1e94dc3a3f6001bad4afdeb0ff56b44ea84cf2888a89ba5d3f4606085d8db45a",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fab3lib.py": "67a953ab3035e6a56e45f0fa3ecb1e37ecda486466df4422336ae088ee2b24cc",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication3.py": "9de3ee8f9d783791c4be50077c72ee6620dd012464582f33fbb0c511e9701df9"
+  },
+  "status": "EXPORTED_PENDING_INDEPENDENT_VALIDATION",
+  "units": "mm",
+  "variant": "depth-collar-setting-station",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

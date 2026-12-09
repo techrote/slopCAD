@@ -1,0 +1,236 @@
+{
+  "family": "layout-assist-fixtures",
+  "cases": [
+    {
+      "id": "centre-wider-rule",
+      "variant": "centre-finding-square",
+      "overrides": {
+        "rule_width": 25
+      },
+      "expect": "pass",
+      "purpose": "A wider measured rule changes the tongue and underside datum cap while preserving actual edge-to-axis geometry."
+    },
+    {
+      "id": "centre-thicker-rule",
+      "variant": "centre-finding-square",
+      "overrides": {
+        "rule_thickness": 1.2
+      },
+      "expect": "pass",
+      "purpose": "Retain a thicker measured rule and a correspondingly deeper underside cap pose/side rail while keeping the working face at the stock end plane."
+    },
+    {
+      "id": "centre-reject-no-clamp-gap",
+      "variant": "centre-finding-square",
+      "overrides": {
+        "cap_to_head_gap": 0
+      },
+      "expect": "reject",
+      "purpose": "Reject adjacent printed lands bottoming before the rule can be compressed.",
+      "error_contains": "Rule clamp requires a positive practical cap-to-head gap"
+    },
+    {
+      "id": "centre-reject-light-clamp",
+      "variant": "centre-finding-square",
+      "overrides": {
+        "tongue_margin": 6
+      },
+      "expect": "reject",
+      "purpose": "Reject reduced cap/tongue side ligaments before export.",
+      "error_contains": "Rule-clamp side ligaments are too small"
+    },
+    {
+      "id": "compass-wider-taller-beam",
+      "variant": "beam-compass-heads",
+      "overrides": {
+        "beam_width": 22,
+        "beam_height": 12,
+        "head_width": 52,
+        "beam_bolt_y": 19.6
+      },
+      "expect": "pass",
+      "purpose": "Change actual beam section, cap span and fastener placement while preserving compression gap and real contact."
+    },
+    {
+      "id": "compass-slimmer-pencil",
+      "variant": "beam-compass-heads",
+      "overrides": {
+        "pencil_diameter": 6
+      },
+      "expect": "pass",
+      "purpose": "Change pencil bore and side-screw contact point while retaining released extraction and point separation."
+    },
+    {
+      "id": "compass-reject-backing",
+      "variant": "beam-compass-heads",
+      "overrides": {
+        "pencil_diameter": 12
+      },
+      "expect": "reject",
+      "purpose": "Reject a bore that consumes the captive side-nut inner wall.",
+      "error_contains": "Side screw nut backing against the pencil bore is too thin"
+    },
+    {
+      "id": "compass-reject-no-gap",
+      "variant": "beam-compass-heads",
+      "overrides": {
+        "clamp_gap": 0
+      },
+      "expect": "reject",
+      "purpose": "Reject cap bottoming on printed walls instead of compressing the beam.",
+      "error_contains": "Beam clamp requires a positive open compression gap"
+    },
+    {
+      "id": "saddles-deeper-longer",
+      "variant": "twin-v-saddles",
+      "overrides": {
+        "saddle_depth": 30,
+        "base_length": 178,
+        "stations_y": [
+          -58,
+          0,
+          58
+        ],
+        "stock_length": 200
+      },
+      "expect": "pass",
+      "purpose": "Deeper contact lengths and wider station spacing with matching larger base and work envelope."
+    },
+    {
+      "id": "saddles-wider-foot",
+      "variant": "twin-v-saddles",
+      "overrides": {
+        "saddle_foot_width": 36,
+        "saddle_body_width": 60
+      },
+      "expect": "pass",
+      "purpose": "Change structural foot/body widths while preserving 45-degree shoulders, contact lips and socket clearances."
+    },
+    {
+      "id": "saddles-reject-root-contact",
+      "variant": "twin-v-saddles",
+      "overrides": {
+        "v_root_width": 12
+      },
+      "expect": "reject",
+      "purpose": "Reject small stock bottoming on the root instead of the two V faces.",
+      "error_contains": "Stock bottoms against the V root"
+    },
+    {
+      "id": "saddles-reject-short-stock",
+      "variant": "twin-v-saddles",
+      "overrides": {
+        "stock_length": 100
+      },
+      "expect": "reject",
+      "purpose": "Reject a workpiece that cannot span both retained saddles with end margins.",
+      "error_contains": "Stock does not reach both saddles"
+    },
+    {
+      "id": "station-larger-tool-collar",
+      "variant": "depth-collar-setting-station",
+      "overrides": {
+        "tool_diameter": 10,
+        "fork_opening": 12,
+        "collar_diameter": 22
+      },
+      "expect": "pass",
+      "purpose": "Recalculate V planes, collar fork and tip envelope for a larger measured tool/collar set."
+    },
+    {
+      "id": "station-longer-setting",
+      "variant": "depth-collar-setting-station",
+      "overrides": {
+        "depth": 45,
+        "datum_width": 56,
+        "base_width": 82
+      },
+      "expect": "pass",
+      "purpose": "Move the working collar stop and widen the datum/measuring wings while retaining exact setting planes and hardware access."
+    },
+    {
+      "id": "station-reject-overtravel",
+      "variant": "depth-collar-setting-station",
+      "overrides": {
+        "depth": 60
+      },
+      "expect": "reject",
+      "purpose": "Reject a collar setting beyond retained guide and rest clearances.",
+      "error_contains": "Requested collar setting exceeds retained travel"
+    },
+    {
+      "id": "station-reject-flute-support",
+      "variant": "depth-collar-setting-station",
+      "overrides": {
+        "plain_shank_start": 110
+      },
+      "expect": "reject",
+      "purpose": "Reject support on an unspecified fluted/delicate region without changing the assumed tool.",
+      "error_contains": "Support would bear on an unspecified flute"
+    },
+    {
+      "id": "coupons-tight-ladder",
+      "variant": "interface-and-contact-coupons",
+      "overrides": {
+        "foot_clearances": [
+          0.15,
+          0.25,
+          0.35
+        ],
+        "rule_allowances": [
+          0.15,
+          0.2,
+          0.3
+        ]
+      },
+      "expect": "pass",
+      "purpose": "Retain an alternative physically printable fit ladder with unchanged measured mating parts."
+    },
+    {
+      "id": "coupons-loose-ladder",
+      "variant": "interface-and-contact-coupons",
+      "overrides": {
+        "foot_clearances": [
+          0.25,
+          0.35,
+          0.5
+        ],
+        "rule_allowances": [
+          0.25,
+          0.35,
+          0.5
+        ]
+      },
+      "expect": "pass",
+      "purpose": "Explore a larger tolerance ladder without reducing socket wall features."
+    },
+    {
+      "id": "coupons-reject-negative-rule",
+      "variant": "interface-and-contact-coupons",
+      "overrides": {
+        "rule_allowances": [
+          -0.1,
+          0.25,
+          0.4
+        ]
+      },
+      "expect": "reject",
+      "purpose": "Reject a deliberate interference fit in the rule allowance ladder.",
+      "error_contains": "Rule coupon needs three practical side allowances"
+    },
+    {
+      "id": "coupons-reject-loose-foot",
+      "variant": "interface-and-contact-coupons",
+      "overrides": {
+        "foot_clearances": [
+          0.2,
+          0.3,
+          0.9
+        ]
+      },
+      "expect": "reject",
+      "purpose": "Reject a fit ladder outside the bounded practical family allowance.",
+      "error_contains": "Foot coupon needs three practical side clearances"
+    }
+  ]
+}

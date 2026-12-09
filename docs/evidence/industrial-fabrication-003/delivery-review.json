@@ -1,0 +1,273 @@
+{
+  "status": "HOSTED_BUILD_AND_DOWNLOADED_DELIVERY_PASS",
+  "date": "2026-12-09",
+  "disposition": "Experimental / Draft / HOLD",
+  "physical_status": "UNPRINTED",
+  "draft_pr": "https://github.com/techrote/slopCAD/pull/7",
+  "workflow_run": "https://github.com/techrote/slopCAD/actions/runs/48268329052",
+  "workflow_conclusion": "success",
+  "source_commit": "8853a82cdc39f6a659715ff9d3c6a0724ed6bcea",
+  "model_publication_commit": "bf3ebcf65a74fbe26137fb9100f05639f81b582d",
+  "unique_regression_tests_passed": 17,
+  "product_count": 12,
+  "default_variant_count": 18,
+  "export_entry_count": 53,
+  "distinct_stl_identities": 50,
+  "product_printed_pieces": 34,
+  "coupon_pieces": 23,
+  "parameter_trials": {
+    "safe": 17,
+    "expected_rejection": 21,
+    "total": 38
+  },
+  "actual_slices": 106,
+  "support_positive_probes": 11,
+  "first_layer_baseline_footprints": {
+    "entries": 53,
+    "all_one_component": true,
+    "scope": "Estimated deposited bead geometry; no physical adhesion or fusion claim"
+  },
+  "downloaded_artifacts": [
+    {
+      "artifact_id": 16266975883,
+      "artifact_name": "fabrication3-tool-handling-systems",
+      "archive_sha256": "84c9c1c2ba057bd22f4fa78eb95b682b93dd0c45e9cf400152df00c01ac9f160",
+      "source_commit": "8853a82cdc39f6a659715ff9d3c6a0724ed6bcea",
+      "run_id": 48268329052,
+      "files": 360
+    },
+    {
+      "artifact_id": 16266501545,
+      "artifact_name": "fabrication3-layout-assist-fixtures",
+      "archive_sha256": "a0a030c9bc49abe8ec5958853e0dff328fb0cc90911322754b0c04d150bbce83",
+      "source_commit": "8853a82cdc39f6a659715ff9d3c6a0724ed6bcea",
+      "run_id": 48268329052,
+      "files": 418
+    },
+    {
+      "artifact_id": 16266910957,
+      "artifact_name": "fabrication3-finishing-bench-systems",
+      "archive_sha256": "4cbf9d6077b424d54d269f048453a5368c4027f6c819f34fdf245af7857592a3",
+      "source_commit": "8853a82cdc39f6a659715ff9d3c6a0724ed6bcea",
+      "run_id": 48268329052,
+      "files": 438
+    },
+    {
+      "artifact_id": 16266217185,
+      "artifact_name": "SLOPCAD-catalogue-003",
+      "archive_sha256": "556a082ab1c98819965c58be3dc13ab74bb493543e95ad201ed5a8470bb0d26b",
+      "source_commit": "8853a82cdc39f6a659715ff9d3c6a0724ed6bcea",
+      "run_id": 48268329052,
+      "files": 7
+    },
+    {
+      "artifact_id": 16265912762,
+      "artifact_name": "SLOPCAD-industrial-fabrication-003",
+      "archive_sha256": "ccea1e4f80fcf02e6a127618d962ad4c8e9ed7d6e89f6851215b06e71a70ffd1",
+      "source_commit": "8853a82cdc39f6a659715ff9d3c6a0724ed6bcea",
+      "run_id": 48268329052,
+      "files": 3
+    }
+  ],
+  "inner_archive": {
+    "inner_archive_sha256": "af80a271225fc76bfe30f574ad277486eefd71ab780b654105217c554a0457e4",
+    "bytes": 179871768,
+    "files": 1210,
+    "unsafe_paths": []
+  },
+  "historical_identity_check": {
+    "protected_files": 594,
+    "additive_indexes": 2,
+    "mismatches": []
+  },
+  "packaged_files_matching_published_git": 386,
+  "archive_inspection": {
+    "clean_checkout": "bf3ebcf65a74fbe26137fb9100f05639f81b582d",
+    "history_command": "PASS",
+    "prepare_delivery_check_only": "CURRENT_ARTIFACT_IDENTITIES_PASS",
+    "authenticate_catalogue": "PASS"
+  },
+  "catalogue": {
+    "pages": 47,
+    "pdf_sha256": "19826c8c934842215259008f46ef83111a3655159401fc6a4e559387d00391fc",
+    "same_reviewed_raster_pages_at120dpi": 47,
+    "same_reviewed_text_pages": 47,
+    "out_of_page_words": []
+  },
+  "products": [
+    {
+      "title": "Graduated spanner gallery",
+      "family": "tool-handling-systems",
+      "variant": "graduated-spanner-gallery",
+      "readme": "projects/tool-handling-systems/graduated-spanner-gallery/README.md",
+      "empty_assembly_extents_mm": [
+        214.0,
+        212.0,
+        21.2
+      ],
+      "printed_pieces": 1,
+      "support_disabled_kit_g": "171.37",
+      "support_probe_kit_g": "171.37"
+    },
+    {
+      "title": "T-handle suspension dock",
+      "family": "tool-handling-systems",
+      "variant": "t-handle-suspension-dock",
+      "readme": "projects/tool-handling-systems/t-handle-suspension-dock/README.md",
+      "empty_assembly_extents_mm": [
+        224.0,
+        100.0,
+        146.0
+      ],
+      "printed_pieces": 4,
+      "support_disabled_kit_g": "181.57",
+      "support_probe_kit_g": "181.57"
+    },
+    {
+      "title": "Turntable collet carousel",
+      "family": "tool-handling-systems",
+      "variant": "turntable-collet-carousel",
+      "readme": "projects/tool-handling-systems/turntable-collet-carousel/README.md",
+      "empty_assembly_extents_mm": [
+        147.99503,
+        147.99751,
+        26.0
+      ],
+      "printed_pieces": 3,
+      "support_disabled_kit_g": "181.07",
+      "support_probe_kit_g": "181.17"
+    },
+    {
+      "title": "Indexed file guard",
+      "family": "tool-handling-systems",
+      "variant": "indexed-file-guard",
+      "readme": "projects/tool-handling-systems/indexed-file-guard/README.md",
+      "empty_assembly_extents_mm": [
+        80.0,
+        60.0,
+        210.0
+      ],
+      "printed_pieces": 3,
+      "support_disabled_kit_g": "147.39",
+      "support_probe_kit_g": "154.01"
+    },
+    {
+      "title": "Centre-finding square",
+      "family": "layout-assist-fixtures",
+      "variant": "centre-finding-square",
+      "readme": "projects/layout-assist-fixtures/centre-finding-square/README.md",
+      "empty_assembly_extents_mm": [
+        140.81118,
+        126.66905,
+        24.8
+      ],
+      "printed_pieces": 2,
+      "support_disabled_kit_g": "48.94",
+      "support_probe_kit_g": "48.94"
+    },
+    {
+      "title": "Beam-compass heads",
+      "family": "layout-assist-fixtures",
+      "variant": "beam-compass-heads",
+      "readme": "projects/layout-assist-fixtures/beam-compass-heads/README.md",
+      "empty_assembly_extents_mm": [
+        154.0,
+        70.5,
+        21.0
+      ],
+      "printed_pieces": 4,
+      "support_disabled_kit_g": "56.80",
+      "support_probe_kit_g": "57.38"
+    },
+    {
+      "title": "Twin V-saddles",
+      "family": "layout-assist-fixtures",
+      "variant": "twin-v-saddles",
+      "readme": "projects/layout-assist-fixtures/twin-v-saddles/README.md",
+      "empty_assembly_extents_mm": [
+        78.0,
+        160.0,
+        46.0
+      ],
+      "printed_pieces": 3,
+      "support_disabled_kit_g": "128.98",
+      "support_probe_kit_g": "128.98"
+    },
+    {
+      "title": "Depth-collar setting station",
+      "family": "layout-assist-fixtures",
+      "variant": "depth-collar-setting-station",
+      "readme": "projects/layout-assist-fixtures/depth-collar-setting-station/README.md",
+      "empty_assembly_extents_mm": [
+        182.0,
+        78.0,
+        47.0
+      ],
+      "printed_pieces": 3,
+      "support_disabled_kit_g": "147.63",
+      "support_probe_kit_g": "148.92"
+    },
+    {
+      "title": "Wedge-lock sanding shoe",
+      "family": "finishing-bench-systems",
+      "variant": "wedge-lock-sanding-shoe",
+      "readme": "projects/finishing-bench-systems/wedge-lock-sanding-shoe/README.md",
+      "empty_assembly_extents_mm": [
+        70.0,
+        120.0,
+        34.0
+      ],
+      "printed_pieces": 3,
+      "support_disabled_kit_g": "130.20",
+      "support_probe_kit_g": "130.20"
+    },
+    {
+      "title": "Gated parts hopper",
+      "family": "finishing-bench-systems",
+      "variant": "gated-parts-hopper",
+      "readme": "projects/finishing-bench-systems/gated-parts-hopper/README.md",
+      "empty_assembly_extents_mm": [
+        120.0,
+        180.0,
+        158.0
+      ],
+      "printed_pieces": 3,
+      "support_disabled_kit_g": "542.36",
+      "support_probe_kit_g": "542.36"
+    },
+    {
+      "title": "Indexed panel easel",
+      "family": "finishing-bench-systems",
+      "variant": "indexed-panel-easel",
+      "readme": "projects/finishing-bench-systems/indexed-panel-easel/README.md",
+      "empty_assembly_extents_mm": [
+        172.0,
+        196.0,
+        154.01954
+      ],
+      "printed_pieces": 4,
+      "support_disabled_kit_g": "395.72",
+      "support_probe_kit_g": "395.72"
+    },
+    {
+      "title": "Ribbed bench scoop",
+      "family": "finishing-bench-systems",
+      "variant": "ribbed-bench-scoop",
+      "readme": "projects/finishing-bench-systems/ribbed-bench-scoop/README.md",
+      "empty_assembly_extents_mm": [
+        118.0,
+        190.0,
+        32.0
+      ],
+      "printed_pieces": 1,
+      "support_disabled_kit_g": "105.68",
+      "support_probe_kit_g": "105.68"
+    }
+  ],
+  "key_bound_receipts_sha256": {
+    "docs/evidence/industrial-fabrication-003/qualification.json": "d7a2a80d8b8e2e5957e4ab5625f365619783ee0b5a9c3b196ed590792cfbd580",
+    "docs/evidence/industrial-fabrication-003/deposition-reproduction.json": "5561b18469b637fc2fa0a28cbdc143292add93815434eacb1c5c62f4740b0219",
+    "docs/evidence/industrial-fabrication-003/local-deposited-identities.json": "95672a2c861895ec5fda1f76b4d2898f671962b9fc30a09920dd7f0eb9bc670e",
+    "docs/evidence/industrial-fabrication-003/catalogue-content-audit.json": "ea196ada1ee7b19729e0d952f49e36c0ef1f4b1a922d606dd83e01658a4e40fb"
+  }
+}

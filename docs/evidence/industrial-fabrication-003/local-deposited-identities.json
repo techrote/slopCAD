@@ -1,0 +1,752 @@
+{
+  "scope": "Local ordered deposited-path identities for subsequent CI equivalence comparison; not a new visual inspection or physical qualification.",
+  "identity_schema": "slopcad-deposited-path-v1",
+  "identity_scope": "Ordered extruding XY moves: start XYZ, end XYZ, positive E delta and annotated extrusion width rounded to 0.000001, plus exact role strings. Comments, filenames, timestamps, feedrates, non-extruding travel/retractions and machine startup are not part of this visual-path identity. The slicer profile is bound separately. This is not a full machine-command or physical-process equivalence claim.",
+  "identity_generator_sha256": "88095be01574c131c1bf06389e58d36efa3dac1abffec65d52bbb181ceb75788",
+  "parser_sha256": "c6a43994b28ac66f212f6d1f1dc89b80436f8b01a93e423707a8b2205063d7c9",
+  "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+  "parts": [
+    {
+      "slug": "finishing-bench-systems--easel-seat-coupon--angle-seat-section",
+      "stl_sha256": "34f571d62360d214ef13f531280892b806799a02aeeccd94581bc419dac1da1f",
+      "raw_gcode_sha256": "7635b916208e306c5339f8930f198a928c124f71e8588619612054d8e8e38075",
+      "deposited_path_sha256": "b9c1b279d055baaddd506e0a5691c2f41a7f8343ee8fd63ba24dafdb085a2fa4",
+      "extruding_moves": 26035
+    },
+    {
+      "slug": "finishing-bench-systems--easel-seat-coupon--angle-seat-section--support-probe",
+      "stl_sha256": "34f571d62360d214ef13f531280892b806799a02aeeccd94581bc419dac1da1f",
+      "raw_gcode_sha256": "597a53194a6cc773057a1bd2bf12f36856cdfb16258da4e9c209cc99b4c9286d",
+      "deposited_path_sha256": "b9c1b279d055baaddd506e0a5691c2f41a7f8343ee8fd63ba24dafdb085a2fa4",
+      "extruding_moves": 26035
+    },
+    {
+      "slug": "finishing-bench-systems--easel-seat-coupon--cradle-root-section",
+      "stl_sha256": "b958a2b69f8eb6304fc7330c87a3a614cd887a563a76a1f6e7d55198aa8a2376",
+      "raw_gcode_sha256": "98dc8c1034684e188ff8cdd68f3c083e422eea115606e2f9dd405d05f3afb335",
+      "deposited_path_sha256": "d3dff2033f8177d186f0ae38de29029692f0fab33a72f55f223492749802e09c",
+      "extruding_moves": 2940
+    },
+    {
+      "slug": "finishing-bench-systems--easel-seat-coupon--cradle-root-section--support-probe",
+      "stl_sha256": "b958a2b69f8eb6304fc7330c87a3a614cd887a563a76a1f6e7d55198aa8a2376",
+      "raw_gcode_sha256": "1a700efae94663414a9bcd65495a561e22c0bf8061234cfe933990eb96e3e7de",
+      "deposited_path_sha256": "d3dff2033f8177d186f0ae38de29029692f0fab33a72f55f223492749802e09c",
+      "extruding_moves": 2940
+    },
+    {
+      "slug": "finishing-bench-systems--gated-parts-hopper--hopper-body",
+      "stl_sha256": "ff4de69548dfdc6334bb733396d1ed8586a1e74925b6788c656f1642612ea322",
+      "raw_gcode_sha256": "cf2577867823b61b0d8f635840f1050627f8a4e40f8ace1e29ed8a273fb56afe",
+      "deposited_path_sha256": "83badece2b8b156a6502db7554b66bc28ab81c9bb171ad1af9d5e63eb83e3e66",
+      "extruding_moves": 854416
+    },
+    {
+      "slug": "finishing-bench-systems--gated-parts-hopper--hopper-body--support-probe",
+      "stl_sha256": "ff4de69548dfdc6334bb733396d1ed8586a1e74925b6788c656f1642612ea322",
+      "raw_gcode_sha256": "1e39e856900ece4a19f06188976d4d019f31d529e135cd681b2f7f89d8d8fe00",
+      "deposited_path_sha256": "83badece2b8b156a6502db7554b66bc28ab81c9bb171ad1af9d5e63eb83e3e66",
+      "extruding_moves": 854416
+    },
+    {
+      "slug": "finishing-bench-systems--gated-parts-hopper--slide-gate",
+      "stl_sha256": "7aa4f2deb2f9e20e5c3ccb94e623fb02b76a0b08188c16ae00042280e8c2f689",
+      "raw_gcode_sha256": "188d55a72dfd5ea362cd7153adca9b593bb7db0fd21b8e838c438ae09021e726",
+      "deposited_path_sha256": "df95f7b6af68e4edf9b02df2fbe1e42dbbd9922c17865bf5f0374a7849ae6932",
+      "extruding_moves": 22748
+    },
+    {
+      "slug": "finishing-bench-systems--gated-parts-hopper--slide-gate--support-probe",
+      "stl_sha256": "7aa4f2deb2f9e20e5c3ccb94e623fb02b76a0b08188c16ae00042280e8c2f689",
+      "raw_gcode_sha256": "1bb120a2e07664678b9634ae8888c412e74442850ae2848baea88918774f9c1c",
+      "deposited_path_sha256": "df95f7b6af68e4edf9b02df2fbe1e42dbbd9922c17865bf5f0374a7849ae6932",
+      "extruding_moves": 22748
+    },
+    {
+      "slug": "finishing-bench-systems--gated-parts-hopper--catch-tray",
+      "stl_sha256": "5b6b03aa83bfd994fce537951505baa657e19dddc76f50c04bb0e595f72e5b77",
+      "raw_gcode_sha256": "21320610732cd2806728e4aa9a061fa22acc1415317098593370ef5073b068e9",
+      "deposited_path_sha256": "bb135fd6e5167e2acade7964e6ce794f586f185d0a6dc927d661afa9558aae82",
+      "extruding_moves": 28192
+    },
+    {
+      "slug": "finishing-bench-systems--gated-parts-hopper--catch-tray--support-probe",
+      "stl_sha256": "5b6b03aa83bfd994fce537951505baa657e19dddc76f50c04bb0e595f72e5b77",
+      "raw_gcode_sha256": "1deb3f5f7b5083808c1fc1fae63908e4425d8588e231d290466465ce1e1cd9cb",
+      "deposited_path_sha256": "bb135fd6e5167e2acade7964e6ce794f586f185d0a6dc927d661afa9558aae82",
+      "extruding_moves": 28192
+    },
+    {
+      "slug": "finishing-bench-systems--hopper-gate-coupon--gate-track-section",
+      "stl_sha256": "08cfda981c41945bb2e82a0222209d07146e7d7cd0dbd5d04a1af0cbdd4a1e96",
+      "raw_gcode_sha256": "43842f7e12dd736797842bac464531c8f6afa9dac6a8056ce59968f853ce46e7",
+      "deposited_path_sha256": "e7b89d93480f166c0b917787defd9e9f58ae039d45a325faf3dd69d3838a69d1",
+      "extruding_moves": 43144
+    },
+    {
+      "slug": "finishing-bench-systems--hopper-gate-coupon--gate-track-section--support-probe",
+      "stl_sha256": "08cfda981c41945bb2e82a0222209d07146e7d7cd0dbd5d04a1af0cbdd4a1e96",
+      "raw_gcode_sha256": "73117487cf4a72a5bf3b4b6461f4dc36145d797630ea4353b01171cb60288bed",
+      "deposited_path_sha256": "e7b89d93480f166c0b917787defd9e9f58ae039d45a325faf3dd69d3838a69d1",
+      "extruding_moves": 43144
+    },
+    {
+      "slug": "finishing-bench-systems--hopper-gate-coupon--gate-section",
+      "stl_sha256": "d76b74b05d621e2d529aad83343d3b2a8594ad78937424b4f346168bc4f1a50f",
+      "raw_gcode_sha256": "521b56b589776ffe05e759d5ec930db0f565762c8cefb63be2f5f1d0e4f9b719",
+      "deposited_path_sha256": "c11c83e9a187d616b62a915787a8d7d1a051372ca329d71af998ed60ddd184e0",
+      "extruding_moves": 8066
+    },
+    {
+      "slug": "finishing-bench-systems--hopper-gate-coupon--gate-section--support-probe",
+      "stl_sha256": "d76b74b05d621e2d529aad83343d3b2a8594ad78937424b4f346168bc4f1a50f",
+      "raw_gcode_sha256": "0e752e01c6357e854ad0c0078d7318048fd94807ca22caadf78b8f4121b8cead",
+      "deposited_path_sha256": "c11c83e9a187d616b62a915787a8d7d1a051372ca329d71af998ed60ddd184e0",
+      "extruding_moves": 8066
+    },
+    {
+      "slug": "finishing-bench-systems--hopper-gate-coupon--underbody-section",
+      "stl_sha256": "ecbbff0be6ca4ae6ce19c3117834680b37da56c615877718f11c9f6f1e1d25a3",
+      "raw_gcode_sha256": "e459243e25693a9eb9de2ff5961861078ea5ea336e53b11c4f1cb56290cb7dda",
+      "deposited_path_sha256": "d114198e42c545507c5f734280a8ac0e3430b3bedb24befe92ee999f9f1e1bdc",
+      "extruding_moves": 143555
+    },
+    {
+      "slug": "finishing-bench-systems--hopper-gate-coupon--underbody-section--support-probe",
+      "stl_sha256": "ecbbff0be6ca4ae6ce19c3117834680b37da56c615877718f11c9f6f1e1d25a3",
+      "raw_gcode_sha256": "b98dc4e196f4215fdc18331b05d2c0227495fb260d0540cb3848d6be6da9a02b",
+      "deposited_path_sha256": "d114198e42c545507c5f734280a8ac0e3430b3bedb24befe92ee999f9f1e1bdc",
+      "extruding_moves": 143555
+    },
+    {
+      "slug": "finishing-bench-systems--hopper-gate-coupon--vault-section",
+      "stl_sha256": "493f8566c3290fc1bad1e3e39bdb25cba0c8b39a76a6a7d5c6da5cff8ce6cca7",
+      "raw_gcode_sha256": "8053a4b7864a7699128eb29217b0e9c17c3cb6101f3233c39f7a0ae117e53b08",
+      "deposited_path_sha256": "a485fc77962800c60385a56de0232f5bf629a16e26053ea9e311a8a0097721cc",
+      "extruding_moves": 125505
+    },
+    {
+      "slug": "finishing-bench-systems--hopper-gate-coupon--vault-section--support-probe",
+      "stl_sha256": "493f8566c3290fc1bad1e3e39bdb25cba0c8b39a76a6a7d5c6da5cff8ce6cca7",
+      "raw_gcode_sha256": "83e11f04e354a4f970a8fc191f689e9eceb40a01f8b2f9b4527d33b546a8f2bb",
+      "deposited_path_sha256": "a485fc77962800c60385a56de0232f5bf629a16e26053ea9e311a8a0097721cc",
+      "extruding_moves": 125505
+    },
+    {
+      "slug": "finishing-bench-systems--indexed-panel-easel--easel-foot",
+      "stl_sha256": "922775f7517c9c8d86620b09a55a54f92c63b3a222c55f89f1e6fa0414db6e9e",
+      "raw_gcode_sha256": "b34510885ae32b26cfd8aa1d5dcb5b358761e02bc0b4ea0e59d063c862f0cf67",
+      "deposited_path_sha256": "860f0f74c55638b2ef9008af2339c326f13f6a29a4a366a0f9763a7ade5613ff",
+      "extruding_moves": 304414
+    },
+    {
+      "slug": "finishing-bench-systems--indexed-panel-easel--easel-foot--support-probe",
+      "stl_sha256": "922775f7517c9c8d86620b09a55a54f92c63b3a222c55f89f1e6fa0414db6e9e",
+      "raw_gcode_sha256": "abdc1b4fbe4f112e3ca0ce5e2fea3822c218409976967d03469b21c6e4cc2c9f",
+      "deposited_path_sha256": "860f0f74c55638b2ef9008af2339c326f13f6a29a4a366a0f9763a7ade5613ff",
+      "extruding_moves": 304414
+    },
+    {
+      "slug": "finishing-bench-systems--indexed-panel-easel--left-receiver",
+      "stl_sha256": "c56a42922ac4db9293ac4c28a6fca5053f3f7b2650d398eb57b683c71a8533b9",
+      "raw_gcode_sha256": "75d9f1dc10a23e3a865b642df753067e8be4f12d174123a676520807b32e7096",
+      "deposited_path_sha256": "3fcc07b791ade5cbae89780ae31a4d21c3fbe6fc14599a1ceba8dc69e1b8e104",
+      "extruding_moves": 132546
+    },
+    {
+      "slug": "finishing-bench-systems--indexed-panel-easel--left-receiver--support-probe",
+      "stl_sha256": "c56a42922ac4db9293ac4c28a6fca5053f3f7b2650d398eb57b683c71a8533b9",
+      "raw_gcode_sha256": "332c5d86a4f7c9a88d8c744813507203fb9368c588b0f01ddc79efdbcd1a67da",
+      "deposited_path_sha256": "3fcc07b791ade5cbae89780ae31a4d21c3fbe6fc14599a1ceba8dc69e1b8e104",
+      "extruding_moves": 132546
+    },
+    {
+      "slug": "finishing-bench-systems--indexed-panel-easel--right-receiver",
+      "stl_sha256": "a8e90e584a5d46565e3747ae29bdbbb68a015b2ae59e9f20c9be775e3adfa4e5",
+      "raw_gcode_sha256": "14037863089ddc39e5dda90cd39211bce66fa4267575a38775fafe2b72631b52",
+      "deposited_path_sha256": "3ae5fcd65ba29d42dcbeb03caac04d717e7e55312de6e294a668db84c4edb61c",
+      "extruding_moves": 132634
+    },
+    {
+      "slug": "finishing-bench-systems--indexed-panel-easel--right-receiver--support-probe",
+      "stl_sha256": "a8e90e584a5d46565e3747ae29bdbbb68a015b2ae59e9f20c9be775e3adfa4e5",
+      "raw_gcode_sha256": "290c8daa75ed2676243e28d8859f07ee434d55be753ef9dd737b7ff696fad49f",
+      "deposited_path_sha256": "3ae5fcd65ba29d42dcbeb03caac04d717e7e55312de6e294a668db84c4edb61c",
+      "extruding_moves": 132634
+    },
+    {
+      "slug": "finishing-bench-systems--indexed-panel-easel--panel-cradle",
+      "stl_sha256": "932456ecf48fec12400475c96ca64dc0a4c0273dd116b030d101ffbdec692af3",
+      "raw_gcode_sha256": "4803424d395c5145f4ac20d9b73eb07f42b1cf1cea3844a8f9be63e7d8754b04",
+      "deposited_path_sha256": "e413e584dd7eea44a7b0da5b72c36fabc8c30f9ec8a9e27d0cbb2407bb5db33c",
+      "extruding_moves": 107290
+    },
+    {
+      "slug": "finishing-bench-systems--indexed-panel-easel--panel-cradle--support-probe",
+      "stl_sha256": "932456ecf48fec12400475c96ca64dc0a4c0273dd116b030d101ffbdec692af3",
+      "raw_gcode_sha256": "7d8b775d611aaada7fd1de923889236dfdf97151a52bee8afefd956a3aed3c53",
+      "deposited_path_sha256": "e413e584dd7eea44a7b0da5b72c36fabc8c30f9ec8a9e27d0cbb2407bb5db33c",
+      "extruding_moves": 107290
+    },
+    {
+      "slug": "finishing-bench-systems--ribbed-bench-scoop--ribbed-scoop",
+      "stl_sha256": "ac7a29dc90066b27c5b771baaee76e3e11deaea3367afcefaa56c350e72e7699",
+      "raw_gcode_sha256": "5de21c611e121db4bbda0d30f4694102fbc77617d8140935cf250fa616ab560e",
+      "deposited_path_sha256": "622e998cce3cb06edfde42d475a15ae350acf770e82361a932488c20f740bffd",
+      "extruding_moves": 156629
+    },
+    {
+      "slug": "finishing-bench-systems--ribbed-bench-scoop--ribbed-scoop--support-probe",
+      "stl_sha256": "ac7a29dc90066b27c5b771baaee76e3e11deaea3367afcefaa56c350e72e7699",
+      "raw_gcode_sha256": "371daabd4ad0522e100350f50b0c4bbac17adc4c7fba7959485051267315ea44",
+      "deposited_path_sha256": "622e998cce3cb06edfde42d475a15ae350acf770e82361a932488c20f740bffd",
+      "extruding_moves": 156629
+    },
+    {
+      "slug": "finishing-bench-systems--sanding-clamp-coupon--clamp-section",
+      "stl_sha256": "512d85b693044c8eb046b00813bf6604e3456aac38449da418bdcf4646a82304",
+      "raw_gcode_sha256": "2ffffbe872a5a916e31d9c51d7d6425e7da4de2edb4a5d152d425307e3085469",
+      "deposited_path_sha256": "2348c9162c1d03ed0b5075d981b471b38552b94a80a306dcd380ec7b4a64718c",
+      "extruding_moves": 52074
+    },
+    {
+      "slug": "finishing-bench-systems--sanding-clamp-coupon--clamp-section--support-probe",
+      "stl_sha256": "512d85b693044c8eb046b00813bf6604e3456aac38449da418bdcf4646a82304",
+      "raw_gcode_sha256": "3e2c73bf3f401e65a51be1076be17961655a1f42f5339c9d3acc51f1b9f6c583",
+      "deposited_path_sha256": "2348c9162c1d03ed0b5075d981b471b38552b94a80a306dcd380ec7b4a64718c",
+      "extruding_moves": 52074
+    },
+    {
+      "slug": "finishing-bench-systems--sanding-clamp-coupon--clamp-wedge",
+      "stl_sha256": "7ad57ab6ddbdeeb9b675cb156a22ee688a17f47c0adf509b1343176724fa27c5",
+      "raw_gcode_sha256": "088ebf0f9df69f0b40cd0046577c7f9a1d13e16e4a4029d18e5903d3d8b6c3c3",
+      "deposited_path_sha256": "9e406817de08878815ecb3609e4e9efaa9655a9f02ab38308f17034ecccc3442",
+      "extruding_moves": 11910
+    },
+    {
+      "slug": "finishing-bench-systems--sanding-clamp-coupon--clamp-wedge--support-probe",
+      "stl_sha256": "7ad57ab6ddbdeeb9b675cb156a22ee688a17f47c0adf509b1343176724fa27c5",
+      "raw_gcode_sha256": "95412f87d82ec78da6de4249eab80fcece88afd3f59929a2c69ca1c02384bc9c",
+      "deposited_path_sha256": "9e406817de08878815ecb3609e4e9efaa9655a9f02ab38308f17034ecccc3442",
+      "extruding_moves": 11910
+    },
+    {
+      "slug": "finishing-bench-systems--scoop-lip-coupon--lip-section",
+      "stl_sha256": "22875f2f65bf3791ceffdf5071db3188f8d90510065174ea54ed15ea0f085d66",
+      "raw_gcode_sha256": "c830920005a366af9aef691926fc758bd5d4a5378e9952b6dadac809d9f4604d",
+      "deposited_path_sha256": "9a3010d0a67f36a387aeb5aa88b803b32d0577e4721c9fae1cb8b13e8e50a47c",
+      "extruding_moves": 4335
+    },
+    {
+      "slug": "finishing-bench-systems--scoop-lip-coupon--lip-section--support-probe",
+      "stl_sha256": "22875f2f65bf3791ceffdf5071db3188f8d90510065174ea54ed15ea0f085d66",
+      "raw_gcode_sha256": "4b90e8b9a05a75f00b276a0890ea331a25295ad8f06cca7b5e896bbc93a30394",
+      "deposited_path_sha256": "9a3010d0a67f36a387aeb5aa88b803b32d0577e4721c9fae1cb8b13e8e50a47c",
+      "extruding_moves": 4335
+    },
+    {
+      "slug": "finishing-bench-systems--wedge-lock-sanding-shoe--sanding-shoe",
+      "stl_sha256": "cbcf454db7436f38ea2ea841c8c8ed0af701385ecb0289acb7fec0bbc3e471e2",
+      "raw_gcode_sha256": "d4294d4ff64977efb6bccc4ff54013f86577482ca9d8ae5d086f0f0d9f7e8c82",
+      "deposited_path_sha256": "6c35fc8e31d1c54faa825b901a367f99df5827de1dc4180e19d55db16da59147",
+      "extruding_moves": 276812
+    },
+    {
+      "slug": "finishing-bench-systems--wedge-lock-sanding-shoe--sanding-shoe--support-probe",
+      "stl_sha256": "cbcf454db7436f38ea2ea841c8c8ed0af701385ecb0289acb7fec0bbc3e471e2",
+      "raw_gcode_sha256": "6453823bb78fff0fdfa711d2422ca0ef9e064f80a740c4061f25bf747005bcaa",
+      "deposited_path_sha256": "6c35fc8e31d1c54faa825b901a367f99df5827de1dc4180e19d55db16da59147",
+      "extruding_moves": 276812
+    },
+    {
+      "slug": "finishing-bench-systems--wedge-lock-sanding-shoe--tapered-clamp-wedge",
+      "stl_sha256": "7ad57ab6ddbdeeb9b675cb156a22ee688a17f47c0adf509b1343176724fa27c5",
+      "raw_gcode_sha256": "0835aa1dbb4c0d5e54cee6104c5dccde602dbb0e0beea655be487b75c4280e0c",
+      "deposited_path_sha256": "9e406817de08878815ecb3609e4e9efaa9655a9f02ab38308f17034ecccc3442",
+      "extruding_moves": 11910
+    },
+    {
+      "slug": "finishing-bench-systems--wedge-lock-sanding-shoe--tapered-clamp-wedge--support-probe",
+      "stl_sha256": "7ad57ab6ddbdeeb9b675cb156a22ee688a17f47c0adf509b1343176724fa27c5",
+      "raw_gcode_sha256": "a284b74f5120d0471002d0962704e31509706c0a72d3f9771c3a65e281c9983d",
+      "deposited_path_sha256": "9e406817de08878815ecb3609e4e9efaa9655a9f02ab38308f17034ecccc3442",
+      "extruding_moves": 11910
+    },
+    {
+      "slug": "layout-assist-fixtures--beam-compass-heads--pivot-head",
+      "stl_sha256": "d250c797d50843ddef4318c206b431037711380cea3dfaa634b989c7354ac2d9",
+      "raw_gcode_sha256": "bd869b7ed333c73fa6af945c91ef8218a7ba45f0bb6fd5d79905318f2c551e79",
+      "deposited_path_sha256": "4309a25e110d505e46b87ec4ff60c753cb04405ec9f87ad3235604d08f75bf9a",
+      "extruding_moves": 64557
+    },
+    {
+      "slug": "layout-assist-fixtures--beam-compass-heads--pivot-head--support-probe",
+      "stl_sha256": "d250c797d50843ddef4318c206b431037711380cea3dfaa634b989c7354ac2d9",
+      "raw_gcode_sha256": "4f6b9f0690ebbad2a703aa97e5f21de98301e53604d751c0156d456407ff4b35",
+      "deposited_path_sha256": "dfca2cdf91bff2bdcf9dc177e5cd49c92a6f585e02ac44be9ee36ec642159105",
+      "extruding_moves": 65361
+    },
+    {
+      "slug": "layout-assist-fixtures--beam-compass-heads--pencil-head",
+      "stl_sha256": "0a18364318864634ca351babe1563bf755c5416f9fa053ea98d33ac21fd2322d",
+      "raw_gcode_sha256": "30660f1bc7a64943ac4fcbbb0595c5bc3e6a1fcc4f34e20961da6ab085a5d78a",
+      "deposited_path_sha256": "c809b7f2099bd2ddd665512184f0caf87be7044b020feaeb3e6cd8c17b3ec44f",
+      "extruding_moves": 64710
+    },
+    {
+      "slug": "layout-assist-fixtures--beam-compass-heads--pencil-head--support-probe",
+      "stl_sha256": "0a18364318864634ca351babe1563bf755c5416f9fa053ea98d33ac21fd2322d",
+      "raw_gcode_sha256": "04a98dc174aabd1f89e2081b940070f57d76f359d864d757da3002efc8dc4f93",
+      "deposited_path_sha256": "4c28ba83421877959d9c00c41f3385cbe6b325f87de7b5727e44d0b3e805b0f8",
+      "extruding_moves": 65291
+    },
+    {
+      "slug": "layout-assist-fixtures--beam-compass-heads--beam-cap",
+      "stl_sha256": "8c9b0b1f56e566eac2ba6b2e33d952ce4c0923918ca70d7f5946252552e9b00f",
+      "raw_gcode_sha256": "6435c299c1ee05e9943898a1d8315e364a9e899e2a42ecacdf0f0ba967089b3c",
+      "deposited_path_sha256": "6d32296534e9fbcf181d67914c8f84739be272338e5a677a814205c4f4e7cf03",
+      "extruding_moves": 17955
+    },
+    {
+      "slug": "layout-assist-fixtures--beam-compass-heads--beam-cap--support-probe",
+      "stl_sha256": "8c9b0b1f56e566eac2ba6b2e33d952ce4c0923918ca70d7f5946252552e9b00f",
+      "raw_gcode_sha256": "c9d4bd0d0a8bdc2fcc8dc0fa400933c6fccf70f755c78c01f99a6c00c7f26b5e",
+      "deposited_path_sha256": "6d32296534e9fbcf181d67914c8f84739be272338e5a677a814205c4f4e7cf03",
+      "extruding_moves": 17955
+    },
+    {
+      "slug": "layout-assist-fixtures--centre-finding-square--centre-head",
+      "stl_sha256": "bca2b3282f18a64647c3995e74ec3dd5a3a12231c7a5180dd3c6ae1cf078b7d3",
+      "raw_gcode_sha256": "520bb79b1859641e9cf38c1f90e107ba62914706f84079fd526ea13e600a9786",
+      "deposited_path_sha256": "4bc381f567b3d9c47609ffe59caf765340bd93fef6c82669b808b431f738cbd4",
+      "extruding_moves": 56225
+    },
+    {
+      "slug": "layout-assist-fixtures--centre-finding-square--centre-head--support-probe",
+      "stl_sha256": "bca2b3282f18a64647c3995e74ec3dd5a3a12231c7a5180dd3c6ae1cf078b7d3",
+      "raw_gcode_sha256": "dc2ec4b14fa6e65a917d7e55487208b3891ed1ffb7334e254e3dbbb4a7974f63",
+      "deposited_path_sha256": "4bc381f567b3d9c47609ffe59caf765340bd93fef6c82669b808b431f738cbd4",
+      "extruding_moves": 56225
+    },
+    {
+      "slug": "layout-assist-fixtures--centre-finding-square--rule-clamp",
+      "stl_sha256": "1804067cc563e0f9c7a4b8b83b9b66d5f30525a1d2c05105e67b384c01222a83",
+      "raw_gcode_sha256": "5e13a39974b4b4ea0a369aa021e71f0a0a467941dfee638480f71f3b6474a11e",
+      "deposited_path_sha256": "eb6fdfbd16fdd684d212f4835446c4fab261650f2ecc761ff82b99adc811c15d",
+      "extruding_moves": 18034
+    },
+    {
+      "slug": "layout-assist-fixtures--centre-finding-square--rule-clamp--support-probe",
+      "stl_sha256": "1804067cc563e0f9c7a4b8b83b9b66d5f30525a1d2c05105e67b384c01222a83",
+      "raw_gcode_sha256": "767c665c0835fe6f5f0feeb32462285e7b599d60c65828598ce614a46f11a86b",
+      "deposited_path_sha256": "eb6fdfbd16fdd684d212f4835446c4fab261650f2ecc761ff82b99adc811c15d",
+      "extruding_moves": 18034
+    },
+    {
+      "slug": "layout-assist-fixtures--depth-collar-setting-station--station-base",
+      "stl_sha256": "0b9930972972b05fb0e811038cc0f898f3efe88f910fff21be93aac5ea5d26aa",
+      "raw_gcode_sha256": "df72d6cbcd7314953246cf2b9c4160d05708394e3e94eed0921d2b642cf6a4e4",
+      "deposited_path_sha256": "bb2fb0e95adfb86468a2dc064e9ecb9f8af952eb6da6af8115807a346a4fac2e",
+      "extruding_moves": 138228
+    },
+    {
+      "slug": "layout-assist-fixtures--depth-collar-setting-station--station-base--support-probe",
+      "stl_sha256": "0b9930972972b05fb0e811038cc0f898f3efe88f910fff21be93aac5ea5d26aa",
+      "raw_gcode_sha256": "42752e56fab9aea813314a3c65ff3a9ef31bac0a7413fa947f8b3044d27f5229",
+      "deposited_path_sha256": "6e182a0b236ce775da9f0220f360e1d83c3a7518032a9746f9c6d62d2175e208",
+      "extruding_moves": 139471
+    },
+    {
+      "slug": "layout-assist-fixtures--depth-collar-setting-station--collar-stop",
+      "stl_sha256": "e84e9407d9f5dacbafe7533e6905c9e13f991b1f7d6ccfd7f5132d5c4a2e4403",
+      "raw_gcode_sha256": "032551639a59a63b761ca89758c07fb3703c38fb613476d3252fd1787432c8b2",
+      "deposited_path_sha256": "a045e97e9da5b182664360e95f1bdff3c9bba0de95134d4c621259d7d063d58e",
+      "extruding_moves": 68675
+    },
+    {
+      "slug": "layout-assist-fixtures--depth-collar-setting-station--collar-stop--support-probe",
+      "stl_sha256": "e84e9407d9f5dacbafe7533e6905c9e13f991b1f7d6ccfd7f5132d5c4a2e4403",
+      "raw_gcode_sha256": "c7664f3e4a71bd89a655bc1c909bb921163650379998e36aaa26c94da39ee095",
+      "deposited_path_sha256": "a045e97e9da5b182664360e95f1bdff3c9bba0de95134d4c621259d7d063d58e",
+      "extruding_moves": 68675
+    },
+    {
+      "slug": "layout-assist-fixtures--depth-collar-setting-station--tip-datum",
+      "stl_sha256": "6fba9f43834d1287313578b32c6c7c16b7c6377898bd84a31928c0bed7cead02",
+      "raw_gcode_sha256": "d57b9a56a2e69238772659ef718b266f3bc46c10385526333e51d07557f1ba43",
+      "deposited_path_sha256": "17662d938bf1265b614e0afedbff3296c3c4e893a2d4e54aae45e453a1c19f4a",
+      "extruding_moves": 13782
+    },
+    {
+      "slug": "layout-assist-fixtures--depth-collar-setting-station--tip-datum--support-probe",
+      "stl_sha256": "6fba9f43834d1287313578b32c6c7c16b7c6377898bd84a31928c0bed7cead02",
+      "raw_gcode_sha256": "a48608dd5f234b80d9cb58ded64881968abf4f67ace2dc668310675b4d12d777",
+      "deposited_path_sha256": "17662d938bf1265b614e0afedbff3296c3c4e893a2d4e54aae45e453a1c19f4a",
+      "extruding_moves": 13782
+    },
+    {
+      "slug": "layout-assist-fixtures--interface-and-contact-coupons--rule-fit-strip",
+      "stl_sha256": "bf20fd99828a881be8dd22f0d216d011047a8582337256798ac1b39f2988f1ce",
+      "raw_gcode_sha256": "4ec15c1a3030e43af750fd9bf60663aa072a5d8d5542b35438bd34bbef813845",
+      "deposited_path_sha256": "b7f7ace2a85fe35e4670d1aa53ab7db35cfc7545ef00e8c93c07b921610a0d99",
+      "extruding_moves": 24864
+    },
+    {
+      "slug": "layout-assist-fixtures--interface-and-contact-coupons--rule-fit-strip--support-probe",
+      "stl_sha256": "bf20fd99828a881be8dd22f0d216d011047a8582337256798ac1b39f2988f1ce",
+      "raw_gcode_sha256": "f20cbb43461b24904d496d707ec3bb0c4478e98d99fbf05c56016b326db597ee",
+      "deposited_path_sha256": "b7f7ace2a85fe35e4670d1aa53ab7db35cfc7545ef00e8c93c07b921610a0d99",
+      "extruding_moves": 24864
+    },
+    {
+      "slug": "layout-assist-fixtures--interface-and-contact-coupons--saddle-fit-strip",
+      "stl_sha256": "85c14d9bc4ae31d2b82cf8911cb5bc18e245dd705ddba5a9ffe2a5fc562b3a66",
+      "raw_gcode_sha256": "4d201b6b72de265cca888db9c47be4884affc6f10cf7adaf5c1af4e06211c80f",
+      "deposited_path_sha256": "87c1e7811d1e15f686a7399f54aa705490ad6bddaac07cbb7703fbfd8da5d851",
+      "extruding_moves": 71139
+    },
+    {
+      "slug": "layout-assist-fixtures--interface-and-contact-coupons--saddle-fit-strip--support-probe",
+      "stl_sha256": "85c14d9bc4ae31d2b82cf8911cb5bc18e245dd705ddba5a9ffe2a5fc562b3a66",
+      "raw_gcode_sha256": "91feb62a00bd5781e5759ff3cf8f37c1b3bc8b9e8084923a0b134e378754bc9c",
+      "deposited_path_sha256": "87c1e7811d1e15f686a7399f54aa705490ad6bddaac07cbb7703fbfd8da5d851",
+      "extruding_moves": 71139
+    },
+    {
+      "slug": "layout-assist-fixtures--interface-and-contact-coupons--saddle-foot-gauge",
+      "stl_sha256": "e3b73e620aa539e6d9c37f3d8d13a95d359b6fad0eafc6e6256a74de40c5037c",
+      "raw_gcode_sha256": "a48fa24e443724f7477dda088eacef1271e8a893442402ab473bf1c9300554ee",
+      "deposited_path_sha256": "eb4b464158f56569ecf6f846474fe35ff4738b1100dadf9c75dc80512bfb1f14",
+      "extruding_moves": 5828
+    },
+    {
+      "slug": "layout-assist-fixtures--interface-and-contact-coupons--saddle-foot-gauge--support-probe",
+      "stl_sha256": "e3b73e620aa539e6d9c37f3d8d13a95d359b6fad0eafc6e6256a74de40c5037c",
+      "raw_gcode_sha256": "b67d02ae300f2d69e87e6deaa93139ebbf5716481d621771a94264f3dbe72e67",
+      "deposited_path_sha256": "eb4b464158f56569ecf6f846474fe35ff4738b1100dadf9c75dc80512bfb1f14",
+      "extruding_moves": 5828
+    },
+    {
+      "slug": "layout-assist-fixtures--interface-and-contact-coupons--side-clamp-pod",
+      "stl_sha256": "309e8cda18d85e6c57e3c8a0bb375c68d820c755c9aad60b2b80a8a3753bfa23",
+      "raw_gcode_sha256": "e86b994c6488d89b7ab03245837ca6b02f6b2a6774f2430668be9449a2701bce",
+      "deposited_path_sha256": "d2976d04e09ad47472b4a7ab362dd65ed45425c3fe95587bc9c2247e2ab6821a",
+      "extruding_moves": 23036
+    },
+    {
+      "slug": "layout-assist-fixtures--interface-and-contact-coupons--side-clamp-pod--support-probe",
+      "stl_sha256": "309e8cda18d85e6c57e3c8a0bb375c68d820c755c9aad60b2b80a8a3753bfa23",
+      "raw_gcode_sha256": "e2b18204831dcf7906f56fa57633c2fd4ed16cb76477b30a47807a44d16d7f0d",
+      "deposited_path_sha256": "ae04c9036035216466751c6ef3278beca915b33c0d5d04014e1b72951004113a",
+      "extruding_moves": 23623
+    },
+    {
+      "slug": "layout-assist-fixtures--interface-and-contact-coupons--station-channel-section",
+      "stl_sha256": "0cade986b8789830327bff1213313ae547ae35361392d7aeab5f87cf046d0e97",
+      "raw_gcode_sha256": "6e979f6c27fc68aa5d0d978a5429f8f269e369881c5e8ffbe35cf3a36f40bfb7",
+      "deposited_path_sha256": "11780c0cb8fd8d3cdce8296983fa53f0d3512a7b4e170d3582d1e47af1dc3ff8",
+      "extruding_moves": 44481
+    },
+    {
+      "slug": "layout-assist-fixtures--interface-and-contact-coupons--station-channel-section--support-probe",
+      "stl_sha256": "0cade986b8789830327bff1213313ae547ae35361392d7aeab5f87cf046d0e97",
+      "raw_gcode_sha256": "29b74e0075606e64ca96ba9c5e41049348660e488b01ce7bb90a7beb9bb65407",
+      "deposited_path_sha256": "c7dabf089a6446b0f65bc9aa330a0f09c633c2a9296a98b5ac2f9641964fd0a0",
+      "extruding_moves": 45765
+    },
+    {
+      "slug": "layout-assist-fixtures--interface-and-contact-coupons--station-clamp-bridge",
+      "stl_sha256": "d81c4f910a20da4d7db7f66fbbf8b37c9c3217daad288882ada50fd2f34fdf32",
+      "raw_gcode_sha256": "60f311dc03450e9ab2c8055b951f8e64c444e60f562b081189b018991aa04a66",
+      "deposited_path_sha256": "6dfdfd038fc49a7924e505c7486b282f3efd6702eb008c19ee4f1aa17a43950f",
+      "extruding_moves": 47227
+    },
+    {
+      "slug": "layout-assist-fixtures--interface-and-contact-coupons--station-clamp-bridge--support-probe",
+      "stl_sha256": "d81c4f910a20da4d7db7f66fbbf8b37c9c3217daad288882ada50fd2f34fdf32",
+      "raw_gcode_sha256": "b6c7a951c42ff1890f7c10e67b5501e7cc5c018da3939c2c7e61543485151c28",
+      "deposited_path_sha256": "6dfdfd038fc49a7924e505c7486b282f3efd6702eb008c19ee4f1aa17a43950f",
+      "extruding_moves": 47227
+    },
+    {
+      "slug": "layout-assist-fixtures--twin-v-saddles--spacing-base",
+      "stl_sha256": "262caac4c998fba6473cde7fdf638b30fa107df807d44c47c49fdff5a82f3bfd",
+      "raw_gcode_sha256": "c75ffa6aa3033652762986eae75bd4fdf3a7d1a5eb021ec4afaec62de8891b4f",
+      "deposited_path_sha256": "08d43aa2352143f52fca54120412e2bd6bd6dd6afffbb1c6ce07bade2da105e6",
+      "extruding_moves": 105923
+    },
+    {
+      "slug": "layout-assist-fixtures--twin-v-saddles--spacing-base--support-probe",
+      "stl_sha256": "262caac4c998fba6473cde7fdf638b30fa107df807d44c47c49fdff5a82f3bfd",
+      "raw_gcode_sha256": "2d380f337d85f2a02083782c2db6c69a14b427a26bd85243005820d2bbd5688f",
+      "deposited_path_sha256": "08d43aa2352143f52fca54120412e2bd6bd6dd6afffbb1c6ce07bade2da105e6",
+      "extruding_moves": 105923
+    },
+    {
+      "slug": "layout-assist-fixtures--twin-v-saddles--v-saddle",
+      "stl_sha256": "97d2ee65cb16b78eb3bb7db8d63632fa207a2166d12b88c228958097ada54c4d",
+      "raw_gcode_sha256": "33fd603d01b736c581195351cac9339f05bc38f13d9c78e004acfd25f9918509",
+      "deposited_path_sha256": "99abb15124a91ba7c778562e3e0a56414508bd7fac938860c5785bc9ddcb81cd",
+      "extruding_moves": 57134
+    },
+    {
+      "slug": "layout-assist-fixtures--twin-v-saddles--v-saddle--support-probe",
+      "stl_sha256": "97d2ee65cb16b78eb3bb7db8d63632fa207a2166d12b88c228958097ada54c4d",
+      "raw_gcode_sha256": "73419e34d13fb67f73ad539ffde215a162265c50a9675252baee340aaa5f2225",
+      "deposited_path_sha256": "99abb15124a91ba7c778562e3e0a56414508bd7fac938860c5785bc9ddcb81cd",
+      "extruding_moves": 57134
+    },
+    {
+      "slug": "tool-handling-systems--graduated-spanner-gallery--spanner-gallery",
+      "stl_sha256": "fc8146860fffd8b85e432b324d0fc55a424e6ac734a3239663980284ad493647",
+      "raw_gcode_sha256": "2271f5a132352f6d30427bee182e3aa57ed8b5a3e0199772943b38fed2cb8b32",
+      "deposited_path_sha256": "c4827fde480d3b0b0176880200a781a1a5f37808da901190d3c2c8468fc742a1",
+      "extruding_moves": 166597
+    },
+    {
+      "slug": "tool-handling-systems--graduated-spanner-gallery--spanner-gallery--support-probe",
+      "stl_sha256": "fc8146860fffd8b85e432b324d0fc55a424e6ac734a3239663980284ad493647",
+      "raw_gcode_sha256": "9b9cf32d7eef285a33111e42417cdf8fac162c5fec3faf1dca33ff69eb590da4",
+      "deposited_path_sha256": "c4827fde480d3b0b0176880200a781a1a5f37808da901190d3c2c8468fc742a1",
+      "extruding_moves": 166597
+    },
+    {
+      "slug": "tool-handling-systems--indexed-file-guard--guard-body",
+      "stl_sha256": "5b1439b01a360ebc088f7cc1968db99c3ae706cd9a191fed2edf0c1b2d5319c0",
+      "raw_gcode_sha256": "15399cac89cd65424a7371ecc99b67eb59e0becef8a0c6fcfdebd9705b359f73",
+      "deposited_path_sha256": "6c57758f2b002144a85c3e0884e8ee077776dc161858589780a32d0fc5cfec30",
+      "extruding_moves": 84592
+    },
+    {
+      "slug": "tool-handling-systems--indexed-file-guard--guard-body--support-probe",
+      "stl_sha256": "5b1439b01a360ebc088f7cc1968db99c3ae706cd9a191fed2edf0c1b2d5319c0",
+      "raw_gcode_sha256": "3860f3027802dde66087bf12970db76086f5c696275895b0f5a7b7b35a33131d",
+      "deposited_path_sha256": "444b767e832eee818410e66f90b551d6fadb8f3f632fed18168ba03d886e3ad3",
+      "extruding_moves": 87176
+    },
+    {
+      "slug": "tool-handling-systems--indexed-file-guard--guard-extension",
+      "stl_sha256": "2ff837ba0ad53dacbb1c789bda8958f54321997041772e6fc60d5c0cdd502525",
+      "raw_gcode_sha256": "cf2ff719cb6b162a6a2463bed741c87a7d1e5e8d2ef26e0d71e7acbfe97eff31",
+      "deposited_path_sha256": "ef41ec036932ca232fcf6ed7c8ef90b1523592c6cd4ce4d35d8f5c926feb0e09",
+      "extruding_moves": 92568
+    },
+    {
+      "slug": "tool-handling-systems--indexed-file-guard--guard-extension--support-probe",
+      "stl_sha256": "2ff837ba0ad53dacbb1c789bda8958f54321997041772e6fc60d5c0cdd502525",
+      "raw_gcode_sha256": "e7751d31781c71bb05e67702acc2be7aa88400320ccaf43309a1c16a5be824fa",
+      "deposited_path_sha256": "5ec69ee8f903f77ad07fd8af96bd3924b37ca7cf291a30a6afd1c768f18915b6",
+      "extruding_moves": 96047
+    },
+    {
+      "slug": "tool-handling-systems--indexed-file-guard--guard-key",
+      "stl_sha256": "fb508919d895e2071745ac0400f0952c241650f6594f10688c66f1e3633cde4c",
+      "raw_gcode_sha256": "28d46d3b1ec33b65e8eb41a0db53fbc4d51030ed1b6ad5aea66933f7dc78fd8b",
+      "deposited_path_sha256": "b6c8d7cf0158759a0359a49da3107080ead5b10deab1e77ccef79b15e75cc7f1",
+      "extruding_moves": 3147
+    },
+    {
+      "slug": "tool-handling-systems--indexed-file-guard--guard-key--support-probe",
+      "stl_sha256": "fb508919d895e2071745ac0400f0952c241650f6594f10688c66f1e3633cde4c",
+      "raw_gcode_sha256": "8fa2d19513713b3335643f204ed752ed25d91704c574d6c49faa9c557009df18",
+      "deposited_path_sha256": "b6c8d7cf0158759a0359a49da3107080ead5b10deab1e77ccef79b15e75cc7f1",
+      "extruding_moves": 3147
+    },
+    {
+      "slug": "tool-handling-systems--mechanism-fit-coupons--coupon-carousel-base",
+      "stl_sha256": "7441b2e31738aee36a2309edc95f080c09eb93de652e2b7ddb53d5cb2f71a5ca",
+      "raw_gcode_sha256": "470bead3dcaec69b4df4e7442978fc4eda561ed937cedb36b71d77769978a0af",
+      "deposited_path_sha256": "46375c6a8aecc88700c921d18df7b640fbb41bf463f9f358df51ec10c9b2844c",
+      "extruding_moves": 130559
+    },
+    {
+      "slug": "tool-handling-systems--mechanism-fit-coupons--coupon-carousel-base--support-probe",
+      "stl_sha256": "7441b2e31738aee36a2309edc95f080c09eb93de652e2b7ddb53d5cb2f71a5ca",
+      "raw_gcode_sha256": "56a0e918e373fafac0943e91547617d8b9c30aedf205ca44d95a6daaa80436d0",
+      "deposited_path_sha256": "97178902014d42d8c1f3d6298cc2de62b7346f88b539d4a6c599c05ee771a034",
+      "extruding_moves": 130686
+    },
+    {
+      "slug": "tool-handling-systems--mechanism-fit-coupons--coupon-carousel-rotor",
+      "stl_sha256": "9b104a53581737e0f7f75512cc30b5283e5c89f311743da43d27fe4bb5903968",
+      "raw_gcode_sha256": "38919d64a24244232e58abf41085cb68c5e32f133c01c4b0763aae89185a3358",
+      "deposited_path_sha256": "9e290c2a890ba8907afb04d5b9f22d05b7791392552d39243aa8ca263c0bf26a",
+      "extruding_moves": 79371
+    },
+    {
+      "slug": "tool-handling-systems--mechanism-fit-coupons--coupon-carousel-rotor--support-probe",
+      "stl_sha256": "9b104a53581737e0f7f75512cc30b5283e5c89f311743da43d27fe4bb5903968",
+      "raw_gcode_sha256": "18a093b39a283e321e65286b841e2cdf942292a2b91cc92999196517c1b4392d",
+      "deposited_path_sha256": "9e290c2a890ba8907afb04d5b9f22d05b7791392552d39243aa8ca263c0bf26a",
+      "extruding_moves": 79371
+    },
+    {
+      "slug": "tool-handling-systems--mechanism-fit-coupons--coupon-retaining-cap",
+      "stl_sha256": "0edf68b01817715af425f7d202f736b7ccdd5b473ba34ed743f3e9043baeee20",
+      "raw_gcode_sha256": "5ce0c9e8bb81cdbc54a7e1b8a5656698b5f4f05100b303240fff27c7f22592e4",
+      "deposited_path_sha256": "7a31e5ebe05f7034ef4a555ac0ccd7561c0d8b14257cca959e71385f3dedaf6f",
+      "extruding_moves": 13496
+    },
+    {
+      "slug": "tool-handling-systems--mechanism-fit-coupons--coupon-retaining-cap--support-probe",
+      "stl_sha256": "0edf68b01817715af425f7d202f736b7ccdd5b473ba34ed743f3e9043baeee20",
+      "raw_gcode_sha256": "49613b5f410286639de2d4de6a1346889467f88e1cdb10f0dbd6f586c57d11bf",
+      "deposited_path_sha256": "7a31e5ebe05f7034ef4a555ac0ccd7561c0d8b14257cca959e71385f3dedaf6f",
+      "extruding_moves": 13496
+    },
+    {
+      "slug": "tool-handling-systems--mechanism-fit-coupons--coupon-root-receiver",
+      "stl_sha256": "5cee3d8c6ba87ce6033dc530ed18b04db81890c96db6888d1dabcfbbc8193d25",
+      "raw_gcode_sha256": "445747c12aa0f9b09cdaf3179857084ad71e194764f85f4a6777f2abd5b0e6a6",
+      "deposited_path_sha256": "88b8e8988f4c402fb142d6fb3cf672519110e02ffe554256be2f21ff8112af1c",
+      "extruding_moves": 17249
+    },
+    {
+      "slug": "tool-handling-systems--mechanism-fit-coupons--coupon-root-receiver--support-probe",
+      "stl_sha256": "5cee3d8c6ba87ce6033dc530ed18b04db81890c96db6888d1dabcfbbc8193d25",
+      "raw_gcode_sha256": "51a8ec0ca22b6ff1c1a09c6c2636286b3d4ccd119d1ad774bc9669aab2583600",
+      "deposited_path_sha256": "88b8e8988f4c402fb142d6fb3cf672519110e02ffe554256be2f21ff8112af1c",
+      "extruding_moves": 17249
+    },
+    {
+      "slug": "tool-handling-systems--mechanism-fit-coupons--coupon-upright-root",
+      "stl_sha256": "d382ed0647db6bb3aa12a2f9d94611570d260e26fe4b42145a1cd5bd077dceec",
+      "raw_gcode_sha256": "3f391c38e688669e6dd351b0610b0acfe4be64cb1d951b3c7f1ac5d09388f908",
+      "deposited_path_sha256": "779ea177fa42b9935840a4a634d6ae9570c92ee46fe270ad5e61eaef85419f76",
+      "extruding_moves": 8361
+    },
+    {
+      "slug": "tool-handling-systems--mechanism-fit-coupons--coupon-upright-root--support-probe",
+      "stl_sha256": "d382ed0647db6bb3aa12a2f9d94611570d260e26fe4b42145a1cd5bd077dceec",
+      "raw_gcode_sha256": "e740ef017d9ea75ea5f61cdbedb33e50c2c2919138ba07620732f812c3ca3b1d",
+      "deposited_path_sha256": "779ea177fa42b9935840a4a634d6ae9570c92ee46fe270ad5e61eaef85419f76",
+      "extruding_moves": 8361
+    },
+    {
+      "slug": "tool-handling-systems--mechanism-fit-coupons--coupon-guard-body",
+      "stl_sha256": "4e8398e33b93671989b7d9e3b1238ef8ebca570f4ed44082cf39a2a0ccb08b95",
+      "raw_gcode_sha256": "3edbc24a5cef38b891b0db3a2bfbc068f43bafb279d32bfb58cf740caaa41aac",
+      "deposited_path_sha256": "6d8fe0979bcb513e045d5e33e152a18e0eeaad09300082c02cce731fba6b47e3",
+      "extruding_moves": 11181
+    },
+    {
+      "slug": "tool-handling-systems--mechanism-fit-coupons--coupon-guard-body--support-probe",
+      "stl_sha256": "4e8398e33b93671989b7d9e3b1238ef8ebca570f4ed44082cf39a2a0ccb08b95",
+      "raw_gcode_sha256": "4309de573f73d946547d0c0d5d6021e875807193cfa012064015ad1754cefd35",
+      "deposited_path_sha256": "3bd23d1ffaa61f5f877261e14b33cbcb7946d67ccb8a3e84872f8e805c0056b2",
+      "extruding_moves": 12251
+    },
+    {
+      "slug": "tool-handling-systems--mechanism-fit-coupons--coupon-guard-extension",
+      "stl_sha256": "cdb1e592d50c9b4ddf6cde1856195ddfa2fe19c31ccaa4017ab018e1660f79a1",
+      "raw_gcode_sha256": "8978089c7d9a290cefee0a0375981240c0c549adf53b054a9eda18838286488e",
+      "deposited_path_sha256": "343d081d5ebfcadb6023cede54fce4898e2fcb3b703364006f71af74a2b816a0",
+      "extruding_moves": 17115
+    },
+    {
+      "slug": "tool-handling-systems--mechanism-fit-coupons--coupon-guard-extension--support-probe",
+      "stl_sha256": "cdb1e592d50c9b4ddf6cde1856195ddfa2fe19c31ccaa4017ab018e1660f79a1",
+      "raw_gcode_sha256": "1994749dd31819d6c85f740156960eac94b7167fbb12e49dd8e2ac7075f68b74",
+      "deposited_path_sha256": "df10bb8f7551b696420626eb36bcbcff77c021dd678bbda8f541115d2235393c",
+      "extruding_moves": 17967
+    },
+    {
+      "slug": "tool-handling-systems--mechanism-fit-coupons--coupon-guard-key",
+      "stl_sha256": "fb508919d895e2071745ac0400f0952c241650f6594f10688c66f1e3633cde4c",
+      "raw_gcode_sha256": "68cbe741fec5c20531dddf06f794227367af10d2a3bd3e8bd9287b1f4180223a",
+      "deposited_path_sha256": "b6c8d7cf0158759a0359a49da3107080ead5b10deab1e77ccef79b15e75cc7f1",
+      "extruding_moves": 3147
+    },
+    {
+      "slug": "tool-handling-systems--mechanism-fit-coupons--coupon-guard-key--support-probe",
+      "stl_sha256": "fb508919d895e2071745ac0400f0952c241650f6594f10688c66f1e3633cde4c",
+      "raw_gcode_sha256": "467a0e5d99707d2fa4d40cf7437710647c2258c2bfdb48c6096f42d8e44ba80f",
+      "deposited_path_sha256": "b6c8d7cf0158759a0359a49da3107080ead5b10deab1e77ccef79b15e75cc7f1",
+      "extruding_moves": 3147
+    },
+    {
+      "slug": "tool-handling-systems--t-handle-suspension-dock--suspension-base",
+      "stl_sha256": "7d1b253abdda055afb0ccd28c04682c851d5237988e1661beb692995fe1dd926",
+      "raw_gcode_sha256": "432e92a539fe6d6dc5e1f3ef7ef6bad0a6f3f6277c58823a4d857d3d48e12cf3",
+      "deposited_path_sha256": "5167351bc32e3d9a7925fa75b39f85e5b519499e31dcd2f98a09f26ad254c7b8",
+      "extruding_moves": 140053
+    },
+    {
+      "slug": "tool-handling-systems--t-handle-suspension-dock--suspension-base--support-probe",
+      "stl_sha256": "7d1b253abdda055afb0ccd28c04682c851d5237988e1661beb692995fe1dd926",
+      "raw_gcode_sha256": "de99e9935957374a974e434f06d2431bfd075769e623aea85bb85b438f03a943",
+      "deposited_path_sha256": "5167351bc32e3d9a7925fa75b39f85e5b519499e31dcd2f98a09f26ad254c7b8",
+      "extruding_moves": 140053
+    },
+    {
+      "slug": "tool-handling-systems--t-handle-suspension-dock--suspension-upright",
+      "stl_sha256": "6ee9d5cef1aa17cd724cea5d3db034cfe2fdb4734fdbdf4c551d9e2acaa1f75e",
+      "raw_gcode_sha256": "a019d484d8656da3f7676606c313e2efac32a4b9927524ff0e85e08e935d62f5",
+      "deposited_path_sha256": "87d102a9b119c58829166a0f6e1045f668ae1ba8b5f7006c37079b01ab8072af",
+      "extruding_moves": 43067
+    },
+    {
+      "slug": "tool-handling-systems--t-handle-suspension-dock--suspension-upright--support-probe",
+      "stl_sha256": "6ee9d5cef1aa17cd724cea5d3db034cfe2fdb4734fdbdf4c551d9e2acaa1f75e",
+      "raw_gcode_sha256": "26b1907dcf90f2decd64b7b912325ea1d62312900f46b971c29e3fc1bd022946",
+      "deposited_path_sha256": "87d102a9b119c58829166a0f6e1045f668ae1ba8b5f7006c37079b01ab8072af",
+      "extruding_moves": 43067
+    },
+    {
+      "slug": "tool-handling-systems--t-handle-suspension-dock--suspension-bridge",
+      "stl_sha256": "351ff61dfdd2e32012aac9ed62f02b403abc1b46aac36146779eb5ea995b618a",
+      "raw_gcode_sha256": "6f126945e5d5a09020d0f54cf4327c3b90e5d7f3b9e6b2baca613d981893e82e",
+      "deposited_path_sha256": "9f159754d39c4f165ba1ac2737fbdc6bf216d663f2700c4ca829e3bdb7bb7951",
+      "extruding_moves": 61962
+    },
+    {
+      "slug": "tool-handling-systems--t-handle-suspension-dock--suspension-bridge--support-probe",
+      "stl_sha256": "351ff61dfdd2e32012aac9ed62f02b403abc1b46aac36146779eb5ea995b618a",
+      "raw_gcode_sha256": "380e1acfb3d3205fd3bc135fa3831d104c260d8ef87c60b228797f910b34b782",
+      "deposited_path_sha256": "9f159754d39c4f165ba1ac2737fbdc6bf216d663f2700c4ca829e3bdb7bb7951",
+      "extruding_moves": 61962
+    },
+    {
+      "slug": "tool-handling-systems--turntable-collet-carousel--carousel-base",
+      "stl_sha256": "fcccf0f971c866a4c9ea6794c14240b1a623b5b8c97c968a15ff9c66104df8ab",
+      "raw_gcode_sha256": "64fbceb3392f2a79bbe9264fc83a9c7a6884ee30218a40d4b19b69750c3bb708",
+      "deposited_path_sha256": "7422074af46c9e4c5a267c8e6a0319200aca4fc69d083db20701a760f5c90d1c",
+      "extruding_moves": 208139
+    },
+    {
+      "slug": "tool-handling-systems--turntable-collet-carousel--carousel-base--support-probe",
+      "stl_sha256": "fcccf0f971c866a4c9ea6794c14240b1a623b5b8c97c968a15ff9c66104df8ab",
+      "raw_gcode_sha256": "b9a9ec604fb2caba701c3437656fd46a6e063f31453ae16036932541800ce3fc",
+      "deposited_path_sha256": "8279ad1c2d63566e3d2f2083ef6608fdbfbf4b173e8e17f719347d6bbe94f049",
+      "extruding_moves": 208266
+    },
+    {
+      "slug": "tool-handling-systems--turntable-collet-carousel--carousel-rotor",
+      "stl_sha256": "46ac30cb4fa678e4d8a32fc7e64546adb0feccdc4871d4cb337a3c4b6a68d8be",
+      "raw_gcode_sha256": "b4d7c81d70e84025b1d97ef3c29fc7cbb34ebf949218861a48989ff68ad17b9b",
+      "deposited_path_sha256": "1332d7944c50ec7255df74c2b2949aac1c8da67b1a2f4325b57ca7d6c31fe49f",
+      "extruding_moves": 334092
+    },
+    {
+      "slug": "tool-handling-systems--turntable-collet-carousel--carousel-rotor--support-probe",
+      "stl_sha256": "46ac30cb4fa678e4d8a32fc7e64546adb0feccdc4871d4cb337a3c4b6a68d8be",
+      "raw_gcode_sha256": "a82f6da5f20ff182471697a4b27bdb5ccfae2819f3735fb2e9597aea957618b0",
+      "deposited_path_sha256": "1332d7944c50ec7255df74c2b2949aac1c8da67b1a2f4325b57ca7d6c31fe49f",
+      "extruding_moves": 334092
+    },
+    {
+      "slug": "tool-handling-systems--turntable-collet-carousel--retaining-cap",
+      "stl_sha256": "0edf68b01817715af425f7d202f736b7ccdd5b473ba34ed743f3e9043baeee20",
+      "raw_gcode_sha256": "39b89821201e94068e7c5e1f5a79dc26e4e53eeec8d812c3925de59e764b6392",
+      "deposited_path_sha256": "7a31e5ebe05f7034ef4a555ac0ccd7561c0d8b14257cca959e71385f3dedaf6f",
+      "extruding_moves": 13496
+    },
+    {
+      "slug": "tool-handling-systems--turntable-collet-carousel--retaining-cap--support-probe",
+      "stl_sha256": "0edf68b01817715af425f7d202f736b7ccdd5b473ba34ed743f3e9043baeee20",
+      "raw_gcode_sha256": "19a34981b8609f716f145ff2de3ea53ec15a25415dde58c70ec92f4a7ddda569",
+      "deposited_path_sha256": "7a31e5ebe05f7034ef4a555ac0ccd7561c0d8b14257cca959e71385f3dedaf6f",
+      "extruding_moves": 13496
+    }
+  ]
+}

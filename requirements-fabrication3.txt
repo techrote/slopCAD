@@ -1,0 +1,8 @@
+# Collection III resolves the earlier compatible ranges without modifying them.
+-r requirements-fabrication.txt
+networkx==3.7
+scipy==1.17.0
+matplotlib==3.10.8
+Pillow==12.3.0
+reportlab==4.4.9
+pymupdf==1.26.6

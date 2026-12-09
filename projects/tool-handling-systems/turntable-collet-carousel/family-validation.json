@@ -1,0 +1,2003 @@
+{
+  "disposition": "Experimental / Draft / HOLD; unprinted",
+  "evidence": {
+    "source": "Actual final STL and independently imported final STEP",
+    "step_sha256": {
+      "carousel-base": "8751eff36125fb3897b50f0b49f9f42d04d5f5634f95f66aeec07d26789c6a63",
+      "carousel-rotor": "35185a681ed71b6731f943ca76a0a67a2c058a89b16c68475258a927febbd6f2",
+      "retaining-cap": "3740eacfcf5b1fc025741add44ca2f6df356a34f6d1beed2d8957ef75d3649af"
+    },
+    "stl_sha256": {
+      "carousel-base": "fcccf0f971c866a4c9ea6794c14240b1a623b5b8c97c968a15ff9c66104df8ab",
+      "carousel-rotor": "46ac30cb4fa678e4d8a32fc7e64546adb0feccdc4871d4cb337a3c4b6a68d8be",
+      "retaining-cap": "0edf68b01817715af425f7d202f736b7ccdd5b473ba34ed743f3e9043baeee20"
+    }
+  },
+  "exports_sha256": "f86fa1bcf4929ba1d022da67afaafa70c4145cfb6825615eadcc79f3c85badfe",
+  "family": "tool-handling-systems",
+  "limitations": [
+    "No physical prints, fitted hardware, load testing or wear testing.",
+    "All instrument/tool envelopes are editable assumptions requiring measurement.",
+    "Finite sectional and displacement witnesses do not establish a global minimum-thickness or continuous-motion theorem.",
+    "Slicer evidence is separate; these receipts alone do not qualify a print."
+  ],
+  "mechanisms": {
+    "actual_spindle_radial_clearance_mm": 0.3000001907348633,
+    "actual_structural_witnesses": {
+      "actual_nut_roof": {
+        "components": 1,
+        "holes": 1,
+        "minimum_hole_to_exterior_mm": 1.4500000476837158,
+        "minimum_hole_to_hole_mm": null,
+        "offset_core_components": [
+          1
+        ],
+        "solid_area_mm2": 30.949192309821434
+      },
+      "base_plate": {
+        "actual_floor_z_mm": 6.0,
+        "actual_remaining_floor_mm": 6.0,
+        "xy_mm": [
+          69.0,
+          0
+        ]
+      },
+      "hollow_spindle_wall": {
+        "end_xy_mm": [
+          8.1,
+          0
+        ],
+        "material_widths_mm": [
+          5.799999952316284,
+          5.799999952316284
+        ],
+        "required_mm": 5.8,
+        "start_xy_mm": [
+          -8.1,
+          0
+        ],
+        "z_mm": 21.8
+      },
+      "rotor_plate": {
+        "actual_floor_z_mm": 6.0,
+        "actual_remaining_floor_mm": 6.0,
+        "xy_mm": [
+          0,
+          30
+        ]
+      }
+    },
+    "actual_thrust_contact_mm2": 4008.105383148763,
+    "cap_spindle_bearing": {
+      "contact_area_mm2": 185.85662138637207,
+      "contact_patches": [
+        {
+          "area_mm2": 185.85662138637207,
+          "z_mm": 22.0
+        }
+      ],
+      "downward_intersection_mm3": 9.29283106931874,
+      "downward_probe_mm": 0.05,
+      "expected_contact_fraction": 0.9999999999999996,
+      "gap_mm": 0.0,
+      "lifted_horizontal_contact_area_mm2": 0.0,
+      "lifted_negative_rejected": true,
+      "negative_lift_mm": 0.2,
+      "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+      "seated_intersection_mm3": 0.0,
+      "status": "PASS"
+    },
+    "hardware": {
+      "geometric_screw_nut_axial_overlap_mm": 2.5,
+      "nut_underside_backing": {
+        "contact_kind": "planar",
+        "gap_mm": 0.0,
+        "planar_contact_area_mm2": 27.229936342062896,
+        "planar_contact_patches": [
+          {
+            "area_mm2": 27.229936342062896,
+            "fixed_face_centre_mm": [
+              1.1102230246251565e-16,
+              4.472819045071098e-13,
+              3.5
+            ],
+            "normal_from_fixed": [
+              -0.0,
+              -0.0,
+              -1.0
+            ]
+          }
+        ],
+        "press_direction": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "press_intersection_mm3": 1.3614968171031403,
+        "press_mm": 0.05,
+        "release_direction": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "release_mm": 0.2,
+        "released_gap_mm": 0.14999999999886077,
+        "released_negative_rejected": true,
+        "scope": "Exact configured geometric contact and finite directional probes. Tangent contact is not positive-area bearing. No friction, calibration, strength or physical-fit claim.",
+        "seated_intersection_mm3": 0.0,
+        "status": "PASS"
+      },
+      "scope": "Measured unthreaded clearance envelopes and seating faces. Screw/nut are purchased metal hardware, not printed. No thread fit, tightening torque or tensile qualification.",
+      "screw_head_bearing": {
+        "contact_area_mm2": 35.06017401406207,
+        "contact_patches": [
+          {
+            "area_mm2": 35.06017401406207,
+            "z_mm": 26.0
+          }
+        ],
+        "downward_intersection_mm3": 1.7530087007031294,
+        "downward_probe_mm": 0.05,
+        "expected_contact_fraction": null,
+        "gap_mm": 0.0,
+        "lifted_horizontal_contact_area_mm2": 0.0,
+        "lifted_negative_rejected": true,
+        "negative_lift_mm": 0.2,
+        "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+        "seated_intersection_mm3": 0.0,
+        "status": "PASS"
+      },
+      "screw_withdrawal": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "samples": [
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 0.0
+          },
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 1.0
+          },
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 10.0
+          },
+          {
+            "intersection_mm3": 0.0,
+            "travel_mm": 30.0
+          }
+        ],
+        "scope": "Named finite sample positions, not a continuous swept-volume proof",
+        "status": "PASS"
+      }
+    },
+    "motion_scope": "12 actual STEP rotation samples of rotor and each loaded envelope against fixed base/cap; neighbouring tools also compared. Axisymmetric fixed spindle/cap and uniform bearing annulus. No printed bearing friction or wear qualification.",
+    "neighbours": [
+      {
+        "actual_gap_mm": 33.427384220077414,
+        "indices": [
+          0,
+          1
+        ]
+      },
+      {
+        "actual_gap_mm": 67.30142556433474,
+        "indices": [
+          0,
+          2
+        ]
+      },
+      {
+        "actual_gap_mm": 66.30142556433475,
+        "indices": [
+          0,
+          3
+        ]
+      },
+      {
+        "actual_gap_mm": 30.42738422007743,
+        "indices": [
+          0,
+          4
+        ]
+      },
+      {
+        "actual_gap_mm": 31.42738422007741,
+        "indices": [
+          1,
+          2
+        ]
+      },
+      {
+        "actual_gap_mm": 65.30142556433474,
+        "indices": [
+          1,
+          3
+        ]
+      },
+      {
+        "actual_gap_mm": 64.30142556433475,
+        "indices": [
+          1,
+          4
+        ]
+      },
+      {
+        "actual_gap_mm": 29.42738422007742,
+        "indices": [
+          2,
+          3
+        ]
+      },
+      {
+        "actual_gap_mm": 63.301425564334735,
+        "indices": [
+          2,
+          4
+        ]
+      },
+      {
+        "actual_gap_mm": 27.42738422007742,
+        "indices": [
+          3,
+          4
+        ]
+      }
+    ],
+    "positive_retention": {
+      "actual_cap_stop_gap_mm": 0.0,
+      "axial_float_mm": 2.0,
+      "lift_beyond_stop_intersection_mm3": 19.96639210989021,
+      "radial_capture_overlap_mm": 7.699999809265137
+    },
+    "rotated_loaded_samples": [
+      {
+        "angle_deg": 0,
+        "rotor_intersection_mm3": 0.0,
+        "tool_gaps_mm": [
+          8.246211251235321,
+          8.06225774829855,
+          8.000000002898407,
+          8.0,
+          8.0
+        ]
+      },
+      {
+        "angle_deg": 30,
+        "rotor_intersection_mm3": 0.0,
+        "tool_gaps_mm": [
+          8.24621125123532,
+          8.06225774829855,
+          8.000000003687173,
+          8.0,
+          8.0
+        ]
+      },
+      {
+        "angle_deg": 60,
+        "rotor_intersection_mm3": 0.0,
+        "tool_gaps_mm": [
+          8.246211251235321,
+          8.06225774829855,
+          8.00000000253112,
+          8.0,
+          8.0
+        ]
+      },
+      {
+        "angle_deg": 90,
+        "rotor_intersection_mm3": 0.0,
+        "tool_gaps_mm": [
+          8.246211251235321,
+          8.06225774829855,
+          8.00000000270943,
+          8.0,
+          8.0
+        ]
+      },
+      {
+        "angle_deg": 120,
+        "rotor_intersection_mm3": 0.0,
+        "tool_gaps_mm": [
+          8.24621125123532,
+          8.06225774829855,
+          8.000000002555979,
+          8.0,
+          8.0
+        ]
+      },
+      {
+        "angle_deg": 150,
+        "rotor_intersection_mm3": 0.0,
+        "tool_gaps_mm": [
+          8.246211251235321,
+          8.06225774829855,
+          8.000000002513518,
+          8.0,
+          8.0
+        ]
+      },
+      {
+        "angle_deg": 180,
+        "rotor_intersection_mm3": 0.0,
+        "tool_gaps_mm": [
+          8.246211251235321,
+          8.06225774829855,
+          8.000000003228392,
+          8.0,
+          8.0
+        ]
+      },
+      {
+        "angle_deg": 210,
+        "rotor_intersection_mm3": 0.0,
+        "tool_gaps_mm": [
+          8.246211251235323,
+          8.06225774829855,
+          8.000000005366996,
+          8.0,
+          8.0
+        ]
+      },
+      {
+        "angle_deg": 240,
+        "rotor_intersection_mm3": 0.0,
+        "tool_gaps_mm": [
+          8.24621125123532,
+          8.06225774829855,
+          8.000000002514009,
+          8.0,
+          8.0
+        ]
+      },
+      {
+        "angle_deg": 270,
+        "rotor_intersection_mm3": 0.0,
+        "tool_gaps_mm": [
+          8.246211251235321,
+          8.06225774829855,
+          8.00000000261677,
+          8.0,
+          8.0
+        ]
+      },
+      {
+        "angle_deg": 300,
+        "rotor_intersection_mm3": 0.0,
+        "tool_gaps_mm": [
+          8.246211251235321,
+          8.06225774829855,
+          8.000000002879423,
+          8.0,
+          8.0
+        ]
+      },
+      {
+        "angle_deg": 330,
+        "rotor_intersection_mm3": 0.0,
+        "tool_gaps_mm": [
+          8.24621125123532,
+          8.06225774829855,
+          8.000000003739634,
+          8.0,
+          8.0
+        ]
+      }
+    ],
+    "stability": {
+      "items": [
+        {
+          "centre_of_mass_mm": [
+            -1.4678059927723055e-15,
+            -2.6507055790289347e-15,
+            3.5693761300833318
+          ],
+          "inside_hull_margin_mm": 73.99502448570985,
+          "item": "base"
+        },
+        {
+          "centre_of_mass_mm": [
+            -0.2897286652775232,
+            -0.3714868963737227,
+            12.541374634328704
+          ],
+          "inside_hull_margin_mm": 73.52392291402305,
+          "item": "rotor"
+        },
+        {
+          "centre_of_mass_mm": [
+            -1.1143845037776298e-15,
+            -1.9859665908008235e-16,
+            24.0
+          ],
+          "inside_hull_margin_mm": 73.99502448570985,
+          "item": "cap"
+        },
+        {
+          "centre_of_mass_mm": [
+            48.0,
+            -3.214822416493223e-16,
+            36.83741648106904
+          ],
+          "inside_hull_margin_mm": 25.998252750242123,
+          "item": "collet-0"
+        },
+        {
+          "centre_of_mass_mm": [
+            14.832815729997476,
+            45.65071278216735,
+            36.62603878116344
+          ],
+          "inside_hull_margin_mm": 25.996191627522812,
+          "item": "collet-1"
+        },
+        {
+          "centre_of_mass_mm": [
+            -38.83281572999746,
+            28.213692110038718,
+            36.44167962674961
+          ],
+          "inside_hull_margin_mm": 25.995157315100666,
+          "item": "collet-2"
+        },
+        {
+          "centre_of_mass_mm": [
+            -38.83281572999749,
+            -28.213692110038707,
+            36.28002654280027
+          ],
+          "inside_hull_margin_mm": 25.995157315100652,
+          "item": "collet-3"
+        },
+        {
+          "centre_of_mass_mm": [
+            14.832815729997467,
+            -45.650712782167375,
+            36.13745704467354
+          ],
+          "inside_hull_margin_mm": 25.996191627522798,
+          "item": "collet-4"
+        }
+      ],
+      "scope": "Every declared component/tool centre is inside the actual bed-contact convex hull, so any positive weighting is statically inside it. Empty homogeneous printed solids and uniform assumed tool envelopes; no lateral-force, tipping impulse, grip, friction or carrying claim.",
+      "status": "PASS"
+    },
+    "thrust_bearing": {
+      "contact_area_mm2": 4008.6722259805765,
+      "contact_patches": [
+        {
+          "area_mm2": 4008.6722259805765,
+          "z_mm": 8.0
+        }
+      ],
+      "downward_intersection_mm3": 200.43361129902806,
+      "downward_probe_mm": 0.05,
+      "expected_contact_fraction": 1.0000000000000002,
+      "gap_mm": 0.0,
+      "lifted_horizontal_contact_area_mm2": 0.0,
+      "lifted_negative_rejected": true,
+      "negative_lift_mm": 0.2,
+      "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+      "seated_intersection_mm3": 0.0,
+      "status": "PASS"
+    },
+    "tools": [
+      {
+        "actual_floor": {
+          "actual_floor_z_mm": 4.0,
+          "actual_remaining_floor_mm": 4.0,
+          "xy_mm": [
+            48.0,
+            0.0
+          ]
+        },
+        "actual_pocket_width_mm": 12.599998474121094,
+        "actual_pod_rim_mm": 5.700000762939453,
+        "bearing": {
+          "contact_area_mm2": 189.46945293800056,
+          "contact_patches": [
+            {
+              "area_mm2": 189.46945293800056,
+              "z_mm": 24.0
+            }
+          ],
+          "downward_intersection_mm3": 9.473472646900156,
+          "downward_probe_mm": 0.05,
+          "expected_contact_fraction": 1.0000000000000007,
+          "gap_mm": 0.0,
+          "lifted_horizontal_contact_area_mm2": 0.0,
+          "lifted_negative_rejected": true,
+          "negative_lift_mm": 0.2,
+          "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+          "seated_intersection_mm3": 0.0,
+          "status": "PASS"
+        },
+        "index": 0,
+        "scope": "Measured cylindrical flange/body/stem envelope. Support only the declared noncritical flange, never a precision taper.",
+        "withdrawal": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "samples": [
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 1.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 10.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 40.0
+            }
+          ],
+          "scope": "Named finite sample positions, not a continuous swept-volume proof",
+          "status": "PASS"
+        }
+      },
+      {
+        "actual_floor": {
+          "actual_floor_z_mm": 4.0,
+          "actual_remaining_floor_mm": 4.0,
+          "xy_mm": [
+            14.832815729997478,
+            45.65071278216737
+          ]
+        },
+        "actual_pocket_width_mm": 14.600000312959015,
+        "actual_pod_rim_mm": 5.699999843520493,
+        "bearing": {
+          "contact_area_mm2": 212.71723857456493,
+          "contact_patches": [
+            {
+              "area_mm2": 212.71723857456493,
+              "z_mm": 24.0
+            }
+          ],
+          "downward_intersection_mm3": 10.6358619287284,
+          "downward_probe_mm": 0.05,
+          "expected_contact_fraction": 1.0,
+          "gap_mm": 0.0,
+          "lifted_horizontal_contact_area_mm2": 0.0,
+          "lifted_negative_rejected": true,
+          "negative_lift_mm": 0.2,
+          "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+          "seated_intersection_mm3": 0.0,
+          "status": "PASS"
+        },
+        "index": 1,
+        "scope": "Measured cylindrical flange/body/stem envelope. Support only the declared noncritical flange, never a precision taper.",
+        "withdrawal": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "samples": [
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 1.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 10.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 40.0
+            }
+          ],
+          "scope": "Named finite sample positions, not a continuous swept-volume proof",
+          "status": "PASS"
+        }
+      },
+      {
+        "actual_floor": {
+          "actual_floor_z_mm": 4.0,
+          "actual_remaining_floor_mm": 4.0,
+          "xy_mm": [
+            -38.83281572999747,
+            28.213692110038714
+          ]
+        },
+        "actual_pocket_width_mm": 16.600000365617742,
+        "actual_pod_rim_mm": 5.699999817191129,
+        "bearing": {
+          "contact_area_mm2": 235.96502421112953,
+          "contact_patches": [
+            {
+              "area_mm2": 235.96502421112953,
+              "z_mm": 24.0
+            }
+          ],
+          "downward_intersection_mm3": 11.798251210556632,
+          "downward_probe_mm": 0.05,
+          "expected_contact_fraction": 1.0000000000000009,
+          "gap_mm": 0.0,
+          "lifted_horizontal_contact_area_mm2": 0.0,
+          "lifted_negative_rejected": true,
+          "negative_lift_mm": 0.2,
+          "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+          "seated_intersection_mm3": 0.0,
+          "status": "PASS"
+        },
+        "index": 2,
+        "scope": "Measured cylindrical flange/body/stem envelope. Support only the declared noncritical flange, never a precision taper.",
+        "withdrawal": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "samples": [
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 1.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 10.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 40.0
+            }
+          ],
+          "scope": "Named finite sample positions, not a continuous swept-volume proof",
+          "status": "PASS"
+        }
+      },
+      {
+        "actual_floor": {
+          "actual_floor_z_mm": 4.0,
+          "actual_remaining_floor_mm": 4.0,
+          "xy_mm": [
+            -38.832815729997485,
+            -28.213692110038707
+          ]
+        },
+        "actual_pocket_width_mm": 18.600000365613464,
+        "actual_pod_rim_mm": 5.699999817193268,
+        "bearing": {
+          "contact_area_mm2": 259.21280984769385,
+          "contact_patches": [
+            {
+              "area_mm2": 259.21280984769385,
+              "z_mm": 24.0
+            }
+          ],
+          "downward_intersection_mm3": 12.960640492384872,
+          "downward_probe_mm": 0.05,
+          "expected_contact_fraction": 1.0000000000000002,
+          "gap_mm": 0.0,
+          "lifted_horizontal_contact_area_mm2": 0.0,
+          "lifted_negative_rejected": true,
+          "negative_lift_mm": 0.2,
+          "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+          "seated_intersection_mm3": 0.0,
+          "status": "PASS"
+        },
+        "index": 3,
+        "scope": "Measured cylindrical flange/body/stem envelope. Support only the declared noncritical flange, never a precision taper.",
+        "withdrawal": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "samples": [
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 1.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 10.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 40.0
+            }
+          ],
+          "scope": "Named finite sample positions, not a continuous swept-volume proof",
+          "status": "PASS"
+        }
+      },
+      {
+        "actual_floor": {
+          "actual_floor_z_mm": 4.0,
+          "actual_remaining_floor_mm": 4.0,
+          "xy_mm": [
+            14.832815729997467,
+            -45.650712782167375
+          ]
+        },
+        "actual_pocket_width_mm": 20.60000031295443,
+        "actual_pod_rim_mm": 5.699999843522786,
+        "bearing": {
+          "contact_area_mm2": 282.46059548425836,
+          "contact_patches": [
+            {
+              "area_mm2": 282.46059548425836,
+              "z_mm": 24.0
+            }
+          ],
+          "downward_intersection_mm3": 14.123029774213114,
+          "downward_probe_mm": 0.05,
+          "expected_contact_fraction": 1.0000000000000004,
+          "gap_mm": 0.0,
+          "lifted_horizontal_contact_area_mm2": 0.0,
+          "lifted_negative_rejected": true,
+          "negative_lift_mm": 0.2,
+          "scope": "Exact solid geometry; material, friction, hardware and printed loads untested",
+          "seated_intersection_mm3": 0.0,
+          "status": "PASS"
+        },
+        "index": 4,
+        "scope": "Measured cylindrical flange/body/stem envelope. Support only the declared noncritical flange, never a precision taper.",
+        "withdrawal": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "samples": [
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 0.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 1.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 10.0
+            },
+            {
+              "intersection_mm3": 0.0,
+              "travel_mm": 40.0
+            }
+          ],
+          "scope": "Named finite sample positions, not a continuous swept-volume proof",
+          "status": "PASS"
+        }
+      }
+    ]
+  },
+  "parts": {
+    "carousel-base": {
+      "all_horizontal_faces": [
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 69.78037760357012,
+          "minimum_hole_to_hole_mm": null,
+          "normal_z": -1,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 17155.66965998376,
+          "z_mm": 0.0
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 1.4500000476837158,
+          "minimum_hole_to_hole_mm": null,
+          "normal_z": -1,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 30.949192309821434,
+          "z_mm": 3.5
+        },
+        {
+          "components": 2,
+          "holes": 2,
+          "minimum_hole_to_exterior_mm": 9.998022373500763,
+          "minimum_hole_to_hole_mm": null,
+          "normal_z": 1,
+          "offset_core_components": [
+            1,
+            1
+          ],
+          "solid_area_mm2": 12992.705829947838,
+          "z_mm": 6.0
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 21.995014190673828,
+          "minimum_hole_to_hole_mm": null,
+          "normal_z": 1,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 4008.1053831487625,
+          "z_mm": 8.0
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 5.798853216691934,
+          "minimum_hole_to_hole_mm": null,
+          "normal_z": 1,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 185.80763919697887,
+          "z_mm": 22.0
+        }
+      ],
+      "minimum_exposed_feature_mm": 1.3,
+      "scope": "Every actual horizontal triangle-face union, both normal signs; 0.9 mm horizontal sections and \u00b10.001/0.05 mm around actual/declared transitions. Complete cutter/exterior boundary distances and offset cores. Finite scoped measurements, not a global thickness theorem.",
+      "sections": [
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 69.78037760357012,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 17155.669659983763,
+          "z_mm": 0.001
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 69.78037760357012,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 17155.669659983774,
+          "z_mm": 0.05
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 69.78037760357012,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 17155.669659983723,
+          "z_mm": 0.3
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 69.78037760357012,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 17155.669659983752,
+          "z_mm": 1.2
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 69.78037760357012,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 17155.669659983752,
+          "z_mm": 2.1
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 69.78037760357012,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 17155.669659983752,
+          "z_mm": 3.0
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 69.78037760357013,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 17155.66965998379,
+          "z_mm": 3.45
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 69.78037760357012,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 17155.669659983752,
+          "z_mm": 3.499
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 71.79502544728618,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 17186.618852367606,
+          "z_mm": 3.501
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 71.79502544728619,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 17186.618852293566,
+          "z_mm": 3.55
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 71.79502544728618,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 17186.61885229358,
+          "z_mm": 3.9
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 71.79502544728618,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 17186.61885229358,
+          "z_mm": 4.8
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 71.79502544728618,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 17186.618852293595,
+          "z_mm": 5.7
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 71.79502544728619,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 17186.618852293588,
+          "z_mm": 5.95
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 71.79502544728619,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 17186.61885229359,
+          "z_mm": 5.999
+        },
+        {
+          "components": 2,
+          "holes": 2,
+          "minimum_hole_to_exterior_mm": 5.798853216691933,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1
+          ],
+          "solid_area_mm2": 4193.913022345738,
+          "z_mm": 6.001
+        },
+        {
+          "components": 2,
+          "holes": 2,
+          "minimum_hole_to_exterior_mm": 5.798853216691934,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1
+          ],
+          "solid_area_mm2": 4193.913022345741,
+          "z_mm": 6.05
+        },
+        {
+          "components": 2,
+          "holes": 2,
+          "minimum_hole_to_exterior_mm": 5.798853216691933,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1
+          ],
+          "solid_area_mm2": 4193.91302234574,
+          "z_mm": 6.6
+        },
+        {
+          "components": 2,
+          "holes": 2,
+          "minimum_hole_to_exterior_mm": 5.798853216691933,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1
+          ],
+          "solid_area_mm2": 4193.913022345734,
+          "z_mm": 7.5
+        },
+        {
+          "components": 2,
+          "holes": 2,
+          "minimum_hole_to_exterior_mm": 5.798853216691933,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1
+          ],
+          "solid_area_mm2": 4193.913022345749,
+          "z_mm": 7.95
+        },
+        {
+          "components": 2,
+          "holes": 2,
+          "minimum_hole_to_exterior_mm": 5.798853216691933,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1
+          ],
+          "solid_area_mm2": 4193.91302234574,
+          "z_mm": 7.999
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 5.798853216691933,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 185.8076391969788,
+          "z_mm": 8.001
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 5.798853216691932,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 185.80763919697873,
+          "z_mm": 8.05
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 5.798853216691933,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 185.80763919697873,
+          "z_mm": 8.4
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 5.798853216691932,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 185.80763919697873,
+          "z_mm": 9.3
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 5.798853216691934,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 185.80763919697887,
+          "z_mm": 10.2
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 5.798853216691933,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 185.80763919697907,
+          "z_mm": 11.1
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 5.798853216691933,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 185.80763919697884,
+          "z_mm": 12.0
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 5.798853216691932,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 185.80763919697898,
+          "z_mm": 12.9
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 5.798853216691932,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 185.80763919697895,
+          "z_mm": 13.8
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 5.798853216691933,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 185.80763919697873,
+          "z_mm": 14.7
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 5.798853216691933,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 185.8076391969788,
+          "z_mm": 15.6
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 5.798853216691933,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 185.80763919697904,
+          "z_mm": 16.5
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 5.798853216691933,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 185.80763919697876,
+          "z_mm": 17.4
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 5.798853216691933,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 185.80763919697887,
+          "z_mm": 18.3
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 5.798853216691933,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 185.80763919697898,
+          "z_mm": 19.2
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 5.798853216691933,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 185.80763919697893,
+          "z_mm": 20.1
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 5.798853216691933,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 185.8076391969788,
+          "z_mm": 21.0
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 5.798853216691933,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 185.80763919697887,
+          "z_mm": 21.9
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 5.798853216691933,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 185.80763919697887,
+          "z_mm": 21.95
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 5.798853216691933,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 185.80763938610477,
+          "z_mm": 21.999
+        }
+      ],
+      "status": "PASS"
+    },
+    "carousel-rotor": {
+      "all_horizontal_faces": [
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 57.69999980926514,
+          "minimum_hole_to_hole_mm": null,
+          "normal_z": -1,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 14987.363997319988,
+          "z_mm": 0.0
+        },
+        {
+          "components": 5,
+          "holes": 0,
+          "minimum_hole_to_exterior_mm": null,
+          "minimum_hole_to_hole_mm": null,
+          "normal_z": 1,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1113.244044221692,
+          "z_mm": 4.0
+        },
+        {
+          "components": 1,
+          "holes": 6,
+          "minimum_hole_to_exterior_mm": 5.997130897675089,
+          "minimum_hole_to_hole_mm": 18.0055508098671,
+          "normal_z": 1,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 11478.78437099287,
+          "z_mm": 6.0
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 5.698872781488175,
+          "minimum_hole_to_hole_mm": null,
+          "normal_z": 1,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 399.22260213989614,
+          "z_mm": 12.0
+        },
+        {
+          "components": 5,
+          "holes": 5,
+          "minimum_hole_to_exterior_mm": 5.698869962662838,
+          "minimum_hole_to_hole_mm": null,
+          "normal_z": 1,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1996.1129799655316,
+          "z_mm": 16.0
+        }
+      ],
+      "minimum_exposed_feature_mm": 1.3,
+      "scope": "Every actual horizontal triangle-face union, both normal signs; 0.9 mm horizontal sections and \u00b10.001/0.05 mm around actual/declared transitions. Complete cutter/exterior boundary distances and offset cores. Finite scoped measurements, not a global thickness theorem.",
+      "sections": [
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 57.69999980926514,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 14987.363997319992,
+          "z_mm": 0.001
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 57.69999980926514,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 14987.363997319955,
+          "z_mm": 0.05
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 57.69999980926514,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 14987.363997319984,
+          "z_mm": 0.3
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 57.69999980926514,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 14987.363997319975,
+          "z_mm": 1.2
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 57.69999980926514,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 14987.36399731998,
+          "z_mm": 2.1
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 57.69999980926514,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 14987.363997319984,
+          "z_mm": 3.0
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 57.69999980926514,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 14987.363997319999,
+          "z_mm": 3.9
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 57.69999980926514,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 14987.363997319997,
+          "z_mm": 3.95
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 57.69999980926514,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 14987.363997319997,
+          "z_mm": 3.999
+        },
+        {
+          "components": 1,
+          "holes": 6,
+          "minimum_hole_to_exterior_mm": 11.696408931716375,
+          "minimum_hole_to_hole_mm": 29.40329721515011,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 13874.119953098283,
+          "z_mm": 4.001
+        },
+        {
+          "components": 1,
+          "holes": 6,
+          "minimum_hole_to_exterior_mm": 11.69640893171638,
+          "minimum_hole_to_hole_mm": 29.40329721515011,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 13874.119953098303,
+          "z_mm": 4.05
+        },
+        {
+          "components": 1,
+          "holes": 6,
+          "minimum_hole_to_exterior_mm": 11.696408931716384,
+          "minimum_hole_to_hole_mm": 29.403297215150115,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 13874.119953098301,
+          "z_mm": 4.8
+        },
+        {
+          "components": 1,
+          "holes": 6,
+          "minimum_hole_to_exterior_mm": 11.696408931716379,
+          "minimum_hole_to_hole_mm": 29.403297215150115,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 13874.1199530983,
+          "z_mm": 5.7
+        },
+        {
+          "components": 1,
+          "holes": 6,
+          "minimum_hole_to_exterior_mm": 11.696408931716379,
+          "minimum_hole_to_hole_mm": 29.40329721515012,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 13874.119953098276,
+          "z_mm": 5.95
+        },
+        {
+          "components": 1,
+          "holes": 6,
+          "minimum_hole_to_exterior_mm": 11.696408931716379,
+          "minimum_hole_to_hole_mm": 29.403297215150115,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 13874.11995309831,
+          "z_mm": 5.999
+        },
+        {
+          "components": 6,
+          "holes": 6,
+          "minimum_hole_to_exterior_mm": 5.698869962662837,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 2395.3355821054274,
+          "z_mm": 6.001
+        },
+        {
+          "components": 6,
+          "holes": 6,
+          "minimum_hole_to_exterior_mm": 5.698869962662839,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 2395.335582105428,
+          "z_mm": 6.05
+        },
+        {
+          "components": 6,
+          "holes": 6,
+          "minimum_hole_to_exterior_mm": 5.69886996266284,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 2395.335582105426,
+          "z_mm": 6.6
+        },
+        {
+          "components": 6,
+          "holes": 6,
+          "minimum_hole_to_exterior_mm": 5.698869962662836,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 2395.3355821054274,
+          "z_mm": 7.5
+        },
+        {
+          "components": 6,
+          "holes": 6,
+          "minimum_hole_to_exterior_mm": 5.698869962662836,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 2395.3355821054265,
+          "z_mm": 8.4
+        },
+        {
+          "components": 6,
+          "holes": 6,
+          "minimum_hole_to_exterior_mm": 5.698869962662837,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 2395.335582105426,
+          "z_mm": 9.3
+        },
+        {
+          "components": 6,
+          "holes": 6,
+          "minimum_hole_to_exterior_mm": 5.698869962662838,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 2395.335582105429,
+          "z_mm": 10.2
+        },
+        {
+          "components": 6,
+          "holes": 6,
+          "minimum_hole_to_exterior_mm": 5.698869962662839,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 2395.3355821054274,
+          "z_mm": 11.1
+        },
+        {
+          "components": 6,
+          "holes": 6,
+          "minimum_hole_to_exterior_mm": 5.698869962662838,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 2395.3355821054274,
+          "z_mm": 11.95
+        },
+        {
+          "components": 6,
+          "holes": 6,
+          "minimum_hole_to_exterior_mm": 5.698869962662837,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 2395.335582105428,
+          "z_mm": 11.999
+        },
+        {
+          "components": 5,
+          "holes": 5,
+          "minimum_hole_to_exterior_mm": 5.698869962662839,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1996.1129799655314,
+          "z_mm": 12.0
+        },
+        {
+          "components": 5,
+          "holes": 5,
+          "minimum_hole_to_exterior_mm": 5.698869962662839,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1996.1129799655316,
+          "z_mm": 12.001
+        },
+        {
+          "components": 5,
+          "holes": 5,
+          "minimum_hole_to_exterior_mm": 5.698869962662836,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1996.1129799655316,
+          "z_mm": 12.05
+        },
+        {
+          "components": 5,
+          "holes": 5,
+          "minimum_hole_to_exterior_mm": 5.698869962662837,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1996.1129799655318,
+          "z_mm": 12.9
+        },
+        {
+          "components": 5,
+          "holes": 5,
+          "minimum_hole_to_exterior_mm": 5.6988699626628385,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1996.1129799655305,
+          "z_mm": 13.8
+        },
+        {
+          "components": 5,
+          "holes": 5,
+          "minimum_hole_to_exterior_mm": 5.698869962662838,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1996.1129799655314,
+          "z_mm": 14.7
+        },
+        {
+          "components": 5,
+          "holes": 5,
+          "minimum_hole_to_exterior_mm": 5.6988699626628385,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1996.1129799655305,
+          "z_mm": 15.6
+        },
+        {
+          "components": 5,
+          "holes": 5,
+          "minimum_hole_to_exterior_mm": 5.698869962662839,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1996.1129799655316,
+          "z_mm": 15.95
+        },
+        {
+          "components": 5,
+          "holes": 5,
+          "minimum_hole_to_exterior_mm": 5.698869962662838,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "solid_area_mm2": 1996.1129799655312,
+          "z_mm": 15.999
+        }
+      ],
+      "status": "PASS"
+    },
+    "retaining-cap": {
+      "all_horizontal_faces": [
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 13.79727167231379,
+          "minimum_hole_to_hole_mm": null,
+          "normal_z": -1,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 788.8344603359666,
+          "z_mm": 0.0
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 13.79727167231379,
+          "minimum_hole_to_hole_mm": null,
+          "normal_z": 1,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 788.8344603359666,
+          "z_mm": 4.0
+        }
+      ],
+      "minimum_exposed_feature_mm": 1.3,
+      "scope": "Every actual horizontal triangle-face union, both normal signs; 0.9 mm horizontal sections and \u00b10.001/0.05 mm around actual/declared transitions. Complete cutter/exterior boundary distances and offset cores. Finite scoped measurements, not a global thickness theorem.",
+      "sections": [
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 13.797271672313787,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 788.834460335966,
+          "z_mm": 0.001
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 13.79727167231379,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 788.8344603359666,
+          "z_mm": 0.05
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 13.79727167231379,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 788.8344603359665,
+          "z_mm": 0.3
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 13.797271672313787,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 788.8344603359667,
+          "z_mm": 1.2
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 13.797271672313789,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 788.8344603359667,
+          "z_mm": 2.1
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 13.797271672313789,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 788.8344603359668,
+          "z_mm": 3.0
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 13.79727167231379,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 788.8344603359666,
+          "z_mm": 3.9
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 13.797271672313789,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 788.8344603359668,
+          "z_mm": 3.95
+        },
+        {
+          "components": 1,
+          "holes": 1,
+          "minimum_hole_to_exterior_mm": 13.797271672313787,
+          "minimum_hole_to_hole_mm": null,
+          "offset_core_components": [
+            1
+          ],
+          "solid_area_mm2": 788.8344603359669,
+          "z_mm": 3.999
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  "sources_sha256": {
+    "projects/tool-handling-systems/model.py": "2c3c84a9c40501eda9841473c07c09971d449e26eafea00276b754f50cefe538",
+    "projects/tool-handling-systems/seed_presets.py": "61ed95d252261a51abacf6413665e08c2600aa6aa0bfae1619298ef96981f471",
+    "projects/tool-handling-systems/turntable-collet-carousel/params.json": "98ce7706786cfbe6591d3d6beb71206760ebd4f9627e145b0f4f207456205566",
+    "projects/tool-handling-systems/verification.py": "dbbe0350c203f74083bb4312314a698fa2ce350c1c14a6bdcb8d97444155c52c",
+    "requirements-fabrication.txt": "077e310843d78b42740577e6892c8bf5bfcdbe20b823735e674a1a600d1051c8",
+    "requirements-fabrication3.txt": "1e94dc3a3f6001bad4afdeb0ff56b44ea84cf2888a89ba5d3f4606085d8db45a",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fab3lib.py": "67a953ab3035e6a56e45f0fa3ecb1e37ecda486466df4422336ae088ee2b24cc",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication3.py": "9de3ee8f9d783791c4be50077c72ee6620dd012464582f33fbb0c511e9701df9"
+  },
+  "status": "PASS",
+  "variant": "turntable-collet-carousel"
+}

@@ -1,0 +1,195 @@
+{
+  "coordinates": "right handed; X width, +Y rear, +Z print-up; bed Z=0",
+  "disposition": "Experimental / Draft / HOLD; unprinted",
+  "export_settings": {
+    "absolute_linear_deflection_mm": 0.01,
+    "angular_deflection_rad": 0.08,
+    "binary_stl": true,
+    "relative_deflection": false
+  },
+  "family": "layout-assist-fixtures",
+  "parameters": {
+    "arm_inboard_width": 9.0,
+    "bolt_clearance": 0.4,
+    "bolt_diameter": 4.0,
+    "bolt_head_diameter": 8.0,
+    "bolt_head_height": 4.5,
+    "bolt_length": 16.0,
+    "cap_length": 30.0,
+    "cap_thickness": 6.0,
+    "clamp_bolt_offset": 7.0,
+    "clamp_s": -28.0,
+    "fence_height": 12.0,
+    "fence_length": 80.0,
+    "fence_thickness": 7.2,
+    "nut_af": 7.0,
+    "nut_backwall": 2.5,
+    "nut_pocket_af": 7.3,
+    "nut_pocket_depth": 3.5,
+    "nut_thickness": 3.2,
+    "plate_thickness": 6.0,
+    "rule_length": 150.0,
+    "rule_recess_depth": 0.8,
+    "rule_side_allowance": 0.25,
+    "rule_start_s": -48.0,
+    "rule_thickness": 0.8,
+    "rule_width": 20.0,
+    "stock_diameters": [
+      20.0,
+      40.0,
+      70.0
+    ],
+    "tongue_length": 47.0,
+    "tongue_margin": 14.0,
+    "tongue_start_s": -52.0
+  },
+  "parts": [
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -60.811183182043095,
+            -46.66904755831214,
+            0.0
+          ],
+          [
+            80.0,
+            80.0,
+            18.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 83,
+        "extents_mm": [
+          140.8111831820431,
+          126.66904755831214,
+          18.0
+        ],
+        "faces": 28,
+        "solids": 1,
+        "volume_mm3": 41786.724467248954
+      },
+      "features": [],
+      "metadata": {
+        "assembly_poses": [
+          {
+            "rotate_xyz_deg": [
+              0,
+              0,
+              0
+            ],
+            "translate_mm": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "critical_z_mm": [
+          0,
+          5.2,
+          6.0,
+          18.0
+        ],
+        "handling": "Clamp the measured rule against its side datum, then reverse the whole assembled head onto the round-stock end. Rotate and mark a second diameter; verify accuracy physically.",
+        "minimum_actual_face_feature_mm": 1.3,
+        "physical_status": "UNPRINTED / Experimental / Draft / HOLD",
+        "print_orientation": "As exported; the supplied flat face is on Z=0",
+        "quantity": 1,
+        "role": "90-degree fence head and bisector rule datum",
+        "units": "mm",
+        "working_end_plane_in_display_coordinates_mm": 6.0
+      },
+      "name": "centre-head",
+      "step": "centre-head.step",
+      "step_sha256": "a8b9b4dd83fd3b07c9a10a98dab4017fb1d652471d850b73c65bc52f38679b7b",
+      "stl": "centre-head.stl",
+      "stl_sha256": "3f9bae06493eb1cab0d03ab2966e7404c6e799e87f952dcb73cbd8f69c930942"
+    },
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -54.44722215136416,
+            -40.30508652763321,
+            0.0
+          ],
+          [
+            0.7071067811865461,
+            14.849242404917504,
+            6.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 54,
+        "extents_mm": [
+          55.154328932550705,
+          55.15432893255071,
+          6.0
+        ],
+        "faces": 22,
+        "solids": 1,
+        "volume_mm3": 8240.920001409413
+      },
+      "features": [],
+      "metadata": {
+        "assembly_poses": [
+          {
+            "rotate_xyz_deg": [
+              0,
+              0,
+              0
+            ],
+            "translate_mm": [
+              0,
+              0,
+              6.0
+            ]
+          }
+        ],
+        "critical_z_mm": [
+          0,
+          2.5,
+          6.0
+        ],
+        "hardware_assumption": "Two separately supplied measured screws and nuts; no printed threads. Tightening and rule friction are unqualified.",
+        "minimum_actual_face_feature_mm": 1.3,
+        "physical_status": "UNPRINTED / Experimental / Draft / HOLD",
+        "print_orientation": "As exported; the supplied flat face is on Z=0",
+        "quantity": 1,
+        "role": "Removable rule cap with open vertical nut seats",
+        "units": "mm"
+      },
+      "name": "rule-clamp",
+      "step": "rule-clamp.step",
+      "step_sha256": "903224d1627869bb17eae338b26ba0421c46c37884a7f75ae1527aed1bd6b9cc",
+      "stl": "rule-clamp.stl",
+      "stl_sha256": "072f9f97960b5a1decb50947f8a501f99fbfccd5aa5b9c2be28d9cc0445c97be"
+    }
+  ],
+  "schema": 1,
+  "sources_sha256": {
+    "projects/layout-assist-fixtures/centre-finding-square/params.json": "f0f04de7cbfb9fd64115abab0acc913be1e978b820ef3fd62078e14f6f8e8af2",
+    "projects/layout-assist-fixtures/model.py": "8a91a87390654a69aad595a6cc603eaa678c76dd8f7f864e9221be46b70c428f",
+    "projects/layout-assist-fixtures/verification.py": "cb896540278f08339201ba7727acaf89ece2df132a1f67da69430bd196a1fe81",
+    "requirements-fabrication.txt": "077e310843d78b42740577e6892c8bf5bfcdbe20b823735e674a1a600d1051c8",
+    "requirements-fabrication3.txt": "1e94dc3a3f6001bad4afdeb0ff56b44ea84cf2888a89ba5d3f4606085d8db45a",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fab3lib.py": "67a953ab3035e6a56e45f0fa3ecb1e37ecda486466df4422336ae088ee2b24cc",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication3.py": "9de3ee8f9d783791c4be50077c72ee6620dd012464582f33fbb0c511e9701df9"
+  },
+  "status": "EXPORTED_PENDING_INDEPENDENT_VALIDATION",
+  "units": "mm",
+  "variant": "centre-finding-square",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

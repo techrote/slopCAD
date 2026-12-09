@@ -1,0 +1,8 @@
+{
+  "status": "REJECTED",
+  "gate": "Actual horizontal STL-face feature width",
+  "observed_mm": 0.1988,
+  "height_mm": 24.00099,
+  "cause": "Rounded U-opening tessellated to a narrow near-horizontal floor facet. The declared all-horizontal-face gate rejects it.",
+  "fix": "Replace rounded root with a 6 mm flat root and two 2 mm 45-degree relief corners; preserve 10 mm shaft opening and all hardware/tool envelopes. No threshold changed."
+}

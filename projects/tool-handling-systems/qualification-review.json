@@ -1,0 +1,1524 @@
+{
+  "family": "tool-handling-systems",
+  "collection": "industrial-fabrication-003",
+  "review_date": "2026-12-09",
+  "review_basis": "Dated local inspection record for the exact bound local STL/STEP, raw G-code and selected image identities. It does not automatically qualify regenerated hosted-CI artifacts or claim a new visual review.",
+  "status": "DIGITAL_CHECKS_PASS_PHYSICAL_TESTS_PENDING",
+  "product_count": 4,
+  "variant_count": 5,
+  "export_entries": 18,
+  "distinct_stl_hashes": 16,
+  "physical_product_pieces": 11,
+  "coupon_pieces": 8,
+  "reused_coupon_geometry": [
+    [
+      [
+        "indexed-file-guard",
+        "guard-key"
+      ],
+      [
+        "mechanism-fit-coupons",
+        "coupon-guard-key"
+      ]
+    ],
+    [
+      [
+        "mechanism-fit-coupons",
+        "coupon-retaining-cap"
+      ],
+      [
+        "turntable-collet-carousel",
+        "retaining-cap"
+      ]
+    ]
+  ],
+  "count_convention": "Four products use 10 separate part exports and 11 printed pieces because the suspension upright has quantity 2. Eight coupon entries add no products. Coupon cap/key intentionally reuse the production geometry: 18 total export entries, 16 distinct STL hashes.",
+  "models": [
+    {
+      "variant": "graduated-spanner-gallery",
+      "part": "spanner-gallery",
+      "quantity": 1,
+      "stl_sha256": "fc8146860fffd8b85e432b324d0fc55a424e6ac734a3239663980284ad493647",
+      "step_sha256": "191575160691b94dbe9ff6dc8b399141dc9ffc884d894ebe53a949c983c577f3",
+      "dimensions_mm": [
+        214.0,
+        212.0,
+        21.2
+      ],
+      "volume_mm3": 175726.39999999962,
+      "print_orientation": "As exported: planar base face on Z=0",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "indexed-file-guard",
+      "part": "guard-body",
+      "quantity": 1,
+      "stl_sha256": "5b1439b01a360ebc088f7cc1968db99c3ae706cd9a191fed2edf0c1b2d5319c0",
+      "step_sha256": "4342e8283442c872a924a331b947ad2bac8f56878312a9db2e870f48dc177ca3",
+      "dimensions_mm": [
+        80.0000002,
+        60.0000002,
+        126.0
+      ],
+      "volume_mm3": 76898.53976708162,
+      "print_orientation": "As exported: planar base face on Z=0",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "indexed-file-guard",
+      "part": "guard-extension",
+      "quantity": 1,
+      "stl_sha256": "2ff837ba0ad53dacbb1c789bda8958f54321997041772e6fc60d5c0cdd502525",
+      "step_sha256": "1cd69a15a22e033e7735de7370123cac1b1f0d3640784cb310657e33fcadbd2c",
+      "dimensions_mm": [
+        50.400000000000006,
+        24.4,
+        122.0
+      ],
+      "volume_mm3": 57856.51199999999,
+      "print_orientation": "Print collar/cropped face down as exported; invert X180 for assembly.",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            180,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            210
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "indexed-file-guard",
+      "part": "guard-key",
+      "quantity": 1,
+      "stl_sha256": "fb508919d895e2071745ac0400f0952c241650f6594f10688c66f1e3633cde4c",
+      "step_sha256": "ab117a3a5805d47870b3f26b87c1cda48de4bd18a95f53394de50f63c553d8a3",
+      "dimensions_mm": [
+        14.0,
+        31.85,
+        6.0
+      ],
+      "volume_mm3": 1434.6,
+      "print_orientation": "As exported: planar base face on Z=0",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            21.2,
+            0,
+            101
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "mechanism-fit-coupons",
+      "part": "coupon-carousel-base",
+      "quantity": 1,
+      "stl_sha256": "7441b2e31738aee36a2309edc95f080c09eb93de652e2b7ddb53d5cb2f71a5ca",
+      "step_sha256": "469a5ceea87711020c00ea21f5cfa5371d39a2bf90812fb781d4c730656f7008",
+      "dimensions_mm": [
+        90.0,
+        90.0,
+        22.0
+      ],
+      "volume_mm3": 48961.861135963794,
+      "print_orientation": "As exported: planar base face on Z=0",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "mechanism-fit-coupons",
+      "part": "coupon-carousel-rotor",
+      "quantity": 1,
+      "stl_sha256": "9b104a53581737e0f7f75512cc30b5283e5c89f311743da43d27fe4bb5903968",
+      "step_sha256": "744393eec1997ce5b695df7c999202b460d6cf73dda961f4d9d306c19fa49360",
+      "dimensions_mm": [
+        80.0,
+        80.0,
+        12.0
+      ],
+      "volume_mm3": 31256.710620213995,
+      "print_orientation": "As exported: planar base face on Z=0",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "mechanism-fit-coupons",
+      "part": "coupon-retaining-cap",
+      "quantity": 1,
+      "stl_sha256": "0edf68b01817715af425f7d202f736b7ccdd5b473ba34ed743f3e9043baeee20",
+      "step_sha256": "7e6c27d912a7b2edabe9f1bbbb3af34da84787336dfc86274fc51029df153e12",
+      "dimensions_mm": [
+        32.0,
+        32.0,
+        4.0
+      ],
+      "volume_mm3": 3156.1696435024496,
+      "print_orientation": "As exported: planar base face on Z=0",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            22
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "mechanism-fit-coupons",
+      "part": "coupon-root-receiver",
+      "quantity": 1,
+      "stl_sha256": "5cee3d8c6ba87ce6033dc530ed18b04db81890c96db6888d1dabcfbbc8193d25",
+      "step_sha256": "5577508965489697fe6516eb10ab931aaf0b08ce864f74aaec94259daedf6f90",
+      "dimensions_mm": [
+        38.7,
+        20.7,
+        20.0
+      ],
+      "volume_mm3": 12769.74,
+      "print_orientation": "As exported: planar base face on Z=0",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            100,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "mechanism-fit-coupons",
+      "part": "coupon-upright-root",
+      "quantity": 1,
+      "stl_sha256": "d382ed0647db6bb3aa12a2f9d94611570d260e26fe4b42145a1cd5bd077dceec",
+      "step_sha256": "4235040acbcecc55598137dc6d3c7760f573f25ac4baf290b62368ab04888f56",
+      "dimensions_mm": [
+        42.0,
+        22.0,
+        8.0
+      ],
+      "volume_mm3": 5600.0,
+      "print_orientation": "As exported: planar base face on Z=0",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            90,
+            0,
+            0
+          ],
+          "translate_mm": [
+            100,
+            4.0,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "mechanism-fit-coupons",
+      "part": "coupon-guard-body",
+      "quantity": 1,
+      "stl_sha256": "4e8398e33b93671989b7d9e3b1238ef8ebca570f4ed44082cf39a2a0ccb08b95",
+      "step_sha256": "a6d0a41b74a692ab343ac736de603cdf452b07065b954174f51971fe23852ddd",
+      "dimensions_mm": [
+        49.5,
+        23.5,
+        24.0
+      ],
+      "volume_mm3": 9933.824000000004,
+      "print_orientation": "As exported: planar base face on Z=0",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            80,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "mechanism-fit-coupons",
+      "part": "coupon-guard-extension",
+      "quantity": 1,
+      "stl_sha256": "cdb1e592d50c9b4ddf6cde1856195ddfa2fe19c31ccaa4017ab018e1660f79a1",
+      "step_sha256": "065845be78ff0b986719c49eb12c86e8621e971576100894a3f2394d90e1947c",
+      "dimensions_mm": [
+        42.4,
+        16.4,
+        24.0
+      ],
+      "volume_mm3": 10650.303999999996,
+      "print_orientation": "Print collar/cropped face down as exported; invert X180 for assembly.",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            180,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            80,
+            26
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "mechanism-fit-coupons",
+      "part": "coupon-guard-key",
+      "quantity": 1,
+      "stl_sha256": "fb508919d895e2071745ac0400f0952c241650f6594f10688c66f1e3633cde4c",
+      "step_sha256": "00a56222736f62b0c60c3ed70e874a2a4e449e53af480ac92d9ad2e92ba8c5c5",
+      "dimensions_mm": [
+        14.0,
+        31.85,
+        6.0
+      ],
+      "volume_mm3": 1434.6,
+      "print_orientation": "As exported: planar base face on Z=0",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            21.2,
+            80,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "t-handle-suspension-dock",
+      "part": "suspension-base",
+      "quantity": 1,
+      "stl_sha256": "7d1b253abdda055afb0ccd28c04682c851d5237988e1661beb692995fe1dd926",
+      "step_sha256": "a147cc84116466851a8b8d169843f41e7e88d9fa8b3554eeda5d91c28bbbc84b",
+      "dimensions_mm": [
+        224.0,
+        100.0,
+        20.0
+      ],
+      "volume_mm3": 119126.40000000004,
+      "print_orientation": "As exported: planar base face on Z=0",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "t-handle-suspension-dock",
+      "part": "suspension-upright",
+      "quantity": 2,
+      "stl_sha256": "6ee9d5cef1aa17cd724cea5d3db034cfe2fdb4734fdbdf4c551d9e2acaa1f75e",
+      "step_sha256": "cb1a59d494618bc6877cc31d31fda06bb680d5393863e5548ed138b6b213688c",
+      "dimensions_mm": [
+        42.0,
+        140.0,
+        8.0
+      ],
+      "volume_mm3": 31304.000000000004,
+      "print_orientation": "Print flat as exported; rotate X90 for assembly.",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            90,
+            0,
+            0
+          ],
+          "translate_mm": [
+            -86,
+            4.0,
+            6
+          ]
+        },
+        {
+          "rotate_xyz_deg": [
+            90,
+            0,
+            0
+          ],
+          "translate_mm": [
+            86,
+            4.0,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "t-handle-suspension-dock",
+      "part": "suspension-bridge",
+      "quantity": 1,
+      "stl_sha256": "351ff61dfdd2e32012aac9ed62f02b403abc1b46aac36146779eb5ea995b618a",
+      "step_sha256": "f9460beee7fabad65ce818ed23a044dc96f438193ea62ed7342b6f8570995920",
+      "dimensions_mm": [
+        210.0,
+        36.0,
+        6.4
+      ],
+      "volume_mm3": 42674.217962791445,
+      "print_orientation": "As exported: planar base face on Z=0",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            132
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "turntable-collet-carousel",
+      "part": "carousel-base",
+      "quantity": 1,
+      "stl_sha256": "fcccf0f971c866a4c9ea6794c14240b1a623b5b8c97c968a15ff9c66104df8ab",
+      "step_sha256": "0044eda1ff073b0cad86ba91934b67b1ac3a5e338f94f32355d1e5ca4ca2b8e6",
+      "dimensions_mm": [
+        148.0,
+        148.0,
+        22.0
+      ],
+      "volume_mm3": 114011.67862119408,
+      "print_orientation": "As exported: planar base face on Z=0",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "turntable-collet-carousel",
+      "part": "carousel-rotor",
+      "quantity": 1,
+      "stl_sha256": "46ac30cb4fa678e4d8a32fc7e64546adb0feccdc4871d4cb337a3c4b6a68d8be",
+      "step_sha256": "c48d0d9966ef1f1d65b0bb56450c122b7b42669215d2b67983ba41d840307325",
+      "dimensions_mm": [
+        139.67567567567568,
+        140.0,
+        16.0
+      ],
+      "volume_mm3": 110065.90179674042,
+      "print_orientation": "As exported: planar base face on Z=0",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "turntable-collet-carousel",
+      "part": "retaining-cap",
+      "quantity": 1,
+      "stl_sha256": "0edf68b01817715af425f7d202f736b7ccdd5b473ba34ed743f3e9043baeee20",
+      "step_sha256": "8198b6d23ff9b474fa36f60edf2cdc044925955d696b371369e9c7d0a4115471",
+      "dimensions_mm": [
+        32.0,
+        32.0,
+        4.0
+      ],
+      "volume_mm3": 3156.1696435024496,
+      "print_orientation": "As exported: planar base face on Z=0",
+      "assembly_poses": [
+        {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            22
+          ]
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "variant": "graduated-spanner-gallery",
+      "exports_sha256": "813cf780fb61289cb60bb4720fd571564bcd837d3cb60a845582d262846509ca",
+      "common_validation_sha256": "8132ebe4c7dbb2802938459fa5a72b3e6e7f44b7fa61bbbb6a9163a00be6b4fe",
+      "family_validation_sha256": "b945b29c1eeb006a89eed896a104d54ac5e832e0cfe15b9cb6a435a432e027d9",
+      "part_exports": 1
+    },
+    {
+      "variant": "indexed-file-guard",
+      "exports_sha256": "7566bde7acd8ed6e0c9bd2b3cb8c1b455a6d4100b095f25335b7526dce1ccbb6",
+      "common_validation_sha256": "f47eafaf1a041b086d2f821f002eb4a2195587cd82e6e3670507ff4bc2ad6499",
+      "family_validation_sha256": "c43f09ce1d7cead14dbbf4f7a8491fab2723c5ab6fdb1adb26cb46c3252b31cd",
+      "part_exports": 3
+    },
+    {
+      "variant": "mechanism-fit-coupons",
+      "exports_sha256": "e62be1d493f05e0e060d37be7b60427646d704a90d4d23b8ba922b2f8d69d7e0",
+      "common_validation_sha256": "fae18412d0d04052af647a7979cbc1c0b4ec824a7adb737dc464a42baad21c1e",
+      "family_validation_sha256": "5541768cd53d55d6fbf0b1f882fc5f24862531955019af566fdc7b67b2dbb023",
+      "part_exports": 8
+    },
+    {
+      "variant": "t-handle-suspension-dock",
+      "exports_sha256": "b911e7ced348276b04b1efa774ef7f6da017dfa840dd454ab21f6ab5a6e476b1",
+      "common_validation_sha256": "67a0e3d9adf82e603946ea61b7c95f65ff7b4ff5f3e845c761e637232a15f69c",
+      "family_validation_sha256": "c6e798c3ca5d722c289910874fcca7601b2bbb883c3b017babdea84796ec997b",
+      "part_exports": 3
+    },
+    {
+      "variant": "turntable-collet-carousel",
+      "exports_sha256": "19edaafaff2b8599fdc48dffee597368448b562b7966d22fe253f20f0bd03101",
+      "common_validation_sha256": "a496aa8d7ed069b9d29ceb0dc2f9bd3c6e27fd8514770b55d4003b60f59e63f5",
+      "family_validation_sha256": "71f9539993aa1f434a1067f772775de020c8759ecf6e93d55e4140120085bd50",
+      "part_exports": 3
+    }
+  ],
+  "source_bindings_current_at_review": true,
+  "sources_sha256": {
+    "projects/tool-handling-systems/graduated-spanner-gallery/params.json": "ff153ec4279e75989d49a25b8612378dcf396e9b4b8449fc0b6152e208c89439",
+    "projects/tool-handling-systems/model.py": "2c3c84a9c40501eda9841473c07c09971d449e26eafea00276b754f50cefe538",
+    "projects/tool-handling-systems/seed_presets.py": "61ed95d252261a51abacf6413665e08c2600aa6aa0bfae1619298ef96981f471",
+    "projects/tool-handling-systems/verification.py": "dbbe0350c203f74083bb4312314a698fa2ce350c1c14a6bdcb8d97444155c52c",
+    "requirements-fabrication.txt": "077e310843d78b42740577e6892c8bf5bfcdbe20b823735e674a1a600d1051c8",
+    "requirements-fabrication3.txt": "1e94dc3a3f6001bad4afdeb0ff56b44ea84cf2888a89ba5d3f4606085d8db45a",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fab3lib.py": "67a953ab3035e6a56e45f0fa3ecb1e37ecda486466df4422336ae088ee2b24cc",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication3.py": "9de3ee8f9d783791c4be50077c72ee6620dd012464582f33fbb0c511e9701df9",
+    "projects/tool-handling-systems/indexed-file-guard/params.json": "b9e49f29226aff6cbd95ec112962c51f10fcb15582f9c0fec3e704a7e60cd0e3",
+    "projects/tool-handling-systems/mechanism-fit-coupons/params.json": "e7beb460bd3e3bab1dae0d474953bb87c8cde9cba0b52a03099103b483c0de18",
+    "projects/tool-handling-systems/t-handle-suspension-dock/params.json": "6f470daba177504d36f56256af4c861d562ee250a501730f1911bb65ad7eef22",
+    "projects/tool-handling-systems/turntable-collet-carousel/params.json": "98ce7706786cfbe6591d3d6beb71206760ebd4f9627e145b0f4f207456205566"
+  },
+  "sectional_evidence": {
+    "actual_horizontal_face_unions": 73,
+    "horizontal_section_positions": 748,
+    "minimum_recorded_horizontal_boundary_gap_mm": 1.4500000476837158,
+    "scope": "Minimum among recorded hole-to-hole/hole-to-exterior measurements on actual horizontal face components. This does not claim every global feature is that wide; named actual material intervals and structural floors are separately measured."
+  },
+  "selected_measurements": {
+    "carousel_actual_mesh_thrust_area_mm2": 4008.105383148763,
+    "carousel_actual_radial_clearance_mm": 0.3000001907348633,
+    "carousel_positive_retention": {
+      "actual_cap_stop_gap_mm": 0.0,
+      "axial_float_mm": 2.0,
+      "lift_beyond_stop_intersection_mm3": 19.96639210989021,
+      "radial_capture_overlap_mm": 7.699999809265137
+    },
+    "carousel_rotation_samples": 12,
+    "carousel_minimum_loaded_neighbour_gap_mm": 27.42738422007742,
+    "guard_actual_outside_key_lands_mm2": [
+      19.19999885559082,
+      19.19999885559082
+    ],
+    "guard_extension_key_contact_mm2": 98.39999999999999,
+    "guard_actual_opening_mm": [
+      22.0,
+      10.0
+    ],
+    "guard_key_to_channel_gap_mm": 7.199999999999999,
+    "guard_tip_to_floor_mm": 24.0,
+    "guard_settings": [
+      {
+        "mouth_z_mm": 170,
+        "overlap_mm": 78.0,
+        "maximum_admitted_blade_length_mm": 154
+      },
+      {
+        "mouth_z_mm": 190,
+        "overlap_mm": 58.0,
+        "maximum_admitted_blade_length_mm": 174
+      },
+      {
+        "mouth_z_mm": 210,
+        "overlap_mm": 38.0,
+        "maximum_admitted_blade_length_mm": 194
+      }
+    ]
+  },
+  "parameter_trials_receipt": {
+    "path": "build/industrial-fabrication-003/parameter-trials/tool-handling-systems.json",
+    "sha256": "7d5c70477b2e6630800dbb887b20f4f07cc05f046c1ece2e64072d0200265123",
+    "status": "PASS",
+    "cases": [
+      {
+        "common_validation_sha256": "4a8a875bccae06cbf650cf4e562bef84cc4d3f3ecb8c628002801f3916f9c813",
+        "expect": "pass",
+        "family_validation_sha256": "4ac0b103e2c008331cffc739c7b8546608f941303283f787add3d7726586e2cc",
+        "id": "carousel-wide-thrust-loose-spindle",
+        "overrides": {
+          "bearing_outer_diameter_mm": 84,
+          "hub_height_mm": 11,
+          "spindle_radial_clearance_mm": 0.45
+        },
+        "params_sha256": "eb3f33b67475afe2d52ce0cd0c2179b6d536b48ff4c4b7c768b1fd3f9650c0f7",
+        "parts": 3,
+        "purpose": "Enlarge the actual thrust contact while changing radial running fit and axial capture float; remeasure exported bearing and loaded rotation.",
+        "status": "PASS",
+        "variant": "turntable-collet-carousel"
+      },
+      {
+        "common_validation_sha256": "5a0729b5986503a6160c006a88be41e12b3a5d5106439de903dc9a2985eee4db",
+        "expect": "pass",
+        "family_validation_sha256": "b4448bd59d54807f55e405cee528a70ce66585fb6ffc10588c03877f6c19f857",
+        "id": "guard-middle-setting-short-file",
+        "overrides": {
+          "blade_length_mm": 160,
+          "fit_clearance_mm": 0.45,
+          "selected_extension_index": 1
+        },
+        "params_sha256": "9561fcf14b4733afea493616de6ed625877788519c8f3cc0b08f266139f1dc4b",
+        "parts": 3,
+        "purpose": "Retain a shorter measured blade at the middle190mm setting with changed sliding allowance; requalify the key contacts and blade floor clearance.",
+        "status": "PASS",
+        "variant": "indexed-file-guard"
+      },
+      {
+        "expect": "reject",
+        "id": "reject-spanner-crowding",
+        "observed_rejection": "Spanner head envelopes lose finger clearance",
+        "overrides": {
+          "lane_pitch_mm": 30
+        },
+        "params_sha256": "282716cc77a94850ca3d2c0401b1f0c82d9a729ec567703fa14611090d6c2197",
+        "purpose": "Reject dense spacing that fits some small heads but sacrifices finger access at larger measured head envelopes.",
+        "status": "PASS_EXPECTED_REJECTION",
+        "variant": "graduated-spanner-gallery"
+      },
+      {
+        "expect": "reject",
+        "id": "reject-carousel-pinched-hub",
+        "observed_rejection": "Carousel retaining cap pinches the rotating hub",
+        "overrides": {
+          "hub_height_mm": 16
+        },
+        "params_sha256": "a4beea226c1151fd3a39710e04f1ae29841ce8e4a1018dbff971ce8cd4dd54bd",
+        "purpose": "Reject a hub height that consumes the cap float and prevents rotation.",
+        "status": "PASS_EXPECTED_REJECTION",
+        "variant": "turntable-collet-carousel"
+      },
+      {
+        "expect": "reject",
+        "id": "reject-crossbar-upright-collision",
+        "observed_rejection": "Configured contact penetrates its support",
+        "overrides": {
+          "base_width_mm": 200,
+          "bridge_width_mm": 186,
+          "upright_x_mm": 74
+        },
+        "params_sha256": "6dbb3264157a647a0414b89ee10ce6be01b5ac490626e429959bc3e3c40ab278",
+        "purpose": "Recreate the compact early spacing proposal as real exports; the full assumed crossbar ends collide with upper upright tongues even though stem throats and frame parts fit.",
+        "status": "PASS_EXPECTED_REJECTION",
+        "variant": "t-handle-suspension-dock"
+      },
+      {
+        "expect": "reject",
+        "id": "reject-long-file-short-setting",
+        "observed_rejection": "Configured blade exceeds protected depth",
+        "overrides": {
+          "selected_extension_index": 0
+        },
+        "params_sha256": "b164f1ce9710b93a29fe5571540d3884ad575236c351d72a905235daeab20c1a",
+        "purpose": "The default180mm blade cannot be safely admitted to the170mm mouth setting; a length setting is not permission to insert every blade.",
+        "status": "PASS_EXPECTED_REJECTION",
+        "variant": "indexed-file-guard"
+      }
+    ]
+  },
+  "slicing": {
+    "slicer_version": "PrusaSlicer-2.7.2+linux-x64-GTK3-202402291307 based on Slic3r (with GUI support)",
+    "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+    "actual_runs": 36,
+    "support_positive_entries": 6,
+    "summary_sha256": "c7c1b63a0636eea57977dadd61a9876a2bad1ff863fb3660f029d8d40f31e7a6",
+    "support_cases": [
+      {
+        "variant": "indexed-file-guard",
+        "part": "guard-body",
+        "deposited_support_path_mm": 10958.807822319395,
+        "policy": "Inspect the short horizontal key-window roofs. If the selected slicer generates local support, allow it inside the open tube and remove through both side ports before inserting the extension/key. Print the actual window coupon in the same orientation first."
+      },
+      {
+        "variant": "indexed-file-guard",
+        "part": "guard-extension",
+        "deposited_support_path_mm": 10422.927376344483,
+        "policy": "Inspect the short horizontal key-window roofs. If the selected slicer generates local support, allow it inside the open tube and remove through both side ports before inserting the extension/key. Print the actual window coupon in the same orientation first."
+      },
+      {
+        "variant": "mechanism-fit-coupons",
+        "part": "coupon-carousel-base",
+        "deposited_support_path_mm": 369.7768463528538,
+        "policy": "Inspect the underside nut-pocket backing roof at the declared nut depth. Automatic local support, if generated, is accessible through the open underside hex recess and through-bore before inserting hardware. Print the actual carousel-base coupon first in this same orientation."
+      },
+      {
+        "variant": "mechanism-fit-coupons",
+        "part": "coupon-guard-body",
+        "deposited_support_path_mm": 2971.852822319287,
+        "policy": "Inspect the short horizontal key-window roofs. If the selected slicer generates local support, allow it inside the open tube and remove through both side ports before inserting the extension/key. Print the actual window coupon in the same orientation first."
+      },
+      {
+        "variant": "mechanism-fit-coupons",
+        "part": "coupon-guard-extension",
+        "deposited_support_path_mm": 2022.025644958071,
+        "policy": "Inspect the short horizontal key-window roofs. If the selected slicer generates local support, allow it inside the open tube and remove through both side ports before inserting the extension/key. Print the actual window coupon in the same orientation first."
+      },
+      {
+        "variant": "turntable-collet-carousel",
+        "part": "carousel-base",
+        "deposited_support_path_mm": 369.764919566738,
+        "policy": "Inspect the underside nut-pocket backing roof at the declared nut depth. Automatic local support, if generated, is accessible through the open underside hex recess and through-bore before inserting hardware. Print the actual carousel-base coupon first in this same orientation."
+      }
+    ],
+    "gcodes": [
+      {
+        "variant": "graduated-spanner-gallery",
+        "part": "spanner-gallery",
+        "supports_enabled": false,
+        "source_stl_sha256": "fc8146860fffd8b85e432b324d0fc55a424e6ac734a3239663980284ad493647",
+        "gcode_sha256": "2271f5a132352f6d30427bee182e3aa57ed8b5a3e0199772943b38fed2cb8b32",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "support_deposited_path_length_mm": 0,
+        "slicer_filament_used_g": "171.37",
+        "slicer_estimated_time": "7h 22m 44s"
+      },
+      {
+        "variant": "graduated-spanner-gallery",
+        "part": "spanner-gallery",
+        "supports_enabled": true,
+        "source_stl_sha256": "fc8146860fffd8b85e432b324d0fc55a424e6ac734a3239663980284ad493647",
+        "gcode_sha256": "9b9cf32d7eef285a33111e42417cdf8fac162c5fec3faf1dca33ff69eb590da4",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "support_deposited_path_length_mm": 0,
+        "slicer_filament_used_g": "171.37",
+        "slicer_estimated_time": "7h 22m 44s"
+      },
+      {
+        "variant": "indexed-file-guard",
+        "part": "guard-body",
+        "supports_enabled": false,
+        "source_stl_sha256": "5b1439b01a360ebc088f7cc1968db99c3ae706cd9a191fed2edf0c1b2d5319c0",
+        "gcode_sha256": "15399cac89cd65424a7371ecc99b67eb59e0becef8a0c6fcfdebd9705b359f73",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "support_deposited_path_length_mm": 0,
+        "slicer_filament_used_g": "85.62",
+        "slicer_estimated_time": "4h 10m 45s"
+      },
+      {
+        "variant": "indexed-file-guard",
+        "part": "guard-body",
+        "supports_enabled": true,
+        "source_stl_sha256": "5b1439b01a360ebc088f7cc1968db99c3ae706cd9a191fed2edf0c1b2d5319c0",
+        "gcode_sha256": "3860f3027802dde66087bf12970db76086f5c696275895b0f5a7b7b35a33131d",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "support_deposited_path_length_mm": 10958.807822319395,
+        "slicer_filament_used_g": "89.02",
+        "slicer_estimated_time": "4h 20m 23s"
+      },
+      {
+        "variant": "indexed-file-guard",
+        "part": "guard-extension",
+        "supports_enabled": false,
+        "source_stl_sha256": "2ff837ba0ad53dacbb1c789bda8958f54321997041772e6fc60d5c0cdd502525",
+        "gcode_sha256": "cf2ff719cb6b162a6a2463bed741c87a7d1e5e8d2ef26e0d71e7acbfe97eff31",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "support_deposited_path_length_mm": 0,
+        "slicer_filament_used_g": "59.93",
+        "slicer_estimated_time": "3h 12m 15s"
+      },
+      {
+        "variant": "indexed-file-guard",
+        "part": "guard-extension",
+        "supports_enabled": true,
+        "source_stl_sha256": "2ff837ba0ad53dacbb1c789bda8958f54321997041772e6fc60d5c0cdd502525",
+        "gcode_sha256": "e7751d31781c71bb05e67702acc2be7aa88400320ccaf43309a1c16a5be824fa",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "support_deposited_path_length_mm": 10422.927376344483,
+        "slicer_filament_used_g": "63.15",
+        "slicer_estimated_time": "3h 19m 1s"
+      },
+      {
+        "variant": "indexed-file-guard",
+        "part": "guard-key",
+        "supports_enabled": false,
+        "source_stl_sha256": "fb508919d895e2071745ac0400f0952c241650f6594f10688c66f1e3633cde4c",
+        "gcode_sha256": "28d46d3b1ec33b65e8eb41a0db53fbc4d51030ed1b6ad5aea66933f7dc78fd8b",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "support_deposited_path_length_mm": 0,
+        "slicer_filament_used_g": "1.84",
+        "slicer_estimated_time": "5m 14s"
+      },
+      {
+        "variant": "indexed-file-guard",
+        "part": "guard-key",
+        "supports_enabled": true,
+        "source_stl_sha256": "fb508919d895e2071745ac0400f0952c241650f6594f10688c66f1e3633cde4c",
+        "gcode_sha256": "8fa2d19513713b3335643f204ed752ed25d91704c574d6c49faa9c557009df18",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "support_deposited_path_length_mm": 0,
+        "slicer_filament_used_g": "1.84",
+        "slicer_estimated_time": "5m 14s"
+      },
+      {
+        "variant": "mechanism-fit-coupons",
+        "part": "coupon-carousel-base",
+        "supports_enabled": false,
+        "source_stl_sha256": "7441b2e31738aee36a2309edc95f080c09eb93de652e2b7ddb53d5cb2f71a5ca",
+        "gcode_sha256": "470bead3dcaec69b4df4e7442978fc4eda561ed937cedb36b71d77769978a0af",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "support_deposited_path_length_mm": 0,
+        "slicer_filament_used_g": "36.85",
+        "slicer_estimated_time": "1h 39m 39s"
+      },
+      {
+        "variant": "mechanism-fit-coupons",
+        "part": "coupon-carousel-base",
+        "supports_enabled": true,
+        "source_stl_sha256": "7441b2e31738aee36a2309edc95f080c09eb93de652e2b7ddb53d5cb2f71a5ca",
+        "gcode_sha256": "56a0e918e373fafac0943e91547617d8b9c30aedf205ca44d95a6daaa80436d0",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "support_deposited_path_length_mm": 369.7768463528538,
+        "slicer_filament_used_g": "36.95",
+        "slicer_estimated_time": "1h 39m 54s"
+      },
+      {
+        "variant": "mechanism-fit-coupons",
+        "part": "coupon-carousel-rotor",
+        "supports_enabled": false,
+        "source_stl_sha256": "9b104a53581737e0f7f75512cc30b5283e5c89f311743da43d27fe4bb5903968",
+        "gcode_sha256": "38919d64a24244232e58abf41085cb68c5e32f133c01c4b0763aae89185a3358",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "support_deposited_path_length_mm": 0,
+        "slicer_filament_used_g": "25.40",
+        "slicer_estimated_time": "1h 2m 9s"
+      },
+      {
+        "variant": "mechanism-fit-coupons",
+        "part": "coupon-carousel-rotor",
+        "supports_enabled": true,
+        "source_stl_sha256": "9b104a53581737e0f7f75512cc30b5283e5c89f311743da43d27fe4bb5903968",
+        "gcode_sha256": "18a093b39a283e321e65286b841e2cdf942292a2b91cc92999196517c1b4392d",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "support_deposited_path_length_mm": 0,
+        "slicer_filament_used_g": "25.40",
+        "slicer_estimated_time": "1h 2m 9s"
+      },
+      {
+        "variant": "mechanism-fit-coupons",
+        "part": "coupon-retaining-cap",
+        "supports_enabled": false,
+        "source_stl_sha256": "0edf68b01817715af425f7d202f736b7ccdd5b473ba34ed743f3e9043baeee20",
+        "gcode_sha256": "5ce0c9e8bb81cdbc54a7e1b8a5656698b5f4f05100b303240fff27c7f22592e4",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "support_deposited_path_length_mm": 0,
+        "slicer_filament_used_g": "3.38",
+        "slicer_estimated_time": "10m 4s"
+      },
+      {
+        "variant": "mechanism-fit-coupons",
+        "part": "coupon-retaining-cap",
+        "supports_enabled": true,
+        "source_stl_sha256": "0edf68b01817715af425f7d202f736b7ccdd5b473ba34ed743f3e9043baeee20",
+        "gcode_sha256": "49613b5f410286639de2d4de6a1346889467f88e1cdb10f0dbd6f586c57d11bf",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "support_deposited_path_length_mm": 0,
+        "slicer_filament_used_g": "3.38",
+        "slicer_estimated_time": "10m 4s"
+      },
+      {
+        "variant": "mechanism-fit-coupons",
+        "part": "coupon-root-receiver",
+        "supports_enabled": false,
+        "source_stl_sha256": "5cee3d8c6ba87ce6033dc530ed18b04db81890c96db6888d1dabcfbbc8193d25",
+        "gcode_sha256": "445747c12aa0f9b09cdaf3179857084ad71e194764f85f4a6777f2abd5b0e6a6",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "support_deposited_path_length_mm": 0,
+        "slicer_filament_used_g": "13.04",
+        "slicer_estimated_time": "35m 4s"
+      },
+      {
+        "variant": "mechanism-fit-coupons",
+        "part": "coupon-root-receiver",
+        "supports_enabled": true,
+        "source_stl_sha256": "5cee3d8c6ba87ce6033dc530ed18b04db81890c96db6888d1dabcfbbc8193d25",
+        "gcode_sha256": "51a8ec0ca22b6ff1c1a09c6c2636286b3d4ccd119d1ad774bc9669aab2583600",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "support_deposited_path_length_mm": 0,
+        "slicer_filament_used_g": "13.04",
+        "slicer_estimated_time": "35m 4s"
+      },
+      {
+        "variant": "mechanism-fit-coupons",
+        "part": "coupon-upright-root",
+        "supports_enabled": false,
+        "source_stl_sha256": "d382ed0647db6bb3aa12a2f9d94611570d260e26fe4b42145a1cd5bd077dceec",
+        "gcode_sha256": "3f391c38e688669e6dd351b0610b0acfe4be64cb1d951b3c7f1ac5d09388f908",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "support_deposited_path_length_mm": 0,
+        "slicer_filament_used_g": "4.83",
+        "slicer_estimated_time": "13m 1s"
+      },
+      {
+        "variant": "mechanism-fit-coupons",
+        "part": "coupon-upright-root",
+        "supports_enabled": true,
+        "source_stl_sha256": "d382ed0647db6bb3aa12a2f9d94611570d260e26fe4b42145a1cd5bd077dceec",
+        "gcode_sha256": "e740ef017d9ea75ea5f61cdbedb33e50c2c2919138ba07620732f812c3ca3b1d",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "support_deposited_path_length_mm": 0,
+        "slicer_filament_used_g": "4.83",
+        "slicer_estimated_time": "13m 1s"
+      },
+      {
+        "variant": "mechanism-fit-coupons",
+        "part": "coupon-guard-body",
+        "supports_enabled": false,
+        "source_stl_sha256": "4e8398e33b93671989b7d9e3b1238ef8ebca570f4ed44082cf39a2a0ccb08b95",
+        "gcode_sha256": "3edbc24a5cef38b891b0db3a2bfbc068f43bafb279d32bfb58cf740caaa41aac",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "support_deposited_path_length_mm": 0,
+        "slicer_filament_used_g": "12.23",
+        "slicer_estimated_time": "38m 39s"
+      },
+      {
+        "variant": "mechanism-fit-coupons",
+        "part": "coupon-guard-body",
+        "supports_enabled": true,
+        "source_stl_sha256": "4e8398e33b93671989b7d9e3b1238ef8ebca570f4ed44082cf39a2a0ccb08b95",
+        "gcode_sha256": "4309de573f73d946547d0c0d5d6021e875807193cfa012064015ad1754cefd35",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "support_deposited_path_length_mm": 2971.852822319287,
+        "slicer_filament_used_g": "13.10",
+        "slicer_estimated_time": "40m 54s"
+      },
+      {
+        "variant": "mechanism-fit-coupons",
+        "part": "coupon-guard-extension",
+        "supports_enabled": false,
+        "source_stl_sha256": "cdb1e592d50c9b4ddf6cde1856195ddfa2fe19c31ccaa4017ab018e1660f79a1",
+        "gcode_sha256": "8978089c7d9a290cefee0a0375981240c0c549adf53b054a9eda18838286488e",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "support_deposited_path_length_mm": 0,
+        "slicer_filament_used_g": "11.75",
+        "slicer_estimated_time": "39m 18s"
+      },
+      {
+        "variant": "mechanism-fit-coupons",
+        "part": "coupon-guard-extension",
+        "supports_enabled": true,
+        "source_stl_sha256": "cdb1e592d50c9b4ddf6cde1856195ddfa2fe19c31ccaa4017ab018e1660f79a1",
+        "gcode_sha256": "1994749dd31819d6c85f740156960eac94b7167fbb12e49dd8e2ac7075f68b74",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "support_deposited_path_length_mm": 2022.025644958071,
+        "slicer_filament_used_g": "12.36",
+        "slicer_estimated_time": "40m 41s"
+      },
+      {
+        "variant": "mechanism-fit-coupons",
+        "part": "coupon-guard-key",
+        "supports_enabled": false,
+        "source_stl_sha256": "fb508919d895e2071745ac0400f0952c241650f6594f10688c66f1e3633cde4c",
+        "gcode_sha256": "68cbe741fec5c20531dddf06f794227367af10d2a3bd3e8bd9287b1f4180223a",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "support_deposited_path_length_mm": 0,
+        "slicer_filament_used_g": "1.84",
+        "slicer_estimated_time": "5m 14s"
+      },
+      {
+        "variant": "mechanism-fit-coupons",
+        "part": "coupon-guard-key",
+        "supports_enabled": true,
+        "source_stl_sha256": "fb508919d895e2071745ac0400f0952c241650f6594f10688c66f1e3633cde4c",
+        "gcode_sha256": "467a0e5d99707d2fa4d40cf7437710647c2258c2bfdb48c6096f42d8e44ba80f",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "support_deposited_path_length_mm": 0,
+        "slicer_filament_used_g": "1.84",
+        "slicer_estimated_time": "5m 14s"
+      },
+      {
+        "variant": "t-handle-suspension-dock",
+        "part": "suspension-base",
+        "supports_enabled": false,
+        "source_stl_sha256": "7d1b253abdda055afb0ccd28c04682c851d5237988e1661beb692995fe1dd926",
+        "gcode_sha256": "432e92a539fe6d6dc5e1f3ef7ef6bad0a6f3f6277c58823a4d857d3d48e12cf3",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "support_deposited_path_length_mm": 0,
+        "slicer_filament_used_g": "96.45",
+        "slicer_estimated_time": "3h 57m 9s"
+      },
+      {
+        "variant": "t-handle-suspension-dock",
+        "part": "suspension-base",
+        "supports_enabled": true,
+        "source_stl_sha256": "7d1b253abdda055afb0ccd28c04682c851d5237988e1661beb692995fe1dd926",
+        "gcode_sha256": "de99e9935957374a974e434f06d2431bfd075769e623aea85bb85b438f03a943",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "support_deposited_path_length_mm": 0,
+        "slicer_filament_used_g": "96.45",
+        "slicer_estimated_time": "3h 57m 9s"
+      },
+      {
+        "variant": "t-handle-suspension-dock",
+        "part": "suspension-upright",
+        "supports_enabled": false,
+        "source_stl_sha256": "6ee9d5cef1aa17cd724cea5d3db034cfe2fdb4734fdbdf4c551d9e2acaa1f75e",
+        "gcode_sha256": "a019d484d8656da3f7676606c313e2efac32a4b9927524ff0e85e08e935d62f5",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "support_deposited_path_length_mm": 0,
+        "slicer_filament_used_g": "24.72",
+        "slicer_estimated_time": "1h 2m 30s"
+      },
+      {
+        "variant": "t-handle-suspension-dock",
+        "part": "suspension-upright",
+        "supports_enabled": true,
+        "source_stl_sha256": "6ee9d5cef1aa17cd724cea5d3db034cfe2fdb4734fdbdf4c551d9e2acaa1f75e",
+        "gcode_sha256": "26b1907dcf90f2decd64b7b912325ea1d62312900f46b971c29e3fc1bd022946",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "support_deposited_path_length_mm": 0,
+        "slicer_filament_used_g": "24.72",
+        "slicer_estimated_time": "1h 2m 30s"
+      },
+      {
+        "variant": "t-handle-suspension-dock",
+        "part": "suspension-bridge",
+        "supports_enabled": false,
+        "source_stl_sha256": "351ff61dfdd2e32012aac9ed62f02b403abc1b46aac36146779eb5ea995b618a",
+        "gcode_sha256": "6f126945e5d5a09020d0f54cf4327c3b90e5d7f3b9e6b2baca613d981893e82e",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "support_deposited_path_length_mm": 0,
+        "slicer_filament_used_g": "35.68",
+        "slicer_estimated_time": "1h 29m 57s"
+      },
+      {
+        "variant": "t-handle-suspension-dock",
+        "part": "suspension-bridge",
+        "supports_enabled": true,
+        "source_stl_sha256": "351ff61dfdd2e32012aac9ed62f02b403abc1b46aac36146779eb5ea995b618a",
+        "gcode_sha256": "380e1acfb3d3205fd3bc135fa3831d104c260d8ef87c60b228797f910b34b782",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "support_deposited_path_length_mm": 0,
+        "slicer_filament_used_g": "35.68",
+        "slicer_estimated_time": "1h 29m 57s"
+      },
+      {
+        "variant": "turntable-collet-carousel",
+        "part": "carousel-base",
+        "supports_enabled": false,
+        "source_stl_sha256": "fcccf0f971c866a4c9ea6794c14240b1a623b5b8c97c968a15ff9c66104df8ab",
+        "gcode_sha256": "64fbceb3392f2a79bbe9264fc83a9c7a6884ee30218a40d4b19b69750c3bb708",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "support_deposited_path_length_mm": 0,
+        "slicer_filament_used_g": "82.65",
+        "slicer_estimated_time": "3h 24m 3s"
+      },
+      {
+        "variant": "turntable-collet-carousel",
+        "part": "carousel-base",
+        "supports_enabled": true,
+        "source_stl_sha256": "fcccf0f971c866a4c9ea6794c14240b1a623b5b8c97c968a15ff9c66104df8ab",
+        "gcode_sha256": "b9a9ec604fb2caba701c3437656fd46a6e063f31453ae16036932541800ce3fc",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "support_deposited_path_length_mm": 369.764919566738,
+        "slicer_filament_used_g": "82.75",
+        "slicer_estimated_time": "3h 24m 20s"
+      },
+      {
+        "variant": "turntable-collet-carousel",
+        "part": "carousel-rotor",
+        "supports_enabled": false,
+        "source_stl_sha256": "46ac30cb4fa678e4d8a32fc7e64546adb0feccdc4871d4cb337a3c4b6a68d8be",
+        "gcode_sha256": "b4d7c81d70e84025b1d97ef3c29fc7cbb34ebf949218861a48989ff68ad17b9b",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "support_deposited_path_length_mm": 0,
+        "slicer_filament_used_g": "95.04",
+        "slicer_estimated_time": "3h 56m 29s"
+      },
+      {
+        "variant": "turntable-collet-carousel",
+        "part": "carousel-rotor",
+        "supports_enabled": true,
+        "source_stl_sha256": "46ac30cb4fa678e4d8a32fc7e64546adb0feccdc4871d4cb337a3c4b6a68d8be",
+        "gcode_sha256": "a82f6da5f20ff182471697a4b27bdb5ccfae2819f3735fb2e9597aea957618b0",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "support_deposited_path_length_mm": 0,
+        "slicer_filament_used_g": "95.04",
+        "slicer_estimated_time": "3h 56m 29s"
+      },
+      {
+        "variant": "turntable-collet-carousel",
+        "part": "retaining-cap",
+        "supports_enabled": false,
+        "source_stl_sha256": "0edf68b01817715af425f7d202f736b7ccdd5b473ba34ed743f3e9043baeee20",
+        "gcode_sha256": "39b89821201e94068e7c5e1f5a79dc26e4e53eeec8d812c3925de59e764b6392",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "support_deposited_path_length_mm": 0,
+        "slicer_filament_used_g": "3.38",
+        "slicer_estimated_time": "10m 4s"
+      },
+      {
+        "variant": "turntable-collet-carousel",
+        "part": "retaining-cap",
+        "supports_enabled": true,
+        "source_stl_sha256": "0edf68b01817715af425f7d202f736b7ccdd5b473ba34ed743f3e9043baeee20",
+        "gcode_sha256": "19a34981b8609f716f145ff2de3ea53ec15a25415dde58c70ec92f4a7ddda569",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "support_deposited_path_length_mm": 0,
+        "slicer_filament_used_g": "3.38",
+        "slicer_estimated_time": "10m 4s"
+      }
+    ],
+    "bom_estimated_filament_g": [
+      {
+        "variant": "graduated-spanner-gallery",
+        "mode": "base",
+        "grams": 171.37
+      },
+      {
+        "variant": "graduated-spanner-gallery",
+        "mode": "support_probe",
+        "grams": 171.37
+      },
+      {
+        "variant": "indexed-file-guard",
+        "mode": "base",
+        "grams": 147.39
+      },
+      {
+        "variant": "indexed-file-guard",
+        "mode": "support_probe",
+        "grams": 154.01
+      },
+      {
+        "variant": "mechanism-fit-coupons",
+        "mode": "base",
+        "grams": 109.32
+      },
+      {
+        "variant": "mechanism-fit-coupons",
+        "mode": "support_probe",
+        "grams": 110.9
+      },
+      {
+        "variant": "t-handle-suspension-dock",
+        "mode": "base",
+        "grams": 181.57
+      },
+      {
+        "variant": "t-handle-suspension-dock",
+        "mode": "support_probe",
+        "grams": 181.57
+      },
+      {
+        "variant": "turntable-collet-carousel",
+        "mode": "base",
+        "grams": 181.07
+      },
+      {
+        "variant": "turntable-collet-carousel",
+        "mode": "support_probe",
+        "grams": 181.17
+      }
+    ],
+    "scope": "Real generic-profile slice and automatic-support probe; support path is accumulated extrusion travel, not support height or bridge span. Analysis G-code is not machine-ready."
+  },
+  "critical_layer_receipt": {
+    "path": "build/industrial-fabrication-003/review/tool-handling-systems/feature-review-receipt.json",
+    "sha256": "9320db52cc5c666967a75a12ddd2a89c78db03de030dfe90b6660f49c55577cc",
+    "original_local_receipt_sha256": "6fe52fbe45d44efb2256cfec89f4b19bc2e68ff88dc95e611bc978980df8f875",
+    "scope": "Current local standard receipt after output-ownership correction. The four selected standard critical-layer images have exactly the hashes inspected before this correction; STL and deposited-path identities are unchanged."
+  },
+  "visual_review": {
+    "reviewer_kind": "AI CAD specialist",
+    "status": "PASS_SCOPED_REVIEW",
+    "inspected_images": [
+      {
+        "path": "build/industrial-fabrication-003/review/tool-handling-systems/specialist-details/actual-model--tool-handling-systems--graduated-spanner-gallery.png",
+        "sha256": "3756c33ae03a7d1ff57fd9bc011f8f99ddbb2b679e5d07968a4d7abc3c20d7b5"
+      },
+      {
+        "path": "build/industrial-fabrication-003/review/tool-handling-systems/specialist-details/actual-model--tool-handling-systems--t-handle-suspension-dock--assembled.png",
+        "sha256": "8983bc2e104e9f0539c0ecabad66a6ba8302a2b36a55a89c04fe1225f46ade82"
+      },
+      {
+        "path": "build/industrial-fabrication-003/review/tool-handling-systems/specialist-details/actual-model--tool-handling-systems--turntable-collet-carousel--assembled.png",
+        "sha256": "f41054265e0988626e49d5821601b0645b358b9ed0a52eebcc053398ff564372"
+      },
+      {
+        "path": "build/industrial-fabrication-003/review/tool-handling-systems/specialist-details/actual-model--tool-handling-systems--indexed-file-guard--assembled.png",
+        "sha256": "9762404649a2f1fe13e6f5dedb7c903ec538305df820ebe938832167dc9d1a01"
+      },
+      {
+        "path": "build/industrial-fabrication-003/review/tool-handling-systems/specialist-details/actual-model--tool-handling-systems--mechanism-fit-coupons.png",
+        "sha256": "cb4d9c801dc86778b9248a605bd15ef2f8e64345840d415e7f12cb73d33d4f79"
+      },
+      {
+        "path": "build/industrial-fabrication-003/review/tool-handling-systems/specialist-details/carousel-nut-backing.png",
+        "sha256": "ee51ffb5e932eb5ec2953cdaa8b7acc6fcc95a937613f49878ba10619e009efe"
+      },
+      {
+        "path": "build/industrial-fabrication-003/review/tool-handling-systems/specialist-details/first-layers-1.png",
+        "sha256": "fc2f0fb77eaf2be14aa612affd0631b8c6409d608526b4b8d810ae2d25eca74c"
+      },
+      {
+        "path": "build/industrial-fabrication-003/review/tool-handling-systems/specialist-details/first-layers-2.png",
+        "sha256": "08b078ab9f72c619acb3fb686cf2e22dab74cc6575574d23aa3d9ba9fe904028"
+      },
+      {
+        "path": "build/industrial-fabrication-003/review/tool-handling-systems/specialist-details/first-layers-3.png",
+        "sha256": "f2afac4aea74fa67dd6ed30b54c8f730269a9c24dda07a6cfc415175ecfb880b"
+      },
+      {
+        "path": "build/industrial-fabrication-003/review/tool-handling-systems/specialist-details/first-layers-4.png",
+        "sha256": "5d6fa78f4f946269fa1b4af680f7d3cb056012234a66805a59a4ecfbcb3bfe9a"
+      },
+      {
+        "path": "build/industrial-fabrication-003/review/tool-handling-systems/specialist-details/first-layers-5.png",
+        "sha256": "27bf3cb00627c1d0d7a32f3f636bab47be96a98a36fdbf1b7492427fce9a42a1"
+      },
+      {
+        "path": "build/industrial-fabrication-003/review/tool-handling-systems/specialist-details/guard-extension-roofs.png",
+        "sha256": "42749723c9110ae2d7b8ed35cf9af0807443d3cb7a1bfb0e4e877adcef6c0a11"
+      },
+      {
+        "path": "build/industrial-fabrication-003/review/tool-handling-systems/specialist-details/guard-window-roof.png",
+        "sha256": "eb0f39adb9add8dd9873d37d8c0aa1de607dc2141c7471ee7ea4e850f6146b81"
+      },
+      {
+        "path": "build/industrial-fabrication-003/review/tool-handling-systems/specialist-details/spanner-waist-cheeks.png",
+        "sha256": "941a6428c2e7c79774fb81b19e0dcee7793bac1ca8129585e463aa785c506bb5"
+      },
+      {
+        "path": "build/industrial-fabrication-003/review/tool-handling-systems/specialist-details/suspension-root-and-tongue.png",
+        "sha256": "cb3cf4553fdcbd5432a5812c3fcb089f7d880e913ed08455bf4fa248c3290697"
+      },
+      {
+        "path": "build/industrial-fabrication-003/review/tool-handling-systems/tool-handling-systems--graduated-spanner-gallery--spanner-gallery--critical-3.png",
+        "sha256": "46a812b5c7dd051aff79a0ef2fe783a31b5939bee00d598123a58ba7ef936221"
+      },
+      {
+        "path": "build/industrial-fabrication-003/review/tool-handling-systems/tool-handling-systems--indexed-file-guard--guard-body--support-probe--critical-2.png",
+        "sha256": "4440ee843339031e63a00e1e8bd699170597162fe06cf69de80e085beb8be7b8"
+      },
+      {
+        "path": "build/industrial-fabrication-003/review/tool-handling-systems/tool-handling-systems--turntable-collet-carousel--carousel-rotor--critical-2.png",
+        "sha256": "7f79b1ac099231cbddf0231cbaa5cf1939069f10295d33c7cb39882a6caf29f3"
+      },
+      {
+        "path": "build/industrial-fabrication-003/review/tool-handling-systems/tool-handling-systems--mechanism-fit-coupons--coupon-guard-extension--support-probe--critical-2.png",
+        "sha256": "046aad28930832be59f4911e57440e91dc280aec8cbfb6869f7e5e4089fdaf0d"
+      }
+    ],
+    "findings": [
+      {
+        "variant": "graduated-spanner-gallery",
+        "status": "PASS_SCOPED_REVIEW",
+        "observations": "Complete five-window first-layer frame and all ten stepped rest footprints. Magnified largest rest shows the seat closure and both 3.2 mm cheek path groups at the intended transition. Actual frame opening/exterior gaps meet 6 mm. Five exact two-patch waist bearings and lifted loaded envelopes pass."
+      },
+      {
+        "variant": "t-handle-suspension-dock",
+        "status": "PASS_SCOPED_REVIEW",
+        "observations": "Broad first layers, flat trussed uprights, open bridge throats and complete root socket perimeters. The assembled triangle view shows both upper tongues and seated shoulders. Both tangent strips per circular crossbar are verified without claiming planar bearing area. Real compact-frame negative fails full-handle/upright interference."
+      },
+      {
+        "variant": "turntable-collet-carousel",
+        "status": "PASS_SCOPED_REVIEW_WITH_SUPPORT_POLICY",
+        "observations": "Continuous first-layer discs, actual underside hex pocket and open central bore; magnified roof transition shows support in the nut recess. Separate annular thrust seat and spindle/cap geometry remain visible. Rotor transition layers retain all five complete pod rings and hub. Actual 12-angle loaded rotation, radial fit and positive cap lift stop pass."
+      },
+      {
+        "variant": "indexed-file-guard",
+        "status": "PASS_SCOPED_REVIEW_WITH_SUPPORT_POLICY",
+        "observations": "Broad foot and full collar first layers, separate flat key, and three actual extension windows. Magnified actual port closures show expected bridge-role material and support at accessible side ports. Key body support comprises two separated 19.2 mm\u00b2 lands, distinct from the 98.4 mm\u00b2 extension stop. Selected 180 mm blade fits only the 210 mm setting in the default preset."
+      },
+      {
+        "variant": "mechanism-fit-coupons",
+        "status": "PASS_SCOPED_REVIEW_WITH_SUPPORT_POLICY",
+        "observations": "Eight separate printable entries represent actual spindle/cap, root/socket and guard-window/key mechanisms. All eight first-layer footprints are connected. The cropped guard windows retain production orientation and actual support demand. Unchanged cap and key reuse is intentional; these do not add products."
+      }
+    ],
+    "first_layer_bead_footprints": [
+      {
+        "variant": "graduated-spanner-gallery",
+        "part": "spanner-gallery",
+        "components": 1,
+        "area_mm2": 39625.633607732816,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      {
+        "variant": "indexed-file-guard",
+        "part": "guard-body",
+        "components": 1,
+        "area_mm2": 4712.459677043867,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      {
+        "variant": "indexed-file-guard",
+        "part": "guard-extension",
+        "components": 1,
+        "area_mm2": 994.7179532978536,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      {
+        "variant": "indexed-file-guard",
+        "part": "guard-key",
+        "components": 1,
+        "area_mm2": 232.72171291912775,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      {
+        "variant": "mechanism-fit-coupons",
+        "part": "coupon-carousel-base",
+        "components": 1,
+        "area_mm2": 6295.135614668425,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      {
+        "variant": "mechanism-fit-coupons",
+        "part": "coupon-carousel-rotor",
+        "components": 1,
+        "area_mm2": 4790.842587058894,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      {
+        "variant": "mechanism-fit-coupons",
+        "part": "coupon-retaining-cap",
+        "components": 1,
+        "area_mm2": 777.6592335767493,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      {
+        "variant": "mechanism-fit-coupons",
+        "part": "coupon-root-receiver",
+        "components": 1,
+        "area_mm2": 793.701995040505,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      {
+        "variant": "mechanism-fit-coupons",
+        "part": "coupon-upright-root",
+        "components": 1,
+        "area_mm2": 691.2558308575138,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      {
+        "variant": "mechanism-fit-coupons",
+        "part": "coupon-guard-body",
+        "components": 1,
+        "area_mm2": 424.4700724090315,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      {
+        "variant": "mechanism-fit-coupons",
+        "part": "coupon-guard-extension",
+        "components": 1,
+        "area_mm2": 470.3307487062295,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      {
+        "variant": "mechanism-fit-coupons",
+        "part": "coupon-guard-key",
+        "components": 1,
+        "area_mm2": 232.72171291912775,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      {
+        "variant": "t-handle-suspension-dock",
+        "part": "suspension-base",
+        "components": 1,
+        "area_mm2": 17143.678048046673,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      {
+        "variant": "t-handle-suspension-dock",
+        "part": "suspension-upright",
+        "components": 1,
+        "area_mm2": 3881.459056347252,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      {
+        "variant": "t-handle-suspension-dock",
+        "part": "suspension-bridge",
+        "components": 1,
+        "area_mm2": 6620.984947898184,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      {
+        "variant": "turntable-collet-carousel",
+        "part": "carousel-base",
+        "components": 1,
+        "area_mm2": 17125.280522234596,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      {
+        "variant": "turntable-collet-carousel",
+        "part": "carousel-rotor",
+        "components": 1,
+        "area_mm2": 14955.113348559438,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      },
+      {
+        "variant": "turntable-collet-carousel",
+        "part": "retaining-cap",
+        "components": 1,
+        "area_mm2": 777.6592335767493,
+        "scope": "Swept slicer-annotated widths, not physical bead fusion or an all-layer wall proof"
+      }
+    ],
+    "scope": "All four actual product renders, actual coupon render, every printable entry first-layer plot, selected declared transition and support plots, magnified nut/cheek/root/key-window paths. Images are geometry or actual G-code, never manufactured-part photographs. Numerical bead sweeps and visual continuity do not prove physical fusion.",
+    "bridge_interpretation": "Amber is the slicer bridge role. The actual extension key-window closure has a real roof span; many other broad amber regions are top-skin transitions above sparse infill. Accumulated path length is not unsupported span.",
+    "model_preview_bindings": {
+      "path": "build/industrial-fabrication-003/review/tool-handling-systems/specialist-details/model-preview-bindings.json",
+      "sha256": "39b6a796c012972a413fac9f4a7b3596a7ced4f34520ffbd05a114969867a194"
+    },
+    "inspection_identity_scope": "Local review of the explicitly listed images and fixed local toolpath identities only. All subsequent generated image files are current artifacts, not automatically new inspections.",
+    "portable_regeneration_local_check": {
+      "date": "2026-12-09",
+      "scope": "The five complete first-layer sheets were redrawn from the same authenticated deposited paths, visually reinspected locally after caption-spacing improvements, and their image hashes updated in this record. The other ten specialist images and four selected standard images retain their exact previously inspected image hashes. This is a dated local action, not a claim that future regeneration performs an inspection.",
+      "current_stl_and_pose_identity_matches": true,
+      "current_deposited_path_matches": 36,
+      "images_reinspected": [
+        "first-layers-1.png",
+        "first-layers-2.png",
+        "first-layers-3.png",
+        "first-layers-4.png",
+        "first-layers-5.png"
+      ],
+      "unchanged_previously_inspected_images": 14,
+      "physical_test_status": "UNPRINTED / Experimental / Draft / HOLD"
+    }
+  },
+  "physical_limitations": [
+    "All pieces remain unprinted. No fit, friction, wear, temperature, polymer strength or impact rating is established.",
+    "All stored-tool and purchased-hardware dimensions are illustrative measured-envelope inputs; actual items must be measured.",
+    "Spanners require flat noncritical waist patches; offset heads and curved bodies require changed support/envelope geometry.",
+    "The gantry is gravity seated without clips; remove tools before moving it.",
+    "Carousel seats require a safe noncritical shoulder; taper-only or slotted collets require different seats. No tightening torque is permitted. Verify actual screw thread engagement, cap retention and underside support removal.",
+    "File guard is stationary and has no latch. Remove tool and support extension before key withdrawal. The default180 mm blade is inadmissible at170/190 mm mouth heights. Verify actual shoulder contact and support removal before inserting sharp tools.",
+    "Finite section/displacement samples are not global minimum-wall or continuous-motion theorems. Static gravity projection does not certify lateral stability."
+  ],
+  "disposition": "UNPRINTED / Experimental / Draft / HOLD",
+  "record_kind": "FIXED_LOCAL_INSPECTION_NARRATIVE",
+  "portable_review_evidence": {
+    "generator": "projects/tool-handling-systems/scripts/reproduce_review_evidence.py",
+    "generator_sha256": "88095be01574c131c1bf06389e58d36efa3dac1abffec65d52bbb181ceb75788",
+    "fixed_local_identities": "projects/tool-handling-systems/scripts/reviewed-identities.json",
+    "fixed_local_identities_sha256": "60a5175109ec9a657447ef256d256d95dcadec27dac108fc3f52622ed27e6d2e",
+    "current_generation_receipt": "build/industrial-fabrication-003/review/tool-handling-systems/specialist-details/specialist-evidence-receipt.json",
+    "required_gate_status": "GENERATED_IDENTITIES_MATCH_LOCAL_INSPECTION",
+    "policy": "This narrative and its raw hashes identify the locally inspected artifacts. CI regenerates the named files and compares current STL/pose/profile/deposited-path identities to the fixed record. Host metadata may change raw receipt or G-code hashes. Regeneration and matching are not a new visual review; changed identities require separately inspected evidence and a deliberate review-record update."
+  }
+}

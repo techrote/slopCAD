@@ -1,0 +1,108 @@
+{
+  "status": "REJECTED_AFTER_REVIEW",
+  "evidence": {
+    "family": "layout-assist-fixtures",
+    "variant": "centre-finding-square",
+    "image": "layout-assist-fixtures--centre-finding-square.png",
+    "view": "Actual STL geometry; one of each unique printable part, quantities in BOM",
+    "assembly_transforms": [
+      {
+        "part": "centre-head",
+        "pose": {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "part": "rule-clamp",
+        "pose": {
+          "rotate_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "translate_mm": [
+            0,
+            0,
+            6.0
+          ]
+        }
+      }
+    ],
+    "scene_extents_mm": [
+      205.7188366536176,
+      126.66904830932617,
+      18.0
+    ],
+    "renderer": "Orthographic triangle z-buffer; no reconstructed surfaces",
+    "triangles": 2700,
+    "image_sha256": "89178a00950bb9382a18ec30911dfbbc9395e89bd8b7cd87fae9792df02f0b37",
+    "stl_sha256": {
+      "centre-head.stl": "f2230ab4c8b878eee9e2a2b3e49793562950809ea4ce07958e1fcc66d9679c21",
+      "rule-clamp.stl": "072f9f97960b5a1decb50947f8a501f99fbfccd5aa5b9c2be28d9cc0445c97be"
+    },
+    "assembled_image": "layout-assist-fixtures--centre-finding-square--assembled.png",
+    "assembled_image_sha256": "047673a549205307c7ee28c08d6d8625e49d7a025eaa80d987bb46bf03cbf390",
+    "assembly_extents_mm": [
+      140.81118392944336,
+      126.66904830932617,
+      18.0
+    ]
+  },
+  "measured_issue": {
+    "horizontal_land_polygon_mm": [
+      [
+        80,
+        9
+      ],
+      [
+        80,
+        0
+      ],
+      [
+        0.3535533845,
+        0
+      ],
+      [
+        9.353553772,
+        9
+      ],
+      [
+        80,
+        9
+      ]
+    ],
+    "vertical_land_polygon_mm": [
+      [
+        0,
+        28.28427124
+      ],
+      [
+        0,
+        80
+      ],
+      [
+        9,
+        80
+      ],
+      [
+        9,
+        37.28427124
+      ],
+      [
+        0,
+        28.28427124
+      ]
+    ],
+    "reason": "Attached 45-degree tapering top lands reached zero local width; common and first family gates passed but did not cover this condition. Channel also overcut 1 mm into lower fence."
+  },
+  "correction": "Limit channel to true rule recess height; square exits across entire arm width and verify actual face symmetric difference against full-width rectangles. The first meshes were already regenerated when review preservation arrived; old hashes and actual rendered images survive."
+}

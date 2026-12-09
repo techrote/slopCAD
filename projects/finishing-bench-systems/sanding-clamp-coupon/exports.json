@@ -1,0 +1,179 @@
+{
+  "coordinates": "right handed; X width, +Y rear, +Z print-up; bed Z=0",
+  "disposition": "Experimental / Draft / HOLD; unprinted",
+  "export_settings": {
+    "absolute_linear_deflection_mm": 0.01,
+    "angular_deflection_rad": 0.08,
+    "binary_stl": true,
+    "relative_deflection": false
+  },
+  "family": "finishing-bench-systems",
+  "parameters": {
+    "assessment_hand_force_N": 15,
+    "coupon_depth": 30,
+    "end_depth": 26,
+    "fence": 6,
+    "fence_height": 24,
+    "finger_approach": 12,
+    "floor": 8,
+    "grip_height": 34,
+    "length": 120,
+    "nose": 6,
+    "paper_thickness": 0.4,
+    "pull_extension": 8,
+    "side_clearance": 0.35,
+    "taper": 0.3,
+    "wedge_height": 16,
+    "wedge_width": 52,
+    "wedge_z": 10,
+    "width": 70
+  },
+  "parts": [
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -35.0000001,
+            0.0,
+            -1e-07
+          ],
+          [
+            35.0000001,
+            30.0000001,
+            24.2500001
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 42,
+        "extents_mm": [
+          70.0000002,
+          30.0000001,
+          24.250000200000002
+        ],
+        "faces": 17,
+        "solids": 1,
+        "volume_mm3": 40660.55166669307
+      },
+      "features": [],
+      "metadata": {
+        "assembly_poses": [
+          {
+            "rotate_xyz_deg": [
+              0,
+              0,
+              0
+            ],
+            "translate_mm": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "coupon_for": "wedge-lock-sanding-shoe",
+        "critical_z_mm": [
+          8,
+          24
+        ],
+        "design_class": "coupon",
+        "layer_start_mm": 0.24,
+        "nozzle_start_mm": 0.6,
+        "physical_status": "Experimental / Draft / HOLD; unprinted",
+        "print_orientation": "As exported; broad Z=0 face on bed; +Z up",
+        "purpose": "Actual complete end clamp and side cheeks",
+        "quantity": 1,
+        "supports": "None intended; retained orientation requires actual slicer inspection"
+      },
+      "name": "clamp-section",
+      "step": "clamp-section.step",
+      "step_sha256": "790db86407eb5dd564297b1e90d2f9556682287de5dabbc4bb4626f6d833945b",
+      "stl": "clamp-section.stl",
+      "stl_sha256": "512d85b693044c8eb046b00813bf6604e3456aac38449da418bdcf4646a82304"
+    },
+    {
+      "cad": {
+        "boolean_self_interference_check": true,
+        "bounds_mm": [
+          [
+            -26.0,
+            0.0,
+            0.0
+          ],
+          [
+            26.0,
+            10.8,
+            24.0
+          ]
+        ],
+        "brep_valid": true,
+        "edges": 15,
+        "extents_mm": [
+          52.0,
+          10.8,
+          24.0
+        ],
+        "faces": 7,
+        "solids": 1,
+        "volume_mm3": 11481.6
+      },
+      "features": [],
+      "metadata": {
+        "assembly_poses": [
+          {
+            "rotate_xyz_deg": [
+              0,
+              0,
+              0
+            ],
+            "translate_mm": [
+              0,
+              6.399999999999999,
+              10
+            ]
+          }
+        ],
+        "critical_z_mm": [
+          16,
+          24
+        ],
+        "design_class": "coupon",
+        "layer_start_mm": 0.24,
+        "nozzle_start_mm": 0.6,
+        "physical_status": "Experimental / Draft / HOLD; unprinted",
+        "print_orientation": "As exported; broad Z=0 face on bed; +Z up",
+        "purpose": "Full production wedge fitting the clamp section",
+        "quantity": 1,
+        "supports": "None intended; retained orientation requires actual slicer inspection"
+      },
+      "name": "clamp-wedge",
+      "step": "clamp-wedge.step",
+      "step_sha256": "8f8635de8286a2ed1ca427a5ec6e0fb9df90cfc6f6f9936f886480a06fa6e19c",
+      "stl": "clamp-wedge.stl",
+      "stl_sha256": "7ad57ab6ddbdeeb9b675cb156a22ee688a17f47c0adf509b1343176724fa27c5"
+    }
+  ],
+  "schema": 1,
+  "sources_sha256": {
+    "projects/finishing-bench-systems/model.py": "30a32ffa676d79515d2b66ca7277aea3b95faaced0f57d25a322ba20059ffec3",
+    "projects/finishing-bench-systems/sanding-clamp-coupon/params.json": "1725c2db67013b6500ae52fc983976a663060fdd50c7a8db8b0d97018a652a85",
+    "projects/finishing-bench-systems/verify.py": "47364244cb5246f0f0cbcb324917ad212813ff75eaf1268aaab73d0eeb86057e",
+    "requirements-fabrication.txt": "077e310843d78b42740577e6892c8bf5bfcdbe20b823735e674a1a600d1051c8",
+    "requirements-fabrication3.txt": "1e94dc3a3f6001bad4afdeb0ff56b44ea84cf2888a89ba5d3f4606085d8db45a",
+    "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+    "tools/fab3lib.py": "67a953ab3035e6a56e45f0fa3ecb1e37ecda486466df4422336ae088ee2b24cc",
+    "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+    "tools/fabrication3.py": "9de3ee8f9d783791c4be50077c72ee6620dd012464582f33fbb0c511e9701df9"
+  },
+  "status": "EXPORTED_PENDING_INDEPENDENT_VALIDATION",
+  "units": "mm",
+  "variant": "sanding-clamp-coupon",
+  "versions": {
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5",
+    "pymeshlab": "2025.7",
+    "shapely": "2.1.2",
+    "trimesh": "4.11.1"
+  }
+}

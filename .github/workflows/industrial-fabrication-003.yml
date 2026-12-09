@@ -1,0 +1,198 @@
+name: Industrial fabrication III qualification
+
+on:
+  push:
+    branches: [renaissance/industrial-fabrication-003, renaissance/fabrication-003-candidate-a, renaissance/fabrication-003-candidate-b, renaissance/fabrication-003-candidate-c]
+    paths:
+      - 'projects/tool-handling-systems/**'
+      - 'projects/layout-assist-fixtures/**'
+      - 'projects/finishing-bench-systems/**'
+      - 'tools/**'
+      - 'tests/test_fabrication3_contact.py'
+      - 'requirements-fabrication.txt'
+      - 'requirements-fabrication3.txt'
+      - 'docs/industrial-fabrication*'
+      - '.github/workflows/industrial-fabrication-003.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: industrial-fabrication-003-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  geometry:
+    name: Geometry and slicing / ${{ matrix.family }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        family: ${{ fromJSON(github.ref_name == 'renaissance/fabrication-003-candidate-a' && '["tool-handling-systems"]' || github.ref_name == 'renaissance/fabrication-003-candidate-b' && '["layout-assist-fixtures"]' || github.ref_name == 'renaissance/fabrication-003-candidate-c' && '["finishing-bench-systems"]' || '["tool-handling-systems","layout-assist-fixtures","finishing-bench-systems"]') }}
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements-fabrication3.txt
+      - name: Install solid, mesh and slicing tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libgl1 libopengl0 libegl1 libglu1-mesa libgtk-3-0t64 libwayland-egl1 prusa-slicer xvfb
+          python -m pip install -r requirements-fabrication3.txt
+          python tools/install_prusaslicer_272.py
+      - name: Preserve history and test rejection gates
+        run: |
+          python tools/check_fabrication_history3.py
+          python -m unittest discover -s tests -v
+      - name: Generate and qualify every variant
+        env:
+          FAB_FAMILY: ${{ matrix.family }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          mapfile -t variants < <(python tools/fabrication3.py list --family "$FAB_FAMILY" | cut -d/ -f2)
+          test "${#variants[@]}" -gt 0
+          status=0
+          for variant in "${variants[@]}"; do
+            python tools/fabrication3.py generate --family "$FAB_FAMILY" --variant "$variant" || status=1
+          done
+          exit "$status"
+      - name: Render actual model and assembly views
+        env:
+          FAB_FAMILY: ${{ matrix.family }}
+        run: |
+          python tools/render_fabrication3.py --family "$FAB_FAMILY"
+          python tools/emit_fabrication3_review.py --family "$FAB_FAMILY"
+      - name: Slice actual exported models and inspect deposited paths
+        env:
+          FAB_FAMILY: ${{ matrix.family }}
+        run: xvfb-run -a python tools/slice_fabrication3.py --family "$FAB_FAMILY" --support-probe --slicer "$PWD/build/toolchain/prusaslicer-2.7.2/PrusaSlicer-2.7.2+linux-x64-GTK3-202402291307/prusa-slicer"
+      - name: Extract critical actual layers and manufacturing evidence
+        env:
+          FAB_FAMILY: ${{ matrix.family }}
+        run: python tools/review_fabrication3.py --family "$FAB_FAMILY"
+      - name: Qualify named parameter changes and unsafe-setting guards
+        env:
+          FAB_FAMILY: ${{ matrix.family }}
+        run: python tools/parameter_trials3.py --family "$FAB_FAMILY"
+      - name: Reproduce family contact and manufacturing review details
+        env:
+          FAB_FAMILY: ${{ matrix.family }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          case "$FAB_FAMILY" in
+            tool-handling-systems)
+              python projects/tool-handling-systems/scripts/reproduce_review_evidence.py --require-local-identities
+              ;;
+            layout-assist-fixtures)
+              python projects/layout-assist-fixtures/scripts/review_details.py
+              ;;
+            finishing-bench-systems)
+              python projects/finishing-bench-systems/scripts/review.py
+              ;;
+          esac
+      - name: Upload source, geometry and slicing evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: fabrication3-${{ matrix.family }}
+          path: |
+            projects/${{ matrix.family }}/
+            build/industrial-fabrication-003/slicing/
+            build/industrial-fabrication-003/parameter-trials/
+            build/industrial-fabrication-003/review/
+            build/industrial-fabrication-003/previews/
+            build/industrial-fabrication-003/summary-*.json
+          if-no-files-found: error
+          retention-days: 90
+
+  delivery:
+    if: github.ref == 'refs/heads/renaissance/industrial-fabrication-003'
+    name: Catalogue, retained models and delivery
+    needs: geometry
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements-fabrication3.txt
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: fabrication3-*
+          path: .
+          merge-multiple: true
+      - name: Install catalogue tools
+        run: python -m pip install numpy==2.3.5 trimesh==4.11.1 shapely==2.1.2 networkx==3.7 scipy==1.17.0 matplotlib==3.10.8 Pillow==12.3.0 reportlab==4.4.9 pymupdf==1.26.6
+      - name: Validate complete delivered identities
+        run: |
+          python tools/check_fabrication_history3.py
+          python tools/prepare_fabrication_delivery3.py
+      - name: Render actual meshes and build visual catalogue
+        run: |
+          python tools/render_fabrication3.py
+          python tools/catalogue_fabrication3.py
+      - name: Publish only qualified model exports to the same Draft branch
+        if: github.ref == 'refs/heads/renaissance/industrial-fabrication-003'
+        env:
+          FAB_BRANCH: renaissance/industrial-fabrication-003
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch origin "$FAB_BRANCH"
+          current=$(git rev-parse "origin/$FAB_BRANCH")
+          if [ "$current" != "$GITHUB_SHA" ]; then
+            echo 'Source branch moved; refusing to publish stale exports.'
+            exit 1
+          fi
+          python tools/prepare_fabrication_delivery3.py --stage
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publish qualified industrial fabrication STL and STEP collection'
+            git push origin "HEAD:$FAB_BRANCH"
+          fi
+      - name: Package source, models, catalogue and manufacturing evidence
+        run: python tools/prepare_fabrication_delivery3.py --package
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SLOPCAD-catalogue-003
+          path: |
+            build/industrial-fabrication-003/SLOPCAD-industrial-fabrication-003-catalogue.pdf
+            build/industrial-fabrication-003/SLOPCAD-industrial-fabrication-003-catalogue.html
+            build/industrial-fabrication-003/catalogue-cover.png
+            build/industrial-fabrication-003/parts-inventory.csv
+            build/industrial-fabrication-003/delivery-manifest.json
+            build/industrial-fabrication-003/catalogue-receipt.json
+            build/industrial-fabrication-003/previews/preview-index.json
+          if-no-files-found: error
+          retention-days: 90
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SLOPCAD-industrial-fabrication-003
+          path: |
+            build/industrial-fabrication-003/SLOPCAD-industrial-fabrication-003.zip
+            build/industrial-fabrication-003/archive-sha256.txt
+            build/industrial-fabrication-003/START-HERE.md
+          if-no-files-found: error
+          retention-days: 90

@@ -1,0 +1,6 @@
+{
+  "status": "REJECTED_AFTER_ACTUAL_SLICING",
+  "support_path_mm": 904.5013078013496,
+  "issue": "Integrated fence roof crosses the 0.8 mm rule gap. Automatic support is trapped in a shallow functional interface; mesh and nominal fit checks did not establish practical removal.",
+  "correction": "Head becomes an outboard-only L with a fully flat underside; rule is clamped against that underside using a separately printed datum cap. Cap flanking rails stop 0.2 mm short of head so the measured rule is the clamp bearing. Working edge and multiple stock contacts are reverified at end plane Z0."
+}

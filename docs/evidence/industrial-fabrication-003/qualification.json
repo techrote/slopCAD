@@ -1,0 +1,2117 @@
+{
+  "status": "GEOMETRY_AND_GENERIC_SLICING_PASS",
+  "physical_status": "UNPRINTED; fit/strength/stability provisional",
+  "disposition": "Experimental / Draft / HOLD",
+  "source_commit": "8853a82cdc39f6a659715ff9d3c6a0724ed6bcea",
+  "product_count": 12,
+  "variant_count": 18,
+  "printable_part_count": 53,
+  "part_count_scope": "Exported component/coupon entries; repeated geometry and quantities are separate",
+  "actual_slice_count": 106,
+  "automatic_support_probe_count": 53,
+  "automatic_support_probes_with_paths": 11,
+  "parts": [
+    {
+      "family": "tool-handling-systems",
+      "variant": "graduated-spanner-gallery",
+      "part": "spanner-gallery",
+      "quantity": 1,
+      "dimensions_mm": [
+        214.0,
+        212.0,
+        21.2
+      ],
+      "solid_volume_mm3": 175726.39999999962,
+      "stl_sha256": "fc8146860fffd8b85e432b324d0fc55a424e6ac734a3239663980284ad493647",
+      "step_sha256": "de43677f92d90103068216fa199f4484c41baa950b4ae2b9d23455f324157730",
+      "slice_profile_filament_g": "171.37",
+      "slice_profile_estimated_time": "7h 22m 44s",
+      "automatic_support_probe_filament_g": "171.37",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "tool-handling-systems",
+      "variant": "indexed-file-guard",
+      "part": "guard-body",
+      "quantity": 1,
+      "dimensions_mm": [
+        80.0000002,
+        60.0000002,
+        126.0
+      ],
+      "solid_volume_mm3": 76898.53976708162,
+      "stl_sha256": "5b1439b01a360ebc088f7cc1968db99c3ae706cd9a191fed2edf0c1b2d5319c0",
+      "step_sha256": "4ef3b21a9dbe7bc6c2a8e8728a35c154379fd48e1f18dee53fcd41e2fa09fea6",
+      "slice_profile_filament_g": "85.62",
+      "slice_profile_estimated_time": "4h 10m 45s",
+      "automatic_support_probe_filament_g": "89.02",
+      "automatic_support_path_mm": 10958.807822319395,
+      "support_policy": "Inspect the short horizontal key-window roofs. If the selected slicer generates local support, allow it inside the open tube and remove through both side ports before inserting the extension/key. Print the actual window coupon in the same orientation first."
+    },
+    {
+      "family": "tool-handling-systems",
+      "variant": "indexed-file-guard",
+      "part": "guard-extension",
+      "quantity": 1,
+      "dimensions_mm": [
+        50.400000000000006,
+        24.4,
+        122.0
+      ],
+      "solid_volume_mm3": 57856.51199999999,
+      "stl_sha256": "2ff837ba0ad53dacbb1c789bda8958f54321997041772e6fc60d5c0cdd502525",
+      "step_sha256": "3e0620c8cb42bb0f7f0b4054fd75ecdb25283e8ecc6e30b7c98a722b5f2ce46c",
+      "slice_profile_filament_g": "59.93",
+      "slice_profile_estimated_time": "3h 12m 15s",
+      "automatic_support_probe_filament_g": "63.15",
+      "automatic_support_path_mm": 10422.927376344483,
+      "support_policy": "Inspect the short horizontal key-window roofs. If the selected slicer generates local support, allow it inside the open tube and remove through both side ports before inserting the extension/key. Print the actual window coupon in the same orientation first."
+    },
+    {
+      "family": "tool-handling-systems",
+      "variant": "indexed-file-guard",
+      "part": "guard-key",
+      "quantity": 1,
+      "dimensions_mm": [
+        14.0,
+        31.85,
+        6.0
+      ],
+      "solid_volume_mm3": 1434.6,
+      "stl_sha256": "fb508919d895e2071745ac0400f0952c241650f6594f10688c66f1e3633cde4c",
+      "step_sha256": "f778c5cd3842322c3d98dc8a3f697d7df7937c42bd3edad6be940d3a23687647",
+      "slice_profile_filament_g": "1.84",
+      "slice_profile_estimated_time": "5m 14s",
+      "automatic_support_probe_filament_g": "1.84",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "tool-handling-systems",
+      "variant": "mechanism-fit-coupons",
+      "part": "coupon-carousel-base",
+      "quantity": 1,
+      "dimensions_mm": [
+        90.0,
+        90.0,
+        22.0
+      ],
+      "solid_volume_mm3": 48961.861135963794,
+      "stl_sha256": "7441b2e31738aee36a2309edc95f080c09eb93de652e2b7ddb53d5cb2f71a5ca",
+      "step_sha256": "081001584fcc07f4d8a99f51c92d8fe3756a7e487b950342c61bd4a6d251654d",
+      "slice_profile_filament_g": "36.85",
+      "slice_profile_estimated_time": "1h 39m 39s",
+      "automatic_support_probe_filament_g": "36.95",
+      "automatic_support_path_mm": 369.7768463528538,
+      "support_policy": "Inspect the underside nut-pocket backing roof at the declared nut depth. Automatic local support, if generated, is accessible through the open underside hex recess and through-bore before inserting hardware. Print the actual carousel-base coupon first in this same orientation."
+    },
+    {
+      "family": "tool-handling-systems",
+      "variant": "mechanism-fit-coupons",
+      "part": "coupon-carousel-rotor",
+      "quantity": 1,
+      "dimensions_mm": [
+        80.0,
+        80.0,
+        12.0
+      ],
+      "solid_volume_mm3": 31256.710620213995,
+      "stl_sha256": "9b104a53581737e0f7f75512cc30b5283e5c89f311743da43d27fe4bb5903968",
+      "step_sha256": "502a20fa69432dc221627ec185b5efbee8855f255114105d8720219b4fc488cf",
+      "slice_profile_filament_g": "25.40",
+      "slice_profile_estimated_time": "1h 2m 9s",
+      "automatic_support_probe_filament_g": "25.40",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "tool-handling-systems",
+      "variant": "mechanism-fit-coupons",
+      "part": "coupon-retaining-cap",
+      "quantity": 1,
+      "dimensions_mm": [
+        32.0,
+        32.0,
+        4.0
+      ],
+      "solid_volume_mm3": 3156.1696435024496,
+      "stl_sha256": "0edf68b01817715af425f7d202f736b7ccdd5b473ba34ed743f3e9043baeee20",
+      "step_sha256": "7a9d6c7e50ee833b0b389c1c2a3abea97059b31022c095882474b4b0f050745f",
+      "slice_profile_filament_g": "3.38",
+      "slice_profile_estimated_time": "10m 4s",
+      "automatic_support_probe_filament_g": "3.38",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "tool-handling-systems",
+      "variant": "mechanism-fit-coupons",
+      "part": "coupon-root-receiver",
+      "quantity": 1,
+      "dimensions_mm": [
+        38.7,
+        20.7,
+        20.0
+      ],
+      "solid_volume_mm3": 12769.74,
+      "stl_sha256": "5cee3d8c6ba87ce6033dc530ed18b04db81890c96db6888d1dabcfbbc8193d25",
+      "step_sha256": "065758b286538d313189d23c311bcabf71b678232e8466679cea50babbf4a871",
+      "slice_profile_filament_g": "13.04",
+      "slice_profile_estimated_time": "35m 4s",
+      "automatic_support_probe_filament_g": "13.04",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "tool-handling-systems",
+      "variant": "mechanism-fit-coupons",
+      "part": "coupon-upright-root",
+      "quantity": 1,
+      "dimensions_mm": [
+        42.0,
+        22.0,
+        8.0
+      ],
+      "solid_volume_mm3": 5600.0,
+      "stl_sha256": "d382ed0647db6bb3aa12a2f9d94611570d260e26fe4b42145a1cd5bd077dceec",
+      "step_sha256": "b5eb07ffb6ff07a19f48254c25e37cd3fd46d73a38f1b04bdb43dc3095900248",
+      "slice_profile_filament_g": "4.83",
+      "slice_profile_estimated_time": "13m 1s",
+      "automatic_support_probe_filament_g": "4.83",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "tool-handling-systems",
+      "variant": "mechanism-fit-coupons",
+      "part": "coupon-guard-body",
+      "quantity": 1,
+      "dimensions_mm": [
+        49.5,
+        23.5,
+        24.0
+      ],
+      "solid_volume_mm3": 9933.824000000004,
+      "stl_sha256": "4e8398e33b93671989b7d9e3b1238ef8ebca570f4ed44082cf39a2a0ccb08b95",
+      "step_sha256": "3a20b56b5a4c7803decd9210549134cb44b68a2c0c62d5948e659414c72ae827",
+      "slice_profile_filament_g": "12.23",
+      "slice_profile_estimated_time": "38m 39s",
+      "automatic_support_probe_filament_g": "13.10",
+      "automatic_support_path_mm": 2971.852822319287,
+      "support_policy": "Inspect the short horizontal key-window roofs. If the selected slicer generates local support, allow it inside the open tube and remove through both side ports before inserting the extension/key. Print the actual window coupon in the same orientation first."
+    },
+    {
+      "family": "tool-handling-systems",
+      "variant": "mechanism-fit-coupons",
+      "part": "coupon-guard-extension",
+      "quantity": 1,
+      "dimensions_mm": [
+        42.4,
+        16.4,
+        24.0
+      ],
+      "solid_volume_mm3": 10650.303999999996,
+      "stl_sha256": "cdb1e592d50c9b4ddf6cde1856195ddfa2fe19c31ccaa4017ab018e1660f79a1",
+      "step_sha256": "eb20c78fa016d45bd9c77cea24319abc98486356341cc3e682d2172af51761ca",
+      "slice_profile_filament_g": "11.75",
+      "slice_profile_estimated_time": "39m 18s",
+      "automatic_support_probe_filament_g": "12.36",
+      "automatic_support_path_mm": 2022.025644958071,
+      "support_policy": "Inspect the short horizontal key-window roofs. If the selected slicer generates local support, allow it inside the open tube and remove through both side ports before inserting the extension/key. Print the actual window coupon in the same orientation first."
+    },
+    {
+      "family": "tool-handling-systems",
+      "variant": "mechanism-fit-coupons",
+      "part": "coupon-guard-key",
+      "quantity": 1,
+      "dimensions_mm": [
+        14.0,
+        31.85,
+        6.0
+      ],
+      "solid_volume_mm3": 1434.6,
+      "stl_sha256": "fb508919d895e2071745ac0400f0952c241650f6594f10688c66f1e3633cde4c",
+      "step_sha256": "201b4d9a7643f6da3bcec7c24f46abd5e5621c8c102321f597ac729244d9d580",
+      "slice_profile_filament_g": "1.84",
+      "slice_profile_estimated_time": "5m 14s",
+      "automatic_support_probe_filament_g": "1.84",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "tool-handling-systems",
+      "variant": "t-handle-suspension-dock",
+      "part": "suspension-base",
+      "quantity": 1,
+      "dimensions_mm": [
+        224.0,
+        100.0,
+        20.0
+      ],
+      "solid_volume_mm3": 119126.40000000004,
+      "stl_sha256": "7d1b253abdda055afb0ccd28c04682c851d5237988e1661beb692995fe1dd926",
+      "step_sha256": "ee022506ac5765a78aa524ceef6fc023ed41757df7aa161f83e4ff0a555a541b",
+      "slice_profile_filament_g": "96.45",
+      "slice_profile_estimated_time": "3h 57m 9s",
+      "automatic_support_probe_filament_g": "96.45",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "tool-handling-systems",
+      "variant": "t-handle-suspension-dock",
+      "part": "suspension-upright",
+      "quantity": 2,
+      "dimensions_mm": [
+        42.0,
+        140.0,
+        8.0
+      ],
+      "solid_volume_mm3": 31304.000000000004,
+      "stl_sha256": "6ee9d5cef1aa17cd724cea5d3db034cfe2fdb4734fdbdf4c551d9e2acaa1f75e",
+      "step_sha256": "a0628eb6e92960c98db0c7c5d5847b507dfaf1d4ce0d3eea68c77bd13002ffeb",
+      "slice_profile_filament_g": "24.72",
+      "slice_profile_estimated_time": "1h 2m 30s",
+      "automatic_support_probe_filament_g": "24.72",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "tool-handling-systems",
+      "variant": "t-handle-suspension-dock",
+      "part": "suspension-bridge",
+      "quantity": 1,
+      "dimensions_mm": [
+        210.0,
+        36.0,
+        6.4
+      ],
+      "solid_volume_mm3": 42674.217962791445,
+      "stl_sha256": "351ff61dfdd2e32012aac9ed62f02b403abc1b46aac36146779eb5ea995b618a",
+      "step_sha256": "0a0306fac70eda9496c3834af0f3fa76f47da4446a4901e6ab410797c959ec08",
+      "slice_profile_filament_g": "35.68",
+      "slice_profile_estimated_time": "1h 29m 57s",
+      "automatic_support_probe_filament_g": "35.68",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "tool-handling-systems",
+      "variant": "turntable-collet-carousel",
+      "part": "carousel-base",
+      "quantity": 1,
+      "dimensions_mm": [
+        148.0,
+        148.0,
+        22.0
+      ],
+      "solid_volume_mm3": 114011.67862119408,
+      "stl_sha256": "fcccf0f971c866a4c9ea6794c14240b1a623b5b8c97c968a15ff9c66104df8ab",
+      "step_sha256": "8751eff36125fb3897b50f0b49f9f42d04d5f5634f95f66aeec07d26789c6a63",
+      "slice_profile_filament_g": "82.65",
+      "slice_profile_estimated_time": "3h 24m 3s",
+      "automatic_support_probe_filament_g": "82.75",
+      "automatic_support_path_mm": 369.764919566738,
+      "support_policy": "Inspect the underside nut-pocket backing roof at the declared nut depth. Automatic local support, if generated, is accessible through the open underside hex recess and through-bore before inserting hardware. Print the actual carousel-base coupon first in this same orientation."
+    },
+    {
+      "family": "tool-handling-systems",
+      "variant": "turntable-collet-carousel",
+      "part": "carousel-rotor",
+      "quantity": 1,
+      "dimensions_mm": [
+        139.67567567567568,
+        140.0,
+        16.0
+      ],
+      "solid_volume_mm3": 110065.90179674042,
+      "stl_sha256": "46ac30cb4fa678e4d8a32fc7e64546adb0feccdc4871d4cb337a3c4b6a68d8be",
+      "step_sha256": "35185a681ed71b6731f943ca76a0a67a2c058a89b16c68475258a927febbd6f2",
+      "slice_profile_filament_g": "95.04",
+      "slice_profile_estimated_time": "3h 56m 29s",
+      "automatic_support_probe_filament_g": "95.04",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "tool-handling-systems",
+      "variant": "turntable-collet-carousel",
+      "part": "retaining-cap",
+      "quantity": 1,
+      "dimensions_mm": [
+        32.0,
+        32.0,
+        4.0
+      ],
+      "solid_volume_mm3": 3156.1696435024496,
+      "stl_sha256": "0edf68b01817715af425f7d202f736b7ccdd5b473ba34ed743f3e9043baeee20",
+      "step_sha256": "3740eacfcf5b1fc025741add44ca2f6df356a34f6d1beed2d8957ef75d3649af",
+      "slice_profile_filament_g": "3.38",
+      "slice_profile_estimated_time": "10m 4s",
+      "automatic_support_probe_filament_g": "3.38",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "layout-assist-fixtures",
+      "variant": "beam-compass-heads",
+      "part": "pivot-head",
+      "quantity": 1,
+      "dimensions_mm": [
+        34.0,
+        70.5,
+        14.2
+      ],
+      "solid_volume_mm3": 23423.091265530795,
+      "stl_sha256": "d250c797d50843ddef4318c206b431037711380cea3dfaa634b989c7354ac2d9",
+      "step_sha256": "b8676631e592c3be214ba9c335f0380ec13685af8d9b55ac24c41616ca9bac21",
+      "slice_profile_filament_g": "20.19",
+      "slice_profile_estimated_time": "1h 3m 51s",
+      "automatic_support_probe_filament_g": "20.51",
+      "automatic_support_path_mm": 1352.0946217847227,
+      "support_policy": {
+        "coupon": "interface-and-contact-coupons/side-clamp-pod.stl",
+        "policy": "Evaluate with supports; horizontal side-clamp hardware passages may need local support",
+        "removal_access": "The nut loads from the open top and the screw enters from the outside; the vertical tool bore stays open. Print side-clamp-pod coupon first; clear support without enlarging its backing wall."
+      }
+    },
+    {
+      "family": "layout-assist-fixtures",
+      "variant": "beam-compass-heads",
+      "part": "pencil-head",
+      "quantity": 1,
+      "dimensions_mm": [
+        34.0,
+        70.5,
+        14.200000199999998
+      ],
+      "solid_volume_mm3": 23053.54235798911,
+      "stl_sha256": "0a18364318864634ca351babe1563bf755c5416f9fa053ea98d33ac21fd2322d",
+      "step_sha256": "e83180a927c41584e0c6d7a0dafdffc354594c71f6b3ee53791d10ae7d436668",
+      "slice_profile_filament_g": "20.15",
+      "slice_profile_estimated_time": "1h 3m 56s",
+      "automatic_support_probe_filament_g": "20.41",
+      "automatic_support_path_mm": 1135.8144751286482,
+      "support_policy": {
+        "coupon": "interface-and-contact-coupons/side-clamp-pod.stl",
+        "policy": "Evaluate with supports; horizontal side-clamp hardware passages may need local support",
+        "removal_access": "The nut loads from the open top and the screw enters from the outside; the vertical tool bore stays open. Print side-clamp-pod coupon first; clear support without enlarging its backing wall."
+      }
+    },
+    {
+      "family": "layout-assist-fixtures",
+      "variant": "beam-compass-heads",
+      "part": "beam-cap",
+      "quantity": 2,
+      "dimensions_mm": [
+        34.0,
+        48.0,
+        6.0
+      ],
+      "solid_volume_mm3": 9284.920001409419,
+      "stl_sha256": "8c9b0b1f56e566eac2ba6b2e33d952ce4c0923918ca70d7f5946252552e9b00f",
+      "step_sha256": "5ac4992dacfb3a91aa1f7a1e6a2a0c58745a1eb0a39fb9c3923b40f5fb1cd5a5",
+      "slice_profile_filament_g": "8.23",
+      "slice_profile_estimated_time": "23m 41s",
+      "automatic_support_probe_filament_g": "8.23",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "layout-assist-fixtures",
+      "variant": "centre-finding-square",
+      "part": "centre-head",
+      "quantity": 1,
+      "dimensions_mm": [
+        140.8111831820431,
+        126.66904755831214,
+        18.0
+      ],
+      "solid_volume_mm3": 46188.64935404648,
+      "stl_sha256": "bca2b3282f18a64647c3995e74ec3dd5a3a12231c7a5180dd3c6ae1cf078b7d3",
+      "step_sha256": "f7e3f840923f45586d7d175f98c1880f84d13d1856f25ebac85cb783e6ddb0bd",
+      "slice_profile_filament_g": "41.00",
+      "slice_profile_estimated_time": "1h 46m 27s",
+      "automatic_support_probe_filament_g": "41.00",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "layout-assist-fixtures",
+      "variant": "centre-finding-square",
+      "part": "rule-clamp",
+      "quantity": 1,
+      "dimensions_mm": [
+        55.154328932550705,
+        55.15432893255071,
+        6.5
+      ],
+      "solid_volume_mm3": 8858.580990236132,
+      "stl_sha256": "1804067cc563e0f9c7a4b8b83b9b66d5f30525a1d2c05105e67b384c01222a83",
+      "step_sha256": "05eddfb8d058a61eb46aa420f535b9d91356f19862e8718dc7a10d28bccde776",
+      "slice_profile_filament_g": "7.94",
+      "slice_profile_estimated_time": "24m 1s",
+      "automatic_support_probe_filament_g": "7.94",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "layout-assist-fixtures",
+      "variant": "depth-collar-setting-station",
+      "part": "station-base",
+      "quantity": 1,
+      "dimensions_mm": [
+        182.0,
+        78.0,
+        40.0
+      ],
+      "solid_volume_mm3": 117423.8030518958,
+      "stl_sha256": "0b9930972972b05fb0e811038cc0f898f3efe88f910fff21be93aac5ea5d26aa",
+      "step_sha256": "792aa79b06b76359a75b8b8690589cc333756a3853e1a4fd37833aab44470f63",
+      "slice_profile_filament_g": "95.53",
+      "slice_profile_estimated_time": "4h 7m 41s",
+      "automatic_support_probe_filament_g": "96.82",
+      "automatic_support_path_mm": 4875.274006841973,
+      "support_policy": "Evaluate the underside nut-channel roof and 1.45 mm upper ledges in this orientation. Any support is removable from the open underside before nut installation. Print station-channel-section coupon first."
+    },
+    {
+      "family": "layout-assist-fixtures",
+      "variant": "depth-collar-setting-station",
+      "part": "collar-stop",
+      "quantity": 1,
+      "dimensions_mm": [
+        48.0,
+        52.0,
+        41.0
+      ],
+      "solid_volume_mm3": 42265.5362986795,
+      "stl_sha256": "e84e9407d9f5dacbafe7533e6905c9e13f991b1f7d6ccfd7f5132d5c4a2e4403",
+      "step_sha256": "1c0d588fca6367b52de8701233a5e03c5b969d24ff590cef51fca9d8b971b1d2",
+      "slice_profile_filament_g": "33.69",
+      "slice_profile_estimated_time": "1h 50m 0s",
+      "automatic_support_probe_filament_g": "33.69",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "layout-assist-fixtures",
+      "variant": "depth-collar-setting-station",
+      "part": "tip-datum",
+      "quantity": 1,
+      "dimensions_mm": [
+        14.0,
+        52.0,
+        41.6
+      ],
+      "solid_volume_mm3": 17887.999999999996,
+      "stl_sha256": "6fba9f43834d1287313578b32c6c7c16b7c6377898bd84a31928c0bed7cead02",
+      "step_sha256": "e2b0b673f9fc8e66bb9ba56012d4f05fbd96bb5b6bcf8a9d56b4f66ddfb903b0",
+      "slice_profile_filament_g": "18.41",
+      "slice_profile_estimated_time": "47m 55s",
+      "automatic_support_probe_filament_g": "18.41",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "layout-assist-fixtures",
+      "variant": "interface-and-contact-coupons",
+      "part": "rule-fit-strip",
+      "quantity": 1,
+      "dimensions_mm": [
+        40.0,
+        90.0,
+        6.5
+      ],
+      "solid_volume_mm3": 22184.0,
+      "stl_sha256": "bf20fd99828a881be8dd22f0d216d011047a8582337256798ac1b39f2988f1ce",
+      "step_sha256": "6d873d9888adeff113f3fc3606d13e2ff3aa9e6513d3a5254d47163e27bf49df",
+      "slice_profile_filament_g": "17.48",
+      "slice_profile_estimated_time": "42m 47s",
+      "automatic_support_probe_filament_g": "17.48",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "layout-assist-fixtures",
+      "variant": "interface-and-contact-coupons",
+      "part": "saddle-fit-strip",
+      "quantity": 1,
+      "dimensions_mm": [
+        152.0,
+        40.0,
+        12.0
+      ],
+      "solid_volume_mm3": 56393.039999999986,
+      "stl_sha256": "85c14d9bc4ae31d2b82cf8911cb5bc18e245dd705ddba5a9ffe2a5fc562b3a66",
+      "step_sha256": "147638ef4338634641ce4d40a57952a11dd91b327617ded84bed029774cdd039",
+      "slice_profile_filament_g": "46.13",
+      "slice_profile_estimated_time": "1h 54m 8s",
+      "automatic_support_probe_filament_g": "46.13",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "layout-assist-fixtures",
+      "variant": "interface-and-contact-coupons",
+      "part": "saddle-foot-gauge",
+      "quantity": 1,
+      "dimensions_mm": [
+        34.0,
+        26.0,
+        6.0
+      ],
+      "solid_volume_mm3": 5304.0,
+      "stl_sha256": "e3b73e620aa539e6d9c37f3d8d13a95d359b6fad0eafc6e6256a74de40c5037c",
+      "step_sha256": "94ec013d1be367c1ef7ba7f7c4ccb031c5faffcc1c358236641d4080eca3129e",
+      "slice_profile_filament_g": "4.63",
+      "slice_profile_estimated_time": "11m 51s",
+      "automatic_support_probe_filament_g": "4.63",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "layout-assist-fixtures",
+      "variant": "interface-and-contact-coupons",
+      "part": "side-clamp-pod",
+      "quantity": 1,
+      "dimensions_mm": [
+        25.0,
+        25.0,
+        14.200000199999998
+      ],
+      "solid_volume_mm3": 7835.192837224636,
+      "stl_sha256": "309e8cda18d85e6c57e3c8a0bb375c68d820c755c9aad60b2b80a8a3753bfa23",
+      "step_sha256": "ae1199917276b526ffa316f41b46dce82692a448ee60ae4721970272b69ffce5",
+      "slice_profile_filament_g": "7.45",
+      "slice_profile_estimated_time": "23m 46s",
+      "automatic_support_probe_filament_g": "7.74",
+      "automatic_support_path_mm": 1289.655515892743,
+      "support_policy": "Inspect side screw bore roof. If the slicer or printer needs local support, remove it through the outside screw mouth and open top nut slot before hardware fitting."
+    },
+    {
+      "family": "layout-assist-fixtures",
+      "variant": "interface-and-contact-coupons",
+      "part": "station-channel-section",
+      "quantity": 1,
+      "dimensions_mm": [
+        80.0,
+        78.0,
+        14.0
+      ],
+      "solid_volume_mm3": 42121.100000000006,
+      "stl_sha256": "0cade986b8789830327bff1213313ae547ae35361392d7aeab5f87cf046d0e97",
+      "step_sha256": "19b4b939fe10f5e1241cbbe47961f7d69e39f3cf684d42b265cf35fb62a0a366",
+      "slice_profile_filament_g": "36.68",
+      "slice_profile_estimated_time": "1h 31m 49s",
+      "automatic_support_probe_filament_g": "38.00",
+      "automatic_support_path_mm": 5013.7977243550595,
+      "support_policy": "Evaluate underside channel ledges and the closed-end roof as exported. Support is removable from the open underside before nut installation; validate this coupon first."
+    },
+    {
+      "family": "layout-assist-fixtures",
+      "variant": "interface-and-contact-coupons",
+      "part": "station-clamp-bridge",
+      "quantity": 1,
+      "dimensions_mm": [
+        48.0,
+        52.0,
+        12.0
+      ],
+      "solid_volume_mm3": 29673.536298679504,
+      "stl_sha256": "d81c4f910a20da4d7db7f66fbbf8b37c9c3217daad288882ada50fd2f34fdf32",
+      "step_sha256": "a935fc22b5111958093b0380bd28b7e364d9569d8b70a5a8ef2ce71569a92bb7",
+      "slice_profile_filament_g": "18.80",
+      "slice_profile_estimated_time": "48m 52s",
+      "automatic_support_probe_filament_g": "18.80",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "layout-assist-fixtures",
+      "variant": "twin-v-saddles",
+      "part": "spacing-base",
+      "quantity": 1,
+      "dimensions_mm": [
+        78.0,
+        160.0,
+        12.0
+      ],
+      "solid_volume_mm3": 89779.20000000004,
+      "stl_sha256": "262caac4c998fba6473cde7fdf638b30fa107df807d44c47c49fdff5a82f3bfd",
+      "step_sha256": "d884bc0dc7328d19b5400b88198c283c911a6ba24d66677b6bbc2eb37b806279",
+      "slice_profile_filament_g": "72.34",
+      "slice_profile_estimated_time": "2h 55m 56s",
+      "automatic_support_probe_filament_g": "72.34",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "layout-assist-fixtures",
+      "variant": "twin-v-saddles",
+      "part": "v-saddle",
+      "quantity": 2,
+      "dimensions_mm": [
+        58.0,
+        26.0,
+        40.0
+      ],
+      "solid_volume_mm3": 42910.40000000001,
+      "stl_sha256": "97d2ee65cb16b78eb3bb7db8d63632fa207a2166d12b88c228958097ada54c4d",
+      "step_sha256": "ab89ca0dcfe3d262c21f94f68d9d4cc86b0fc1211f63145f12e2df885e2c78f1",
+      "slice_profile_filament_g": "28.32",
+      "slice_profile_estimated_time": "1h 14m 15s",
+      "automatic_support_probe_filament_g": "28.32",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "finishing-bench-systems",
+      "variant": "easel-seat-coupon",
+      "part": "angle-seat-section",
+      "quantity": 1,
+      "dimensions_mm": [
+        64.0,
+        33.000000000000014,
+        10.0
+      ],
+      "solid_volume_mm3": 20219.52,
+      "stl_sha256": "34f571d62360d214ef13f531280892b806799a02aeeccd94581bc419dac1da1f",
+      "step_sha256": "747affc043aefed0b78a2dffd68ffd4dfe0af6aa4d35c671e573e6d27000b571",
+      "slice_profile_filament_g": "14.97",
+      "slice_profile_estimated_time": "36m 53s",
+      "automatic_support_probe_filament_g": "14.97",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "finishing-bench-systems",
+      "variant": "easel-seat-coupon",
+      "part": "cradle-root-section",
+      "quantity": 1,
+      "dimensions_mm": [
+        12.0,
+        32.0,
+        6.0
+      ],
+      "solid_volume_mm3": 2304.0,
+      "stl_sha256": "b958a2b69f8eb6304fc7330c87a3a614cd887a563a76a1f6e7d55198aa8a2376",
+      "step_sha256": "aae5034e7359a3b9d653584e9a09114c68a165d293a5ff5ce136b1145ebe34e8",
+      "slice_profile_filament_g": "2.34",
+      "slice_profile_estimated_time": "6m 27s",
+      "automatic_support_probe_filament_g": "2.34",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "finishing-bench-systems",
+      "variant": "gated-parts-hopper",
+      "part": "hopper-body",
+      "quantity": 1,
+      "dimensions_mm": [
+        120.0000002,
+        180.0000002,
+        144.0
+      ],
+      "solid_volume_mm3": 635359.242168304,
+      "stl_sha256": "ff4de69548dfdc6334bb733396d1ed8586a1e74925b6788c656f1642612ea322",
+      "step_sha256": "b1c7677dfb1b9cddb92b997f3d68649f1fe396ced3cebe0f6097afae5bf03095",
+      "slice_profile_filament_g": "496.29",
+      "slice_profile_estimated_time": "20h 57m 27s",
+      "automatic_support_probe_filament_g": "496.29",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "finishing-bench-systems",
+      "variant": "gated-parts-hopper",
+      "part": "slide-gate",
+      "quantity": 1,
+      "dimensions_mm": [
+        42.0,
+        108.0,
+        4.800000000000001
+      ],
+      "solid_volume_mm3": 20565.6,
+      "stl_sha256": "7aa4f2deb2f9e20e5c3ccb94e623fb02b76a0b08188c16ae00042280e8c2f689",
+      "step_sha256": "14227b6846d856c5ed0420709d120e624f7e811bad08b0719419a67b5e93210d",
+      "slice_profile_filament_g": "18.17",
+      "slice_profile_estimated_time": "44m 33s",
+      "automatic_support_probe_filament_g": "18.17",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "finishing-bench-systems",
+      "variant": "gated-parts-hopper",
+      "part": "catch-tray",
+      "quantity": 1,
+      "dimensions_mm": [
+        72.0,
+        75.0,
+        18.0
+      ],
+      "solid_volume_mm3": 24600.412439616022,
+      "stl_sha256": "5b6b03aa83bfd994fce537951505baa657e19dddc76f50c04bb0e595f72e5b77",
+      "step_sha256": "749d906a3fe6d8cea5b81c248f2db47947b38cdd6b94fba270d4548b21ff2ace",
+      "slice_profile_filament_g": "27.90",
+      "slice_profile_estimated_time": "1h 13m 44s",
+      "automatic_support_probe_filament_g": "27.90",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "finishing-bench-systems",
+      "variant": "hopper-gate-coupon",
+      "part": "gate-track-section",
+      "quantity": 1,
+      "dimensions_mm": [
+        54.7,
+        16.5,
+        34.8
+      ],
+      "solid_volume_mm3": 14454.659999999993,
+      "stl_sha256": "08cfda981c41945bb2e82a0222209d07146e7d7cd0dbd5d04a1af0cbdd4a1e96",
+      "step_sha256": "7032bfb272ce598e7051a03925fb928c68d7b3e8b510dde2c53844dcba57139b",
+      "slice_profile_filament_g": "16.66",
+      "slice_profile_estimated_time": "54m 5s",
+      "automatic_support_probe_filament_g": "16.66",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "finishing-bench-systems",
+      "variant": "hopper-gate-coupon",
+      "part": "gate-section",
+      "quantity": 1,
+      "dimensions_mm": [
+        42.0,
+        40.0,
+        4.8
+      ],
+      "solid_volume_mm3": 8064.0,
+      "stl_sha256": "d76b74b05d621e2d529aad83343d3b2a8594ad78937424b4f346168bc4f1a50f",
+      "step_sha256": "eff1fc1742e59613cb30fbccbb153cdebe5f9fa6d1de4bcbac91543da2e6ec8f",
+      "slice_profile_filament_g": "7.36",
+      "slice_profile_estimated_time": "18m 13s",
+      "automatic_support_probe_filament_g": "7.36",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "finishing-bench-systems",
+      "variant": "hopper-gate-coupon",
+      "part": "underbody-section",
+      "quantity": 1,
+      "dimensions_mm": [
+        88.0000002,
+        52.0000002,
+        64.00000019999999
+      ],
+      "solid_volume_mm3": 96955.83335189578,
+      "stl_sha256": "ecbbff0be6ca4ae6ce19c3117834680b37da56c615877718f11c9f6f1e1d25a3",
+      "step_sha256": "4fae7cc5e9dfc3f769ad2dd2740e19a04945d31577927795a28aa4ce79d75c4a",
+      "slice_profile_filament_g": "81.15",
+      "slice_profile_estimated_time": "3h 33m 29s",
+      "automatic_support_probe_filament_g": "81.15",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "finishing-bench-systems",
+      "variant": "hopper-gate-coupon",
+      "part": "vault-section",
+      "quantity": 1,
+      "dimensions_mm": [
+        99.65901659344263,
+        30.000000200000013,
+        104.8000002
+      ],
+      "solid_volume_mm3": 108790.37139237618,
+      "stl_sha256": "493f8566c3290fc1bad1e3e39bdb25cba0c8b39a76a6a7d5c6da5cff8ce6cca7",
+      "step_sha256": "33a1d49792824af4f6f3b47ea6a2559996515634755bec69cd0a5d0f3600c6bd",
+      "slice_profile_filament_g": "92.49",
+      "slice_profile_estimated_time": "4h 9m 47s",
+      "automatic_support_probe_filament_g": "92.49",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "finishing-bench-systems",
+      "variant": "indexed-panel-easel",
+      "part": "easel-foot",
+      "quantity": 1,
+      "dimensions_mm": [
+        172.0,
+        196.0,
+        18.0
+      ],
+      "solid_volume_mm3": 260210.88000000012,
+      "stl_sha256": "922775f7517c9c8d86620b09a55a54f92c63b3a222c55f89f1e6fa0414db6e9e",
+      "step_sha256": "ae36dd3070b9b55e6be9b0dada4b4b0108a06943c0683efac50b8bc47d2ffce3",
+      "slice_profile_filament_g": "189.09",
+      "slice_profile_estimated_time": "7h 32m 55s",
+      "automatic_support_probe_filament_g": "189.09",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "finishing-bench-systems",
+      "variant": "indexed-panel-easel",
+      "part": "left-receiver",
+      "quantity": 1,
+      "dimensions_mm": [
+        180.0,
+        62.00000000000003,
+        10.0
+      ],
+      "solid_volume_mm3": 96081.53662617464,
+      "stl_sha256": "c56a42922ac4db9293ac4c28a6fca5053f3f7b2650d398eb57b683c71a8533b9",
+      "step_sha256": "1419703718af6de0767e1737b3556b231597d9ab09a0778407e0b946537a08a9",
+      "slice_profile_filament_g": "61.13",
+      "slice_profile_estimated_time": "2h 23m 35s",
+      "automatic_support_probe_filament_g": "61.13",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "finishing-bench-systems",
+      "variant": "indexed-panel-easel",
+      "part": "right-receiver",
+      "quantity": 1,
+      "dimensions_mm": [
+        180.0,
+        62.00000000000003,
+        10.0
+      ],
+      "solid_volume_mm3": 96081.53662617462,
+      "stl_sha256": "a8e90e584a5d46565e3747ae29bdbbb68a015b2ae59e9f20c9be775e3adfa4e5",
+      "step_sha256": "83a94b868fad1c11a8d4fccf8ef1f2d722ce20162eefcf8fff35414004b1a5f1",
+      "slice_profile_filament_g": "61.10",
+      "slice_profile_estimated_time": "2h 23m 35s",
+      "automatic_support_probe_filament_g": "61.10",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "finishing-bench-systems",
+      "variant": "indexed-panel-easel",
+      "part": "panel-cradle",
+      "quantity": 1,
+      "dimensions_mm": [
+        148.0,
+        140.0,
+        22.0
+      ],
+      "solid_volume_mm3": 99528.00000000001,
+      "stl_sha256": "932456ecf48fec12400475c96ca64dc0a4c0273dd116b030d101ffbdec692af3",
+      "step_sha256": "e58a64b7de8ab63b469a627857f6f21fcb25fe057b39380d16308a0cbe81b3fc",
+      "slice_profile_filament_g": "84.40",
+      "slice_profile_estimated_time": "3h 26m 58s",
+      "automatic_support_probe_filament_g": "84.40",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "finishing-bench-systems",
+      "variant": "ribbed-bench-scoop",
+      "part": "ribbed-scoop",
+      "quantity": 1,
+      "dimensions_mm": [
+        118.0,
+        190.0,
+        32.0
+      ],
+      "solid_volume_mm3": 115165.24038425421,
+      "stl_sha256": "ac7a29dc90066b27c5b771baaee76e3e11deaea3367afcefaa56c350e72e7699",
+      "step_sha256": "a8d7c44063f59a2cb9148381fe0f89151872d945cf455568f17aadd49a824ca0",
+      "slice_profile_filament_g": "105.68",
+      "slice_profile_estimated_time": "4h 36m 51s",
+      "automatic_support_probe_filament_g": "105.68",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "finishing-bench-systems",
+      "variant": "sanding-clamp-coupon",
+      "part": "clamp-section",
+      "quantity": 1,
+      "dimensions_mm": [
+        70.0000002,
+        30.0000001,
+        24.250000200000002
+      ],
+      "solid_volume_mm3": 40660.55166669307,
+      "stl_sha256": "512d85b693044c8eb046b00813bf6604e3456aac38449da418bdcf4646a82304",
+      "step_sha256": "790db86407eb5dd564297b1e90d2f9556682287de5dabbc4bb4626f6d833945b",
+      "slice_profile_filament_g": "31.89",
+      "slice_profile_estimated_time": "1h 21m 34s",
+      "automatic_support_probe_filament_g": "31.89",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "finishing-bench-systems",
+      "variant": "sanding-clamp-coupon",
+      "part": "clamp-wedge",
+      "quantity": 1,
+      "dimensions_mm": [
+        52.0,
+        10.8,
+        24.0
+      ],
+      "solid_volume_mm3": 11481.6,
+      "stl_sha256": "7ad57ab6ddbdeeb9b675cb156a22ee688a17f47c0adf509b1343176724fa27c5",
+      "step_sha256": "8f8635de8286a2ed1ca427a5ec6e0fb9df90cfc6f6f9936f886480a06fa6e19c",
+      "slice_profile_filament_g": "10.44",
+      "slice_profile_estimated_time": "27m 49s",
+      "automatic_support_probe_filament_g": "10.44",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "finishing-bench-systems",
+      "variant": "scoop-lip-coupon",
+      "part": "lip-section",
+      "quantity": 1,
+      "dimensions_mm": [
+        40.0,
+        20.0,
+        5.400000000000002
+      ],
+      "solid_volume_mm3": 3311.999999999999,
+      "stl_sha256": "22875f2f65bf3791ceffdf5071db3188f8d90510065174ea54ed15ea0f085d66",
+      "step_sha256": "d551d87567cd7eb7418a540c2f41d8f6354b2feab6fba13af276a07fe19e1133",
+      "slice_profile_filament_g": "3.43",
+      "slice_profile_estimated_time": "9m 41s",
+      "automatic_support_probe_filament_g": "3.43",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "finishing-bench-systems",
+      "variant": "wedge-lock-sanding-shoe",
+      "part": "sanding-shoe",
+      "quantity": 1,
+      "dimensions_mm": [
+        70.0000002,
+        120.0,
+        34.0000001
+      ],
+      "solid_volume_mm3": 187204.08249999981,
+      "stl_sha256": "cbcf454db7436f38ea2ea841c8c8ed0af701385ecb0289acb7fec0bbc3e471e2",
+      "step_sha256": "5248729335389457e072eba7011d538539eb3a2544e8f4480ff520cc93347bf0",
+      "slice_profile_filament_g": "109.32",
+      "slice_profile_estimated_time": "4h 24m 9s",
+      "automatic_support_probe_filament_g": "109.32",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    },
+    {
+      "family": "finishing-bench-systems",
+      "variant": "wedge-lock-sanding-shoe",
+      "part": "tapered-clamp-wedge",
+      "quantity": 2,
+      "dimensions_mm": [
+        52.0,
+        10.8,
+        24.0
+      ],
+      "solid_volume_mm3": 11481.6,
+      "stl_sha256": "7ad57ab6ddbdeeb9b675cb156a22ee688a17f47c0adf509b1343176724fa27c5",
+      "step_sha256": "17ad9f122a3f19e5cf8389cce51df252861cfd644c32b02333732b63abb8a32f",
+      "slice_profile_filament_g": "10.44",
+      "slice_profile_estimated_time": "27m 49s",
+      "automatic_support_probe_filament_g": "10.44",
+      "automatic_support_path_mm": 0,
+      "support_policy": ""
+    }
+  ],
+  "variants": [
+    {
+      "family": "tool-handling-systems",
+      "variant": "graduated-spanner-gallery",
+      "exports_sha256": "1311bfad580f6df1b402441acc7f0601c8e7c5dc1abc90acaf005268058fadcf",
+      "common_validation_sha256": "f78501e909cc4c6b7e127b546d7335ab63e7333dce4c921f75236df3199ccaf4",
+      "family_validation_sha256": "08a967055148f020d5bec7c60a9821da20ca3e061ca8cd486c8e5b14236162b8",
+      "section_views_sha256": {
+        "spanner-gallery-sections.svg": "d9db73b3cb4b7253c2f94d33f24d1435f8cc284e43e4a7803d1ac563fb1685ee"
+      }
+    },
+    {
+      "family": "tool-handling-systems",
+      "variant": "indexed-file-guard",
+      "exports_sha256": "ac88ef1623bcbc6c7cf5d873628ad3e7567fcf4a394cce5d70f65457c641c89d",
+      "common_validation_sha256": "ec0f01dca401bafcbec44b88004c8c528bbd058a83117fb6712e266058dbd60c",
+      "family_validation_sha256": "186770566f3cbc933fb0ce9fa82e9b4fd91870a13cedf9fceb7c2443821426bc",
+      "section_views_sha256": {
+        "guard-body-sections.svg": "df76c677a5a711c8ab03d0be58a24ddddbef5b778ba198cba24bd8ec6588d9a5",
+        "guard-extension-sections.svg": "b3512e32f48b2e9631b2826f219a144b1601602298b3e863acd8d2c570cda53d",
+        "guard-key-sections.svg": "01c0a94bd0381a7b3a7215bbe6e56b138c47c0404db757c5304754f7916fd58d"
+      }
+    },
+    {
+      "family": "tool-handling-systems",
+      "variant": "mechanism-fit-coupons",
+      "exports_sha256": "7ec9155bc9d8017db264afeaa48d39482867435174089c2a567cf5ec664ecc6f",
+      "common_validation_sha256": "bafb5b429460b0509895d1a058aceb3dc01000a5dea2f87625da590afab4c705",
+      "family_validation_sha256": "01e08f1a5a37a57dbada3259599623ad229a0bee701a46644c2bb6e7244c5113",
+      "section_views_sha256": {
+        "coupon-carousel-base-sections.svg": "3bbefdca5a71e5d7a174e31cc55df1449ab1d62deb2a451c00a4ac67b930a7c9",
+        "coupon-carousel-rotor-sections.svg": "28fe85a029c6316a73e4956e0289fb0d351cdc0c1451bba7cba241c234544d15",
+        "coupon-retaining-cap-sections.svg": "8312c3c384a899a76c1edadf1f7822d1f58dc0d9019faf583fdca2d8b4eccde0",
+        "coupon-root-receiver-sections.svg": "6ecc50d60fdcf40740da2b82519d784c2170c3738bff3f7a10ff1c0427fe7546",
+        "coupon-upright-root-sections.svg": "5420e4610cbb3efe512e066ae0413c03b58826b21599f5518f6d374ddb7d9dff",
+        "coupon-guard-body-sections.svg": "a1ab934343cf6738a1f6138b2845d062e85c349c81e2fcc89ca98f3a46a82fc7",
+        "coupon-guard-extension-sections.svg": "bec3f7f2f9af0c381ad8857c68005dc4702105988c0798751385298572ea1263",
+        "coupon-guard-key-sections.svg": "ceafa9a96ded140c7a4228a3197141f7278fe6ecc25f4f3544ddff48a45f043d"
+      }
+    },
+    {
+      "family": "tool-handling-systems",
+      "variant": "t-handle-suspension-dock",
+      "exports_sha256": "81f64fcd91bb5c4b01a01202bbc8b4c49404a39d815595f96122c5cf712bd2ec",
+      "common_validation_sha256": "ab023e1420a84e91940fac5a7ba0a23c6b39217181ec83d5358e348520eff693",
+      "family_validation_sha256": "befdc8dcdea6012cf31f38782f154f77ddf7abc17b66ffb7d947c06a3802e575",
+      "section_views_sha256": {
+        "suspension-base-sections.svg": "395ef1cf007be9abdbca5ccb29e2c3d301a2ac6a8db91e88f847dece3a5bb5f2",
+        "suspension-upright-sections.svg": "93a4ac12cd6febb0b2caebeb3e56e7f5a40ca49141f56ed5de1dea66550bdd73",
+        "suspension-bridge-sections.svg": "1ea1bd921453c0ae13cd33ce44825e7e6de25169bdb4223d64768a2e5960a9fc"
+      }
+    },
+    {
+      "family": "tool-handling-systems",
+      "variant": "turntable-collet-carousel",
+      "exports_sha256": "f86fa1bcf4929ba1d022da67afaafa70c4145cfb6825615eadcc79f3c85badfe",
+      "common_validation_sha256": "fa65e57a00a76b29ce927554fd6970d76f665797ad4c14e00fa6820d77671ab1",
+      "family_validation_sha256": "426185ebe9e33266abbb77091257f7061e2193e340c0bca8b9a44286f7ae0302",
+      "section_views_sha256": {
+        "carousel-base-sections.svg": "d96c3d74216471c748746c2805a0d48c4fe61037409b32d95ce561a521941077",
+        "carousel-rotor-sections.svg": "8f1df4d09bcc91b668561d1fb89dd9573251a7c678d0b202a293f6ffdda585eb",
+        "retaining-cap-sections.svg": "7defe18d851cf1602e1d0c28560ac21111dae6b6a59d578bca77beeb52e44f5c"
+      }
+    },
+    {
+      "family": "layout-assist-fixtures",
+      "variant": "beam-compass-heads",
+      "exports_sha256": "93ec264f0596710859f2370f0a1acfa94b0e4c2298777e238c620d49b076b81d",
+      "common_validation_sha256": "e2048d1be555f1cee3c4d83c1a9535d7182947d18c7b3b3647e422da143c5278",
+      "family_validation_sha256": "f6e5c01e51145a9813607c73479a8192281e90b2ba7aac905cb5c6a217bbd2b2",
+      "section_views_sha256": {
+        "pivot-head-sections.svg": "2225f65eec5fa86fc6550e38e651d740614c132cc541c76531d58f26c67a2471",
+        "pencil-head-sections.svg": "775a46ad6814a568b29daa0a0716962249143616d9bf46d50883a5b30d956e60",
+        "beam-cap-sections.svg": "0fb0c099b8d14db9ee1bb3869bce6919d8956c8b958964d41c98e2e33d8163d0"
+      }
+    },
+    {
+      "family": "layout-assist-fixtures",
+      "variant": "centre-finding-square",
+      "exports_sha256": "1ca50153d607e1f5e61ddb45cf328e2b94a8cba09e695bd618c049db97d24ac3",
+      "common_validation_sha256": "0e0e83b97f0a0a14ce5e3ba4ee38721fff604f51edde15b1866fd6e6db893b94",
+      "family_validation_sha256": "905060b95936aa71bcb8c013fc4892cbc4fa4ad87343db4c003bb6fc3a0fff0d",
+      "section_views_sha256": {
+        "centre-head-sections.svg": "11ee04d77e8813dbede9c433adf3d58c1bfa9d2cb88de8b3e4816f1b2832bd73",
+        "rule-clamp-sections.svg": "ad98c5ad1a3272d606af3abeb4df59786411d4304b13d9ecf039e8478c96cd27"
+      }
+    },
+    {
+      "family": "layout-assist-fixtures",
+      "variant": "depth-collar-setting-station",
+      "exports_sha256": "e83c4b42e3ffd257ce84b2aa2653604ea50355c1d1fe36cac47c0c584a517a31",
+      "common_validation_sha256": "d8572a444640a0d85df074c16cce90c9c81c89ad759fbaeaf6f0d2c4c651d3d9",
+      "family_validation_sha256": "f5a9ac6e04d13fa1b886eec265b33ca248ad45cd6217e0f5ee8b184cecd66b40",
+      "section_views_sha256": {
+        "station-base-sections.svg": "19ec3da751d42c602ad1f7ff2a2e7d2e5d2c2fbdd466c8b4b57fada6ad21f2af",
+        "collar-stop-sections.svg": "186810e661685d297b3997d89835878ba3b0da077269957207e6c9a94c74714d",
+        "tip-datum-sections.svg": "49c365e03633d26eef7faad2d452780fb52e50deada4c41dee9dcb43c1a7ac45"
+      }
+    },
+    {
+      "family": "layout-assist-fixtures",
+      "variant": "interface-and-contact-coupons",
+      "exports_sha256": "e512357de3c64d6aa0c586e115be43c37e2840af25c13a4cb6ac73be7b3c96c7",
+      "common_validation_sha256": "66b2096760cd166f76717cd4ffdcb8d6920cc79b118f344d3a4fab10daf64d31",
+      "family_validation_sha256": "a6892cd800de193bfd5c65ac098586d98b0f9bee8b99371dae12f62f907c7bb2",
+      "section_views_sha256": {
+        "rule-fit-strip-sections.svg": "c7d779ffa8496832a457f7657ea599752bf05d96744f83864817bf234147f1c2",
+        "saddle-fit-strip-sections.svg": "d6745b62910b48b55227dac98ef6eeade3341b592a3d827eddd713c7651a9e54",
+        "saddle-foot-gauge-sections.svg": "0aaef0b22b809b1fece537187b4b8c8452e4684b240be2614bfac5ddd5370419",
+        "side-clamp-pod-sections.svg": "e74745216c2f2005a1a6fad95e2233d3d42195458fc87703a0a52ce528c26dbf",
+        "station-channel-section-sections.svg": "e9fc1945f686f23664727149cfb023389795a9f95e6c86832b51e02c99d65109",
+        "station-clamp-bridge-sections.svg": "ab609a5b4a1daac507cc20f19e312e6d84edeb027e8be5ee281b47ee6e883691"
+      }
+    },
+    {
+      "family": "layout-assist-fixtures",
+      "variant": "twin-v-saddles",
+      "exports_sha256": "2652cc1a5c3bcb9c39c9d16e9a2f6ab33bcf36598e01f35220cad2392986b4d1",
+      "common_validation_sha256": "7137fc9a897b74da9beaa9491a1939dc90117675ebd32982587fee5b6de990d0",
+      "family_validation_sha256": "cb75189ac766a435e0eedfef86197e87eefec5bd87d324b2078aac7df13b0b5d",
+      "section_views_sha256": {
+        "spacing-base-sections.svg": "1607734f641fc8003abbbd770558f235ba88c5f4617e16192b3efbd010aa595e",
+        "v-saddle-sections.svg": "99138b983f642a89ad5f852f83da4f8f9d703f4447bdaaaf703f60167a1c324e"
+      }
+    },
+    {
+      "family": "finishing-bench-systems",
+      "variant": "easel-seat-coupon",
+      "exports_sha256": "48f7974d20f4757423a649d02bf98554095258da348ade22af0395c7aabbf041",
+      "common_validation_sha256": "49f3f2b275c26cbec512cbd5dea060a4285e5da407bd8331f36ca4c831f1339d",
+      "family_validation_sha256": "db549126e2ca766fe11b33146dadc8debf5406c115e40fcf83fb08e0e9876385",
+      "section_views_sha256": {
+        "angle-seat-section-sections.svg": "b9982d4db36b78b6fc47fdb15a2bbaedcec28b247bac47feec0179649fc2fa73",
+        "cradle-root-section-sections.svg": "4783a12b67e9723ddf4eb8d5a1b01730a9a7eb83f9a20c5889c82263125596ab"
+      }
+    },
+    {
+      "family": "finishing-bench-systems",
+      "variant": "gated-parts-hopper",
+      "exports_sha256": "35ba9cc3d2ab7b5c72487b959ed66e146b6c31ab5bcff66c85ca0b383480bac3",
+      "common_validation_sha256": "349fef7480414bf3f3bf8e879adbc58027f3897ae500d559ad10d094ed66b542",
+      "family_validation_sha256": "a02498f1a7f6e6519eba4d8c5ec7013f66059e332f38672476c7e382308231eb",
+      "section_views_sha256": {
+        "hopper-body-sections.svg": "8cbcf75e4e6ae22a38c7dfa64ed00d707774048bd25a9758dbb40a7be51b1ebf",
+        "slide-gate-sections.svg": "3a862b49af702b09b9a844ad8107aca8ae23050df57d580d0d08815bc6004eab",
+        "catch-tray-sections.svg": "9fa4e531e33391efad2e4152e442a2d674eeda674ad98c9082a00386701862d2"
+      }
+    },
+    {
+      "family": "finishing-bench-systems",
+      "variant": "hopper-gate-coupon",
+      "exports_sha256": "83dcc4e87a5e99ceddc9069a6e59d5611a05f00eb007e463257b8284abba8307",
+      "common_validation_sha256": "2bf2419be36cdd9f5a5bb6734866844435614d8e3f678a5d9d186f0d215ebfd1",
+      "family_validation_sha256": "c96ab090190c1bff4396f235382dd0396b3f6bf9e0ac0b3060591f3aa3c79abf",
+      "section_views_sha256": {
+        "gate-track-section-sections.svg": "bda055e17a7fa307725d9862070b9ca62459f09c733a148a270fa9aac5ef2fbd",
+        "gate-section-sections.svg": "d82df7a3730789e8e7eec2c004ef830bf8569829c04c62dcc3fbfef5cb31472d",
+        "underbody-section-sections.svg": "1171e9fe7ad47d43bed21e492530c0a16f3cd5faf73154e7f4dbe136d9053f91",
+        "vault-section-sections.svg": "50371dbb1c31b111891093e5e3b01b9a498de357c1bf60f53867e01310298dbc"
+      }
+    },
+    {
+      "family": "finishing-bench-systems",
+      "variant": "indexed-panel-easel",
+      "exports_sha256": "02045d520b31b5c38ba9f7aeb0047404651019ff0b6fe99ee42ee61c9d3a83fe",
+      "common_validation_sha256": "2ed5a0b150bb35640b6e344627efe5d5b9b19ef5fcfc92b6aa10fef723269328",
+      "family_validation_sha256": "e3650b1c9cb251c4555c6fd865bac8f25b2fc8f01a58984280b7be137ec45dfb",
+      "section_views_sha256": {
+        "easel-foot-sections.svg": "3965a4de4f9770f810a0443496d8d3a797dc39da1d5cce24b012bf943cb06728",
+        "left-receiver-sections.svg": "76ace781c872b70c18455df091d4a0ce2e42938b910acdfe12a3dc8fb286cdde",
+        "right-receiver-sections.svg": "e42da0b009611aab454ed6ec82963d58325259ad019da68a9f0b415d561c8773",
+        "panel-cradle-sections.svg": "da17b156ed9ff50a75e9b630957008adcf381cbcf5f9a894bf2217cc2a40ec20"
+      }
+    },
+    {
+      "family": "finishing-bench-systems",
+      "variant": "ribbed-bench-scoop",
+      "exports_sha256": "a06584a8429efdace71ee9fedb28da6dc764dbb5713c3912e704c897a67b079f",
+      "common_validation_sha256": "a482ac0eacbe80ea65b88f43ad37d09d6a48ca399571d9e384b1adfa895831bc",
+      "family_validation_sha256": "0c30d01fd89c2ee0bf52f9adb3318afa4ef35b7a5fad7b7be340b8d7e0d10fd7",
+      "section_views_sha256": {
+        "ribbed-scoop-sections.svg": "52d8667b533785f6e27a0113a33efc4f7941d6d94769eb332ccb83c1dd8817b5"
+      }
+    },
+    {
+      "family": "finishing-bench-systems",
+      "variant": "sanding-clamp-coupon",
+      "exports_sha256": "6b5a8524c8afeacdd76314c5d085ce45f1d80e8016417379bf2fb6db30b41e8d",
+      "common_validation_sha256": "39d61252af364a08adf6a816b4b89b50634c3bbdd4d5a34b915163f912eb4932",
+      "family_validation_sha256": "9a63d516311d6d7a14cba03eb92d850c3bb91d2bb4bba3bf157b024b0c7c3d70",
+      "section_views_sha256": {
+        "clamp-section-sections.svg": "3e426e1e99f6004f4031e0b045f9f883e3359439e658189e70113842145a9663",
+        "clamp-wedge-sections.svg": "381375bc34cf7ca7d95bbc8af5a135799cbb964bc41c025a3644f35c18276aa1"
+      }
+    },
+    {
+      "family": "finishing-bench-systems",
+      "variant": "scoop-lip-coupon",
+      "exports_sha256": "c9f67ec9239dd497eec4e918ff135358c02ef2e8bd4e88f43793d53f2e37e18f",
+      "common_validation_sha256": "3437fd15b8f587d7a6187e910a22ffaf56cca653a0c6b28f430e629e1075e116",
+      "family_validation_sha256": "e29983200ddeb447131b119960b6bf77c37dfa17e6ddebfb1d9f82fa685f3cda",
+      "section_views_sha256": {
+        "lip-section-sections.svg": "e15547b303f960f4125f38c7c2b03719400af16158fd31d5c85b1c9f27168e17"
+      }
+    },
+    {
+      "family": "finishing-bench-systems",
+      "variant": "wedge-lock-sanding-shoe",
+      "exports_sha256": "d13e51497e76600dbccb4b64dffce1a455436fc9effc8aa625f5d2495820a891",
+      "common_validation_sha256": "96f54c18da6ecf41b39e24acbfc74f1b1ce20e2e09e82ddca4b0c754498347a5",
+      "family_validation_sha256": "1accc3f525420f88c210d89ce4a0ab1d10e64f9cf04f1a77b3434ac34c2eb452",
+      "section_views_sha256": {
+        "sanding-shoe-sections.svg": "8dd2d5bd79aaec46d3173c5167a7af8e1d7b77ec81e78c92fdbdce7a9e8f246c",
+        "tapered-clamp-wedge-sections.svg": "b130f2283b0c69cb89a83fcaa9905ed88a9e52002b11bbabdd50f7bdff407ab7"
+      }
+    }
+  ],
+  "parameter_trials": [
+    {
+      "cases": [
+        {
+          "common_validation_sha256": "ddd6f99a1cbca0c2063f609f1bc6d057e3fb1a21b7bbebdeaebe22b26ab0116b",
+          "expect": "pass",
+          "family_validation_sha256": "3a93e74fa1f79c046e568f6cdb1134c6440f6c70b5ab6467487f7fda328590a9",
+          "id": "carousel-wide-thrust-loose-spindle",
+          "overrides": {
+            "bearing_outer_diameter_mm": 84,
+            "hub_height_mm": 11,
+            "spindle_radial_clearance_mm": 0.45
+          },
+          "params_sha256": "eb3f33b67475afe2d52ce0cd0c2179b6d536b48ff4c4b7c768b1fd3f9650c0f7",
+          "parts": 3,
+          "purpose": "Enlarge the actual thrust contact while changing radial running fit and axial capture float; remeasure exported bearing and loaded rotation.",
+          "status": "PASS",
+          "variant": "turntable-collet-carousel"
+        },
+        {
+          "common_validation_sha256": "70f739b0437a4e75268269c08e932b80c26a1257c629cd908f997ddb24396f1b",
+          "expect": "pass",
+          "family_validation_sha256": "40611b0083fdafbcd03b5e481216e1db13b66380e33c7863cd8edfbc8be37ee5",
+          "id": "guard-middle-setting-short-file",
+          "overrides": {
+            "blade_length_mm": 160,
+            "fit_clearance_mm": 0.45,
+            "selected_extension_index": 1
+          },
+          "params_sha256": "9561fcf14b4733afea493616de6ed625877788519c8f3cc0b08f266139f1dc4b",
+          "parts": 3,
+          "purpose": "Retain a shorter measured blade at the middle190mm setting with changed sliding allowance; requalify the key contacts and blade floor clearance.",
+          "status": "PASS",
+          "variant": "indexed-file-guard"
+        },
+        {
+          "expect": "reject",
+          "id": "reject-spanner-crowding",
+          "observed_rejection": "Spanner head envelopes lose finger clearance",
+          "overrides": {
+            "lane_pitch_mm": 30
+          },
+          "params_sha256": "282716cc77a94850ca3d2c0401b1f0c82d9a729ec567703fa14611090d6c2197",
+          "purpose": "Reject dense spacing that fits some small heads but sacrifices finger access at larger measured head envelopes.",
+          "status": "PASS_EXPECTED_REJECTION",
+          "variant": "graduated-spanner-gallery"
+        },
+        {
+          "expect": "reject",
+          "id": "reject-carousel-pinched-hub",
+          "observed_rejection": "Carousel retaining cap pinches the rotating hub",
+          "overrides": {
+            "hub_height_mm": 16
+          },
+          "params_sha256": "a4beea226c1151fd3a39710e04f1ae29841ce8e4a1018dbff971ce8cd4dd54bd",
+          "purpose": "Reject a hub height that consumes the cap float and prevents rotation.",
+          "status": "PASS_EXPECTED_REJECTION",
+          "variant": "turntable-collet-carousel"
+        },
+        {
+          "expect": "reject",
+          "id": "reject-crossbar-upright-collision",
+          "observed_rejection": "Configured contact penetrates its support",
+          "overrides": {
+            "base_width_mm": 200,
+            "bridge_width_mm": 186,
+            "upright_x_mm": 74
+          },
+          "params_sha256": "6dbb3264157a647a0414b89ee10ce6be01b5ac490626e429959bc3e3c40ab278",
+          "purpose": "Recreate the compact early spacing proposal as real exports; the full assumed crossbar ends collide with upper upright tongues even though stem throats and frame parts fit.",
+          "status": "PASS_EXPECTED_REJECTION",
+          "variant": "t-handle-suspension-dock"
+        },
+        {
+          "expect": "reject",
+          "id": "reject-long-file-short-setting",
+          "observed_rejection": "Configured blade exceeds protected depth",
+          "overrides": {
+            "selected_extension_index": 0
+          },
+          "params_sha256": "b164f1ce9710b93a29fe5571540d3884ad575236c351d72a905235daeab20c1a",
+          "purpose": "The default180mm blade cannot be safely admitted to the170mm mouth setting; a length setting is not permission to insert every blade.",
+          "status": "PASS_EXPECTED_REJECTION",
+          "variant": "indexed-file-guard"
+        }
+      ],
+      "definitions_sha256": "a54651a403de94e6f5dc4539625ed20123dc8fcea961d6ab152f8cc864aacae6",
+      "family": "tool-handling-systems",
+      "scope": "Named parameter witnesses only; not arbitrary parameter-space certification",
+      "sources_sha256": {
+        "projects/tool-handling-systems/graduated-spanner-gallery/params.json": "ff153ec4279e75989d49a25b8612378dcf396e9b4b8449fc0b6152e208c89439",
+        "projects/tool-handling-systems/indexed-file-guard/params.json": "b9e49f29226aff6cbd95ec112962c51f10fcb15582f9c0fec3e704a7e60cd0e3",
+        "projects/tool-handling-systems/model.py": "2c3c84a9c40501eda9841473c07c09971d449e26eafea00276b754f50cefe538",
+        "projects/tool-handling-systems/parameter-trials.json": "a54651a403de94e6f5dc4539625ed20123dc8fcea961d6ab152f8cc864aacae6",
+        "projects/tool-handling-systems/seed_presets.py": "61ed95d252261a51abacf6413665e08c2600aa6aa0bfae1619298ef96981f471",
+        "projects/tool-handling-systems/t-handle-suspension-dock/params.json": "6f470daba177504d36f56256af4c861d562ee250a501730f1911bb65ad7eef22",
+        "projects/tool-handling-systems/turntable-collet-carousel/params.json": "98ce7706786cfbe6591d3d6beb71206760ebd4f9627e145b0f4f207456205566",
+        "projects/tool-handling-systems/verification.py": "dbbe0350c203f74083bb4312314a698fa2ce350c1c14a6bdcb8d97444155c52c",
+        "requirements-fabrication.txt": "077e310843d78b42740577e6892c8bf5bfcdbe20b823735e674a1a600d1051c8",
+        "requirements-fabrication3.txt": "1e94dc3a3f6001bad4afdeb0ff56b44ea84cf2888a89ba5d3f4606085d8db45a",
+        "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+        "tools/fab3lib.py": "67a953ab3035e6a56e45f0fa3ecb1e37ecda486466df4422336ae088ee2b24cc",
+        "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+        "tools/fabrication3.py": "9de3ee8f9d783791c4be50077c72ee6620dd012464582f33fbb0c511e9701df9",
+        "tools/parameter_trials3.py": "8b2bf254ccbdd1cdb734db4fb2cb568d9978fa6310733907b970be75433dddfe"
+      },
+      "sources_unchanged_during_run": true,
+      "status": "PASS"
+    },
+    {
+      "cases": [
+        {
+          "common_validation_sha256": "502b6b1c3764b4bcf9d203202058916ad07c7a1eaad4a0231c3fc07048f0f46e",
+          "expect": "pass",
+          "family_validation_sha256": "4327096f3e8b4ab6555174319e47f8ffdff6f8a04b39802a10c01c901aed5e3e",
+          "id": "centre-wider-rule",
+          "overrides": {
+            "rule_width": 25
+          },
+          "params_sha256": "9b7f669b329882b581db8edcacfb872f3b6b19fe7bb40a2d762dcb98999318e5",
+          "parts": 2,
+          "purpose": "A wider measured rule changes the tongue and underside datum cap while preserving actual edge-to-axis geometry.",
+          "status": "PASS",
+          "variant": "centre-finding-square"
+        },
+        {
+          "common_validation_sha256": "9035d31071acc99149134cc9ea00dba0bcd6eaaac0a45ddfec52eaef05c7aa85",
+          "expect": "pass",
+          "family_validation_sha256": "f5e6de518ae4c8ea1d1fd9b6e77d1e89d3fa26f19e67a8c0bb6cee74e4baf6f5",
+          "id": "centre-thicker-rule",
+          "overrides": {
+            "rule_thickness": 1.2
+          },
+          "params_sha256": "9278daadcd7f55e588f0a803bbd7487daf58427c0bcf96090e2e2ee481a79e50",
+          "parts": 2,
+          "purpose": "Retain a thicker measured rule and a correspondingly deeper underside cap pose/side rail while keeping the working face at the stock end plane.",
+          "status": "PASS",
+          "variant": "centre-finding-square"
+        },
+        {
+          "expect": "reject",
+          "id": "centre-reject-no-clamp-gap",
+          "observed_rejection": "Rule clamp requires a positive practical cap-to-head gap",
+          "overrides": {
+            "cap_to_head_gap": 0
+          },
+          "params_sha256": "9527dc80a1dd00cc352f35263933c04c1334d1a467826c158f07051508e7f517",
+          "purpose": "Reject adjacent printed lands bottoming before the rule can be compressed.",
+          "status": "PASS_EXPECTED_REJECTION",
+          "variant": "centre-finding-square"
+        },
+        {
+          "expect": "reject",
+          "id": "centre-reject-light-clamp",
+          "observed_rejection": "Rule-clamp side ligaments are too small",
+          "overrides": {
+            "tongue_margin": 6
+          },
+          "params_sha256": "bcfef6ecaf7caf4d7f05c8411d5ddd98c6b0578eda20507e118c469dc3fcbf55",
+          "purpose": "Reject reduced cap/tongue side ligaments before export.",
+          "status": "PASS_EXPECTED_REJECTION",
+          "variant": "centre-finding-square"
+        },
+        {
+          "common_validation_sha256": "891a73ac4ce52d955d4cb8e0b3535cac5470e5faf52b451f893c23e7e1f5d7fb",
+          "expect": "pass",
+          "family_validation_sha256": "e58bcc792e8a1ea3594e5373670fd1ff7ff560a971c06cc7560d7c748834b44a",
+          "id": "compass-wider-taller-beam",
+          "overrides": {
+            "beam_bolt_y": 19.6,
+            "beam_height": 12,
+            "beam_width": 22,
+            "head_width": 52
+          },
+          "params_sha256": "66ed464aacdf65e9c3a6654f53891e3c65b4b16ff3c096a362cd084d8a96aa75",
+          "parts": 3,
+          "purpose": "Change actual beam section, cap span and fastener placement while preserving compression gap and real contact.",
+          "status": "PASS",
+          "variant": "beam-compass-heads"
+        },
+        {
+          "common_validation_sha256": "8b5e9bad77f65bc6e07852f8f92f1a17c036742f445a3c40e3c5455fd2c4bb9d",
+          "expect": "pass",
+          "family_validation_sha256": "3a8c67e8e8a85317953792a35d1de751c606ce0bae86a919baf315def779fd33",
+          "id": "compass-slimmer-pencil",
+          "overrides": {
+            "pencil_diameter": 6
+          },
+          "params_sha256": "0e081c453155e3a6d31d5658393f9b45991486e15e8b225fa71a8432fcdca8a4",
+          "parts": 3,
+          "purpose": "Change pencil bore and side-screw contact point while retaining released extraction and point separation.",
+          "status": "PASS",
+          "variant": "beam-compass-heads"
+        },
+        {
+          "expect": "reject",
+          "id": "compass-reject-backing",
+          "observed_rejection": "Side screw nut backing against the pencil bore is too thin",
+          "overrides": {
+            "pencil_diameter": 12
+          },
+          "params_sha256": "93d86a0bb322894211eb8d78fbc109f620d248769472dcdedff160f8200d69d8",
+          "purpose": "Reject a bore that consumes the captive side-nut inner wall.",
+          "status": "PASS_EXPECTED_REJECTION",
+          "variant": "beam-compass-heads"
+        },
+        {
+          "expect": "reject",
+          "id": "compass-reject-no-gap",
+          "observed_rejection": "Beam clamp requires a positive open compression gap",
+          "overrides": {
+            "clamp_gap": 0
+          },
+          "params_sha256": "257d6f01af2f15d36aa5d49a05850f6c9c8280ec22303fbf1e8feb91a9004024",
+          "purpose": "Reject cap bottoming on printed walls instead of compressing the beam.",
+          "status": "PASS_EXPECTED_REJECTION",
+          "variant": "beam-compass-heads"
+        },
+        {
+          "common_validation_sha256": "b28423ea3cad0019ef9bcc732397fb5ec0f7d781e81558c717b58ea14abc9482",
+          "expect": "pass",
+          "family_validation_sha256": "de5f1832cdd924f217354fa0c26a2b1b6bfc3950bc1b0e7c56fe40f8d2ab719e",
+          "id": "saddles-deeper-longer",
+          "overrides": {
+            "base_length": 178,
+            "saddle_depth": 30,
+            "stations_y": [
+              -58,
+              0,
+              58
+            ],
+            "stock_length": 200
+          },
+          "params_sha256": "f52f1a4280c2a7b7b4b962db42a018addb18d6a19c001de97264012805d02423",
+          "parts": 2,
+          "purpose": "Deeper contact lengths and wider station spacing with matching larger base and work envelope.",
+          "status": "PASS",
+          "variant": "twin-v-saddles"
+        },
+        {
+          "common_validation_sha256": "202c83978ba4f149b693530a1b8bc1e2e93f6fdc742b17a37fb3a6a485915383",
+          "expect": "pass",
+          "family_validation_sha256": "c3fda7e58b9669a299a690fc8f2167bc2d09ac0535673fcbdea5db7687f86897",
+          "id": "saddles-wider-foot",
+          "overrides": {
+            "saddle_body_width": 60,
+            "saddle_foot_width": 36
+          },
+          "params_sha256": "8fc9d3143da281668c23ced29b2b44a5d156df0d79c79095c6e0c93619c13358",
+          "parts": 2,
+          "purpose": "Change structural foot/body widths while preserving 45-degree shoulders, contact lips and socket clearances.",
+          "status": "PASS",
+          "variant": "twin-v-saddles"
+        },
+        {
+          "expect": "reject",
+          "id": "saddles-reject-root-contact",
+          "observed_rejection": "Stock bottoms against the V root rather than both faces",
+          "overrides": {
+            "v_root_width": 12
+          },
+          "params_sha256": "6cf9d8dded287ef0ccef3cdb82372f69193f25e1bbc0109fc54cf4bf18d06569",
+          "purpose": "Reject small stock bottoming on the root instead of the two V faces.",
+          "status": "PASS_EXPECTED_REJECTION",
+          "variant": "twin-v-saddles"
+        },
+        {
+          "expect": "reject",
+          "id": "saddles-reject-short-stock",
+          "observed_rejection": "Stock does not reach both saddles with end margins",
+          "overrides": {
+            "stock_length": 100
+          },
+          "params_sha256": "bb8b29c43a8d911180e562706474b9f45ee4bbc7381a3de1a38588966930e747",
+          "purpose": "Reject a workpiece that cannot span both retained saddles with end margins.",
+          "status": "PASS_EXPECTED_REJECTION",
+          "variant": "twin-v-saddles"
+        },
+        {
+          "common_validation_sha256": "59098191927f35ceda64783331b204eb1bacf7d831787e0a6ba48d8c5e850966",
+          "expect": "pass",
+          "family_validation_sha256": "d69d960dd4b61093e5b37132cf9d271d93f3b61a2de327caa644640554327661",
+          "id": "station-larger-tool-collar",
+          "overrides": {
+            "collar_diameter": 22,
+            "fork_opening": 12,
+            "tool_diameter": 10
+          },
+          "params_sha256": "3988bb2f83d5c759b7351236af7a51488545a5e3afd611918f87b0368e8c2f04",
+          "parts": 3,
+          "purpose": "Recalculate V planes, collar fork and tip envelope for a larger measured tool/collar set.",
+          "status": "PASS",
+          "variant": "depth-collar-setting-station"
+        },
+        {
+          "common_validation_sha256": "c5b974a2448d21dad515752a335fb8b2a71224969fac785fa10c5d4def099623",
+          "expect": "pass",
+          "family_validation_sha256": "47a9fea1a115f932ed699ec9748b4cc218043289692da568d683a4b3297ffd29",
+          "id": "station-longer-setting",
+          "overrides": {
+            "base_width": 82,
+            "datum_width": 56,
+            "depth": 45
+          },
+          "params_sha256": "f188504a280c49feb57eb9c5339f64a69a7a619700fc99d4325f64f1fdbdef2e",
+          "parts": 3,
+          "purpose": "Move the working collar stop and widen the datum/measuring wings while retaining exact setting planes and hardware access.",
+          "status": "PASS",
+          "variant": "depth-collar-setting-station"
+        },
+        {
+          "expect": "reject",
+          "id": "station-reject-overtravel",
+          "observed_rejection": "Requested collar setting exceeds retained travel",
+          "overrides": {
+            "depth": 60
+          },
+          "params_sha256": "9f6b5d7b5215cbf71a4c65326eff53ab33820c867cb31abcbfaa32f354f83425",
+          "purpose": "Reject a collar setting beyond retained guide and rest clearances.",
+          "status": "PASS_EXPECTED_REJECTION",
+          "variant": "depth-collar-setting-station"
+        },
+        {
+          "expect": "reject",
+          "id": "station-reject-flute-support",
+          "observed_rejection": "Support would bear on an unspecified flute or delicate region",
+          "overrides": {
+            "plain_shank_start": 110
+          },
+          "params_sha256": "9a3467056ddc93973bcbe1392ba79e14da767de95664a14c2539ab3658f8657c",
+          "purpose": "Reject support on an unspecified fluted/delicate region without changing the assumed tool.",
+          "status": "PASS_EXPECTED_REJECTION",
+          "variant": "depth-collar-setting-station"
+        },
+        {
+          "common_validation_sha256": "a22e5ad3aeba2981019f8f271adec8a8824ae2190aca3b80c6ca02d43016f5cd",
+          "expect": "pass",
+          "family_validation_sha256": "ca130627f3f73b6595c12cd7b1761842a67aa9002cdbc77196754ba2dd750598",
+          "id": "coupons-tight-ladder",
+          "overrides": {
+            "foot_clearances": [
+              0.15,
+              0.25,
+              0.35
+            ],
+            "rule_allowances": [
+              0.15,
+              0.2,
+              0.3
+            ]
+          },
+          "params_sha256": "916e9b5f57279db1ace33d9574f6f3d92df392683014d92029b41b13533486d9",
+          "parts": 6,
+          "purpose": "Retain an alternative physically printable fit ladder with unchanged measured mating parts.",
+          "status": "PASS",
+          "variant": "interface-and-contact-coupons"
+        },
+        {
+          "common_validation_sha256": "c38a5b0d7f88222e8aa83fc0d4ff30879327be2f01e0d7338fc8422b722e52f4",
+          "expect": "pass",
+          "family_validation_sha256": "4794cd442189378327c0790bc18fea625eebfcf6a5bf8e30caf6850fa6352273",
+          "id": "coupons-loose-ladder",
+          "overrides": {
+            "foot_clearances": [
+              0.25,
+              0.35,
+              0.5
+            ],
+            "rule_allowances": [
+              0.25,
+              0.35,
+              0.5
+            ]
+          },
+          "params_sha256": "ceccf350885ab0e8197ae93fae3e223232c12020237218a6a458a4602cc988a1",
+          "parts": 6,
+          "purpose": "Explore a larger tolerance ladder without reducing socket wall features.",
+          "status": "PASS",
+          "variant": "interface-and-contact-coupons"
+        },
+        {
+          "expect": "reject",
+          "id": "coupons-reject-negative-rule",
+          "observed_rejection": "Rule coupon needs three practical side allowances",
+          "overrides": {
+            "rule_allowances": [
+              -0.1,
+              0.25,
+              0.4
+            ]
+          },
+          "params_sha256": "7d0e5f3a133813b72cd9d8204278286aeeeb228d64d5824a5333e44967e8798d",
+          "purpose": "Reject a deliberate interference fit in the rule allowance ladder.",
+          "status": "PASS_EXPECTED_REJECTION",
+          "variant": "interface-and-contact-coupons"
+        },
+        {
+          "expect": "reject",
+          "id": "coupons-reject-loose-foot",
+          "observed_rejection": "Foot coupon needs three practical side clearances",
+          "overrides": {
+            "foot_clearances": [
+              0.2,
+              0.3,
+              0.9
+            ]
+          },
+          "params_sha256": "3f99a75155160e620fd32562ebe645f3d4dc40447fe05ccba419199652341a1c",
+          "purpose": "Reject a fit ladder outside the bounded practical family allowance.",
+          "status": "PASS_EXPECTED_REJECTION",
+          "variant": "interface-and-contact-coupons"
+        }
+      ],
+      "definitions_sha256": "aeec92c4072275014555a92553a6761794defe8bab9ff68ac54f5aeed970a37c",
+      "family": "layout-assist-fixtures",
+      "scope": "Named parameter witnesses only; not arbitrary parameter-space certification",
+      "sources_sha256": {
+        "projects/layout-assist-fixtures/beam-compass-heads/params.json": "832ea54e4c81e6e3ff7ababe01aeecd66489be70b5a335eb423696eaaeb2aeeb",
+        "projects/layout-assist-fixtures/centre-finding-square/params.json": "d373a79e15961ce8dd26d94cf253dca6c1de6c446611638f57acfb48d4f90322",
+        "projects/layout-assist-fixtures/depth-collar-setting-station/params.json": "b2146827cbd2aa59475477d28409ba7c9173a51bf13d0a44df7a9935583da8ed",
+        "projects/layout-assist-fixtures/interface-and-contact-coupons/params.json": "216699fb83e3a4454e1d4e70d776b30d0ee51e7d66f8f34b47feababc83abfad",
+        "projects/layout-assist-fixtures/model.py": "062e8a2b4a2c8b8904ed76e0be3e40af875da91db6c33d4720207271e3aa6293",
+        "projects/layout-assist-fixtures/parameter-trials.json": "aeec92c4072275014555a92553a6761794defe8bab9ff68ac54f5aeed970a37c",
+        "projects/layout-assist-fixtures/twin-v-saddles/params.json": "e247cf24d0962893df7b4ee318f3943be1d20b6789d71b9aa68e4cae403c9bd1",
+        "projects/layout-assist-fixtures/verification.py": "fe266cddf2fc2d29cbc9fd972507e8bbd4a14d6841d20576bb2e77362e3c9bda",
+        "requirements-fabrication.txt": "077e310843d78b42740577e6892c8bf5bfcdbe20b823735e674a1a600d1051c8",
+        "requirements-fabrication3.txt": "1e94dc3a3f6001bad4afdeb0ff56b44ea84cf2888a89ba5d3f4606085d8db45a",
+        "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+        "tools/fab3lib.py": "67a953ab3035e6a56e45f0fa3ecb1e37ecda486466df4422336ae088ee2b24cc",
+        "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+        "tools/fabrication3.py": "9de3ee8f9d783791c4be50077c72ee6620dd012464582f33fbb0c511e9701df9",
+        "tools/parameter_trials3.py": "8b2bf254ccbdd1cdb734db4fb2cb568d9978fa6310733907b970be75433dddfe"
+      },
+      "sources_unchanged_during_run": true,
+      "status": "PASS"
+    },
+    {
+      "cases": [
+        {
+          "common_validation_sha256": "339b6cdae14c225b7f2b80922be9fa79caa46c9fb90148ea188a6aa8d0acec26",
+          "expect": "pass",
+          "family_validation_sha256": "de24cc8aaac4fd508aa81c27e7c83e714cff57d79dac6a9169cab26e907d9946",
+          "id": "wide-thick-scoop",
+          "overrides": {
+            "floor": 6.6,
+            "grip_height": 16,
+            "wall": 5.4,
+            "width": 120
+          },
+          "params_sha256": "979861c3722ad480246bf6f071fa47148b6425a8c2c5b75c359d1ec9bc2e5c12",
+          "parts": 1,
+          "purpose": "Wider basin with thicker floor, walls and grip rails; retains the original robust nose and clear finger aperture.",
+          "status": "PASS",
+          "variant": "ribbed-bench-scoop"
+        },
+        {
+          "common_validation_sha256": "6c37b3b522827431c70b19bdc27af320275e4cf89db2369b73052a67452d126f",
+          "expect": "pass",
+          "family_validation_sha256": "93e061f8c960dc044243a8c0e3212f32abf1615856bff461a9d21992a1e27232",
+          "id": "large-thick-abrasive-shoe",
+          "overrides": {
+            "end_depth": 28,
+            "fence_height": 25,
+            "floor": 9,
+            "grip_height": 36,
+            "length": 140,
+            "paper_thickness": 0.6,
+            "pull_extension": 10,
+            "side_clearance": 0.45,
+            "wedge_width": 62,
+            "wedge_z": 11,
+            "width": 82
+          },
+          "params_sha256": "5d70b9b05f8c011652e3236e05d255bccba69de4759a0792f71caa8b4c92d87c",
+          "parts": 2,
+          "purpose": "Larger sole and grip using a thicker measured abrasive assumption and greater lateral fit allowance; exact ramp contacts and finger approach must remain valid.",
+          "status": "PASS",
+          "variant": "wedge-lock-sanding-shoe"
+        },
+        {
+          "common_validation_sha256": "82f0cdde878c6b621af2fccff15fb9c8681fbaab40534681046b89b2e0805205",
+          "expect": "pass",
+          "family_validation_sha256": "3ccfa1bdd02532667b5ef3360daa92f9308fed153f7022bf7e89f15c00ab4175",
+          "id": "deeper-steeper-hopper",
+          "overrides": {
+            "assessment_contents_g": 250,
+            "base_depth": 184,
+            "base_y": -33,
+            "floor_rise": 70,
+            "height": 150,
+            "vault_end_y": 56,
+            "vault_floor_ligament": 7.2,
+            "wall": 8
+          },
+          "params_sha256": "c050d65f4c4926219489790dd23e4179efa705ad115807dad984270bb18a8c3c",
+          "parts": 3,
+          "purpose": "Taller reservoir with a steeper floor and thicker sidewalls; preserves the actual outlet, gate stop and receiving tray interfaces.",
+          "status": "PASS",
+          "variant": "gated-parts-hopper"
+        },
+        {
+          "common_validation_sha256": "77bda79ae45d4e06ab4a56b1df4e542b5b10cb010cb01e02cdc5c5a716ebebfa",
+          "expect": "pass",
+          "family_validation_sha256": "a5d8790c4dfeda84cbe6a68d94ac65d9e9fb9f652a6af165b3bb89d480970b3c",
+          "id": "longer-calibrated-easel",
+          "overrides": {
+            "cradle_length": 156,
+            "fit_clearance": 0.45,
+            "panel_height": 150,
+            "panel_mass_g": 180,
+            "panel_thickness": 4,
+            "panel_width": 128,
+            "slot_clearance": 0.4,
+            "window_height": 70,
+            "window_y": 95
+          },
+          "params_sha256": "6d76eaaed4a6960210ca72fa9f378fb113bfe11a0cab4466044a24bd79241eec",
+          "parts": 4,
+          "purpose": "Longer structural cradle and different measured panel, with greater socket allowance; all three actual angle settings must retain root/back/toe contact and footprint stability.",
+          "status": "PASS",
+          "variant": "indexed-panel-easel"
+        },
+        {
+          "expect": "reject",
+          "id": "reject-thin-scoop-nose",
+          "observed_rejection": "Scoop nose and leading land are too thin",
+          "overrides": {
+            "nose": 1.2
+          },
+          "params_sha256": "309cd575ab766ed444e52963e1c63b5fd2b853a1c2a2ad78cbd7ecdd59f46966",
+          "purpose": "Rejects a fragile scraping edge before export; this family does not waive the nozzle-related feature rules.",
+          "status": "PASS_EXPECTED_REJECTION",
+          "variant": "ribbed-bench-scoop"
+        },
+        {
+          "expect": "reject",
+          "id": "reject-short-wedge-grip",
+          "observed_rejection": "Wedge grip extension must be at least8 mm",
+          "overrides": {
+            "pull_extension": 2
+          },
+          "params_sha256": "96d0b914b58c8e125849208d6d3a8d6f229ad4c65c3e022465251f0cf500bd84",
+          "purpose": "Rejects the early limited-purchase wedge candidate.",
+          "status": "PASS_EXPECTED_REJECTION",
+          "variant": "wedge-lock-sanding-shoe"
+        },
+        {
+          "expect": "reject",
+          "id": "reject-obstructed-wedge-grip",
+          "observed_rejection": "Configured finger approach to wedge head is obstructed",
+          "overrides": {
+            "finger_approach": 20
+          },
+          "params_sha256": "59ac4e288ee6045d099443237c114f4cfd073fd8fd13f1b9d09b1c90da1ff54a",
+          "purpose": "Actual exported STEP interference test must reject a finger envelope that runs into the palm grip; nominal wedge fit alone cannot pass.",
+          "status": "PASS_EXPECTED_REJECTION",
+          "variant": "wedge-lock-sanding-shoe"
+        },
+        {
+          "expect": "reject",
+          "id": "reject-thin-hopper-foot-bands",
+          "observed_rejection": "Actual hopper upper-body-to-foot border below1.3 mm",
+          "overrides": {
+            "base_width": 117
+          },
+          "params_sha256": "f3bc8c0be74a84caef2ad2787b2e70f6d88a1f1d89e16f6d3706b3db41f4c5fd",
+          "purpose": "Actual horizontal STL face bands must reject a0.5 mm exterior ledge despite valid watertight CAD and an unchanged nominal wall.",
+          "status": "PASS_EXPECTED_REJECTION",
+          "variant": "gated-parts-hopper"
+        },
+        {
+          "expect": "reject",
+          "id": "reject-thin-hopper-stop",
+          "observed_rejection": "Hopper gable roof/stop ligament is too thin",
+          "overrides": {
+            "gate_seat": 48
+          },
+          "params_sha256": "b2d9de358c2242c2cbb2d1b9d387f573e9cec6d3a2f06d6e6e3bae470805ac8f",
+          "purpose": "Prevents a3.2 mm stop roof under the manual gate.",
+          "status": "PASS_EXPECTED_REJECTION",
+          "variant": "gated-parts-hopper"
+        },
+        {
+          "expect": "reject",
+          "id": "reject-panel-outside-toe",
+          "observed_rejection": "Configured panel exceeds cradle or toe envelope",
+          "overrides": {
+            "panel_thickness": 20
+          },
+          "params_sha256": "897b116a962e9ca9d9f76b5d665c87f266c9326b6c07bb570f1c06bc0f0e626b",
+          "purpose": "Rejects a panel that exceeds the actual lower toe capture depth.",
+          "status": "PASS_EXPECTED_REJECTION",
+          "variant": "indexed-panel-easel"
+        },
+        {
+          "common_validation_sha256": "7105c9cd1bb2c87fdbfd0a07d292c752a17017d5b3efbab88a4dd7a22a9c90f5",
+          "expect": "pass",
+          "family_validation_sha256": "de6a72f134cb1c1889753e13118998a8e50c20f5bbb585756758038ebc46dcd0",
+          "id": "thicker-broad-vault",
+          "overrides": {
+            "base_depth": 184,
+            "base_y": -33,
+            "vault_end_y": 56,
+            "vault_floor_ligament": 8,
+            "wall": 8
+          },
+          "params_sha256": "ee732273838db804f476b348ac023868d66afd1270d29968421589e123ad84f8",
+          "parts": 3,
+          "purpose": "Thicker broad-vault shell with extended rear base; actual interfaces, walls and roof remain qualified.",
+          "status": "PASS",
+          "variant": "gated-parts-hopper"
+        },
+        {
+          "expect": "reject",
+          "id": "reject-overhanging-easel-rail",
+          "observed_rejection": "Actual easel rail footprint overhangs the bed footprint",
+          "overrides": {
+            "base_width": 164
+          },
+          "params_sha256": "03234596a4cc8f5916634d34fffb05ae0e14171ed62dca2caa924f98fad6c69d",
+          "purpose": "Rejects the original one-millimetre rail-corner overhang using complete projected exported rail geometry and bed footprint.",
+          "status": "PASS_EXPECTED_REJECTION",
+          "variant": "indexed-panel-easel"
+        }
+      ],
+      "definitions_sha256": "b4cbb0f8e6504f2e8dc7b212e8bcc2fa64a0a2176ac19a3ff0eb22a2bed5fd69",
+      "family": "finishing-bench-systems",
+      "scope": "Named parameter witnesses only; not arbitrary parameter-space certification",
+      "sources_sha256": {
+        "projects/finishing-bench-systems/gated-parts-hopper/params.json": "56812b299aa3b3ed2b5a385d78f685ab7f1a7fd5a2481c5edd1050ef03fe1415",
+        "projects/finishing-bench-systems/indexed-panel-easel/params.json": "a114d61a40de5093fefdf963c60b31180c0e0b9ed8583a7209a9633c6938fe9d",
+        "projects/finishing-bench-systems/model.py": "30a32ffa676d79515d2b66ca7277aea3b95faaced0f57d25a322ba20059ffec3",
+        "projects/finishing-bench-systems/parameter-trials.json": "b4cbb0f8e6504f2e8dc7b212e8bcc2fa64a0a2176ac19a3ff0eb22a2bed5fd69",
+        "projects/finishing-bench-systems/ribbed-bench-scoop/params.json": "db573ea99651744079565cb593675c85d846c8bd6eb5aeb15d3fc46ab0e641ce",
+        "projects/finishing-bench-systems/verify.py": "47364244cb5246f0f0cbcb324917ad212813ff75eaf1268aaab73d0eeb86057e",
+        "projects/finishing-bench-systems/wedge-lock-sanding-shoe/params.json": "1725c2db67013b6500ae52fc983976a663060fdd50c7a8db8b0d97018a652a85",
+        "requirements-fabrication.txt": "077e310843d78b42740577e6892c8bf5bfcdbe20b823735e674a1a600d1051c8",
+        "requirements-fabrication3.txt": "1e94dc3a3f6001bad4afdeb0ff56b44ea84cf2888a89ba5d3f4606085d8db45a",
+        "tools/fab2lib.py": "efac816593290c04510e84a0e9af6b8b9e8648325aded3c028c335d38645c720",
+        "tools/fab3lib.py": "67a953ab3035e6a56e45f0fa3ecb1e37ecda486466df4422336ae088ee2b24cc",
+        "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738",
+        "tools/fabrication3.py": "9de3ee8f9d783791c4be50077c72ee6620dd012464582f33fbb0c511e9701df9",
+        "tools/parameter_trials3.py": "8b2bf254ccbdd1cdb734db4fb2cb568d9978fa6310733907b970be75433dddfe"
+      },
+      "sources_unchanged_during_run": true,
+      "status": "PASS"
+    }
+  ],
+  "critical_layer_evidence": [
+    {
+      "status": "ACTUAL_GCODE_FEATURES_EXTRACTED",
+      "family": "tool-handling-systems",
+      "source_run": "48268329052",
+      "source_commit": "8853a82cdc39f6a659715ff9d3c6a0724ed6bcea",
+      "slicer_version": "PrusaSlicer-2.7.2+linux-x64-GTK3-202402291307 based on Slic3r (with GUI support)",
+      "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+      "production_exports_sha256": {
+        "graduated-spanner-gallery": "1311bfad580f6df1b402441acc7f0601c8e7c5dc1abc90acaf005268058fadcf",
+        "indexed-file-guard": "ac88ef1623bcbc6c7cf5d873628ad3e7567fcf4a394cce5d70f65457c641c89d",
+        "mechanism-fit-coupons": "7ec9155bc9d8017db264afeaa48d39482867435174089c2a567cf5ec664ecc6f",
+        "t-handle-suspension-dock": "81f64fcd91bb5c4b01a01202bbc8b4c49404a39d815595f96122c5cf712bd2ec",
+        "turntable-collet-carousel": "f86fa1bcf4929ba1d022da67afaafa70c4145cfb6825615eadcc79f3c85badfe"
+      },
+      "authenticated_actual_slices": 36,
+      "sources_sha256": {
+        "tools/review_fabrication3.py": "dd3bf584e5bb9f735165232dae2539b0486fd0e6e5edb0a9409c0e76ab846fa2",
+        "tools/slice_fabrication3.py": "339791c603bb76fd4ad2bbe05b5df28d845fd8ce4a81e011fe172ad63efd3dda",
+        "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738"
+      },
+      "outputs_sha256": {
+        "README.md": "4bfa281df915beb3cb2e8483d824332a151f181764556bb5944fe5028d3f4d28",
+        "critical-layer-findings.json": "14db668a14568f8db14b3aa698cecaefbd798a5d40caf25039ed42bc725b2e36",
+        "tool-handling-systems--graduated-spanner-gallery--spanner-gallery--critical-1.png": "cfd760b88ca8d3e127032a04f932a45d2e60b76a6f783e0f07d545de4111247e",
+        "tool-handling-systems--graduated-spanner-gallery--spanner-gallery--critical-2.png": "37c56c88d2aed10ba5e6769482b202af006a952e441d132e135952ffbb335fe0",
+        "tool-handling-systems--graduated-spanner-gallery--spanner-gallery--critical-3.png": "46a812b5c7dd051aff79a0ef2fe783a31b5939bee00d598123a58ba7ef936221",
+        "tool-handling-systems--graduated-spanner-gallery--spanner-gallery--critical-4.png": "0b49f3c4e5bf3aebb5ba9ad45dfbf70a5ac3c4b6e719395b70542f72c3b615e8",
+        "tool-handling-systems--indexed-file-guard--guard-body--critical-1.png": "2862ff791764923479920aa42ee1fedafd439d5de31f0a6e87cc6c17c48d9aca",
+        "tool-handling-systems--indexed-file-guard--guard-body--critical-2.png": "2e67ec9232ba541038edbc58d430ae663639f48bbde76e5a1e81e10a97352f2c",
+        "tool-handling-systems--indexed-file-guard--guard-body--critical-3.png": "99129d607b4c43def309fff94e674841b1fc93645b01b781e6a1e9e8ea6f6efc",
+        "tool-handling-systems--indexed-file-guard--guard-body--support-probe--critical-1.png": "9a3cab6e6360991b8cd206939281b65ddaac42dc07e05075ff810b4291bbdaae",
+        "tool-handling-systems--indexed-file-guard--guard-body--support-probe--critical-2.png": "4440ee843339031e63a00e1e8bd699170597162fe06cf69de80e085beb8be7b8",
+        "tool-handling-systems--indexed-file-guard--guard-body--support-probe--critical-3.png": "f8e4921a34bf8cf03d611f90cb43fdfe101a24d647c4b0d198ed089fb2e03c7d",
+        "tool-handling-systems--indexed-file-guard--guard-extension--critical-1.png": "53755196ebd4d43c829814a0fc5046f21338e95387f705c2bf99fef5e370efdd",
+        "tool-handling-systems--indexed-file-guard--guard-extension--critical-2.png": "2fc137af55303ba8042e33e4a9d1a75b1a81e063b5265688f7ee39295f65302d",
+        "tool-handling-systems--indexed-file-guard--guard-extension--critical-3.png": "96cc511b8e36a0d96362da3c51a0c6b74fd2a0d6b7218daad6209476ee78dcff",
+        "tool-handling-systems--indexed-file-guard--guard-extension--support-probe--critical-1.png": "1803168ebe25c9ccd01f59e8928986350cbde615a25c78f8bef9fa7873e285c6",
+        "tool-handling-systems--indexed-file-guard--guard-extension--support-probe--critical-2.png": "63471bfec31194c89b5f9d2d73971b1be491165c39f99499148f4fd869eebac0",
+        "tool-handling-systems--indexed-file-guard--guard-extension--support-probe--critical-3.png": "3b9b86e9380a2308e196a1f0c134eb540f81a2eb0691c03fb6728447db251e81",
+        "tool-handling-systems--indexed-file-guard--guard-extension--support-probe--critical-4.png": "07df78e057dc3c9a4cdd4b84739f71a8c9002b5d062c584145c53f24bcd8be7d",
+        "tool-handling-systems--indexed-file-guard--guard-key--critical-1.png": "96b93d3164123fed11eebce259bbade906b2ac9693c0797f48dc175e7cf288ff",
+        "tool-handling-systems--mechanism-fit-coupons--coupon-carousel-base--critical-1.png": "e9a603d4acbdfbfab0076acb330d831834ad3951b835a395330aac2a8ea7d4e3",
+        "tool-handling-systems--mechanism-fit-coupons--coupon-carousel-base--critical-2.png": "8cd460e7da884f5887897ac82da0283637bd5761da0980d588b4bac2e8954b61",
+        "tool-handling-systems--mechanism-fit-coupons--coupon-carousel-base--support-probe--critical-1.png": "221c068cc1546c217e2e3bae09c8a152204762cf63f230d68bcc05c7be78ed9a",
+        "tool-handling-systems--mechanism-fit-coupons--coupon-carousel-base--support-probe--critical-2.png": "a3e824c8560dad8cb629d47adfe48d37d8b57c6efb251e7b274011673b2d2319",
+        "tool-handling-systems--mechanism-fit-coupons--coupon-carousel-rotor--critical-1.png": "a604cb4eaaf1ecdcab213a2186a734eba2ac15d0ed27120d14d7fce2cd5c9124",
+        "tool-handling-systems--mechanism-fit-coupons--coupon-guard-body--critical-1.png": "062ae1785a8e0165e3a0335ebf024cc1d264f09ad8946fbb54fd2c33d6b00756",
+        "tool-handling-systems--mechanism-fit-coupons--coupon-guard-body--critical-2.png": "0116b026e5cebdc6205955645e90938dcbe6aaf94287e37b6ff9b2ca7e612b39",
+        "tool-handling-systems--mechanism-fit-coupons--coupon-guard-body--support-probe--critical-1.png": "7052d48d6471b18e8366202df21b692608bf7787348ced79b4e0d137c7e20045",
+        "tool-handling-systems--mechanism-fit-coupons--coupon-guard-body--support-probe--critical-2.png": "d22228f994160a64fa3f641f19f62f8f41ab3355bbfc1c4d3fdf0a6eded1c173",
+        "tool-handling-systems--mechanism-fit-coupons--coupon-guard-extension--critical-1.png": "8725ef74f93b7937dff7fde28a5c19a03b06010fa8ed245645da0997165d0a74",
+        "tool-handling-systems--mechanism-fit-coupons--coupon-guard-extension--critical-2.png": "4fe9aeeb1ddee41a82e95fb7f2da5ac30f218d6d5977c637b34d6646e2894785",
+        "tool-handling-systems--mechanism-fit-coupons--coupon-guard-extension--support-probe--critical-1.png": "c52d2264d95c6f2048f3fb966ee673f589b52e6fb1b9a94267609a1476b4d2f7",
+        "tool-handling-systems--mechanism-fit-coupons--coupon-guard-extension--support-probe--critical-2.png": "046aad28930832be59f4911e57440e91dc280aec8cbfb6869f7e5e4089fdaf0d",
+        "tool-handling-systems--mechanism-fit-coupons--coupon-guard-key--critical-1.png": "31951246484b58f0e4d6708d083838593b3b46272f566113629d1e8cfd0f3c9f",
+        "tool-handling-systems--mechanism-fit-coupons--coupon-retaining-cap--critical-1.png": "16fdc18eb484b7c5ea8ee768ac11cf23b009fc35fa836caf0d80ce3f03e439f0",
+        "tool-handling-systems--mechanism-fit-coupons--coupon-root-receiver--critical-1.png": "c612070a010282bb0ec9637bc19881b55c5fbf6b8ed1f2168bb732686ce361cb",
+        "tool-handling-systems--mechanism-fit-coupons--coupon-upright-root--critical-1.png": "75a7d6ec51fb4c7b61d7798a5d23f72cfd8fe48cc24e071b29b599ee0d57edb4",
+        "tool-handling-systems--t-handle-suspension-dock--suspension-base--critical-1.png": "d7afffcd37e5bdc47526cf29641561e0a4fdebf7ca01c32fd1355c96ebeff290",
+        "tool-handling-systems--t-handle-suspension-dock--suspension-bridge--critical-1.png": "fc9a637aa64bbde7749c08222d9c3a011ec83c3955e06b1766f7cbe35be669aa",
+        "tool-handling-systems--t-handle-suspension-dock--suspension-upright--critical-1.png": "7cb6530cf18b5b9efb810ad18bf30d39a95437f5ebf5a90cef6518ec92219ec3",
+        "tool-handling-systems--turntable-collet-carousel--carousel-base--critical-1.png": "783b3d1d05e6a8be58ccd4f9cef18ee7124f3e70889b002ee58b2a0b98527406",
+        "tool-handling-systems--turntable-collet-carousel--carousel-base--critical-2.png": "653f336050b0511fd6b37826586a3a1a10823d2fb463fdae843781f9e27a6e7b",
+        "tool-handling-systems--turntable-collet-carousel--carousel-base--support-probe--critical-1.png": "ef6c314c6e9d15ca13f9e5776cb39d1239a7a0c71a536044ac6b6134d68c75e1",
+        "tool-handling-systems--turntable-collet-carousel--carousel-base--support-probe--critical-2.png": "9f7661252d8ce0dc922f2d225af02523a6eaa712a71e2c72cc8e3bb4e96f4f27",
+        "tool-handling-systems--turntable-collet-carousel--carousel-rotor--critical-1.png": "875d5f21185dd455ece6a8c0894287bf3d33811ac7888cc7a2c5998b0b2a0e6d",
+        "tool-handling-systems--turntable-collet-carousel--carousel-rotor--critical-2.png": "7f79b1ac099231cbddf0231cbaa5cf1939069f10295d33c7cb39882a6caf29f3",
+        "tool-handling-systems--turntable-collet-carousel--retaining-cap--critical-1.png": "bac22a98e2d8550bb0fc86e8f7d312f7743b73c1b6178e7636312abfd409ce81"
+      },
+      "scope": "Actual critical-path extraction; no physical manufacturing certification"
+    },
+    {
+      "status": "ACTUAL_GCODE_FEATURES_EXTRACTED",
+      "family": "layout-assist-fixtures",
+      "source_run": "48268329052",
+      "source_commit": "8853a82cdc39f6a659715ff9d3c6a0724ed6bcea",
+      "slicer_version": "PrusaSlicer-2.7.2+linux-x64-GTK3-202402291307 based on Slic3r (with GUI support)",
+      "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+      "production_exports_sha256": {
+        "beam-compass-heads": "93ec264f0596710859f2370f0a1acfa94b0e4c2298777e238c620d49b076b81d",
+        "centre-finding-square": "1ca50153d607e1f5e61ddb45cf328e2b94a8cba09e695bd618c049db97d24ac3",
+        "depth-collar-setting-station": "e83c4b42e3ffd257ce84b2aa2653604ea50355c1d1fe36cac47c0c584a517a31",
+        "interface-and-contact-coupons": "e512357de3c64d6aa0c586e115be43c37e2840af25c13a4cb6ac73be7b3c96c7",
+        "twin-v-saddles": "2652cc1a5c3bcb9c39c9d16e9a2f6ab33bcf36598e01f35220cad2392986b4d1"
+      },
+      "authenticated_actual_slices": 32,
+      "sources_sha256": {
+        "tools/review_fabrication3.py": "dd3bf584e5bb9f735165232dae2539b0486fd0e6e5edb0a9409c0e76ab846fa2",
+        "tools/slice_fabrication3.py": "339791c603bb76fd4ad2bbe05b5df28d845fd8ce4a81e011fe172ad63efd3dda",
+        "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738"
+      },
+      "outputs_sha256": {
+        "README.md": "4bfa281df915beb3cb2e8483d824332a151f181764556bb5944fe5028d3f4d28",
+        "critical-layer-findings.json": "5ad10f6d8e5170b4ef2a20bef9c83b8670b5814660c8909ac7e308d28ee9fe2a",
+        "layout-assist-fixtures--beam-compass-heads--beam-cap--critical-1.png": "3de1174376544ea206b46c2f6580e7112a02ca26dbe14af184219f37c86fa11c",
+        "layout-assist-fixtures--beam-compass-heads--pencil-head--critical-1.png": "6db8f4ac149536ff30bae811fcdabd1c0d34f2a0d04a852bdb2ef2ec4b6f31c8",
+        "layout-assist-fixtures--beam-compass-heads--pencil-head--critical-2.png": "18680ea2363f71e611acff48095cd6a679300aab33bfbe6efcb5d0d8f11b809a",
+        "layout-assist-fixtures--beam-compass-heads--pencil-head--support-probe--critical-1.png": "3e884f36679413aef4a710f399e28c294e75a364336ebd14fee6fec03f18dc77",
+        "layout-assist-fixtures--beam-compass-heads--pencil-head--support-probe--critical-2.png": "5b3129cf9ec840366f6ba283f3dd45abd4bdce7224b82ba5d449c72cf6c5dec0",
+        "layout-assist-fixtures--beam-compass-heads--pivot-head--critical-1.png": "5d571505afa33b293d915a474f8a9f3aa6d763c8cb117bbb5f3e55efa7de479f",
+        "layout-assist-fixtures--beam-compass-heads--pivot-head--critical-2.png": "3f816b452e2a07d6fb6f8c694009bf4677c62e4b1e9398003fed037ed531ad45",
+        "layout-assist-fixtures--beam-compass-heads--pivot-head--support-probe--critical-1.png": "f14d260103d71e9477cee79c523f43fae5705a78e7e9d5b4cebdaea34f297880",
+        "layout-assist-fixtures--beam-compass-heads--pivot-head--support-probe--critical-2.png": "6bd7ef5136ff4dc7d4a3e22ea7043fbca2087591e1db5fd1d6472d8788dd61ee",
+        "layout-assist-fixtures--centre-finding-square--centre-head--critical-1.png": "e42bb9d5a7cfc4bcc281cae36a4ca927bd86b178a517f210b9b4e400ba0fb45d",
+        "layout-assist-fixtures--centre-finding-square--centre-head--critical-2.png": "b387efe0704635f1d14cdfa184c88ad554cad20ec089a363c272b2bd6b6c652b",
+        "layout-assist-fixtures--centre-finding-square--rule-clamp--critical-1.png": "811360be3da5c175890dba994f033b4736f7d835d027263e5fee18ed1235138e",
+        "layout-assist-fixtures--depth-collar-setting-station--collar-stop--critical-1.png": "f3a6241b9177ec4b4a9918f4dde833431102dfa4b190d06f23d1b0cc517cdba6",
+        "layout-assist-fixtures--depth-collar-setting-station--collar-stop--critical-2.png": "80e1f7c229bfeaa35c9f6a702d2548c5522cd34436ca85c1479f69a07243f5ae",
+        "layout-assist-fixtures--depth-collar-setting-station--station-base--critical-1.png": "36c19e840c9eaaa600dd390f0561315b99f8aff0fb580199574b26e0b3151164",
+        "layout-assist-fixtures--depth-collar-setting-station--station-base--critical-2.png": "6054b65a98584b31ce0e91c805dad885e1ccd1b1aa61be42db4ff7c0a71eef82",
+        "layout-assist-fixtures--depth-collar-setting-station--station-base--critical-3.png": "f0df212b6f1abd7a701398a47356fad29fe052c92be78084c9e2f901f03be6be",
+        "layout-assist-fixtures--depth-collar-setting-station--station-base--support-probe--critical-1.png": "60058772c4242576401e5300e707474c6e21db7296e231a5ac4bbd2a5df47c5e",
+        "layout-assist-fixtures--depth-collar-setting-station--station-base--support-probe--critical-2.png": "1f61eb8bb5a12303a260bddf29f3d88aab0117bd363ac70d13e5d964dbc9aeae",
+        "layout-assist-fixtures--depth-collar-setting-station--station-base--support-probe--critical-3.png": "345c53494582fd4597cbb52e3ad2a46d108570ba38345811ae751cfae64818d0",
+        "layout-assist-fixtures--depth-collar-setting-station--tip-datum--critical-1.png": "66b76091d6fef492494c99224bff5aae6ad484735cdb88ae7379a71fc2705ca9",
+        "layout-assist-fixtures--depth-collar-setting-station--tip-datum--critical-2.png": "f1af480cf9354419917c92d4d940bcaf346757b581afcca1e272f54d685743c8",
+        "layout-assist-fixtures--interface-and-contact-coupons--rule-fit-strip--critical-1.png": "6c4d8b7a05fb71a39318d68c736250b8a079ecd92667180c2d4790ab6db85719",
+        "layout-assist-fixtures--interface-and-contact-coupons--saddle-fit-strip--critical-1.png": "8d6759025793ba72098e28fd55d2efb1938f9bb273a61481b8102b59b8f4350f",
+        "layout-assist-fixtures--interface-and-contact-coupons--saddle-fit-strip--critical-2.png": "0966d65ae63822abb9138d4dd664db1477056173d677e0cb1fa0bb6ca4dc8bb9",
+        "layout-assist-fixtures--interface-and-contact-coupons--saddle-foot-gauge--critical-1.png": "d2ab5fde93de0d5a8bbab01175a23d09f7fea9de73c600060a3e477eee1e0dd7",
+        "layout-assist-fixtures--interface-and-contact-coupons--side-clamp-pod--critical-1.png": "ee6b2564a1f44eafa2d5265093f9a133f5c634f978a25bac1b17585015d98734",
+        "layout-assist-fixtures--interface-and-contact-coupons--side-clamp-pod--critical-2.png": "d784806204b2a3fcb2e5d02a7c539899c3d095b62776f1596d1a68f0958c98a1",
+        "layout-assist-fixtures--interface-and-contact-coupons--side-clamp-pod--support-probe--critical-1.png": "f6457b8fdaa68369c1cfd41772f28f86d689a8a682421908916253912d4ca8d5",
+        "layout-assist-fixtures--interface-and-contact-coupons--side-clamp-pod--support-probe--critical-2.png": "6aa0583455d08fc9049e76145786e039bd507647baf19cf01ad12917d74c9c54",
+        "layout-assist-fixtures--interface-and-contact-coupons--station-channel-section--critical-1.png": "821c1863b26458737449a08304ba0fc699133e435daf637fbb8f65d00d291da1",
+        "layout-assist-fixtures--interface-and-contact-coupons--station-channel-section--critical-2.png": "a92e6f015bc21a061440d57a1743c8507966fa628546c7f68fb49deb22e77689",
+        "layout-assist-fixtures--interface-and-contact-coupons--station-channel-section--support-probe--critical-1.png": "e40b9397fd49bd32d88766f89ae1e5990ba821cb68430d5b45089a54d5ebfd47",
+        "layout-assist-fixtures--interface-and-contact-coupons--station-channel-section--support-probe--critical-2.png": "4ed7c3b5ce7ccfb787e1bb34b18dd74860132ad43746455b0ad82d762de4e885",
+        "layout-assist-fixtures--interface-and-contact-coupons--station-clamp-bridge--critical-1.png": "c12121522b1b740206f5a6ca84f7e5ffea5e4c6efb7128beac168c8b79caf514",
+        "layout-assist-fixtures--twin-v-saddles--spacing-base--critical-1.png": "f2122a8e5c4255ea91a93b6bd342dffeb628ed34a625bd8bf33bfc88bcb4eac3",
+        "layout-assist-fixtures--twin-v-saddles--v-saddle--critical-1.png": "715faaf5bb73498f9d6fda851e2ec17a59f48d373814cab097eed66f8b0e37c7",
+        "layout-assist-fixtures--twin-v-saddles--v-saddle--critical-2.png": "7011061147c1feeadb3dbe9925ffe5ab461ecda622a6f51d1196f3601317e960"
+      },
+      "scope": "Actual critical-path extraction; no physical manufacturing certification"
+    },
+    {
+      "status": "ACTUAL_GCODE_FEATURES_EXTRACTED",
+      "family": "finishing-bench-systems",
+      "source_run": "48268329052",
+      "source_commit": "8853a82cdc39f6a659715ff9d3c6a0724ed6bcea",
+      "slicer_version": "PrusaSlicer-2.7.2+linux-x64-GTK3-202402291307 based on Slic3r (with GUI support)",
+      "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+      "production_exports_sha256": {
+        "easel-seat-coupon": "48f7974d20f4757423a649d02bf98554095258da348ade22af0395c7aabbf041",
+        "gated-parts-hopper": "35ba9cc3d2ab7b5c72487b959ed66e146b6c31ab5bcff66c85ca0b383480bac3",
+        "hopper-gate-coupon": "83dcc4e87a5e99ceddc9069a6e59d5611a05f00eb007e463257b8284abba8307",
+        "indexed-panel-easel": "02045d520b31b5c38ba9f7aeb0047404651019ff0b6fe99ee42ee61c9d3a83fe",
+        "ribbed-bench-scoop": "a06584a8429efdace71ee9fedb28da6dc764dbb5713c3912e704c897a67b079f",
+        "sanding-clamp-coupon": "6b5a8524c8afeacdd76314c5d085ce45f1d80e8016417379bf2fb6db30b41e8d",
+        "scoop-lip-coupon": "c9f67ec9239dd497eec4e918ff135358c02ef2e8bd4e88f43793d53f2e37e18f",
+        "wedge-lock-sanding-shoe": "d13e51497e76600dbccb4b64dffce1a455436fc9effc8aa625f5d2495820a891"
+      },
+      "authenticated_actual_slices": 38,
+      "sources_sha256": {
+        "tools/review_fabrication3.py": "dd3bf584e5bb9f735165232dae2539b0486fd0e6e5edb0a9409c0e76ab846fa2",
+        "tools/slice_fabrication3.py": "339791c603bb76fd4ad2bbe05b5df28d845fd8ce4a81e011fe172ad63efd3dda",
+        "tools/fablib.py": "f7febe5c82fe5016ff03a843952952d5d4afdac3bf1ff5537a8a36142d012738"
+      },
+      "outputs_sha256": {
+        "README.md": "4bfa281df915beb3cb2e8483d824332a151f181764556bb5944fe5028d3f4d28",
+        "critical-layer-findings.json": "75b6fc55a329ba12fa1a0ca30add2342e44e934eecdc6894cb55a459bf71c0b7",
+        "finishing-bench-systems--easel-seat-coupon--angle-seat-section--critical-1.png": "40c8e53553cf0464655d3ca6203712f05b5948ca86ea1b6113473247317b47e3",
+        "finishing-bench-systems--easel-seat-coupon--angle-seat-section--critical-2.png": "241f414c82939312ad7c4a743c12bc8fda8d86eb4fbd60262a70a9d179225455",
+        "finishing-bench-systems--easel-seat-coupon--cradle-root-section--critical-1.png": "8080ec0b7a16c6685f79f34e2c06ac4fed93712a8575921a78b9dfb553a921a0",
+        "finishing-bench-systems--gated-parts-hopper--catch-tray--critical-1.png": "07ad86dee94864b8f209f7f15f7f8799aadc1a98c6dcdb18b1fb24908eeb1178",
+        "finishing-bench-systems--gated-parts-hopper--hopper-body--critical-1.png": "9c7844b4c40c02e0c01f2a12872060bad89908b5a0dd41062dd89d4ef2fe9e72",
+        "finishing-bench-systems--gated-parts-hopper--hopper-body--critical-2.png": "e75d2b33f9ff2ec092a1d15eded167a952e274f4eb305079ac8bdfe85c6bb451",
+        "finishing-bench-systems--gated-parts-hopper--hopper-body--critical-3.png": "b67625c5471da54708bc468b2f8244e1fa6a78ec71bc98fe1c75c10c0374fdb5",
+        "finishing-bench-systems--gated-parts-hopper--hopper-body--critical-4.png": "e944533bc89ca6d280281be52393bc48be4cf65fe542704ad398e84e49e6adfd",
+        "finishing-bench-systems--gated-parts-hopper--slide-gate--critical-1.png": "e7351317a3380300a88f429efc5b6006f509e094a509fbbc9e87be6932e2c627",
+        "finishing-bench-systems--hopper-gate-coupon--gate-section--critical-1.png": "11790e9f29b82eb3546ae2c1a4bb0dc6de3aec2764d9925305033dedf8efa2bd",
+        "finishing-bench-systems--hopper-gate-coupon--gate-track-section--critical-1.png": "b367c1a5bcd99ef5958a64a3e2ea11a31f243e93d9098d512784231bb54a8b14",
+        "finishing-bench-systems--hopper-gate-coupon--gate-track-section--critical-2.png": "5d4b45bacacde554eb980505d41a7d3312b4f9f78de75fb51a5a59e3a8aad097",
+        "finishing-bench-systems--hopper-gate-coupon--underbody-section--critical-1.png": "1c1c1f939de0393b2468f35dca75f3655b354bc5319dfe6a3f5fb8527adff593",
+        "finishing-bench-systems--hopper-gate-coupon--underbody-section--critical-2.png": "fcb83db5d228f7a047f1856ee67609af3739bf99112fa2ff759d1eaa403f9814",
+        "finishing-bench-systems--hopper-gate-coupon--underbody-section--critical-3.png": "7da394e9588c40dc9f20c4ef41d6c9897911928e6aeb2e8c050618cad1aa915f",
+        "finishing-bench-systems--hopper-gate-coupon--vault-section--critical-1.png": "c70adcaa01310c9162b35b09e244619580408bc43e2ae30c191dc5e5d42bff54",
+        "finishing-bench-systems--hopper-gate-coupon--vault-section--critical-2.png": "7a753e5b9eaa34ada89c73f1880f219557b9ccf5ced5251918f2c5029c8cb99f",
+        "finishing-bench-systems--indexed-panel-easel--easel-foot--critical-1.png": "f8720881e8d3cad7a626bb0a925dda1d274be315c4ec28ff6df17a0c9d4ff3bd",
+        "finishing-bench-systems--indexed-panel-easel--easel-foot--critical-2.png": "946cc5fc39791d1a308442d545fb1ea4857074cbd3990303d9357c70a045b7cb",
+        "finishing-bench-systems--indexed-panel-easel--left-receiver--critical-1.png": "e6518887f358067661b939efccd954fffdf4eff8800aca451460b76c38ad147d",
+        "finishing-bench-systems--indexed-panel-easel--left-receiver--critical-2.png": "f6775810ed0f4ea842ff89ac84c7ba963cc85e43484e8ead463b2fa7224e90a6",
+        "finishing-bench-systems--indexed-panel-easel--panel-cradle--critical-1.png": "543876ec53b3ae83b41ecef243736eb6b224a5eada22eb2d0618482f5a3d5aed",
+        "finishing-bench-systems--indexed-panel-easel--right-receiver--critical-1.png": "3ae2f0d7999923cfe9de49f4e321bb1fae38d3ba747617449002d8823d078be7",
+        "finishing-bench-systems--indexed-panel-easel--right-receiver--critical-2.png": "0232ff1a0e67e1583f3ad81948b1d41b046848e32ab0a7eba1761b0500239ddf",
+        "finishing-bench-systems--ribbed-bench-scoop--ribbed-scoop--critical-1.png": "e3adde42e7e24ff52a353a7465349a56d2d9ca03b595679e673ff5168224d8ac",
+        "finishing-bench-systems--ribbed-bench-scoop--ribbed-scoop--critical-2.png": "7516e43939fc4fbc1fbf427ae7f8e66f0e9a010fa83275f54c84ffb35d3985a1",
+        "finishing-bench-systems--sanding-clamp-coupon--clamp-section--critical-1.png": "50604f7dede381b240c40f809140649ebc7f960699df71727f3f0e222bdad5b3",
+        "finishing-bench-systems--sanding-clamp-coupon--clamp-section--critical-2.png": "85b4eb8b294577d513ea1004d91e5d4ee1c19a50bffdce4eb78918369ade4adf",
+        "finishing-bench-systems--sanding-clamp-coupon--clamp-wedge--critical-1.png": "8e952ef2ad85c84e815047e6cc93f4debfbfdfa319ea9c3f77c30277bf2ada07",
+        "finishing-bench-systems--scoop-lip-coupon--lip-section--critical-1.png": "fb4d3fbda9228e186ff02d61ea32302fe215cce53ba9b4c0e130c5306cab1e9d",
+        "finishing-bench-systems--wedge-lock-sanding-shoe--sanding-shoe--critical-1.png": "54913f4be58d4c667585e39a8c6e27b6a205353c0b0f46faf44ef7b8cf839b6b",
+        "finishing-bench-systems--wedge-lock-sanding-shoe--sanding-shoe--critical-2.png": "85a7f225f7959e375e03851bad52a3ac0c9a038b70176af3424f5711b98a47d6",
+        "finishing-bench-systems--wedge-lock-sanding-shoe--tapered-clamp-wedge--critical-1.png": "3fa1925f07a4269d20e2295d413d2245dc91caee5dbb444d4faca92f665d2626"
+      },
+      "scope": "Actual critical-path extraction; no physical manufacturing certification"
+    }
+  ],
+  "specialist_evidence": [
+    {
+      "family": "tool-handling-systems",
+      "receipt": "build/industrial-fabrication-003/review/tool-handling-systems/specialist-details/specialist-evidence-receipt.json",
+      "receipt_sha256": "769785bb054836de368b94bb318fbeff3e94faf09cf18e124743a3965c846d0e",
+      "status": "GENERATED_IDENTITIES_MATCH_LOCAL_INSPECTION",
+      "scope": "Authenticated evidence regeneration; physical qualification remains provisional."
+    },
+    {
+      "family": "layout-assist-fixtures",
+      "receipt": "build/industrial-fabrication-003/review/layout-assist-fixtures/layout-detail-evidence.json",
+      "receipt_sha256": "f0f8e51cbac07911416b20ba625ebdeb740d6d0d21bd9195477de8d9d40a5a98",
+      "status": "ACTUAL_GEOMETRY_AND_DEPOSITION_DETAILS",
+      "scope": "Authenticated evidence regeneration; physical qualification remains provisional."
+    },
+    {
+      "family": "finishing-bench-systems",
+      "receipt": "build/industrial-fabrication-003/review/finishing-bench-systems/finishing-review.json",
+      "receipt_sha256": "97289040e0fab5ea0f24b360f5b1868e76494bdb34fa75198b99058e79307aeb",
+      "status": "RENDERED_FROM_EXPORTED_GEOMETRY",
+      "scope": "Authenticated evidence regeneration; physical qualification remains provisional."
+    }
+  ]
+}

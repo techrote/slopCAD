@@ -1,0 +1,20 @@
+{
+  "slicer": "PrusaSlicer 2.7.2",
+  "profile": "tools/slicer-evaluation-06.ini",
+  "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+  "retained_model_hashes": "original-export-manifest.json",
+  "support_probe_deposited_path_mm": 904.5013078013496,
+  "original_gcode_identities": [
+    {
+      "name": "layout-assist-fixtures--centre-finding-square--centre-head--support-probe.gcode",
+      "sha256": "803112c9022218ff938e369d08decbf3c09dc45d7cd23e69405552f9ec8ae1e4",
+      "bytes": 2297823
+    },
+    {
+      "name": "layout-assist-fixtures--centre-finding-square--centre-head.gcode",
+      "sha256": "cc6dce02bc1cce931fcdf42e0787f1d769dd8c6ce84a22ae506a7ae161192a5f",
+      "bytes": 2283020
+    }
+  ],
+  "scope": "Actual local development slices of the archived rejected meshes. Raw G-code is a local development snapshot, not included here; these are precise identity and observed-result records."
+}

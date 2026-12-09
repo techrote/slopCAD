@@ -1,0 +1,13 @@
+# Recover the rejected scoop catch-boss geometry from before-front-outriggers.py:
+# in _scoop_shape, change these exact source fragments before calling build.
+- (rear-wall,p['height']),(wall_start,p['front_wall_height'])]
++ (rear,p['height']),(wall_start,p['front_wall_height'])]
+- grip_front=rear-wall/2;grip_back=p['grip_end_y'];gw=p['grip_width']
++ grip_front=rear-14;grip_back=p['grip_end_y'];gw=p['grip_width']
+
+# Recover the original low-purchase wedge: retain only the tapered primitive
+# from _wedge_shape; omit the fused vertical head. The result is the original
+# 52 x 10.8 x 16 mm wedge, seated at Z10 with only 2 mm above the fence.
+- return taper.fuse(head).clean()
++ return taper.clean()
+# This candidate is not admitted by the current production guard or coupons.
