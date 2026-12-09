@@ -46,7 +46,9 @@ def main():
                     if not target.is_symlink() or str(target.readlink())!=member.linkname:
                         raise ValueError(f"Changed existing slicer symlink: {member.name}")
     binary=directory/TOP/"prusa-slicer"
-    result=subprocess.run([str(binary),"--help"],capture_output=True,text=True,check=True)
+    result=subprocess.run([str(binary),"--help"],capture_output=True,text=True)
+    if result.returncode:
+        raise RuntimeError(f"Pinned slicer startup failed ({result.returncode}).\n{result.stderr.strip()}\n{result.stdout.strip()}")
     if "PrusaSlicer-2.7.2" not in result.stdout and "PrusaSlicer 2.7.2" not in result.stdout:
         raise ValueError("Extracted slicer did not report the expected version")
     (directory/"download-receipt.json").write_text(json.dumps({
