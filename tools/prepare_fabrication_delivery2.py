@@ -92,6 +92,9 @@ def main():
                 candidates=[s for s in slices if s["family"]==family and s["variant"]==variant and s["part"]==part["name"] and not s["supports_enabled"]]
                 require(len(candidates)==1,f"Expected one actual base-profile slice for {family}/{variant}/{part['name']}")
                 require(candidates[0]["source_stl_sha256"]==part["stl_sha256"],"Slice is from a different mesh")
+                probes=[s for s in slices if s["family"]==family and s["variant"]==variant and s["part"]==part["name"] and s["supports_enabled"]]
+                require(len(probes)==1,f"Expected one enabled automatic support probe for {family}/{variant}/{part['name']}")
+                require(probes[0]["source_stl_sha256"]==part["stl_sha256"],"Support probe is from a different mesh")
                 row={"family":family,"variant":variant,"part":part["name"],
                     "quantity":part.get("metadata",{}).get("quantity",1),
                     "dimensions_mm":part["cad"]["extents_mm"],"solid_volume_mm3":part["cad"]["volume_mm3"],
@@ -107,6 +110,7 @@ def main():
                 "common_validation_sha256":digest(common),"family_validation_sha256":digest(local),
                 "section_views_sha256":{p.name:digest(p) for p in section_views}})
     require(expected<=present,f"Missing products: {expected-present}")
+    require(len(slices)==2*len(rows),"Expected exactly one base slice and one support probe per exported part")
     source_head=os.environ.get("GITHUB_SHA") or subprocess.check_output(["git","rev-parse","HEAD"],cwd=ROOT,text=True).strip()
     result={"status":"GEOMETRY_AND_GENERIC_SLICING_PASS","physical_status":"UNPRINTED; fit/strength/stability provisional",
         "disposition":"Experimental / Draft / HOLD","source_commit":source_head,
