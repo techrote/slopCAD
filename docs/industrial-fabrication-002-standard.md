@@ -67,6 +67,21 @@ All render views use delivered triangles and recorded component transforms.
 The catalogue distinguishes twelve products from component entries, coupons,
 required repeat quantities and any additional print orientations.
 
+## Supported interfaces
+
+An automatic support probe is a manufacturing diagnostic, not an all-zero
+acceptance rule. A retained part that generates support must identify the
+supported region, removal access and fitting sequence in its metadata and
+README. A supported mating interface needs a representative print-orientation
+coupon before committing to the full assembly. The delivery gate rejects
+nonzero support paths without an explicit support policy.
+
+The part inventory records both the ordinary support-disabled estimate and
+the enabled automatic-support estimate, together with actual support path
+length. The catalogue calls out the supported components. These remain generic
+analysis slices; the owner must use the appropriate support placement in the
+real printer profile and verify removal, seating and sliding on the coupon.
+
 ## History and delivery
 
 tools/check_fabrication_history2.py protects all pre-existing blobs at

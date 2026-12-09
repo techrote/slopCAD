@@ -68,3 +68,19 @@ Twelve additional parametric workshop products, developed as a separate Draft / 
 - [Bench service systems](projects/bench-service-systems/): controlled-pour sorting pan, manual spool cradle, cable loom and abrasive-sheet folio.
 
 [Collection II conventions and reproduction](docs/industrial-fabrication-002-standard.md) · [Collection II product index](docs/industrial-fabrication-collection-002.json)
+
+Regenerate a second-collection variant with the dedicated entry point:
+
+```sh
+.venv/bin/python tools/fabrication2.py generate --family tool-access-systems --variant rotary-cutter-vault --output build/regenerated-002
+.venv/bin/python tools/fabrication2.py validate --family tool-access-systems --variant rotary-cutter-vault --output build/regenerated-002
+.venv/bin/python tools/check_fabrication_history2.py
+```
+
+The second workflow runs actual base and automatic-support slices for every
+exported part, checks the complete collection, and publishes qualified STL/STEP
+files and receipts to this Draft branch. Some hardware interfaces deliberately
+use removable local supports; follow each variant's instructions and print its
+matching coupon. The evaluation G-code is evidence for analysis, not a verified
+machine program. See the [collection qualification receipt](docs/evidence/industrial-fabrication-002/qualification.json)
+for the exact generating source and per-part identities.
