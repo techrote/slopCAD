@@ -123,8 +123,10 @@ def main():
                 for supports in ([False,True] if args.support_probe else [False]):
                     slug=f'{family}--{variant}--{part["name"]}'+("--support-probe" if supports else "")
                     output=args.output/f"{slug}.gcode"
+                    # Fix island ordering across hosts before reusing a reviewed
+                    # ordered-deposition identity. The profile remains unchanged.
                     cmd=[args.slicer,"--export-gcode","--load",str(PROFILE),"--center","200,200",
-                         "--output",str(output),"--threads","2"]
+                         "--output",str(output),"--threads","1"]
                     if supports: cmd+=["--support-material","--support-material-auto"]
                     cmd.append(str(source))
                     run=subprocess.run(cmd,capture_output=True,text=True,env=env)

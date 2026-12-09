@@ -1,0 +1,958 @@
+{
+  "status": "EXACT_FOUR_LAYER_ORDER_ONLY_DEPOSITION_DIFFERENCE",
+  "source_commit": "0cb3888caace9a1ba2c8641ebbdb1056302e646e",
+  "hosted_artifact_id": 16264953820,
+  "hosted_artifact_zip_sha256": "f23b04c2699149e7755e5eb525af39b360fd4a46912a69563c5bf4b47d982927",
+  "identity_schema": "slopcad-deposited-path-v1",
+  "identity_scope": "Ordered extruding XY moves: start XYZ, end XYZ, positive E delta and annotated extrusion width rounded to 0.000001, plus exact role strings. Comments, filenames, timestamps, feedrates, non-extruding travel/retractions and machine startup are not part of this visual-path identity. The slicer profile is bound separately. This is not a full machine-command or physical-process equivalence claim.",
+  "new_visual_review_performed": false,
+  "new_slicer_probes_performed": false,
+  "inputs": {
+    "projects/tool-handling-systems/development/slicer-order-run3/local-reviewed.gcode.gz": "2ca6b95d7fdd76e545a40f2ed064704c62b0de8fdac3ea26b594f105ebe1d4ac",
+    "projects/tool-handling-systems/development/slicer-order-run3/hosted-run3-rejected.gcode.gz": "e55765afa0d00cd0aa44578a80c4e4da4fb897c812487dfec89caa0b09907605",
+    "projects/tool-handling-systems/development/slicer-order-run3/source-record.json": "d745541c336d23d17321e586e94db4ef996d6f8987494b0aa8b84feedf3c3fba",
+    "projects/tool-handling-systems/scripts/reproduce_review_evidence.py": "88095be01574c131c1bf06389e58d36efa3dac1abffec65d52bbb181ceb75788",
+    "tools/slice_fabrication3.py": "339791c603bb76fd4ad2bbe05b5df28d845fd8ce4a81e011fe172ad63efd3dda"
+  },
+  "raw_fixture_sha256": {
+    "local": "cf2ff719cb6b162a6a2463bed741c87a7d1e5e8d2ef26e0d71e7acbfe97eff31",
+    "hosted": "1b5bdff902da6a627135977683fa50348bd6dd13deedc1064c32f39f29384c6b"
+  },
+  "local_deposited_path_sha256": "ef41ec036932ca232fcf6ed7c8ef90b1523592c6cd4ce4d35d8f5c926feb0e09",
+  "hosted_deposited_path_sha256": "3f6c6bfb5b7b28bbcdeead412bbb5255f3486de4fc435b0c30732af959473551",
+  "deposited_layers": 508,
+  "deposited_moves": 92568,
+  "unchanged_ordered_layers": 504,
+  "all_layers_have_identical_segment_multisets_at_declared_precision": true,
+  "changed_layers": [
+    {
+      "z_mm": 63.6,
+      "deposited_moves": 139,
+      "reordered_block_moves": 15,
+      "local_block_indices_zero_based": [
+        124,
+        139
+      ],
+      "hosted_block_indices_zero_based": [
+        0,
+        15
+      ],
+      "same_multiset_of_directed_segments_extrusion_width_and_role": true,
+      "local_order_sha256": "4b9eebab2e18858f433fdf5f931993fa3e79dc9a88b32edaf9aaccff8d409699",
+      "hosted_order_sha256": "c69d7950ba61b96c295e67a5995f95b0b6e30e9c4e1c66c4012e0b512897d235",
+      "moved_block_tokens": [
+        [
+          219.121,
+          193.321,
+          63.6,
+          219.679,
+          193.321,
+          63.6,
+          0.03103,
+          0.608761,
+          "Perimeter"
+        ],
+        [
+          219.679,
+          193.321,
+          63.6,
+          219.679,
+          193.6,
+          63.6,
+          0.01551,
+          0.608761,
+          "Perimeter"
+        ],
+        [
+          219.679,
+          193.6,
+          63.6,
+          219.679,
+          206.679,
+          63.6,
+          0.72724,
+          0.608761,
+          "Perimeter"
+        ],
+        [
+          219.679,
+          206.679,
+          63.6,
+          219.121,
+          206.679,
+          63.6,
+          0.03103,
+          0.608761,
+          "Perimeter"
+        ],
+        [
+          219.121,
+          206.679,
+          63.6,
+          219.121,
+          193.411,
+          63.6,
+          0.73774,
+          0.608761,
+          "Perimeter"
+        ],
+        [
+          218.538,
+          192.738,
+          63.6,
+          220.262,
+          192.738,
+          63.6,
+          0.10467,
+          0.659999,
+          "Perimeter"
+        ],
+        [
+          220.262,
+          192.738,
+          63.6,
+          220.262,
+          193.6,
+          63.6,
+          0.05234,
+          0.659999,
+          "Perimeter"
+        ],
+        [
+          220.262,
+          193.6,
+          63.6,
+          220.262,
+          207.262,
+          63.6,
+          0.8295,
+          0.659999,
+          "Perimeter"
+        ],
+        [
+          220.262,
+          207.262,
+          63.6,
+          218.538,
+          207.262,
+          63.6,
+          0.10467,
+          0.659999,
+          "Perimeter"
+        ],
+        [
+          218.538,
+          207.262,
+          63.6,
+          218.538,
+          192.828,
+          63.6,
+          0.87637,
+          0.659999,
+          "Perimeter"
+        ],
+        [
+          217.93,
+          192.13,
+          63.6,
+          220.87,
+          192.13,
+          63.6,
+          0.1785,
+          0.659999,
+          "External perimeter"
+        ],
+        [
+          220.87,
+          192.13,
+          63.6,
+          220.87,
+          193.6,
+          63.6,
+          0.08925,
+          0.659999,
+          "External perimeter"
+        ],
+        [
+          220.87,
+          193.6,
+          63.6,
+          220.87,
+          207.87,
+          63.6,
+          0.86642,
+          0.659999,
+          "External perimeter"
+        ],
+        [
+          220.87,
+          207.87,
+          63.6,
+          217.93,
+          207.87,
+          63.6,
+          0.1785,
+          0.659999,
+          "External perimeter"
+        ],
+        [
+          217.93,
+          207.87,
+          63.6,
+          217.93,
+          192.22,
+          63.6,
+          0.9502,
+          0.659999,
+          "External perimeter"
+        ]
+      ],
+      "moved_block_xy_bounds_mm": [
+        [
+          217.93,
+          192.13
+        ],
+        [
+          220.87,
+          207.87
+        ]
+      ],
+      "local_travel_xy_mm": 121.42389604211743,
+      "hosted_travel_xy_mm": 129.5820714788924,
+      "local_order": "Main shell then small exterior rim island",
+      "hosted_order": "Small exterior rim island then main shell"
+    },
+    {
+      "z_mm": 66.24,
+      "deposited_moves": 140,
+      "reordered_block_moves": 15,
+      "local_block_indices_zero_based": [
+        125,
+        140
+      ],
+      "hosted_block_indices_zero_based": [
+        0,
+        15
+      ],
+      "same_multiset_of_directed_segments_extrusion_width_and_role": true,
+      "local_order_sha256": "482c058f6e7da7705130ec10dd0f7a774c6d58b66675f1bd93398e91cbc0edde",
+      "hosted_order_sha256": "a48290028412ed1d2089bf5668002476c4bd8784560b55028f75b0f08d681a5e",
+      "moved_block_tokens": [
+        [
+          219.121,
+          193.321,
+          66.24,
+          219.679,
+          193.321,
+          66.24,
+          0.03103,
+          0.608761,
+          "Perimeter"
+        ],
+        [
+          219.679,
+          193.321,
+          66.24,
+          219.679,
+          193.6,
+          66.24,
+          0.01551,
+          0.608761,
+          "Perimeter"
+        ],
+        [
+          219.679,
+          193.6,
+          66.24,
+          219.679,
+          206.679,
+          66.24,
+          0.72724,
+          0.608761,
+          "Perimeter"
+        ],
+        [
+          219.679,
+          206.679,
+          66.24,
+          219.121,
+          206.679,
+          66.24,
+          0.03103,
+          0.608761,
+          "Perimeter"
+        ],
+        [
+          219.121,
+          206.679,
+          66.24,
+          219.121,
+          193.411,
+          66.24,
+          0.73774,
+          0.608761,
+          "Perimeter"
+        ],
+        [
+          218.538,
+          192.738,
+          66.24,
+          220.262,
+          192.738,
+          66.24,
+          0.10467,
+          0.659999,
+          "Perimeter"
+        ],
+        [
+          220.262,
+          192.738,
+          66.24,
+          220.262,
+          193.6,
+          66.24,
+          0.05234,
+          0.659999,
+          "Perimeter"
+        ],
+        [
+          220.262,
+          193.6,
+          66.24,
+          220.262,
+          207.262,
+          66.24,
+          0.8295,
+          0.659999,
+          "Perimeter"
+        ],
+        [
+          220.262,
+          207.262,
+          66.24,
+          218.538,
+          207.262,
+          66.24,
+          0.10467,
+          0.659999,
+          "Perimeter"
+        ],
+        [
+          218.538,
+          207.262,
+          66.24,
+          218.538,
+          192.828,
+          66.24,
+          0.87637,
+          0.659999,
+          "Perimeter"
+        ],
+        [
+          217.93,
+          192.13,
+          66.24,
+          220.87,
+          192.13,
+          66.24,
+          0.1785,
+          0.659999,
+          "External perimeter"
+        ],
+        [
+          220.87,
+          192.13,
+          66.24,
+          220.87,
+          193.6,
+          66.24,
+          0.08925,
+          0.659999,
+          "External perimeter"
+        ],
+        [
+          220.87,
+          193.6,
+          66.24,
+          220.87,
+          207.87,
+          66.24,
+          0.86642,
+          0.659999,
+          "External perimeter"
+        ],
+        [
+          220.87,
+          207.87,
+          66.24,
+          217.93,
+          207.87,
+          66.24,
+          0.1785,
+          0.659999,
+          "External perimeter"
+        ],
+        [
+          217.93,
+          207.87,
+          66.24,
+          217.93,
+          192.22,
+          66.24,
+          0.9502,
+          0.659999,
+          "External perimeter"
+        ]
+      ],
+      "moved_block_xy_bounds_mm": [
+        [
+          217.93,
+          192.13
+        ],
+        [
+          220.87,
+          207.87
+        ]
+      ],
+      "local_travel_xy_mm": 121.69746010205075,
+      "hosted_travel_xy_mm": 130.13739560729408,
+      "local_order": "Main shell then small exterior rim island",
+      "hosted_order": "Small exterior rim island then main shell"
+    },
+    {
+      "z_mm": 85.92,
+      "deposited_moves": 140,
+      "reordered_block_moves": 15,
+      "local_block_indices_zero_based": [
+        125,
+        140
+      ],
+      "hosted_block_indices_zero_based": [
+        0,
+        15
+      ],
+      "same_multiset_of_directed_segments_extrusion_width_and_role": true,
+      "local_order_sha256": "53a9188ff2cc17e448a1a6e70f7f999221fc2526ba124bee2922fac074f1b1d8",
+      "hosted_order_sha256": "7b9a139154668a0538dd32280c9268218ab2504bf27f39a16a7e64a1d7397a80",
+      "moved_block_tokens": [
+        [
+          219.121,
+          206.679,
+          85.92,
+          219.121,
+          193.321,
+          85.92,
+          0.74275,
+          0.608761,
+          "Perimeter"
+        ],
+        [
+          219.121,
+          193.321,
+          85.92,
+          219.679,
+          193.321,
+          85.92,
+          0.03103,
+          0.608761,
+          "Perimeter"
+        ],
+        [
+          219.679,
+          193.321,
+          85.92,
+          219.679,
+          193.6,
+          85.92,
+          0.01551,
+          0.608761,
+          "Perimeter"
+        ],
+        [
+          219.679,
+          193.6,
+          85.92,
+          219.679,
+          206.679,
+          85.92,
+          0.72724,
+          0.608761,
+          "Perimeter"
+        ],
+        [
+          219.679,
+          206.679,
+          85.92,
+          219.211,
+          206.679,
+          85.92,
+          0.02602,
+          0.608761,
+          "Perimeter"
+        ],
+        [
+          218.538,
+          207.262,
+          85.92,
+          218.538,
+          192.738,
+          85.92,
+          0.88184,
+          0.659999,
+          "Perimeter"
+        ],
+        [
+          218.538,
+          192.738,
+          85.92,
+          220.262,
+          192.738,
+          85.92,
+          0.10467,
+          0.659999,
+          "Perimeter"
+        ],
+        [
+          220.262,
+          192.738,
+          85.92,
+          220.262,
+          193.6,
+          85.92,
+          0.05234,
+          0.659999,
+          "Perimeter"
+        ],
+        [
+          220.262,
+          193.6,
+          85.92,
+          220.262,
+          207.262,
+          85.92,
+          0.8295,
+          0.659999,
+          "Perimeter"
+        ],
+        [
+          220.262,
+          207.262,
+          85.92,
+          218.628,
+          207.262,
+          85.92,
+          0.09921,
+          0.659999,
+          "Perimeter"
+        ],
+        [
+          217.93,
+          207.87,
+          85.92,
+          217.93,
+          192.13,
+          85.92,
+          0.95567,
+          0.659999,
+          "External perimeter"
+        ],
+        [
+          217.93,
+          192.13,
+          85.92,
+          220.87,
+          192.13,
+          85.92,
+          0.1785,
+          0.659999,
+          "External perimeter"
+        ],
+        [
+          220.87,
+          192.13,
+          85.92,
+          220.87,
+          193.6,
+          85.92,
+          0.08925,
+          0.659999,
+          "External perimeter"
+        ],
+        [
+          220.87,
+          193.6,
+          85.92,
+          220.87,
+          207.87,
+          85.92,
+          0.86642,
+          0.659999,
+          "External perimeter"
+        ],
+        [
+          220.87,
+          207.87,
+          85.92,
+          218.02,
+          207.87,
+          85.92,
+          0.17304,
+          0.659999,
+          "External perimeter"
+        ]
+      ],
+      "moved_block_xy_bounds_mm": [
+        [
+          217.93,
+          192.13
+        ],
+        [
+          220.87,
+          207.87
+        ]
+      ],
+      "local_travel_xy_mm": 126.4557428365021,
+      "hosted_travel_xy_mm": 140.80127874862916,
+      "local_order": "Main shell then small exterior rim island",
+      "hosted_order": "Small exterior rim island then main shell"
+    },
+    {
+      "z_mm": 86.4,
+      "deposited_moves": 140,
+      "reordered_block_moves": 15,
+      "local_block_indices_zero_based": [
+        125,
+        140
+      ],
+      "hosted_block_indices_zero_based": [
+        0,
+        15
+      ],
+      "same_multiset_of_directed_segments_extrusion_width_and_role": true,
+      "local_order_sha256": "ea4ddf2363475605022953f9d0b0b2ec48cfbe876f9de1f7753be800d7d167ac",
+      "hosted_order_sha256": "dde3595e45de3d9d1cac7139fc1876badd73484629da7a786a7a33fe05ad8039",
+      "moved_block_tokens": [
+        [
+          219.121,
+          206.679,
+          86.4,
+          219.121,
+          193.321,
+          86.4,
+          0.74275,
+          0.608761,
+          "Perimeter"
+        ],
+        [
+          219.121,
+          193.321,
+          86.4,
+          219.679,
+          193.321,
+          86.4,
+          0.03103,
+          0.608761,
+          "Perimeter"
+        ],
+        [
+          219.679,
+          193.321,
+          86.4,
+          219.679,
+          193.6,
+          86.4,
+          0.01551,
+          0.608761,
+          "Perimeter"
+        ],
+        [
+          219.679,
+          193.6,
+          86.4,
+          219.679,
+          206.679,
+          86.4,
+          0.72724,
+          0.608761,
+          "Perimeter"
+        ],
+        [
+          219.679,
+          206.679,
+          86.4,
+          219.211,
+          206.679,
+          86.4,
+          0.02602,
+          0.608761,
+          "Perimeter"
+        ],
+        [
+          218.538,
+          207.262,
+          86.4,
+          218.538,
+          192.738,
+          86.4,
+          0.88184,
+          0.659999,
+          "Perimeter"
+        ],
+        [
+          218.538,
+          192.738,
+          86.4,
+          220.262,
+          192.738,
+          86.4,
+          0.10467,
+          0.659999,
+          "Perimeter"
+        ],
+        [
+          220.262,
+          192.738,
+          86.4,
+          220.262,
+          193.6,
+          86.4,
+          0.05234,
+          0.659999,
+          "Perimeter"
+        ],
+        [
+          220.262,
+          193.6,
+          86.4,
+          220.262,
+          207.262,
+          86.4,
+          0.8295,
+          0.659999,
+          "Perimeter"
+        ],
+        [
+          220.262,
+          207.262,
+          86.4,
+          218.628,
+          207.262,
+          86.4,
+          0.09921,
+          0.659999,
+          "Perimeter"
+        ],
+        [
+          217.93,
+          207.87,
+          86.4,
+          217.93,
+          192.13,
+          86.4,
+          0.95567,
+          0.659999,
+          "External perimeter"
+        ],
+        [
+          217.93,
+          192.13,
+          86.4,
+          220.87,
+          192.13,
+          86.4,
+          0.1785,
+          0.659999,
+          "External perimeter"
+        ],
+        [
+          220.87,
+          192.13,
+          86.4,
+          220.87,
+          193.6,
+          86.4,
+          0.08925,
+          0.659999,
+          "External perimeter"
+        ],
+        [
+          220.87,
+          193.6,
+          86.4,
+          220.87,
+          207.87,
+          86.4,
+          0.86642,
+          0.659999,
+          "External perimeter"
+        ],
+        [
+          220.87,
+          207.87,
+          86.4,
+          218.02,
+          207.87,
+          86.4,
+          0.17304,
+          0.659999,
+          "External perimeter"
+        ]
+      ],
+      "moved_block_xy_bounds_mm": [
+        [
+          217.93,
+          192.13
+        ],
+        [
+          220.87,
+          207.87
+        ]
+      ],
+      "local_travel_xy_mm": 126.4557428365021,
+      "hosted_travel_xy_mm": 140.80127874862916,
+      "local_order": "Main shell then small exterior rim island",
+      "hosted_order": "Small exterior rim island then main shell"
+    }
+  ],
+  "travel_changed_layer_z_mm": [
+    63.6,
+    63.84,
+    66.24,
+    66.48,
+    85.92,
+    86.16,
+    86.4,
+    86.64
+  ],
+  "changed_slice_summary_fields": {
+    "gcode_sha256": [
+      "cf2ff719cb6b162a6a2463bed741c87a7d1e5e8d2ef26e0d71e7acbfe97eff31",
+      "1b5bdff902da6a627135977683fa50348bd6dd13deedc1064c32f39f29384c6b"
+    ],
+    "slicer_estimated_time": [
+      "3h 12m 15s",
+      "3h 12m 17s"
+    ]
+  },
+  "base_first_layer_identical": true,
+  "bridge_role_ordered_segments_identical": true,
+  "outputs_sha256": {
+    "guard-extension-island-order-comparison.png": "77a79c9f34761dae256f7a5b5f50ff87313941036898b54242ef526038525feb",
+    "guard-extension-four-layers.diff": "0ede55af3db517066dfa2259a9145f32abab032251c3fec8b5b7428e068b3495"
+  },
+  "script_sha256": "29f2f0f1233b7e5f75ed39408d21caf269fca17e7a97df2a761c896b0de60773",
+  "threads1_probe": {
+    "local_deposited_path_sha256": "ef41ec036932ca232fcf6ed7c8ef90b1523592c6cd4ce4d35d8f5c926feb0e09",
+    "hosted_deposited_path_sha256": "3f6c6bfb5b7b28bbcdeead412bbb5255f3486de4fc435b0c30732af959473551",
+    "probes": [
+      {
+        "file": "build/guard-extension-order-investigation/guard-extension-threads1-repeat1.gcode",
+        "raw_sha256": "e63f2012e8701564114f6a47fdc23f43866e20917342ceea2d46b952599e6a50",
+        "deposited_path_sha256": "ef41ec036932ca232fcf6ed7c8ef90b1523592c6cd4ce4d35d8f5c926feb0e09",
+        "matches_local": true,
+        "matches_hosted": false,
+        "estimated_time": "3h 12m 15s"
+      },
+      {
+        "file": "build/guard-extension-order-investigation/guard-extension-threads1-repeat2.gcode",
+        "raw_sha256": "d6989d7e78e6364d2a9d76c087d48ae08c32537ca546b0f0b8cbf68469ea55b2",
+        "deposited_path_sha256": "ef41ec036932ca232fcf6ed7c8ef90b1523592c6cd4ce4d35d8f5c926feb0e09",
+        "matches_local": true,
+        "matches_hosted": false,
+        "estimated_time": "3h 12m 15s"
+      },
+      {
+        "file": "build/guard-extension-order-investigation/guard-extension-threads1-repeat3.gcode",
+        "raw_sha256": "a100b07c213e0fb68df3296440f8945758f9b03aa5bd2cfc57e83c6f064e3c92",
+        "deposited_path_sha256": "ef41ec036932ca232fcf6ed7c8ef90b1523592c6cd4ce4d35d8f5c926feb0e09",
+        "matches_local": true,
+        "matches_hosted": false,
+        "estimated_time": "3h 12m 15s"
+      }
+    ]
+  },
+  "threads2_probe": {
+    "scope": "Three local parallel-slicer diagnostic repeats; finite observations, not proof of deterministic behavior across hosts",
+    "probes": [
+      {
+        "repetition": 1,
+        "threads": 2,
+        "command": [
+          "/workspace/scratch/211450b1fed0/slopCAD/build/toolchain/prusaslicer-2.7.2/PrusaSlicer-2.7.2+linux-x64-GTK3-202402291307/prusa-slicer",
+          "--export-gcode",
+          "--load",
+          "/workspace/scratch/211450b1fed0/slopCAD/tools/slicer-evaluation-06.ini",
+          "--center",
+          "200,200",
+          "--output",
+          "/workspace/scratch/211450b1fed0/slopCAD/build/guard-extension-order-investigation/guard-extension-threads2-repeat1.gcode",
+          "--threads",
+          "2",
+          "/workspace/scratch/211450b1fed0/slopCAD/projects/tool-handling-systems/indexed-file-guard/guard-extension.stl"
+        ],
+        "returncode": 0,
+        "elapsed_seconds": 2.910925670999859,
+        "source_stl_sha256": "2ff837ba0ad53dacbb1c789bda8958f54321997041772e6fc60d5c0cdd502525",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "gcode_sha256": "78e7dfb4743036c0e19e85799818e6cda0bb722a624ad0bc5ce13f76619981bc",
+        "deposited_path_sha256": "ef41ec036932ca232fcf6ed7c8ef90b1523592c6cd4ce4d35d8f5c926feb0e09",
+        "matches_local": true,
+        "matches_hosted": false,
+        "slicer_estimated_time": "3h 12m 15s"
+      },
+      {
+        "repetition": 2,
+        "threads": 2,
+        "command": [
+          "/workspace/scratch/211450b1fed0/slopCAD/build/toolchain/prusaslicer-2.7.2/PrusaSlicer-2.7.2+linux-x64-GTK3-202402291307/prusa-slicer",
+          "--export-gcode",
+          "--load",
+          "/workspace/scratch/211450b1fed0/slopCAD/tools/slicer-evaluation-06.ini",
+          "--center",
+          "200,200",
+          "--output",
+          "/workspace/scratch/211450b1fed0/slopCAD/build/guard-extension-order-investigation/guard-extension-threads2-repeat2.gcode",
+          "--threads",
+          "2",
+          "/workspace/scratch/211450b1fed0/slopCAD/projects/tool-handling-systems/indexed-file-guard/guard-extension.stl"
+        ],
+        "returncode": 0,
+        "elapsed_seconds": 2.7981648009999844,
+        "source_stl_sha256": "2ff837ba0ad53dacbb1c789bda8958f54321997041772e6fc60d5c0cdd502525",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "gcode_sha256": "49d374a482472d552018ffe4ca65bb99f09f3b4f183172b4d6cf30fd437e0723",
+        "deposited_path_sha256": "ef41ec036932ca232fcf6ed7c8ef90b1523592c6cd4ce4d35d8f5c926feb0e09",
+        "matches_local": true,
+        "matches_hosted": false,
+        "slicer_estimated_time": "3h 12m 15s"
+      },
+      {
+        "repetition": 3,
+        "threads": 2,
+        "command": [
+          "/workspace/scratch/211450b1fed0/slopCAD/build/toolchain/prusaslicer-2.7.2/PrusaSlicer-2.7.2+linux-x64-GTK3-202402291307/prusa-slicer",
+          "--export-gcode",
+          "--load",
+          "/workspace/scratch/211450b1fed0/slopCAD/tools/slicer-evaluation-06.ini",
+          "--center",
+          "200,200",
+          "--output",
+          "/workspace/scratch/211450b1fed0/slopCAD/build/guard-extension-order-investigation/guard-extension-threads2-repeat3.gcode",
+          "--threads",
+          "2",
+          "/workspace/scratch/211450b1fed0/slopCAD/projects/tool-handling-systems/indexed-file-guard/guard-extension.stl"
+        ],
+        "returncode": 0,
+        "elapsed_seconds": 2.5854823540003053,
+        "source_stl_sha256": "2ff837ba0ad53dacbb1c789bda8958f54321997041772e6fc60d5c0cdd502525",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "gcode_sha256": "b0f58bdb8903e5b9e08f626bcff49ee310ef8a47d894576f024a9fc12aec66bd",
+        "deposited_path_sha256": "ef41ec036932ca232fcf6ed7c8ef90b1523592c6cd4ce4d35d8f5c926feb0e09",
+        "matches_local": true,
+        "matches_hosted": false,
+        "slicer_estimated_time": "3h 12m 15s"
+      }
+    ]
+  },
+  "scope": "Reproduction of the retained historical investigation; no new visual inspection or slicer trial is performed. This comparison does not approve an alternate identity or change the gate. Island order and actual travel differ, so no machine-command, timing, cooling or physical-process equivalence is claimed. Geometry and material-path equality are finite digital observations. All models remain unprinted."
+}

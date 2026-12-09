@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "record_kind": "FIXED_LOCAL_INVESTIGATION_OF_REJECTED_HOSTED_IDENTITY",
+  "date": "2026-12-09",
+  "family": "tool-handling-systems",
+  "variant": "indexed-file-guard",
+  "part": "guard-extension",
+  "supports_enabled": false,
+  "hosted_source_commit": "0cb3888caace9a1ba2c8641ebbdb1056302e646e",
+  "hosted_artifact_id": 16264953820,
+  "hosted_artifact_zip_sha256": "f23b04c2699149e7755e5eb525af39b360fd4a46912a69563c5bf4b47d982927",
+  "artifact_identity_scope": "ZIP SHA was independently verified during this local investigation. Regeneration uses the two retained compressed G-code fixtures; it does not re-fetch or claim to reauthenticate GitHub artifact provenance.",
+  "source_stl_sha256": "2ff837ba0ad53dacbb1c789bda8958f54321997041772e6fc60d5c0cdd502525",
+  "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+  "slicer": "PrusaSlicer 2.7.2+linux-x64-GTK3-202402291307",
+  "fixtures": {
+    "local-reviewed.gcode.gz": {
+      "compressed_sha256": "2ca6b95d7fdd76e545a40f2ed064704c62b0de8fdac3ea26b594f105ebe1d4ac",
+      "compressed_bytes": 439818,
+      "raw_sha256": "cf2ff719cb6b162a6a2463bed741c87a7d1e5e8d2ef26e0d71e7acbfe97eff31",
+      "raw_bytes": 5273709,
+      "original_local_path": "build/industrial-fabrication-003/slicing/tool-handling-systems--indexed-file-guard--guard-extension.gcode",
+      "machine_use": "ANALYSIS ONLY; not printer-ready"
+    },
+    "hosted-run3-rejected.gcode.gz": {
+      "compressed_sha256": "e55765afa0d00cd0aa44578a80c4e4da4fb897c812487dfec89caa0b09907605",
+      "compressed_bytes": 437760,
+      "raw_sha256": "1b5bdff902da6a627135977683fa50348bd6dd13deedc1064c32f39f29384c6b",
+      "raw_bytes": 5274094,
+      "original_local_path": "build/hosted-run3/tool-handling/build/industrial-fabrication-003/slicing/tool-handling-systems--indexed-file-guard--guard-extension.gcode",
+      "machine_use": "ANALYSIS ONLY; not printer-ready"
+    }
+  },
+  "identity_schema": "slopcad-deposited-path-v1",
+  "identity_scope": "Ordered extruding XY moves: start XYZ, end XYZ, positive E delta and annotated extrusion width rounded to 0.000001, plus exact role strings. Comments, filenames, timestamps, feedrates, non-extruding travel/retractions and machine startup are not part of this visual-path identity. The slicer profile is bound separately. This is not a full machine-command or physical-process equivalence claim.",
+  "local_deposited_path_sha256": "ef41ec036932ca232fcf6ed7c8ef90b1523592c6cd4ce4d35d8f5c926feb0e09",
+  "rejected_hosted_deposited_path_sha256": "3f6c6bfb5b7b28bbcdeead412bbb5255f3486de4fc435b0c30732af959473551",
+  "threads1_probe": {
+    "local_deposited_path_sha256": "ef41ec036932ca232fcf6ed7c8ef90b1523592c6cd4ce4d35d8f5c926feb0e09",
+    "hosted_deposited_path_sha256": "3f6c6bfb5b7b28bbcdeead412bbb5255f3486de4fc435b0c30732af959473551",
+    "probes": [
+      {
+        "file": "build/guard-extension-order-investigation/guard-extension-threads1-repeat1.gcode",
+        "raw_sha256": "e63f2012e8701564114f6a47fdc23f43866e20917342ceea2d46b952599e6a50",
+        "deposited_path_sha256": "ef41ec036932ca232fcf6ed7c8ef90b1523592c6cd4ce4d35d8f5c926feb0e09",
+        "matches_local": true,
+        "matches_hosted": false,
+        "estimated_time": "3h 12m 15s"
+      },
+      {
+        "file": "build/guard-extension-order-investigation/guard-extension-threads1-repeat2.gcode",
+        "raw_sha256": "d6989d7e78e6364d2a9d76c087d48ae08c32537ca546b0f0b8cbf68469ea55b2",
+        "deposited_path_sha256": "ef41ec036932ca232fcf6ed7c8ef90b1523592c6cd4ce4d35d8f5c926feb0e09",
+        "matches_local": true,
+        "matches_hosted": false,
+        "estimated_time": "3h 12m 15s"
+      },
+      {
+        "file": "build/guard-extension-order-investigation/guard-extension-threads1-repeat3.gcode",
+        "raw_sha256": "a100b07c213e0fb68df3296440f8945758f9b03aa5bd2cfc57e83c6f064e3c92",
+        "deposited_path_sha256": "ef41ec036932ca232fcf6ed7c8ef90b1523592c6cd4ce4d35d8f5c926feb0e09",
+        "matches_local": true,
+        "matches_hosted": false,
+        "estimated_time": "3h 12m 15s"
+      }
+    ]
+  },
+  "threads2_probe": {
+    "scope": "Three local parallel-slicer diagnostic repeats; finite observations, not proof of deterministic behavior across hosts",
+    "probes": [
+      {
+        "repetition": 1,
+        "threads": 2,
+        "command": [
+          "/workspace/scratch/211450b1fed0/slopCAD/build/toolchain/prusaslicer-2.7.2/PrusaSlicer-2.7.2+linux-x64-GTK3-202402291307/prusa-slicer",
+          "--export-gcode",
+          "--load",
+          "/workspace/scratch/211450b1fed0/slopCAD/tools/slicer-evaluation-06.ini",
+          "--center",
+          "200,200",
+          "--output",
+          "/workspace/scratch/211450b1fed0/slopCAD/build/guard-extension-order-investigation/guard-extension-threads2-repeat1.gcode",
+          "--threads",
+          "2",
+          "/workspace/scratch/211450b1fed0/slopCAD/projects/tool-handling-systems/indexed-file-guard/guard-extension.stl"
+        ],
+        "returncode": 0,
+        "elapsed_seconds": 2.910925670999859,
+        "source_stl_sha256": "2ff837ba0ad53dacbb1c789bda8958f54321997041772e6fc60d5c0cdd502525",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "gcode_sha256": "78e7dfb4743036c0e19e85799818e6cda0bb722a624ad0bc5ce13f76619981bc",
+        "deposited_path_sha256": "ef41ec036932ca232fcf6ed7c8ef90b1523592c6cd4ce4d35d8f5c926feb0e09",
+        "matches_local": true,
+        "matches_hosted": false,
+        "slicer_estimated_time": "3h 12m 15s"
+      },
+      {
+        "repetition": 2,
+        "threads": 2,
+        "command": [
+          "/workspace/scratch/211450b1fed0/slopCAD/build/toolchain/prusaslicer-2.7.2/PrusaSlicer-2.7.2+linux-x64-GTK3-202402291307/prusa-slicer",
+          "--export-gcode",
+          "--load",
+          "/workspace/scratch/211450b1fed0/slopCAD/tools/slicer-evaluation-06.ini",
+          "--center",
+          "200,200",
+          "--output",
+          "/workspace/scratch/211450b1fed0/slopCAD/build/guard-extension-order-investigation/guard-extension-threads2-repeat2.gcode",
+          "--threads",
+          "2",
+          "/workspace/scratch/211450b1fed0/slopCAD/projects/tool-handling-systems/indexed-file-guard/guard-extension.stl"
+        ],
+        "returncode": 0,
+        "elapsed_seconds": 2.7981648009999844,
+        "source_stl_sha256": "2ff837ba0ad53dacbb1c789bda8958f54321997041772e6fc60d5c0cdd502525",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "gcode_sha256": "49d374a482472d552018ffe4ca65bb99f09f3b4f183172b4d6cf30fd437e0723",
+        "deposited_path_sha256": "ef41ec036932ca232fcf6ed7c8ef90b1523592c6cd4ce4d35d8f5c926feb0e09",
+        "matches_local": true,
+        "matches_hosted": false,
+        "slicer_estimated_time": "3h 12m 15s"
+      },
+      {
+        "repetition": 3,
+        "threads": 2,
+        "command": [
+          "/workspace/scratch/211450b1fed0/slopCAD/build/toolchain/prusaslicer-2.7.2/PrusaSlicer-2.7.2+linux-x64-GTK3-202402291307/prusa-slicer",
+          "--export-gcode",
+          "--load",
+          "/workspace/scratch/211450b1fed0/slopCAD/tools/slicer-evaluation-06.ini",
+          "--center",
+          "200,200",
+          "--output",
+          "/workspace/scratch/211450b1fed0/slopCAD/build/guard-extension-order-investigation/guard-extension-threads2-repeat3.gcode",
+          "--threads",
+          "2",
+          "/workspace/scratch/211450b1fed0/slopCAD/projects/tool-handling-systems/indexed-file-guard/guard-extension.stl"
+        ],
+        "returncode": 0,
+        "elapsed_seconds": 2.5854823540003053,
+        "source_stl_sha256": "2ff837ba0ad53dacbb1c789bda8958f54321997041772e6fc60d5c0cdd502525",
+        "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+        "gcode_sha256": "b0f58bdb8903e5b9e08f626bcff49ee310ef8a47d894576f024a9fc12aec66bd",
+        "deposited_path_sha256": "ef41ec036932ca232fcf6ed7c8ef90b1523592c6cd4ce4d35d8f5c926feb0e09",
+        "matches_local": true,
+        "matches_hosted": false,
+        "slicer_estimated_time": "3h 12m 15s"
+      }
+    ]
+  },
+  "local_visual_inspection": {
+    "date": "2026-12-09",
+    "reviewers": [
+      "Specialist A",
+      "Supervising parent"
+    ],
+    "image": "guard-extension-island-order-comparison.png",
+    "image_sha256": "77a79c9f34761dae256f7a5b5f50ff87313941036898b54242ef526038525feb",
+    "scope": "Eight panels of the exact four differing deposited layers and actual non-extruding XY travel were locally inspected. Main-shell and rim-island order changes are visible. This is not a claim of equal timing/cooling, machine safety or physical quality."
+  },
+  "disposition": "REJECTED_ORDERED_IDENTITY_RETAINED_AS_DEVELOPMENT_EVIDENCE; accepted baseline and strict gate unchanged",
+  "conclusion": "All 508 layers have equal directed deposited-segment multisets at declared precision; only four layer orderings differ, each moving the same 15-segment rim island from last to first. Three fresh single-thread and three fresh two-thread local slices reproduce the original reviewed ordered identity. Local repetition does not isolate the underlying parallel/environment cause or prove future hosted determinism. A global one-thread comparison and fresh hosted qualification are separate work."
+}

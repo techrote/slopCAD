@@ -93,6 +93,12 @@ For the locally inspected deposited-path identities, use the same official
 PrusaSlicer 2.7.2 Linux archive as the workflow. The installer authenticates the
 archive against its locally observed SHA-256 and reuses an existing installation
 only after matching its archived files. This hash is not an upstream signature.
+The slicing command fixes `--threads 1`. A hosted two-thread run changed island
+ordering in six of the 106 slices, despite identical deposited segment sets.
+Single-thread probes reproduced the original inspected ordered paths. The fixed
+local identities remain unchanged; the hosted workflow must still pass its
+strict ordered-path gate. Matching deposition does not establish equivalent
+travel, cooling, machine commands or physical results.
 On Linux, with the slicer's shared-library dependencies installed:
 
 ```sh
