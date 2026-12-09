@@ -29,5 +29,29 @@
       "correction": "Use a measured 4 mm shank / 7 mm AF nut envelope, larger guide/post geometry and 4.2/4.4/4.6 mm versus 7.15/7.3/7.45 mm coupons. Preserve the annular-face test and actual nut bearing."
     }
   ],
-  "limitations": "Rejected geometry is not a retained qualified product. Corrected source must be executed and requalified independently."
+  "limitations": "Rejected geometry is not a retained qualified product. Corrected source must be executed and requalified independently.",
+  "second_candidate": {
+    "source_commit": "80dc03731c3d691e3381e015f897f88ef5a68b83",
+    "run_id": 48192411552,
+    "job_id": 147923391423,
+    "artifact_sha256": "ab57aea009a95efd594b17466e659e513015bbc24f6fb82f30394768296ad9d3",
+    "passing_variants": [
+      "square-fork-nest",
+      "pcb-slide-cradle",
+      "corner-clamp-fixture",
+      "fit-and-window-coupons"
+    ],
+    "measured_pcb_board_contact_mm2": 171.04000000000008,
+    "measured_component_gap_mm": 2.3999999999999986,
+    "measured_carriage_contact_mm2": [
+      768.0,
+      768.0
+    ],
+    "rejection": {
+      "variant": "micrometer-frame-cradle",
+      "error": "frame-cradle exposed face Z5.40000: isolated face/section feature is only 1.0000 mm",
+      "mesh_inspection": "Eight isolated right-triangular exposed floor patches, each 0.5 mm2 with 1 mm legs, where faceted guard toes met square base corners",
+      "correction": "Use flush square guard toes. Keep all exposed-face checks unchanged."
+    }
+  }
 }

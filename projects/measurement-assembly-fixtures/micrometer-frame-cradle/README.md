@@ -58,3 +58,14 @@ Confirm three-point contact and sensitive-part gaps on the physical print before
 storage. Do not tighten the spindle onto a printed feature to retain the tool.
 Do not add unmodelled foam or adhesive underneath just one support. This object
 has no metrology, calibration, transport-retention or drop-protection rating.
+
+## Stability and physical loading
+
+The instrument is supported by its rigid frame under gravity only. Confirm that
+the actual centre of mass projects inside the three contact patches; a heavy
+thimble or unusual frame can tip a tool despite adequate geometric clearance.
+The declared frame and sensitive-part envelopes are clearance witnesses, not
+a material-density or inertia model. Loaded balance and creep require a real
+instrument and representative print. The guard toes are flush with the base;
+this removes the tiny triangular exposed floor ledges found in the second
+candidate without changing the instrument clearance envelope.

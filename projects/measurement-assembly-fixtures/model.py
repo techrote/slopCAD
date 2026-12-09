@@ -191,12 +191,14 @@ def micrometer_cradle(p):
               block(2*s,b+s+d["front"],z,a,(d["front"]-b-s)/2),
               block(d["end"]-a,2*s,z,(d["end"]+a)/2,p["arm_contact_y"]))
     gh=p["height"]-z;w=p["wall"]
-    guards=[block(2*(a+s),w,gh+.05,0,-b-s+w/2,z-.05,1),
-            block(w,b+s+d["front"],gh+.05,-a-s+w/2,(d["front"]-b-s)/2,z-.05,1),
-            block(w,b+s+d["front"],gh+.05,a+s-w/2,(d["front"]-b-s)/2,z-.05,1),
-            block(2*s,w,gh+.05,-a,d["front"]-w/2,z-.05,1),
-            block(2*s,w,gh+.05,a,d["front"]-w/2,z-.05,1),
-            block(w,2*s,gh+.05,d["end"]-w/2,p["arm_contact_y"],z-.05,1)]
+    # Flush square guard toes cover the matching base. Faceting these corners
+    # left isolated 1 mm triangular ledges on the exposed floor (run 48192411552).
+    guards=[block(2*(a+s),w,gh+.05,0,-b-s+w/2,z-.05),
+            block(w,b+s+d["front"],gh+.05,-a-s+w/2,(d["front"]-b-s)/2,z-.05),
+            block(w,b+s+d["front"],gh+.05,a+s-w/2,(d["front"]-b-s)/2,z-.05),
+            block(2*s,w,gh+.05,-a,d["front"]-w/2,z-.05),
+            block(2*s,w,gh+.05,a,d["front"]-w/2,z-.05),
+            block(w,2*s,gh+.05,d["end"]-w/2,p["arm_contact_y"],z-.05)]
     body=join(body,*guards)
     # Clear the sleeve route through the right guard while keeping a lower sill.
     body=body.cut(block(w+2,2*p["sensitive_half_width"]+2*p["instrument_clearance"],p["height"],
