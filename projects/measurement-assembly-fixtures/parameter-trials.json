@@ -1,0 +1,57 @@
+{
+  "family": "measurement-assembly-fixtures",
+  "cases": [
+    {
+      "id": "longer-square-with-wider-blade-and-raised-rest",
+      "variant": "square-fork-nest",
+      "overrides": {
+        "blade_length": 185,
+        "blade_width": 28,
+        "stock_width": 28,
+        "stock_length": 110,
+        "blade_face_offset": 4,
+        "rest_y": 24,
+        "rest_rise": 5.4,
+        "height": 26
+      },
+      "expect": "pass",
+      "purpose": "Change the instrument envelope, independent support offset and access guard height; requalify actual exported geometry and contact."
+    },
+    {
+      "id": "longer-wider-pcb-with-deeper-components",
+      "variant": "pcb-slide-cradle",
+      "overrides": {
+        "board_length": 140,
+        "board_width": 90,
+        "post_rise": 9,
+        "component_drop": 6,
+        "post_bolt_length": 20
+      },
+      "expect": "pass",
+      "purpose": "Exercise rail travel, wider board edge positions and deeper component clearance with a measured longer post fastener."
+    },
+    {
+      "id": "reject-pcb-component-collision",
+      "variant": "pcb-slide-cradle",
+      "overrides": {
+        "component_drop": 7
+      },
+      "expect": "reject",
+      "purpose": "Reject a board underside envelope that approaches the moving crossbar too closely.",
+      "error_contains": "Board underside envelope reaches the carriage"
+    },
+    {
+      "id": "reject-thin-clamp-window-posts",
+      "variant": "corner-clamp-fixture",
+      "overrides": {
+        "clamp_stations": [
+          40,
+          64
+        ]
+      },
+      "expect": "reject",
+      "purpose": "Reject close access windows that cut away the structural wall post.",
+      "error_contains": "Clamp windows leave thin wall posts"
+    }
+  ]
+}
