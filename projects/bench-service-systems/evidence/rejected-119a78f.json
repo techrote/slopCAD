@@ -1,0 +1,30 @@
+{
+  "status": "REJECTED_CANDIDATE",
+  "source_sha": "119a78f0c537a4a76962ee4d6392e298a3c7f514",
+  "run_id": 48189094053,
+  "artifact_id": 16230237191,
+  "artifact_sha256": "a1048d652c25d7d44f83b755e74cc55659e310d02e635ba001dc5d38a31b85a0",
+  "findings": [
+    {
+      "part": "cable-loom-comb",
+      "mesh_sha256": "c9e5f651adf4aafe0ee6aadfdd3e69961e343ab7b5a8fd2fab3f565e6547e2d4",
+      "recorded_failure": "minimum_intervoid_solid_web_mm=1.6077 below 5 at 0.002",
+      "requirement": "5 mm structural solid web",
+      "diagnosis": "The lower diagonal end cap was centred above the root, leaving a shallow connection and a narrow triangular neck between windows.",
+      "correction": "Bury the lower and upper diagonal end caps within the adjoining root and top rail; retain the 5 mm measurement target."
+    },
+    {
+      "part": "abrasive-folio-base",
+      "mesh_sha256": "3e4f92104da31fe8fb7371a95eb0cd6ade0e9b036a3d9f26d2eaeafe8e8728c7",
+      "body_side_x_abs_mm": 70.5,
+      "ledge_top_z_mm": 6,
+      "actual_left_projection_mm": 0.5999984741210938,
+      "actual_right_projection_mm": 0.5999984741210938,
+      "actual_area_per_top_band_mm2": 35.999908447265625,
+      "requirement": "1.3 mm intended top/bottom face feature width",
+      "measurement": "Authenticated binary STL: each top band consists of two horizontal triangles at Z=6, wholly outside the measured body-side X envelope above the step. Outer absolute X=71.0999984741211; actual projection is its difference from 70.5.",
+      "correction": "Make the foot projection explicit with a 1.6 mm default; independently measure both exterior bands on their top and bed faces, with an intentionally rejected 0.6 mm export."
+    }
+  ],
+  "scope": "Historical failure evidence, not qualification of later geometry or physical printed performance."
+}

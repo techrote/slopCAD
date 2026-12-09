@@ -1,0 +1,62 @@
+{
+  "family": "bench-service-systems",
+  "cases": [
+    {
+      "id": "compact-spool-and-smaller-axle",
+      "variant": "spool-payout-cradle",
+      "overrides": {
+        "spool_width": 36,
+        "spool_diameter": 60,
+        "spool_hub_diameter": 14,
+        "axle_af": 9,
+        "axis_height": 45,
+        "cradle_clearance": 0.45,
+        "keeper_side_clearance": 0.35
+      },
+      "expect": "pass",
+      "purpose": "Qualify a materially different small-spool, hub, axle and bearing configuration, including actual support and end-retainer assembly."
+    },
+    {
+      "id": "wider-sheet-thicker-stacks",
+      "variant": "abrasive-sheet-folio",
+      "overrides": {
+        "sheet_width": 125,
+        "sheet_height": 150,
+        "stack_thickness": 10,
+        "grade_bays": 3
+      },
+      "expect": "pass",
+      "purpose": "Qualify wider/taller cut sheets, thicker grade stacks and a different bay count while checking real separator seating and usable stack volumes."
+    },
+    {
+      "id": "reject-weak-pour-wall",
+      "variant": "pour-sort-pan",
+      "overrides": {
+        "wall": 1.6
+      },
+      "expect": "reject",
+      "error_contains": "Pan structural walls must be at least 3.2 mm",
+      "purpose": "Reject thin pouring cheeks and basin walls before generating a fragile product."
+    },
+    {
+      "id": "reject-overlapping-cable-slots",
+      "variant": "cable-loom-stand",
+      "overrides": {
+        "slot_pitch": 10
+      },
+      "expect": "reject",
+      "error_contains": "Adjacent cable slots must retain at least 5.0 mm",
+      "purpose": "Reject crowded open channels that remove the material needed between cable teeth."
+    },
+    {
+      "id": "reject-thin-folio-foot-ledge",
+      "variant": "abrasive-sheet-folio",
+      "overrides": {
+        "base_ledge_projection": 0.6
+      },
+      "expect": "reject",
+      "error_contains": "Actual exposed folio foot ledge",
+      "purpose": "Generate and independently reject a 0.6 mm exposed exterior ledge from the final STL horizontal faces; the nominal source setting is admitted so closed-cavity checks cannot mask this feature."
+    }
+  ]
+}

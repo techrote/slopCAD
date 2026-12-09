@@ -1,0 +1,37 @@
+{
+  "comb_width": 158,
+  "comb_thickness": 8,
+  "comb_height": 100,
+  "cable_diameters": [
+    4,
+    4,
+    6,
+    6,
+    8,
+    8
+  ],
+  "cable_radial_clearance": 0.75,
+  "slot_pitch": 22,
+  "slot_depth": 20,
+  "rail_height": 28,
+  "seat_depth": 14,
+  "post_width": 10,
+  "centre_post_width": 12,
+  "strut_width": 8,
+  "root_corners": [
+    1.8,
+    1.8,
+    3,
+    1.8
+  ],
+  "base_floor": 6,
+  "base_depth": 96,
+  "base_margin": 10,
+  "receiver_wall": 7,
+  "clearance": 0.35,
+  "lead": 0.6,
+  "assessment_cable_mass_each_g": 40,
+  "assessment_pull_force_n": 0.5,
+  "assessment_printed_mass_g": 120,
+  "assessment_tail_offset_y_mm": 15
+}

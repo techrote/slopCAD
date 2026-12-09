@@ -1,0 +1,597 @@
+{
+  "source_commit": "0ae0e4ba62cd3a7bc35feb684c560678fcec1b31",
+  "source_run": 48192214722,
+  "job_id": 147922836677,
+  "artifact_id": 16230619813,
+  "archive_bytes": 31295418,
+  "archive_sha256": "3b899c923fd4c67f24ad55be19a7068864b4900b6bfedfbf24b15614d89e8d17",
+  "product_count": 4,
+  "variant_count": 5,
+  "export_entries": 11,
+  "models": [
+    {
+      "variant": "fit-coupons",
+      "part": "socket-drive-fit-ladder",
+      "stl_sha256": "8b41b9b39d093eb3f1c8267e2a2acc9ccbf0eb0a39f9a8d95ff78244c02c7be5",
+      "step_sha256": "613452a33280fc4fb90fa2a8482d5500426e6ef1bb35dda3cbf722dfd14f33e7",
+      "dimensions_mm": [
+        120.0,
+        24.0,
+        14.0000001
+      ],
+      "volume_mm3": 15087.239750000004,
+      "same_stl_as_first_candidate": true,
+      "quantity": 1
+    },
+    {
+      "variant": "fit-coupons",
+      "part": "l-key-entry-coupon",
+      "stl_sha256": "f6c70db3da67be0386baf33e8443e53ca6b6e15e066d16dc29ee84efbf49d8df",
+      "step_sha256": "808e1da8dde69f2eeeb5a32ac1796a42cc6342e74e0b24421ecd498f7dc2b469",
+      "dimensions_mm": [
+        43.24,
+        65.0,
+        56.0
+      ],
+      "volume_mm3": 41255.4116602418,
+      "same_stl_as_first_candidate": false,
+      "quantity": 1
+    },
+    {
+      "variant": "fit-coupons",
+      "part": "plier-yoke-section",
+      "stl_sha256": "bd26e7b6403e452bf0e9f9bed0b1d75033c8b7d9cede7335f828b45431df6e3d",
+      "step_sha256": "8305431b1a1bad3d82c6be771fdd5ff203aa094e33eb63935188f578e3144aeb",
+      "dimensions_mm": [
+        38.0,
+        22.0,
+        18.0
+      ],
+      "volume_mm3": 10259.999999999998,
+      "same_stl_as_first_candidate": true,
+      "quantity": 1
+    },
+    {
+      "variant": "fit-coupons",
+      "part": "track-fit-receiver",
+      "stl_sha256": "7a8e9023c5d5e2797373e1aefda0ccaa1b5e028729b8107d03217748049582d3",
+      "step_sha256": "1433ad37110d7016712057709a872319fae59789bb561f6b8bcb6a8052e33b7b",
+      "dimensions_mm": [
+        72.0,
+        30.0,
+        7.95
+      ],
+      "volume_mm3": 11847.742268384702,
+      "same_stl_as_first_candidate": true,
+      "quantity": 1
+    },
+    {
+      "variant": "fit-coupons",
+      "part": "track-fit-slider",
+      "stl_sha256": "cdd164c8bde438e8dabed93325a3d82674a5546c1234df3db7a0965829635058",
+      "step_sha256": "9f73de91a5808e210a40030a29e20965cc9c5d1307e024638fb896835f149675",
+      "dimensions_mm": [
+        20.0,
+        26.0,
+        8.4
+      ],
+      "volume_mm3": 2040.48,
+      "same_stl_as_first_candidate": true,
+      "quantity": 1
+    },
+    {
+      "variant": "open-throat-plier-rack",
+      "part": "plier-rack",
+      "stl_sha256": "0e534784ea5672692d93f6985118b6136c4a7b0fdcecb375f9fe8ff8d0d8e0c0",
+      "step_sha256": "e9fd871e668c6e1e0268c6772b8bff3fc4d5ae8154e8136a9614ed1174deb371",
+      "dimensions_mm": [
+        180.0,
+        210.0,
+        22.0
+      ],
+      "volume_mm3": 170731.99999999988,
+      "same_stl_as_first_candidate": true,
+      "quantity": 1
+    },
+    {
+      "variant": "rotary-cutter-vault",
+      "part": "cutter-vault",
+      "stl_sha256": "24dd26ec50821d91b3d027547908b09e1fc312f5a7f691466b641adfd170e5c4",
+      "step_sha256": "b42c99ed180113863f1e4ebe30b243c88ff76edf4d79c0eddee9be7640b814e9",
+      "dimensions_mm": [
+        168.0,
+        110.0,
+        28.650000000000002
+      ],
+      "volume_mm3": 169209.6873817042,
+      "same_stl_as_first_candidate": false,
+      "quantity": 1
+    },
+    {
+      "variant": "rotary-cutter-vault",
+      "part": "sliding-cover",
+      "stl_sha256": "c470fd0cec225c89c1d459cafb32f5ca11aac6e1b400368e83a15e1a58ffa841",
+      "step_sha256": "d7b2ef25f714a28f383f83dc343a963dfb54acd9dd2707f964adb724a3c6c1c9",
+      "dimensions_mm": [
+        168.0,
+        122.0,
+        8.4
+      ],
+      "volume_mm3": 59686.080000000016,
+      "same_stl_as_first_candidate": true,
+      "quantity": 1
+    },
+    {
+      "variant": "side-entry-l-key-dock",
+      "part": "l-key-dock",
+      "stl_sha256": "e2b9f2bef70508645d2b7dffb6645ea283bbfffc39a6c4e64f6839fc3fec2f90",
+      "step_sha256": "511a855de15a59f261d693cdcd2c45b7fd9e3e9e92b91132845999897770339f",
+      "dimensions_mm": [
+        115.24,
+        65.0,
+        56.0
+      ],
+      "volume_mm3": 111135.05516011502,
+      "same_stl_as_first_candidate": false,
+      "quantity": 1
+    },
+    {
+      "variant": "socket-post-cassette",
+      "part": "socket-cassette",
+      "stl_sha256": "6ab29078b93dc5221098d0439606d6d1ae3641e2b0b8e292036cfa51ec68d978",
+      "step_sha256": "6d079fbf0cc97b9a5de3f86330070ee0017d43325bfe03d7f02bdd251ea8080d",
+      "dimensions_mm": [
+        123.0,
+        70.0,
+        16.0000001
+      ],
+      "volume_mm3": 43295.330062482804,
+      "same_stl_as_first_candidate": true,
+      "quantity": 1
+    },
+    {
+      "variant": "socket-post-cassette",
+      "part": "socket-nest",
+      "stl_sha256": "9d9a563aec890e4e24bc37738624151277250b706cca277485b119c4be0c35ac",
+      "step_sha256": "81b4be262bd0280ebe8cfcc9f70439bba79ca9d2f9aaf983365abf2f8007635c",
+      "dimensions_mm": [
+        130.90000000000003,
+        77.9,
+        8.0
+      ],
+      "volume_mm3": 41568.73619966102,
+      "same_stl_as_first_candidate": true,
+      "quantity": 1
+    }
+  ],
+  "changed_stl_parts_from_a71": [
+    "l-key-entry-coupon",
+    "cutter-vault",
+    "l-key-dock"
+  ],
+  "gcodes": [
+    {
+      "variant": "fit-coupons",
+      "part": "socket-drive-fit-ladder",
+      "supports_enabled": false,
+      "source_stl_sha256": "8b41b9b39d093eb3f1c8267e2a2acc9ccbf0eb0a39f9a8d95ff78244c02c7be5",
+      "gcode_sha256": "5bbf74cbfe69d6da24b60c771d54727c024280429031e0cb4f5b5454c43af59c",
+      "support_path_mm": 0,
+      "support_role_annotations": 0,
+      "filament_g": "16.08",
+      "estimated_time": "57m 46s",
+      "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+    },
+    {
+      "variant": "fit-coupons",
+      "part": "socket-drive-fit-ladder",
+      "supports_enabled": true,
+      "source_stl_sha256": "8b41b9b39d093eb3f1c8267e2a2acc9ccbf0eb0a39f9a8d95ff78244c02c7be5",
+      "gcode_sha256": "a5ae85b3c2998afa8e73226c3cc3ffae4436aa97de515e2105d6ac24b9f00a00",
+      "support_path_mm": 0,
+      "support_role_annotations": 0,
+      "filament_g": "16.08",
+      "estimated_time": "57m 46s",
+      "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+    },
+    {
+      "variant": "fit-coupons",
+      "part": "l-key-entry-coupon",
+      "supports_enabled": false,
+      "source_stl_sha256": "f6c70db3da67be0386baf33e8443e53ca6b6e15e066d16dc29ee84efbf49d8df",
+      "gcode_sha256": "94eb18537cbe2b0f2266e7282d628bc6abcc3efbf20c829d89336be2b513a8ef",
+      "support_path_mm": 0,
+      "support_role_annotations": 0,
+      "filament_g": "35.53",
+      "estimated_time": "1h 39m 33s",
+      "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+    },
+    {
+      "variant": "fit-coupons",
+      "part": "l-key-entry-coupon",
+      "supports_enabled": true,
+      "source_stl_sha256": "f6c70db3da67be0386baf33e8443e53ca6b6e15e066d16dc29ee84efbf49d8df",
+      "gcode_sha256": "6b14b24502c21d5e32cba4478812cf5a11308ee159d2c396c5811f5a2cfc31b5",
+      "support_path_mm": 0,
+      "support_role_annotations": 0,
+      "filament_g": "35.53",
+      "estimated_time": "1h 39m 33s",
+      "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+    },
+    {
+      "variant": "fit-coupons",
+      "part": "plier-yoke-section",
+      "supports_enabled": false,
+      "source_stl_sha256": "bd26e7b6403e452bf0e9f9bed0b1d75033c8b7d9cede7335f828b45431df6e3d",
+      "gcode_sha256": "8659bb55b6f5e880d3e6b22165dab217750d048b83927d320ef45f309ac5dca8",
+      "support_path_mm": 0,
+      "support_role_annotations": 0,
+      "filament_g": "10.13",
+      "estimated_time": "27m 25s",
+      "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+    },
+    {
+      "variant": "fit-coupons",
+      "part": "plier-yoke-section",
+      "supports_enabled": true,
+      "source_stl_sha256": "bd26e7b6403e452bf0e9f9bed0b1d75033c8b7d9cede7335f828b45431df6e3d",
+      "gcode_sha256": "e1463e83e0a36e975e92c3b96675c08d6750f137426d6e81a2aeb461b2921238",
+      "support_path_mm": 0,
+      "support_role_annotations": 0,
+      "filament_g": "10.13",
+      "estimated_time": "27m 25s",
+      "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+    },
+    {
+      "variant": "fit-coupons",
+      "part": "track-fit-receiver",
+      "supports_enabled": false,
+      "source_stl_sha256": "7a8e9023c5d5e2797373e1aefda0ccaa1b5e028729b8107d03217748049582d3",
+      "gcode_sha256": "286004d9a990c717f1e02eff84229f2896579eebcbba4a595c6c76392e4e7977",
+      "support_path_mm": 0,
+      "support_role_annotations": 0,
+      "filament_g": "14.18",
+      "estimated_time": "37m 45s",
+      "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+    },
+    {
+      "variant": "fit-coupons",
+      "part": "track-fit-receiver",
+      "supports_enabled": true,
+      "source_stl_sha256": "7a8e9023c5d5e2797373e1aefda0ccaa1b5e028729b8107d03217748049582d3",
+      "gcode_sha256": "6bdc3283743c9454db28e3e82f08449a0c02f849627c51619aba9cb29d544534",
+      "support_path_mm": 0,
+      "support_role_annotations": 0,
+      "filament_g": "14.18",
+      "estimated_time": "37m 45s",
+      "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+    },
+    {
+      "variant": "fit-coupons",
+      "part": "track-fit-slider",
+      "supports_enabled": false,
+      "source_stl_sha256": "cdd164c8bde438e8dabed93325a3d82674a5546c1234df3db7a0965829635058",
+      "gcode_sha256": "17e774c003e5ad49f8b0ffb182e778ab015e737517250a26a1c74450870b58a2",
+      "support_path_mm": 0,
+      "support_role_annotations": 0,
+      "filament_g": "2.49",
+      "estimated_time": "7m 6s",
+      "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+    },
+    {
+      "variant": "fit-coupons",
+      "part": "track-fit-slider",
+      "supports_enabled": true,
+      "source_stl_sha256": "cdd164c8bde438e8dabed93325a3d82674a5546c1234df3db7a0965829635058",
+      "gcode_sha256": "e6ae549c8de02a4705a4d67b2170950c6287251e6cbf07c699194ce782e1377a",
+      "support_path_mm": 0,
+      "support_role_annotations": 0,
+      "filament_g": "2.49",
+      "estimated_time": "7m 6s",
+      "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+    },
+    {
+      "variant": "open-throat-plier-rack",
+      "part": "plier-rack",
+      "supports_enabled": false,
+      "source_stl_sha256": "0e534784ea5672692d93f6985118b6136c4a7b0fdcecb375f9fe8ff8d0d8e0c0",
+      "gcode_sha256": "ac2413ab3f28fa2e65c78e42481704bbd6cfc289700bb73c53914dda69ea2985",
+      "support_path_mm": 0,
+      "support_role_annotations": 0,
+      "filament_g": "167.47",
+      "estimated_time": "7h 24m 32s",
+      "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+    },
+    {
+      "variant": "open-throat-plier-rack",
+      "part": "plier-rack",
+      "supports_enabled": true,
+      "source_stl_sha256": "0e534784ea5672692d93f6985118b6136c4a7b0fdcecb375f9fe8ff8d0d8e0c0",
+      "gcode_sha256": "b5955e101a31bd1b51da11533b0bf90ec7ee4556b9deed73aa74db0b8f7f7c93",
+      "support_path_mm": 0,
+      "support_role_annotations": 0,
+      "filament_g": "167.47",
+      "estimated_time": "7h 24m 32s",
+      "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+    },
+    {
+      "variant": "rotary-cutter-vault",
+      "part": "cutter-vault",
+      "supports_enabled": false,
+      "source_stl_sha256": "24dd26ec50821d91b3d027547908b09e1fc312f5a7f691466b641adfd170e5c4",
+      "gcode_sha256": "d593625bfa39e170c29fba226fbc4aaf9c895295a5c4ee38059b2361ba9a2a92",
+      "support_path_mm": 0,
+      "support_role_annotations": 0,
+      "filament_g": "160.49",
+      "estimated_time": "7h 36m 48s",
+      "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+    },
+    {
+      "variant": "rotary-cutter-vault",
+      "part": "cutter-vault",
+      "supports_enabled": true,
+      "source_stl_sha256": "24dd26ec50821d91b3d027547908b09e1fc312f5a7f691466b641adfd170e5c4",
+      "gcode_sha256": "ae99c9380e8c819778e1f0667a050ff424e59a4482b6837a16606d863457ff29",
+      "support_path_mm": 0,
+      "support_role_annotations": 0,
+      "filament_g": "160.49",
+      "estimated_time": "7h 36m 48s",
+      "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+    },
+    {
+      "variant": "rotary-cutter-vault",
+      "part": "sliding-cover",
+      "supports_enabled": false,
+      "source_stl_sha256": "c470fd0cec225c89c1d459cafb32f5ca11aac6e1b400368e83a15e1a58ffa841",
+      "gcode_sha256": "48feaf56271e770c29c7a0fbb565170aa6fe089af5b59920830fe90be5de3be8",
+      "support_path_mm": 0,
+      "support_role_annotations": 0,
+      "filament_g": "68.63",
+      "estimated_time": "2h 44m 29s",
+      "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+    },
+    {
+      "variant": "rotary-cutter-vault",
+      "part": "sliding-cover",
+      "supports_enabled": true,
+      "source_stl_sha256": "c470fd0cec225c89c1d459cafb32f5ca11aac6e1b400368e83a15e1a58ffa841",
+      "gcode_sha256": "584da68c2a95f561c7edafbc545d83aaa3c8422f4ba02511a16a69a7f9ae4ebf",
+      "support_path_mm": 0,
+      "support_role_annotations": 0,
+      "filament_g": "68.63",
+      "estimated_time": "2h 44m 29s",
+      "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+    },
+    {
+      "variant": "side-entry-l-key-dock",
+      "part": "l-key-dock",
+      "supports_enabled": false,
+      "source_stl_sha256": "e2b9f2bef70508645d2b7dffb6645ea283bbfffc39a6c4e64f6839fc3fec2f90",
+      "gcode_sha256": "053b0ce42c33449aa597063b99920174dfff011e53860760060db749f50e7f9f",
+      "support_path_mm": 0,
+      "support_role_annotations": 0,
+      "filament_g": "89.77",
+      "estimated_time": "4h 3m 47s",
+      "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+    },
+    {
+      "variant": "side-entry-l-key-dock",
+      "part": "l-key-dock",
+      "supports_enabled": true,
+      "source_stl_sha256": "e2b9f2bef70508645d2b7dffb6645ea283bbfffc39a6c4e64f6839fc3fec2f90",
+      "gcode_sha256": "0a8b766a319862b21a1a814c48f7845f3d351b3386de90f51f34df6bb186006f",
+      "support_path_mm": 0,
+      "support_role_annotations": 0,
+      "filament_g": "89.77",
+      "estimated_time": "4h 3m 47s",
+      "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+    },
+    {
+      "variant": "socket-post-cassette",
+      "part": "socket-cassette",
+      "supports_enabled": false,
+      "source_stl_sha256": "6ab29078b93dc5221098d0439606d6d1ae3641e2b0b8e292036cfa51ec68d978",
+      "gcode_sha256": "34885461c0786ad12877f4a81be7917883945df1610a58245b47e5cb22b3ad34",
+      "support_path_mm": 0,
+      "support_role_annotations": 0,
+      "filament_g": "41.62",
+      "estimated_time": "2h 5m 36s",
+      "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+    },
+    {
+      "variant": "socket-post-cassette",
+      "part": "socket-cassette",
+      "supports_enabled": true,
+      "source_stl_sha256": "6ab29078b93dc5221098d0439606d6d1ae3641e2b0b8e292036cfa51ec68d978",
+      "gcode_sha256": "c8d93f9bcfa8fd987ccd9c955797cd0c2dc229cc6ecfe4544182eb30471304e0",
+      "support_path_mm": 0,
+      "support_role_annotations": 0,
+      "filament_g": "41.62",
+      "estimated_time": "2h 5m 36s",
+      "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+    },
+    {
+      "variant": "socket-post-cassette",
+      "part": "socket-nest",
+      "supports_enabled": false,
+      "source_stl_sha256": "9d9a563aec890e4e24bc37738624151277250b706cca277485b119c4be0c35ac",
+      "gcode_sha256": "92623dc7f0db708d1f8689dfc3eef7e7e612de20ae6e6b055d2e26e6640ec0e2",
+      "support_path_mm": 0,
+      "support_role_annotations": 0,
+      "filament_g": "42.84",
+      "estimated_time": "1h 43m 47s",
+      "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+    },
+    {
+      "variant": "socket-post-cassette",
+      "part": "socket-nest",
+      "supports_enabled": true,
+      "source_stl_sha256": "9d9a563aec890e4e24bc37738624151277250b706cca277485b119c4be0c35ac",
+      "gcode_sha256": "16ce560cc9bf84f70d80b587a8c70cf89b9ae7bfb4a4fa111cb08d54fd4ae18b",
+      "support_path_mm": 0,
+      "support_role_annotations": 0,
+      "filament_g": "42.84",
+      "estimated_time": "1h 43m 47s",
+      "profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86"
+    }
+  ],
+  "slicer_version": "PrusaSlicer-2.7.2+UNKNOWN based on Slic3r (with GUI support)",
+  "slicer_profile_sha256": "b7bfece0f49247b20d7f09096fd17e3dfa2f8be1e8272196b11807c5a58a0b86",
+  "profile_unchanged_from_first_candidate": true,
+  "vault_wall_footprint": {
+    "bed_area_mm2": 18448.0,
+    "boundary_tolerance_mm": 0.005,
+    "projected_area_mm2": 18448.0,
+    "projected_area_outside_bed_buffer_mm2": 0.0
+  },
+  "minimum_actual_v_rest_top_land_mm": 2.657358169555664,
+  "actual_cover_bearing_area_mm2": 1097.6011962890625,
+  "track_flanks": [
+    {
+      "measured_normal_side_clearance_mm": 0.34999434731083184,
+      "rail_centre_x_mm": -78.0
+    },
+    {
+      "measured_normal_side_clearance_mm": 0.3499943473108318,
+      "rail_centre_x_mm": 78.0
+    }
+  ],
+  "visual_review": {
+    "reviewer_kind": "AI CAD specialist",
+    "scope": "Actual exported-triangle renders and selected real deposited-layer plots; physical printing and real-tool fit remain untested.",
+    "new_candidate_inspected_plots": [
+      {
+        "path": "build/industrial-fabrication-002/previews/tool-access-systems--side-entry-l-key-dock.png",
+        "sha256": "478f126a8152fc06369b4651238a54381513a26912abe458a7c8fc5ff06065b8"
+      },
+      {
+        "path": "build/industrial-fabrication-002/review/tool-access-systems/tool-access-systems--fit-coupons--l-key-entry-coupon--critical-1.png",
+        "sha256": "3a0cf5c99417f356839fdfe44c3a369e25501797aa5339b41583a10775523eb7"
+      },
+      {
+        "path": "build/industrial-fabrication-002/review/tool-access-systems/tool-access-systems--fit-coupons--l-key-entry-coupon--critical-2.png",
+        "sha256": "968dc4fb7ac1d5f9eafb617163c43a6a2bfef7cc562eb9ba800340e23f05851a"
+      },
+      {
+        "path": "build/industrial-fabrication-002/review/tool-access-systems/tool-access-systems--fit-coupons--l-key-entry-coupon--critical-3.png",
+        "sha256": "dc0f76be5d18e9f229d6191d193e7ca255682b90f48d404d2d04592d4d57ca4a"
+      },
+      {
+        "path": "build/industrial-fabrication-002/review/tool-access-systems/tool-access-systems--rotary-cutter-vault--cutter-vault--critical-1.png",
+        "sha256": "6926c28125d3ece8394e32e9d157ffc6d2173cb9ff9732c37ab74429d3ff6292"
+      },
+      {
+        "path": "build/industrial-fabrication-002/review/tool-access-systems/tool-access-systems--rotary-cutter-vault--cutter-vault--critical-2.png",
+        "sha256": "fc892806a46000a51dad4f72254f0f8fc7cdce8489798ff3d5135dbce8e5adce"
+      },
+      {
+        "path": "build/industrial-fabrication-002/review/tool-access-systems/tool-access-systems--rotary-cutter-vault--cutter-vault--critical-3.png",
+        "sha256": "55f080d36904b46ca84081a08e8ea02b98e6097dc15352225af734225c2273f4"
+      },
+      {
+        "path": "build/industrial-fabrication-002/review/tool-access-systems/tool-access-systems--side-entry-l-key-dock--l-key-dock--critical-1.png",
+        "sha256": "b84c59fb3fa1e86c2b4da3e5cb132f73f16f890059ba1feb1b235289e31c8399"
+      },
+      {
+        "path": "build/industrial-fabrication-002/review/tool-access-systems/tool-access-systems--side-entry-l-key-dock--l-key-dock--critical-2.png",
+        "sha256": "8b5374efecdcee3b6e54fe6b74e1041e80e4a41dfef71fa71c5ece794f5dfd0c"
+      },
+      {
+        "path": "build/industrial-fabrication-002/review/tool-access-systems/tool-access-systems--side-entry-l-key-dock--l-key-dock--critical-3.png",
+        "sha256": "2b548b649246ee9a55b6347caed8a8abb5d42e3c86fd85790a57e82f071a9033"
+      },
+      {
+        "path": "build/industrial-fabrication-002/review/tool-access-systems/tool-access-systems--side-entry-l-key-dock--l-key-dock--critical-4.png",
+        "sha256": "a073a3e4854a61c799ab4755cd48206e52f2c558a92eff30a7f6c57638efce7c"
+      }
+    ],
+    "unchanged_geometry_review": "The initial actual product/coupon contact sheets, socket boss/post critical layers, plier body/handle critical layers and track coupon layers were inspected. Their eight unchanged STL identities are explicitly recorded below.",
+    "findings": [
+      {
+        "product": "socket-post-cassette",
+        "result": "PASS_SCOPED_REVIEW",
+        "observations": "Continuous plate first layers, complete annular boss perimeters and square post/lead-in paths. Key-corner plate and nest form a seated, removable assembly. Storage-post fit still needs measured drives and the ladder coupon."
+      },
+      {
+        "product": "open-throat-plier-rack",
+        "result": "PASS_SCOPED_REVIEW",
+        "observations": "Three open U shoulders, through lifting windows and paired handle seats remain present. Actual Z18 support paths and upper cheeks are distinct. Assumed hinge-bearing areas and actual handle-seat levels pass the imported-solid/mesh witnesses."
+      },
+      {
+        "product": "side-entry-l-key-dock",
+        "result": "PASS_SCOPED_REVIEW",
+        "observations": "The raised comb leaves a continuous rear spine below its cantilever start. Actual base, gabled-tunnel, ramp-transition and complete U-mouth layers were inspected. The previous large-bend support region is absent from the automatic-support toolpath."
+      },
+      {
+        "product": "rotary-cutter-vault",
+        "result": "PASS_SCOPED_REVIEW",
+        "observations": "Wall paths at and above the Z4 floor now remain inside the clipped base corners. Both V-rest lands survive their top layers. Track-floor and upper-wall paths remain complete, and the cover retains its measured bearing and flank clearance."
+      },
+      {
+        "product": "fit-coupons",
+        "result": "PASS_SCOPED_REVIEW",
+        "observations": "Five separate coupon exports retain their mechanisms. The L-key coupon repeats the corrected full-height transition. The three-clearance receiver and slider have real declared seating; other coupon poses are display layout only."
+      }
+    ],
+    "bridge_interpretation": "Amber bridge-role lengths are deposited path totals. The reviewed large amber regions are top-skin transitions over preceding infill, not measurements of open-air unsupported spans.",
+    "physical_status": "UNPRINTED / Experimental / Draft / HOLD. Verify material, actual tool envelopes, fit, friction, wear and bench loading with coupons and real parts."
+  },
+  "status": "QUALIFIED_DIGITAL_CANDIDATE_PHYSICAL_TESTS_PENDING",
+  "minimum_sampled_bend_to_cantilever_gap_mm": 2.8800002042263095,
+  "bend_probe_scope": "Upward exported-mesh rays at each key centre, 0.02 mm ahead of the bend-clearance rear boundary; conservative analytic full-envelope minimum is 2.86 mm. Required minimum is 2.4 mm.",
+  "minimum_sampled_comb_material_interval_mm": 7.202000762939456,
+  "comb_probe_scope": "Actual material intervals across the front entry, throat and centre sections at Z55.95 mm; target 3.2 mm.",
+  "parameter_trials": [
+    {
+      "expect": "pass",
+      "id": "socket-looser-posts-wider-pack",
+      "overrides": {
+        "column_pitch_mm": 31,
+        "post_total_clearance_mm": 0.5,
+        "row_pitch_mm": 36
+      },
+      "status": "PASS",
+      "variant": "socket-post-cassette"
+    },
+    {
+      "expect": "pass",
+      "id": "vault-clearance-and-raised-rests",
+      "overrides": {
+        "head_floor_clearance_mm": 2.5,
+        "head_roof_clearance_mm": 6,
+        "support_y_mm": [
+          11,
+          33
+        ],
+        "track_clearance_mm": 0.45
+      },
+      "status": "PASS",
+      "variant": "rotary-cutter-vault"
+    },
+    {
+      "expect": "reject",
+      "id": "reject-socket-collision",
+      "observed_rejection": "Socket outer envelopes overlap or lack handling gap",
+      "overrides": {
+        "column_pitch_mm": 22
+      },
+      "status": "PASS_EXPECTED_REJECTION",
+      "variant": "socket-post-cassette"
+    },
+    {
+      "expect": "reject",
+      "id": "reject-vault-thin-track-wall",
+      "observed_rejection": "Vault groove leaves insufficient side wall",
+      "overrides": {
+        "rail_wall_mm": 8
+      },
+      "status": "PASS_EXPECTED_REJECTION",
+      "variant": "rotary-cutter-vault"
+    }
+  ],
+  "count_convention": "Four products use six printable part exports; five additional coupon part exports are not products. All eleven STL hashes are distinct, quantity one each.",
+  "model_source_sha256": {
+    "projects/tool-access-systems/model.py": "df494349da1178c9717834ffdefbced4971e6bfca74513af5739095f433d48f1",
+    "projects/tool-access-systems/validate.py": "d3dcdfb615a9b255729d1e4f2a4ef440a43c7f5e0a1d9032f17f2479c5b7087d"
+  }
+}
