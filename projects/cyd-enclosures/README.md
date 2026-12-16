@@ -1,6 +1,6 @@
 # CYD enclosures — printed development family
 
-Two-part printable housings for the nominal 86 × 50 mm ESP32-2432S028R / CYD2USB board. Closed rear and sides, exposed touch surface, USB-C access only; reset/boot holes and other connector access deliberately omitted. Source dimensions are in millimetres.
+Two-part printable housings for the nominal 86 × 50 mm ESP32-2432S028R / CYD2USB board. Exposed touch surface and USB-C access. Historical A, C and H2 deliberately omit BOOT/RESET access; H5-R4 has provisional rear BOOT, RESET and RGB LED holes. Source dimensions are in millimetres.
 
 ## Owner-printed variants
 
@@ -12,7 +12,11 @@ Two-part printable housings for the nominal 86 × 50 mm ESP32-2432S028R / CYD2US
 
 Owner reports dated 12–13 December 2026. The exact printed historical STLs and their original OpenSCAD sources are retained without geometry changes. Source files for A and C also contain the original unselected alternative design modules; only A and C meshes are published here.
 
-### Visual comparison
+## Latest fit candidates
+
+[H5-R4](H5-R4-fit-revision/) contains **H5-N4** (90 × 55.8 mm, compact) and **H5-C4** (95.2 × 55.8 mm, centred), both 15.4 mm deep. The matching front/rear STLs, USB-end fit coupons, OpenSCAD source and validation are included. Use both halves from the same variant and revision. Meshes verified; no physical fit or slicer pass for R4 is recorded. The rear button-hole web is nominally 0.6 mm and should be checked in the slicer.
+
+### Historical visual comparison
 
 | A | C | H2 |
 | --- | --- | --- |

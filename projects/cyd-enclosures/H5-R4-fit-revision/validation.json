@@ -1,0 +1,259 @@
+{
+  "meshes": {
+    "CYD_H5C4_front.stl": {
+      "sha256": "3120546007ef90e433422c34d890ef5a6d18cc489737c695bb8397fbea6338ce",
+      "triangles": 1816,
+      "bounds_mm": [
+        [
+          -45.0,
+          -27.9,
+          3.8147e-07
+        ],
+        [
+          50.2,
+          27.9,
+          10.9
+        ]
+      ],
+      "volume_mm3": 12409.202972318051,
+      "solid_PLA_g": 15.387411685674383,
+      "watertight": true,
+      "single_solid": true,
+      "winding_consistent": true
+    },
+    "CYD_H5C4_rear.stl": {
+      "sha256": "28727209525ba6e6428272e9fabaeddd52a8309a488646166d56b395d13d87b2",
+      "triangles": 3912,
+      "bounds_mm": [
+        [
+          -45.0,
+          -27.9,
+          0.0
+        ],
+        [
+          50.2,
+          27.9,
+          9.15
+        ]
+      ],
+      "volume_mm3": 13294.383106700669,
+      "solid_PLA_g": 16.485035052308827,
+      "watertight": true,
+      "single_solid": true,
+      "winding_consistent": true
+    },
+    "CYD_H5N4_front.stl": {
+      "sha256": "f438fe5a96c71e5c035f2b4415d0d043910be8f7aa53f0f9b681308d79b2db42",
+      "triangles": 1816,
+      "bounds_mm": [
+        [
+          -45.0,
+          -27.9,
+          3.8147e-07
+        ],
+        [
+          45.0,
+          27.9,
+          10.9
+        ]
+      ],
+      "volume_mm3": 9246.459083005388,
+      "solid_PLA_g": 11.46560926292668,
+      "watertight": true,
+      "single_solid": true,
+      "winding_consistent": true
+    },
+    "CYD_H5N4_rear.stl": {
+      "sha256": "1dc563bc121519344936f23dfeacbc6d3778f2d38e77b19560cdf62eb4560e0e",
+      "triangles": 3912,
+      "bounds_mm": [
+        [
+          -45.0,
+          -27.9,
+          0.0
+        ],
+        [
+          45.0,
+          27.9,
+          9.15
+        ]
+      ],
+      "volume_mm3": 11988.663106700666,
+      "solid_PLA_g": 14.865942252308825,
+      "watertight": true,
+      "single_solid": true,
+      "winding_consistent": true
+    },
+    "CYD_H5N4_usb_front_coupon.stl": {
+      "sha256": "955491b98d0829c781587185049bb45277470739f2b85b54ab81470c33ea3d0b",
+      "triangles": 660,
+      "bounds_mm": [
+        [
+          -45.0,
+          -27.9,
+          3.8147e-07
+        ],
+        [
+          -34.0,
+          27.9,
+          10.9
+        ]
+      ],
+      "volume_mm3": 2194.6121231598086,
+      "solid_PLA_g": 2.7213190327181627,
+      "watertight": true,
+      "single_solid": true,
+      "winding_consistent": true
+    },
+    "CYD_H5N4_usb_rear_coupon.stl": {
+      "sha256": "cdd2cb80fbbda5bd749eae596e664acd84b3edfd5b3efe48c82134084d83b124",
+      "triangles": 1676,
+      "bounds_mm": [
+        [
+          -45.0,
+          -27.9,
+          0.0
+        ],
+        [
+          -34.0,
+          27.9,
+          9.15
+        ]
+      ],
+      "volume_mm3": 1782.261623890333,
+      "solid_PLA_g": 2.210004413624013,
+      "watertight": true,
+      "single_solid": true,
+      "winding_consistent": true
+    }
+  },
+  "variants": {
+    "N": {
+      "outer_mm": [
+        90,
+        55.8,
+        15.4
+      ],
+      "mounting_centres_xy_mm": [
+        [
+          -40,
+          -21
+        ],
+        [
+          -40,
+          21
+        ],
+        [
+          39,
+          -21
+        ],
+        [
+          39,
+          21
+        ]
+      ],
+      "front_land_height_from_exterior_mm": 4.55,
+      "rear_support_plane_mm": 9.15,
+      "screen_aperture_bounds_xy_mm": [
+        -28.15,
+        31.85,
+        -22.25,
+        22.25
+      ],
+      "nominal_front_inner_corner_radius_mm": 3,
+      "nominal_pcb_corner_radius_tested_mm": 2.5,
+      "max_pcb_section_overlap_mm2": 0.0,
+      "max_sampled_shell_overlap_mm2": 0.0,
+      "assembly_section_samples": 28,
+      "usb_yz_bounds_mm": [
+        -4.2,
+        4.5,
+        8.2,
+        8.8
+      ],
+      "rear_usb_wall_closed": true,
+      "button_and_LED_centres_mm": {
+        "BOOT": [
+          28.8,
+          -18.6
+        ],
+        "RESET": [
+          33,
+          -18.6
+        ],
+        "RGB LED": [
+          12.5,
+          13
+        ]
+      },
+      "front_mass_solid_PLA_g": 11.46560926292668,
+      "rear_mass_solid_PLA_g": 14.865942252308825,
+      "total_mass_solid_PLA_g": 26.331551515235507
+    },
+    "C": {
+      "outer_mm": [
+        95.2,
+        55.8,
+        15.4
+      ],
+      "mounting_centres_xy_mm": [
+        [
+          -40,
+          -21
+        ],
+        [
+          -40,
+          21
+        ],
+        [
+          39,
+          -21
+        ],
+        [
+          39,
+          21
+        ]
+      ],
+      "front_land_height_from_exterior_mm": 4.55,
+      "rear_support_plane_mm": 9.15,
+      "screen_aperture_bounds_xy_mm": [
+        -28.15,
+        31.85,
+        -22.25,
+        22.25
+      ],
+      "nominal_front_inner_corner_radius_mm": 3,
+      "nominal_pcb_corner_radius_tested_mm": 2.5,
+      "max_pcb_section_overlap_mm2": 0.0,
+      "max_sampled_shell_overlap_mm2": 0.0,
+      "assembly_section_samples": 28,
+      "usb_yz_bounds_mm": [
+        -4.2,
+        4.5,
+        8.2,
+        8.8
+      ],
+      "rear_usb_wall_closed": true,
+      "button_and_LED_centres_mm": {
+        "BOOT": [
+          28.8,
+          -18.6
+        ],
+        "RESET": [
+          33,
+          -18.6
+        ],
+        "RGB LED": [
+          12.5,
+          13
+        ]
+      },
+      "front_mass_solid_PLA_g": 15.387411685674383,
+      "rear_mass_solid_PLA_g": 16.485035052308827,
+      "total_mass_solid_PLA_g": 31.872446737983214
+    }
+  },
+  "limitations": [
+    "PCB corner radius 2.5 mm in simplified reference is an estimate; actual corner shape needs physical validation. R3 pocket fillet may interfere with sharper board corners. USB connector and cable overmold are not modeled: front-only 4.3 mm notch has to be physically tested. RGB LED target is photo-estimated, button centers apply owner correction but not confirmed. Button-hole web is 0.6 mm, check slicer; prior assumed 0.05 mm glass clearance retained."
+  ]
+}
