@@ -21,3 +21,5 @@ it. All STEP/STL outputs are generated locally; source-only repository record.
 The included original validation report describes the issued R07 artifact.
 The STEP export header or tessellation may differ between toolchain versions.
 No actual print fit, strength or drop-test qualification is claimed.
+
+See also [R07-Slot](../R07-Slot/) and [matching backplates](../Backplates/).

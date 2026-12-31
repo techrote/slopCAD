@@ -1,0 +1,82 @@
+{
+  "solid": {
+    "file": "FM1-R07-Backplate-solid.step",
+    "sha256": "88a6e60b55cbc3c973154e897bbb646383e3e6b3ad54cfb1f2ecb0df44ea55d3",
+    "dimensions_mm": [
+      189.800075197916,
+      123.300075197916,
+      3.0000002000002293
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume_mm3": 63945.09543406522,
+    "outer_and_optional_window_edge_chamfer_mm": 0.6,
+    "bevel_material_removed_mm3": 222.1571202207706,
+    "mounting_holes_mm": 6.4,
+    "hole_chamfer_each_mm": 0.6,
+    "mounting_centres_mm": [
+      [
+        -84.25,
+        -51.0
+      ],
+      [
+        -84.25,
+        51.0
+      ],
+      [
+        84.25,
+        -51.0
+      ],
+      [
+        84.25,
+        51.0
+      ]
+    ],
+    "rear_window_area_mm2": 11637.708840271462,
+    "central_window_covered_area_mm2": 11637.708840271462,
+    "flat_rear_contact_area_mm2": 9338.971627220235,
+    "rear_assembly_overlap_mm3": 0.0,
+    "mating_plane_mm": 0,
+    "port_relief_unmodified": true
+  },
+  "window": {
+    "file": "FM1-R07-Backplate-window.step",
+    "sha256": "081f42a20d45bdcd08e7c9140caf338da2ba39c026388a513a6715e4b3450548",
+    "dimensions_mm": [
+      189.800075197916,
+      123.300075197916,
+      3.0000002000002293
+    ],
+    "solids": 1,
+    "valid": true,
+    "volume_mm3": 28872.73043641434,
+    "outer_and_optional_window_edge_chamfer_mm": 0.6,
+    "bevel_material_removed_mm3": 381.39517176876325,
+    "mounting_holes_mm": 6.4,
+    "hole_chamfer_each_mm": 0.6,
+    "mounting_centres_mm": [
+      [
+        -84.25,
+        -51.0
+      ],
+      [
+        -84.25,
+        51.0
+      ],
+      [
+        84.25,
+        -51.0
+      ],
+      [
+        84.25,
+        51.0
+      ]
+    ],
+    "rear_window_area_mm2": 11637.708840271462,
+    "central_window_covered_area_mm2": 0,
+    "flat_rear_contact_area_mm2": 9073.198177106233,
+    "rear_assembly_overlap_mm3": 0.0,
+    "mating_plane_mm": 0,
+    "port_relief_unmodified": true
+  }
+}
