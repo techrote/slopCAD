@@ -10,6 +10,7 @@ Practical CAD experiments and 3D-printable workshop parts, including parametric 
 | [Hex handles](projects/hex-handles/) | Compact, angular, five-rib 1/4-inch hex-shaft handles | [v1, 32 mm](projects/hex-handles/v1-32mm-five-rib/) |
 | [Fan guards](projects/fan-guards/) | Fan grilles and airflow-oriented patterns | [SweepHex XL family, 60–140 mm](projects/fan-guards/) |
 | [CYD enclosures](projects/cyd-enclosures/) | Two-part ESP32-2432S028R cases; owner-printed A, C and H2, plus newer fit candidates | [H5-R4 fit candidates](projects/cyd-enclosures/H5-R4-fit-revision/) |
+| [FM-1 enclosure](projects/fm1-enclosure/) | M-VAVE FM-1 keyed two-piece STEP frame with M4 threads | [R06 source](projects/fm1-enclosure/R06/) |
 
 **[Browse the full project index](projects/README.md)** for the canonical `projects/` layout. Individual family READMEs link every historical version, source file, and printable model.
 
