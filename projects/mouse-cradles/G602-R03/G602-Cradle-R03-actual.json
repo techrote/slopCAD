@@ -1,0 +1,353 @@
+{
+  "source_sha256": "0843edefc5193b0ea89991575962a42ff8a63082a6d31508f9abde2a987a4cab",
+  "source_bytes": 16707284,
+  "source_triangle_count": 334144,
+  "source_bounds": [
+    [
+      -30.519287109375,
+      -97.23532104492188,
+      -45.008907318115234
+    ],
+    [
+      53.052696228027344,
+      37.69239807128906,
+      -0.6326370239257812
+    ]
+  ],
+  "source_spans_mm": [
+    83.57198333740234,
+    134.92771911621094,
+    44.37627029418945
+  ],
+  "source_orientation": "heel +source Y, nose -source Y, source X lateral, source Z thick",
+  "nominal_floor_mm": 1.0,
+  "continuous_cavity_min_z_mm": 1.0,
+  "grid_cavity_min_z_mm": 1.3200002908706665,
+  "base_width_depth_mm": [
+    96,
+    77
+  ],
+  "fillet_max_radius_mm": 12.0,
+  "plate_top_mm": 1.8,
+  "clearance_mm": 0.95,
+  "wall_offset_mm": 2.85,
+  "depth_mm": 72.0,
+  "lean_deg": 12.0,
+  "lead_in_flare_mm": 1.8,
+  "source_slice_step_mm": 0.34,
+  "insertion_sweep": "Conservative convex hull of actual triangles clipped to each longitudinal slab, then cumulative union heel to lip. Each earlier cross-section remains contained at higher q; flare grows monotonically. Source-sample checks use actual vertices, all three edge midpoints and triangle centroids at six insertion positions. No scale calibration.",
+  "sample_checks": [
+    {
+      "point_kind": "vertices",
+      "shift_mm": 0.0,
+      "samples": 551797,
+      "minimum_field_mm": 0.9872584939002991,
+      "intrusions": 0
+    },
+    {
+      "point_kind": "vertices",
+      "shift_mm": 7.0,
+      "samples": 474804,
+      "minimum_field_mm": 1.1099120378494263,
+      "intrusions": 0
+    },
+    {
+      "point_kind": "vertices",
+      "shift_mm": 18.0,
+      "samples": 363389,
+      "minimum_field_mm": 1.1099120378494263,
+      "intrusions": 0
+    },
+    {
+      "point_kind": "vertices",
+      "shift_mm": 35.0,
+      "samples": 205787,
+      "minimum_field_mm": 1.1099120378494263,
+      "intrusions": 0
+    },
+    {
+      "point_kind": "vertices",
+      "shift_mm": 54.0,
+      "samples": 91098,
+      "minimum_field_mm": 1.3103713989257812,
+      "intrusions": 0
+    },
+    {
+      "point_kind": "vertices",
+      "shift_mm": 70.0,
+      "samples": 6824,
+      "minimum_field_mm": 4.204936981201172,
+      "intrusions": 0
+    },
+    {
+      "point_kind": "edge01",
+      "shift_mm": 0.0,
+      "samples": 183909,
+      "minimum_field_mm": 0.9946550130844116,
+      "intrusions": 0
+    },
+    {
+      "point_kind": "edge01",
+      "shift_mm": 7.0,
+      "samples": 158281,
+      "minimum_field_mm": 1.1200110912322998,
+      "intrusions": 0
+    },
+    {
+      "point_kind": "edge01",
+      "shift_mm": 18.0,
+      "samples": 121156,
+      "minimum_field_mm": 1.1200110912322998,
+      "intrusions": 0
+    },
+    {
+      "point_kind": "edge01",
+      "shift_mm": 35.0,
+      "samples": 68597,
+      "minimum_field_mm": 1.1200110912322998,
+      "intrusions": 0
+    },
+    {
+      "point_kind": "edge01",
+      "shift_mm": 54.0,
+      "samples": 30387,
+      "minimum_field_mm": 1.3110771179199219,
+      "intrusions": 0
+    },
+    {
+      "point_kind": "edge01",
+      "shift_mm": 70.0,
+      "samples": 2244,
+      "minimum_field_mm": 4.209956169128418,
+      "intrusions": 0
+    },
+    {
+      "point_kind": "edge12",
+      "shift_mm": 0.0,
+      "samples": 183912,
+      "minimum_field_mm": 0.9946550130844116,
+      "intrusions": 0
+    },
+    {
+      "point_kind": "edge12",
+      "shift_mm": 7.0,
+      "samples": 158294,
+      "minimum_field_mm": 1.122841238975525,
+      "intrusions": 0
+    },
+    {
+      "point_kind": "edge12",
+      "shift_mm": 18.0,
+      "samples": 121122,
+      "minimum_field_mm": 1.122841238975525,
+      "intrusions": 0
+    },
+    {
+      "point_kind": "edge12",
+      "shift_mm": 35.0,
+      "samples": 68572,
+      "minimum_field_mm": 1.122841238975525,
+      "intrusions": 0
+    },
+    {
+      "point_kind": "edge12",
+      "shift_mm": 54.0,
+      "samples": 30365,
+      "minimum_field_mm": 1.3086081743240356,
+      "intrusions": 0
+    },
+    {
+      "point_kind": "edge12",
+      "shift_mm": 70.0,
+      "samples": 2271,
+      "minimum_field_mm": 4.220785617828369,
+      "intrusions": 0
+    },
+    {
+      "point_kind": "edge20",
+      "shift_mm": 0.0,
+      "samples": 183917,
+      "minimum_field_mm": 0.9880921244621277,
+      "intrusions": 0
+    },
+    {
+      "point_kind": "edge20",
+      "shift_mm": 7.0,
+      "samples": 158301,
+      "minimum_field_mm": 1.1200110912322998,
+      "intrusions": 0
+    },
+    {
+      "point_kind": "edge20",
+      "shift_mm": 18.0,
+      "samples": 121120,
+      "minimum_field_mm": 1.1200110912322998,
+      "intrusions": 0
+    },
+    {
+      "point_kind": "edge20",
+      "shift_mm": 35.0,
+      "samples": 68529,
+      "minimum_field_mm": 1.1200110912322998,
+      "intrusions": 0
+    },
+    {
+      "point_kind": "edge20",
+      "shift_mm": 54.0,
+      "samples": 30354,
+      "minimum_field_mm": 1.3086081743240356,
+      "intrusions": 0
+    },
+    {
+      "point_kind": "edge20",
+      "shift_mm": 70.0,
+      "samples": 2309,
+      "minimum_field_mm": 4.209956169128418,
+      "intrusions": 0
+    },
+    {
+      "point_kind": "centroids",
+      "shift_mm": 0.0,
+      "samples": 183892,
+      "minimum_field_mm": 0.9926128387451172,
+      "intrusions": 0
+    },
+    {
+      "point_kind": "centroids",
+      "shift_mm": 7.0,
+      "samples": 158270,
+      "minimum_field_mm": 1.125266194343567,
+      "intrusions": 0
+    },
+    {
+      "point_kind": "centroids",
+      "shift_mm": 18.0,
+      "samples": 121126,
+      "minimum_field_mm": 1.125266194343567,
+      "intrusions": 0
+    },
+    {
+      "point_kind": "centroids",
+      "shift_mm": 35.0,
+      "samples": 68579,
+      "minimum_field_mm": 1.125266194343567,
+      "intrusions": 0
+    },
+    {
+      "point_kind": "centroids",
+      "shift_mm": 54.0,
+      "samples": 30370,
+      "minimum_field_mm": 1.311701774597168,
+      "intrusions": 0
+    },
+    {
+      "point_kind": "centroids",
+      "shift_mm": 70.0,
+      "samples": 2274,
+      "minimum_field_mm": 4.2155022621154785,
+      "intrusions": 0
+    }
+  ],
+  "source_minimum_clearance_field_mm": 0.9872584939002991,
+  "original_mesh": {
+    "tris": 847732,
+    "bad_edges": 0,
+    "regions": 1,
+    "volume_cm3": 52.98313625771248,
+    "bounds": [
+      -47.999942779541016,
+      47.99989700317383,
+      -33.49997329711914,
+      43.49993133544922,
+      -1.0013580009626821e-07,
+      74.32608032226562
+    ]
+  },
+  "print_mesh": {
+    "tris": 169546,
+    "bad_edges": 0,
+    "regions": 1,
+    "volume_cm3": 52.977922726016594,
+    "bounds": [
+      -47.997413635253906,
+      47.99989700317383,
+      -33.49997329711914,
+      43.49993133544922,
+      -1.0013580009626821e-07,
+      74.32608032226562
+    ]
+  },
+  "stl_sha256": "bd136205f4418ca4720eff27e1f1b5172572b4efcb93a96f79670e50033c363f",
+  "limitations": "Nominal printed floor is 1 mm; numerical contour resolution and real printer/mouse tolerances are not physical measurements. Source glTF sample measures 134.93 mm long vs nominal product dimensions published elsewhere; never force fit. This is an external swept envelope, not a full conformal exact solid boolean. Check slicer support needs and keep cavity surfaces smooth.",
+  "final_mesh_intrusion_samples": [
+    {
+      "shift_mm": 0.0,
+      "tested_mesh_points": 114614,
+      "outside_bbox": 76326,
+      "inside_stand": 0
+    },
+    {
+      "shift_mm": 7.0,
+      "tested_mesh_points": 100622,
+      "outside_bbox": 90318,
+      "inside_stand": 0
+    },
+    {
+      "shift_mm": 18.0,
+      "tested_mesh_points": 79060,
+      "outside_bbox": 111880,
+      "inside_stand": 0
+    },
+    {
+      "shift_mm": 35.0,
+      "tested_mesh_points": 47211,
+      "outside_bbox": 143729,
+      "inside_stand": 0
+    },
+    {
+      "shift_mm": 54.0,
+      "tested_mesh_points": 22338,
+      "outside_bbox": 168602,
+      "inside_stand": 0
+    },
+    {
+      "shift_mm": 70.0,
+      "tested_mesh_points": 3415,
+      "outside_bbox": 187525,
+      "inside_stand": 0
+    }
+  ],
+  "floor_ray_min_mm": 1.0041543054580657,
+  "floor_ray_median_mm": 2.0550762224197356,
+  "floor_rays": 55,
+  "geometric_stability_proxy": {
+    "base_contact_hull_area_mm2": 5754.9148088045895,
+    "source_surface_centroid_projection_mm": [
+      -3.921116559078005,
+      8.11993337406777,
+      63.700649235488655
+    ],
+    "source_centroid_edge_margin_mm": 34.9085185976399,
+    "stand_volume_centroid_mm": [
+      -2.6612540928079933,
+      3.9108559433107475,
+      26.501602494049063
+    ],
+    "stand_centroid_edge_margin_mm": 37.05085533295919
+  },
+  "R02_geometric_stability_proxy": {
+    "base_contact_hull_area_mm2": 6514.695885797585,
+    "source_surface_centroid_projection_mm": [
+      -3.921116559078005,
+      8.11993337406777,
+      63.700649235488655
+    ],
+    "source_centroid_edge_margin_mm": 37.44234016770784,
+    "stand_volume_centroid_mm": [
+      -2.362021542565983,
+      4.83930200011867,
+      27.754909161968037
+    ],
+    "stand_centroid_edge_margin_mm": 40.54674115339916
+  }
+}
