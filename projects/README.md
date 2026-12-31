@@ -9,5 +9,6 @@ Projects live under **`projects/` (plural)**, with one index README per project 
 | [Fan guards](fan-guards/) | 3D-printable fan-protection and grille experiments | [SweepHex XL family, 60–140 mm](fan-guards/) |
 | [CYD enclosures](cyd-enclosures/) | Compact CYD2USB housings, three fastening approaches and owner fit feedback | [H5-R4 fit candidates](cyd-enclosures/H5-R4-fit-revision/) |
 | [FM-1 enclosure](fm1-enclosure/) | M-VAVE FM-1 keyed STEP frame with M4 threads | [R07 source](fm1-enclosure/R07/), [Slot](fm1-enclosure/R07-Slot/), [Backplates](fm1-enclosure/Backplates/) |
+| [Mouse cradles](mouse-cradles/) | Gravity-retained fitted vertical stands | [IE3 Park V3](mouse-cradles/IE3-Park-V3/) |
 
 Each family owns its own README, source CAD, printable meshes and relevant visual evidence. Keep unrelated variants separate; do not overwrite historical versions when introducing a new version.

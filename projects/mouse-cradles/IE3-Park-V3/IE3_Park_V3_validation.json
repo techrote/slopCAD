@@ -1,0 +1,47 @@
+{
+  "reference_sha256": "4870fe8a373b7bb4e76fab381f9bafe886629944c2c951d1d161e38e8d0d1dfc",
+  "reference_dimensions_mm": [
+    70.94697570800781,
+    131.8446044921875,
+    42.11571288108826
+  ],
+  "reference_faces": 48440,
+  "resolution_mm": 0.3,
+  "clearance_nominal_mm": 1.2,
+  "grid_allowance_mm": 0.25,
+  "angle_deg": 12.0,
+  "insertion_depth_mm": 65.4,
+  "sensor_slot_width_mm": 28.0,
+  "sensor_slot_bottom_mm": 40.0,
+  "entry_flare_mm": 3.0,
+  "wall_offset_mm": 4.2,
+  "base_mm": 6.0,
+  "dock_dimensions_mm": [
+    93.00620651245117,
+    84.00620460510254,
+    82.1524453163147
+  ],
+  "dock_volume_cm3": 227.94731735361952,
+  "dock_faces": 1180552,
+  "raw_dock_faces": 1180552,
+  "export_surface_max_field_residual_mm": 0.06839912384748459,
+  "dock_watertight": true,
+  "dock_winding_consistent": true,
+  "dock_components": 1,
+  "cutter_watertight": true,
+  "surface_path_samples": 2947355,
+  "surface_path_sample_violations": 0,
+  "minimum_sampled_cavity_field_margin_mm": 1.230633509159088,
+  "worst_path_shift_mm": 0.0,
+  "parked_reference_centroid_world_mm": [
+    1.6387039062793425,
+    -1.8351982730070997,
+    78.57562085531163
+  ],
+  "base_bounds_mm": [
+    -47.0,
+    46.0,
+    -31.0,
+    53.0
+  ]
+}

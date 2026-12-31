@@ -11,6 +11,7 @@ Practical CAD experiments and 3D-printable workshop parts, including parametric 
 | [Fan guards](projects/fan-guards/) | Fan grilles and airflow-oriented patterns | [SweepHex XL family, 60–140 mm](projects/fan-guards/) |
 | [CYD enclosures](projects/cyd-enclosures/) | Two-part ESP32-2432S028R cases; owner-printed A, C and H2, plus newer fit candidates | [H5-R4 fit candidates](projects/cyd-enclosures/H5-R4-fit-revision/) |
 | [FM-1 enclosure](projects/fm1-enclosure/) | M-VAVE FM-1 keyed two-piece STEP frame with M4 threads | [R07 source](projects/fm1-enclosure/R07/), [Slot](projects/fm1-enclosure/R07-Slot/), [Backplates](projects/fm1-enclosure/Backplates/) |
+| [Mouse cradles](projects/mouse-cradles/) | Fitted vertical desktop mouse stands | [IE3 Park V3](projects/mouse-cradles/IE3-Park-V3/) |
 
 **[Browse the full project index](projects/README.md)** for the canonical `projects/` layout. Individual family READMEs link every historical version, source file, and printable model.
 
